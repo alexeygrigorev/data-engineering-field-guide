@@ -8,6 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install pytest requests beautifulsoup4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pytest -r job-market/requirements.txt
       - run: python -m py_compile job-market/scripts/*.py
       - run: cd job-market/scripts && python -m pytest -q test_titles.py
+      - name: Collector entry point runs the pinned shared implementation
+        run: |
+          cd job-market/scripts
+          python -c "import collect, field_guide_core.snapshot as s; assert collect.CONFIG.classify.__module__ == 'titles'; assert collect.snapshot is s; print(s.__file__)"
+          python collect.py listing --help
