@@ -7,6 +7,7 @@ I pulled job ads from Built In in New York, London, Berlin and Amsterdam on Dece
 - [The role](role/01-the-role.md)
 - [Skills](role/02-skills.md)
 - [Hiring trends](role/04-trends.md)
+- [Forward deployed engineering](role/05-forward-deployed-engineering.md)
 - [Industry research](role/03-landscape.md)
 
 ## Data
