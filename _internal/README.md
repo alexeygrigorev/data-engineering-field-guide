@@ -7,6 +7,8 @@ All commands run from the repository root. Scripts stay where they were: `job-ma
 ## Contents
 
 - [collection.md](collection.md) - how the Built In collector reaches the site, search policy, dedup and output files
+- [extraction.md](extraction.md) - raw YAML, the LLM structured YAML, its contract, validation and how to run and resume it
+- [data-engineering-taxonomy.md](data-engineering-taxonomy.md) - the reviewed role, family, tag and skill rules the extraction follows
 - [classification.md](classification.md) - title rules, requirement-context rules, tool dictionary, seniority, years and responsibility patterns
 - [check_docs.py](check_docs.py) - checks Markdown links and anchors, and that the archived study matches its pinned source
 
@@ -47,6 +49,17 @@ python analysis/current/run.py score --data job-market/data/2026-12-05     --lab
 ```
 
 `score` needs filled manual labels. Only the title labels (`titles_2026-12-05.csv`, 219 titles, seed 20261205) are committed, so the posting-label file named above does not exist in the repository until you create it from `posting_sheet.csv`.
+
+## Structured posting YAML
+
+```bash
+python -m pytest -q _internal/test_extract.py
+python _internal/raw_yaml.py check 2026-12-05
+python _internal/extract_llm.py plan 2026-12-05
+python _internal/extract_llm.py validate 2026-12-05 --check-manifest
+```
+
+`raw_yaml.py build` writes one YAML per title-screened record into `job-market/data_raw/<date>/`. `extract_llm.py run` fills `job-market/data_structured/<date>/` with a model, one call per posting, and can be stopped and resumed. The model call needs a credential that is not in this repository; see [extraction.md](extraction.md).
 
 ## Historical trends
 
