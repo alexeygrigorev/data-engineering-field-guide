@@ -1,0 +1,47 @@
+provider,term_id,label,category,2025-Q4_pct,2026-Q1_pct,2026-Q2_pct,2026-Q3_pct,2026-Q4_pct,delta_pp,p_value,claim_status
+builtin_archive,python,Python,language,79.88,75.32,73.82,59.42,78.57,-1.31,0.8331,within_sampling_noise
+builtin_archive,sql,SQL,language,78.11,76.17,79.83,73.19,85.71,7.61,0.2174,within_sampling_noise
+builtin_archive,scala,Scala,language,25.44,13.62,15.88,7.25,5.36,-20.09,0.0012,supported_decrease
+builtin_archive,java,Java,language,26.04,15.32,18.03,9.42,8.93,-17.11,0.0072,supported_decrease
+builtin_archive,golang,Go,language,2.37,2.13,4.29,3.62,0.0,-2.37,0.2454,within_sampling_noise
+builtin_archive,rust,Rust,language,0.59,0.43,0.0,0.0,0.0,-0.59,0.564,within_sampling_noise
+builtin_archive,snowflake,Snowflake,warehouse_lakehouse,35.5,44.26,46.35,45.65,55.36,19.85,0.0087,supported_increase
+builtin_archive,databricks,Databricks,warehouse_lakehouse,31.95,25.11,31.33,32.61,41.07,9.12,0.2126,within_sampling_noise
+builtin_archive,bigquery,BigQuery,warehouse_lakehouse,13.02,15.32,19.74,18.84,14.29,1.27,0.8088,within_sampling_noise
+builtin_archive,redshift,Redshift,warehouse_lakehouse,20.71,16.6,19.74,16.67,10.71,-10.0,0.0931,within_sampling_noise
+builtin_archive,clickhouse,ClickHouse,warehouse_lakehouse,2.37,0.85,1.29,2.17,0.0,-2.37,0.2454,within_sampling_noise
+builtin_archive,duckdb,DuckDB,warehouse_lakehouse,1.18,0.43,0.43,0.72,0.0,-1.18,0.4135,within_sampling_noise
+builtin_archive,microsoft_fabric,Microsoft Fabric,warehouse_lakehouse,1.78,0.85,0.86,2.9,1.79,0.01,0.9959,within_sampling_noise
+builtin_archive,iceberg,Apache Iceberg,table_format,6.51,8.51,4.29,5.07,12.5,5.99,0.1521,within_sampling_noise
+builtin_archive,delta_lake,Delta Lake,table_format,4.14,7.23,5.58,5.07,8.93,4.79,0.1671,within_sampling_noise
+builtin_archive,hudi,Apache Hudi,table_format,2.37,0.85,0.43,2.17,0.0,-2.37,0.2454,within_sampling_noise
+builtin_archive,parquet,Parquet,table_format,3.55,2.55,1.29,3.62,1.79,-1.76,0.5098,within_sampling_noise
+builtin_archive,dbt,dbt,transformation,28.4,35.74,39.91,38.41,46.43,18.03,0.0128,supported_increase
+builtin_archive,data_modeling,Data Modeling,transformation,47.93,39.15,45.92,42.03,48.21,0.29,0.9705,within_sampling_noise
+builtin_archive,airflow,Apache Airflow,orchestration,34.32,33.19,33.48,30.43,30.36,-3.96,0.5857,within_sampling_noise
+builtin_archive,dagster,Dagster,orchestration,7.69,7.66,6.01,7.97,7.14,-0.55,0.8927,within_sampling_noise
+builtin_archive,prefect,Prefect,orchestration,1.78,4.68,5.15,2.9,10.71,8.94,0.0031,supported_increase
+builtin_archive,spark,Apache Spark / PySpark,processing_streaming,50.89,40.0,34.76,25.36,32.14,-18.74,0.0148,supported_decrease
+builtin_archive,kafka,Apache Kafka,processing_streaming,35.5,25.53,23.61,13.04,12.5,-23.0,0.0011,supported_decrease
+builtin_archive,flink,Apache Flink,processing_streaming,10.65,5.96,5.58,2.17,3.57,-7.08,0.1067,within_sampling_noise
+builtin_archive,trino_presto,Trino / Presto,processing_streaming,4.73,3.4,0.86,2.9,1.79,-2.95,0.3292,within_sampling_noise
+builtin_archive,cdc_debezium,CDC / Debezium,processing_streaming,2.96,3.83,3.43,4.35,5.36,2.4,0.4009,within_sampling_noise
+builtin_archive,polars,Polars,processing_streaming,0.0,0.0,0.86,0.0,1.79,1.79,0.0817,within_sampling_noise
+builtin_archive,fivetran,Fivetran,ingestion,4.73,5.96,9.01,5.07,10.71,5.98,0.1083,within_sampling_noise
+builtin_archive,airbyte,Airbyte,ingestion,2.37,2.55,2.58,1.45,1.79,-0.58,0.7982,within_sampling_noise
+builtin_archive,aws_glue,AWS Glue,ingestion,11.83,8.09,6.87,7.97,10.71,-1.12,0.8203,within_sampling_noise
+builtin_archive,aws,AWS,cloud,52.66,45.96,45.92,43.48,42.86,-9.81,0.2034,within_sampling_noise
+builtin_archive,gcp,GCP,cloud,26.63,27.66,26.61,21.74,19.64,-6.98,0.2948,within_sampling_noise
+builtin_archive,azure,Azure,cloud,37.87,28.51,34.33,26.81,30.36,-7.51,0.3101,within_sampling_noise
+builtin_archive,kubernetes,Kubernetes,infra_devops,21.89,10.21,15.02,13.77,1.79,-20.11,0.0005,supported_decrease
+builtin_archive,docker,Docker,infra_devops,16.57,8.51,9.87,11.59,0.0,-16.57,0.0011,supported_decrease
+builtin_archive,terraform,Terraform,infra_devops,14.2,14.89,15.02,13.77,19.64,5.44,0.3302,within_sampling_noise
+builtin_archive,cicd,CI/CD,infra_devops,29.59,34.47,30.47,33.33,35.71,6.13,0.3906,within_sampling_noise
+builtin_archive,data_quality,Data Quality / Testing,governance,42.01,48.09,50.21,43.48,53.57,11.56,0.1317,within_sampling_noise
+builtin_archive,data_governance,Data Governance / Catalog,governance,32.54,30.21,32.62,27.54,35.71,3.17,0.6628,within_sampling_noise
+builtin_archive,data_contracts,Data Contracts,governance,2.37,3.4,6.87,7.25,12.5,10.13,0.0023,supported_increase
+builtin_archive,ai_ml_any,Any AI / ML mention,ai_signal,56.21,63.83,68.24,69.57,75.0,18.79,0.0125,supported_increase
+builtin_archive,llm_genai,LLM / GenAI,ai_signal,6.51,12.77,18.45,13.04,25.0,18.49,0.0001,supported_increase
+builtin_archive,rag_vector,RAG / Vector DB,ai_signal,2.96,2.98,6.01,6.52,8.93,5.97,0.0603,within_sampling_noise
+builtin_archive,agentic_ai,AI Agents / Agentic,ai_signal,2.37,3.4,11.59,17.39,30.36,27.99,0.0,supported_increase
+builtin_archive,ai_dev_tools,AI Coding Tools,ai_signal,0.0,5.53,9.01,9.42,25.0,25.0,0.0,supported_increase

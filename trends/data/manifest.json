@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-05T09:58:18Z",
+  "providers": {
+    "builtin_archive": {
+      "file": "data/builtin_archive_de_clean.jsonl.gz",
+      "canonical_jsonl_sha256": "b2b590dc4e49a9594fe971090275a51812fdb5f14d7a335460ba31dc1d32db0b",
+      "gz_sha256": "b3c9d5ad0e2b8b7edd82672e754e548af1f5fa1774ee407eb140e69b1e74844c",
+      "audit": {
+        "raw_in": 1127,
+        "rejected_non_de_title": 33,
+        "dedup_stage1_job_id": 20,
+        "dedup_stage2_content_hash": 53,
+        "dedup_stage3_repost": 23,
+        "clean_out": 998
+      },
+      "by_archive_source": {
+        "common_crawl": 953,
+        "wayback": 45
+      },
+      "by_role": {
+        "analytics_engineer": 135,
+        "bi_etl_engineer": 39,
+        "data_engineer": 654,
+        "data_engineering_manager": 78,
+        "data_architect": 50,
+        "data_platform_engineer": 42
+      },
+      "by_region": {
+        "US": 603,
+        "IN": 96,
+        "LATAM": 48,
+        "EU": 112,
+        "UK": 36,
+        "CA": 40,
+        "REMOTE": 13,
+        "MEA": 22,
+        "UNKNOWN": 6,
+        "APAC": 19,
+        "DE": 3
+      },
+      "by_city": {
+        "amsterdam": 4,
+        "newyork": 107,
+        "london": 28,
+        "berlin": 3
+      },
+      "by_capture_month": {
+        "2025-10": 89,
+        "2025-11": 84,
+        "2025-12": 91,
+        "2026-01": 73,
+        "2026-02": 69,
+        "2026-03": 69,
+        "2026-04": 109,
+        "2026-05": 123,
+        "2026-06": 78,
+        "2026-07": 13,
+        "2026-08": 15,
+        "2026-09": 28,
+        "2026-10": 55,
+        "2026-11": 102
+      },
+      "by_posted_month": {
+        "2024-07": 1,
+        "2024-08": 1,
+        "2024-09": 1,
+        "2024-10": 1,
+        "2024-12": 1,
+        "2025-01": 1,
+        "2025-02": 2,
+        "2025-03": 3,
+        "2025-04": 4,
+        "2025-05": 3,
+        "2025-06": 2,
+        "2025-07": 6,
+        "2025-08": 7,
+        "2025-09": 57,
+        "2025-10": 77,
+        "2025-11": 93,
+        "2025-12": 76,
+        "2026-01": 64,
+        "2026-02": 89,
+        "2026-03": 82,
+        "2026-04": 99,
+        "2026-05": 108,
+        "2026-06": 26,
+        "2026-07": 11,
+        "2026-08": 50,
+        "2026-09": 77,
+        "2026-10": 52,
+        "2026-11": 4
+      },
+      "date_audit": {
+        "missing_posted_date": 0,
+        "posted_eq_capture_month": 383,
+        "posted_gt_90d_before_capture": 43,
+        "posted_gt_365d_before_capture": 28,
+        "capture_minus_posted_days_p10_p50_p90": [
+          3,
+          20,
+          47
+        ]
+      }
+    },
+    "hn_whoishiring": {
+      "file": "data/hn_whoishiring_de_clean.jsonl.gz",
+      "canonical_jsonl_sha256": "a467dc10b6ec211a8810ffc7eb295ca629e25e64019e483cdf6d1e04e8111a38",
+      "gz_sha256": "e4a91bf012dfd0e32b171962e58f527cc09da1ac59ec46418f51c8437748c5bf",
+      "audit": {
+        "raw_in": 96,
+        "clean_out": 96
+      },
+      "by_role": {
+        "data_engineer": 76,
+        "analytics_engineer": 6,
+        "data_platform_engineer": 5,
+        "data_engineering_manager": 7,
+        "bi_etl_engineer": 2
+      },
+      "by_region": {
+        "US": 35,
+        "REMOTE": 12,
+        "UK": 11,
+        "UNKNOWN": 16,
+        "CA": 4,
+        "DE": 6,
+        "EU": 10,
+        "LATAM": 1,
+        "APAC": 1
+      },
+      "by_posted_month": {
+        "2025-11": 11,
+        "2025-12": 9,
+        "2026-01": 3,
+        "2026-02": 13,
+        "2026-03": 4,
+        "2026-04": 4,
+        "2026-05": 10,
+        "2026-06": 14,
+        "2026-07": 9,
+        "2026-08": 6,
+        "2026-09": 5,
+        "2026-10": 4,
+        "2026-11": 4
+      }
+    }
+  }
+}
