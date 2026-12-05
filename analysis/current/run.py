@@ -259,9 +259,11 @@ def cmd_check(args) -> int:
             other = committed / rel
             if not other.is_file():
                 differences.append(f"{rel}: missing from {committed}")
-            elif path.suffix == ".gz" and other.read_bytes() != path.read_bytes():
-                differences.append(f"{rel}: differs")
-            elif path.suffix != ".gz" and other.read_text(encoding="utf-8") != path.read_text(encoding="utf-8"):
+            elif path.suffix == ".gz":
+                # zlib builds can encode the same JSONL into different gzip streams.
+                if gzip.decompress(other.read_bytes()) != gzip.decompress(path.read_bytes()):
+                    differences.append(f"{rel}: differs")
+            elif other.read_text(encoding="utf-8") != path.read_text(encoding="utf-8"):
                 differences.append(f"{rel}: differs")
         if differences:
             print("output is not reproducible from the current inputs:")
