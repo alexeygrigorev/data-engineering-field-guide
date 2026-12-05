@@ -58,7 +58,7 @@ For each record retain the source job ID, the actual role and family evidence, p
 
 ## Boundary Examples
 
-- The junior at [Informa](https://builtin.com/job/data-engineer-analyst/12138830) helps ingest and model data and tests the result. It is data delivery under supervision.
+- The junior at [Daintta](https://builtin.com/job/data-engineer-analyst/12138830) helps ingest and model data and tests the result. It is data delivery under supervision.
 - [Machinify](https://builtin.com/job/staff-data-engineer-core-migrations/10017738) owns a production migration through go-live. It is data integration and migration.
 - [Spotify](https://builtin.com/job/backend-engineer-ii-data-platform/11402070) builds catalog and lineage services data teams use to publish and find datasets. It is shared data platform.
 - [N26](https://builtin.com/job/site-reliability-engineer-data-platform/12184057) is a reliability and infrastructure case. The duties center on storage operations and provisioning for product teams.
@@ -69,4 +69,4 @@ For each record retain the source job ID, the actual role and family evidence, p
 
 ## Audit
 
-Keep purposive boundary checks separate from a stratified holdout. For tuning and verification, freeze IDs by duplicate cluster before changing prompts. Compare description labels against independently read clauses on those same IDs. Report counts for unclear and mixed cases, disagreements across classes, and the denominator for each measured result. Separately report visible postings and the group within the dates listed on Built In. Title labels and regex skill counts are useful comparison baselines.
+Astra’s purposive examples are in [taxonomy-diagnostic.csv](taxonomy-diagnostic.csv). Keep them separate from a stratified holdout. For tuning and verification, freeze IDs by duplicate cluster before changing prompts. Compare description labels against independently read clauses on those same IDs. Report counts for unclear and mixed cases, disagreements across classes, and the denominator for each measured result. Separately report visible postings and the group within the dates listed on Built In. Title labels and regex skill counts are useful comparison baselines.
