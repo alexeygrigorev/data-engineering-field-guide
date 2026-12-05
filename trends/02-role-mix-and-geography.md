@@ -13,10 +13,7 @@ Titles are classified deterministically in [roles.py](scripts/roles.py) into six
 | `data_platform_engineer` | 42 | 4.2% | 3.6% | 5.1% | 3.9% | 5.1% | 8.9% |
 | `bi_etl_engineer` | 39 | 3.9% | 1.2% | 7.7% | 3.0% | 4.3% | 1.8% |
 
-**Taxonomy coordination with `job-market/` (`titles.py`):** Our six sub-buckets map cleanly onto `job-market/scripts/titles.py`'s `core` vs. `adjacent` split:
-- **Core (`735 / 998`, `73.6%`)**: `data_engineer` (`654`), `data_platform_engineer` (`42`), `bi_etl_engineer` (`39`).
-- **Adjacent (`263 / 998`, `26.4%`)**: `analytics_engineer` (`135`), `data_engineering_manager` (`78`), `data_architect` (`50`).
-- **Excluded**: `Data Scientist`, `Data Analyst`, `ML Engineer`, `Data Entry`, `Data Annotation`, and `Data Center Engineer` are excluded in both pipelines.
+These buckets describe the titles in the historical corpus. A title alone leaves the day-to-day mix of infrastructure, pipeline, and analytics work open.
 
 ## 2. Geography and Focus City Coverage
 
@@ -45,7 +42,7 @@ Built In is structurally US-heavy. Region resolution uses ISO-3 codes (`GBR`, `D
 | **Amsterdam** | 4 | **No** — insufficient archive volume |
 | **Berlin** | 3 | **No** — insufficient archive volume |
 
-This reproduces the exact geographical constraint observed in the Agentic Engineering Field Guide: free web archives of Built In support **global and US-level** quarterly trend analysis, but **do not** yield enough historical volume for city-level monthly trend series in London, Berlin, or Amsterdam. City-level requirements for European hubs must come from live scrapes (`current-analysis`).
+The sample has enough observations for descriptive comparisons at the overall and U.S. level. London, Berlin, and Amsterdam each have too few archived postings for monthly trends.
 
 ## 3. Published Date vs. Capture Date Audit
 
@@ -63,7 +60,7 @@ To verify signals outside Built In without mixing providers, we collected all 13
 
 - **Total Data Engineering matches**: **96 postings** across 13 threads (monthly `n` ranges from `3` to `14`; quarterly `n`: `2025-Q4=20`, `2026-Q1=20`, `2026-Q2=28`, `2026-Q3=20`, `2026-Q4=8`).
 - **Time-series trend claims suppressed**: Every HN quarter is below `n=30`, so we do **not** report quarter-over-quarter percentage changes for HN.
-- **Full-year cross-check (`n=96`)**: Startup Data Engineering posts on HN independently corroborate the heavy presence of AI/LLM work alongside core Python/SQL/dbt stacks:
+- **Full-year cross-check (`n=96`)**: Startup Data Engineering posts on HN also mention AI and LLM work alongside Python, SQL, and dbt:
   - **Any AI / ML mention**: `59/96` (`61.5%`)
   - **Python**: `39/96` (`40.6%`)
   - **SQL**: `21/96` (`21.9%`)

@@ -4,13 +4,9 @@ Key methodological guardrails:
 1. Built In archive (`builtin_archive`) and Hacker News (`hn_whoishiring`) are NEVER pooled.
 2. Within Built In archive, primary cohort comparisons group by `posted_month` (original
    publication date) and also report `capture_month` sensitivity checks.
-3. Quarterly comparable cohorts (Q4 2025: 2025-11..2025-12, Q1 2026: 2026-01..2026-03,
-   Q2 2026: 2026-04..2026-06, Q3 2026: 2026-07..2026-09, Q4 2026: 2026-10..2026-11)
-   always report exact denominators `n`, Wilson 95% CIs, and a two-proportion z-test.
-4. Suppression of unsupported growth claims: a directional change between early and late
-   cohorts is ONLY marked `supported=True` when BOTH cohorts have `n >= MIN_COHORT_N` (30)
-   AND `p_value < 0.05` AND `|delta_pp| >= 3.0`. Otherwise it is explicitly flagged as
-   `insufficient_support` or `within_sampling_noise`.
+3. Quarterly tables show every observed cohort. The comparison uses full calendar
+   quarters only. Tests and confidence intervals describe an exploratory screen
+   within the archived sample; the capture process does not support market inference.
 """
 from __future__ import annotations
 
@@ -75,7 +71,7 @@ def two_prop_ztest(k1: int, n1: int, k2: int, n2: int) -> tuple[float, float]:
 
 
 def evaluate_change(k1: int, n1: int, k2: int, n2: int) -> dict:
-    """Compare two cohorts with explicit guardrails against unsupported growth claims."""
+    """Describe a two-cohort difference and its unadjusted exploratory screen."""
     p1 = (k1 / n1 * 100.0) if n1 else 0.0
     p2 = (k2 / n2 * 100.0) if n2 else 0.0
     delta_pp = p2 - p1
@@ -84,13 +80,13 @@ def evaluate_change(k1: int, n1: int, k2: int, n2: int) -> dict:
     ci2 = wilson_ci(k2, n2)
     if n1 < MIN_COHORT_N or n2 < MIN_COHORT_N:
         status = "insufficient_n"
-        supported = False
+        passes_unadjusted_screen = False
     elif p_val < 0.05 and abs(delta_pp) >= 3.0:
-        status = "supported_increase" if delta_pp > 0 else "supported_decrease"
-        supported = True
+        status = "exploratory_increase" if delta_pp > 0 else "exploratory_decrease"
+        passes_unadjusted_screen = True
     else:
-        status = "within_sampling_noise"
-        supported = False
+        status = "does_not_pass_screen"
+        passes_unadjusted_screen = False
     return {
         "k1": k1,
         "n1": n1,
@@ -103,7 +99,7 @@ def evaluate_change(k1: int, n1: int, k2: int, n2: int) -> dict:
         "delta_pp": round(delta_pp, 2),
         "z_stat": round(z, 3),
         "p_value": round(p_val, 4),
-        "supported": supported,
+        "passes_unadjusted_screen": passes_unadjusted_screen,
         "claim_status": status,
     }
 
@@ -165,10 +161,8 @@ def summarize_provider(rows: list[dict], provider: str, date_field: str = "poste
             },
         }
 
-    # Early vs Late comparable cohort comparison:
-    # Use the earliest and latest quarters that meet MIN_COHORT_N (typically 2025-Q4 vs 2026-Q4,
-    # or 2025-Q4 vs 2026-Q2 if Q4 2026 is thin).
-    valid_qs = [q for q, _ in QUARTERS if quarterly[q]["meets_min_n"]]
+    # Partial quarters stay in the coverage tables, outside the paired comparison.
+    valid_qs = [q for q, months in QUARTERS if len(months) == 3 and quarterly[q]["meets_min_n"]]
     comparison = None
     if len(valid_qs) >= 2:
         q_early, q_late = valid_qs[0], valid_qs[-1]
@@ -230,6 +224,10 @@ def main() -> None:
         "taxonomy": taxonomy_meta(),
         "builtin_archive_by_posted_month": summarize_provider(bi_rows, "builtin_archive", "posted_month"),
         "builtin_archive_by_capture_month": summarize_provider(bi_rows, "builtin_archive", "capture_month"),
+        "builtin_archive_data_engineer_title_by_posted_month": summarize_provider(
+            [row for row in bi_rows if row.get("role") == "data_engineer"],
+            "builtin_archive_data_engineer_title", "posted_month",
+        ),
         "builtin_archive_us_only_posted_month": summarize_provider(
             [r for r in bi_rows if r.get("region") == "US"], "builtin_archive_us", "posted_month"
         ),
@@ -257,16 +255,16 @@ def main() -> None:
     # Write quarterly_cohorts.csv
     with (DATA_DIR / "quarterly_cohorts.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["provider", "term_id", "label", "category"] + [f"{q}_pct" for q, _ in QUARTERS] + ["delta_pp", "p_value", "claim_status"])
+        w.writerow(["provider", "term_id", "label", "category"] + [f"{q}_pct" for q, _ in QUARTERS] + ["comparison_start", "comparison_end", "delta_pp", "unadjusted_p_value", "screen_status"])
         sec = metrics["builtin_archive_by_posted_month"]
         evl = sec["early_vs_late"]
         for tid, label, cat, _ in TAXONOMY:
             q_vals = [sec["quarterly"][q]["terms"][tid]["pct"] for q, _ in QUARTERS]
             if evl:
                 tc = evl["terms"][tid]
-                tail = [tc["delta_pp"], tc["p_value"], tc["claim_status"]]
+                tail = [evl["early_quarter"], evl["late_quarter"], tc["delta_pp"], tc["p_value"], tc["claim_status"]]
             else:
-                tail = ["", "", "insufficient_n"]
+                tail = ["", "", "", "", "insufficient_n"]
             w.writerow(["builtin_archive", tid, label, cat] + q_vals + tail)
 
     print("Wrote trends/data/trends_metrics.json, monthly_summary.csv, quarterly_cohorts.csv")

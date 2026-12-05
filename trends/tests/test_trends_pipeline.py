@@ -164,18 +164,18 @@ class TestStatisticalGuardrails(unittest.TestCase):
     def test_suppresses_small_n_and_noise(self) -> None:
         # Small denominator -> insufficient_n
         small = at.evaluate_change(5, 10, 9, 10)
-        self.assertFalse(small["supported"])
+        self.assertFalse(small["passes_unadjusted_screen"])
         self.assertEqual(small["claim_status"], "insufficient_n")
 
-        # Large denominator, tiny difference -> within_sampling_noise
+        # Large denominator, tiny difference -> does_not_pass_screen
         noise = at.evaluate_change(50, 100, 52, 100)
-        self.assertFalse(noise["supported"])
-        self.assertEqual(noise["claim_status"], "within_sampling_noise")
+        self.assertFalse(noise["passes_unadjusted_screen"])
+        self.assertEqual(noise["claim_status"], "does_not_pass_screen")
 
-        # Large denominator, large significant shift -> supported_increase
+        # Large denominator, large difference -> exploratory_increase
         sig = at.evaluate_change(20, 150, 65, 150)
-        self.assertTrue(sig["supported"])
-        self.assertEqual(sig["claim_status"], "supported_increase")
+        self.assertTrue(sig["passes_unadjusted_screen"])
+        self.assertEqual(sig["claim_status"], "exploratory_increase")
 
 
 class TestCommittedArtifacts(unittest.TestCase):
