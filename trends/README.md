@@ -21,6 +21,4 @@ All metrics and tables are generated deterministically from committed, gzipped J
 - [hn_whoishiring_de_clean.jsonl.gz](data/hn_whoishiring_de_clean.jsonl.gz) - 96 separately labeled Hacker News "Who is hiring?" postings (November 2025 to November 2026).
 - [monthly_summary.csv](data/monthly_summary.csv), [quarterly_cohorts.csv](data/quarterly_cohorts.csv) and [trends_metrics.json](data/trends_metrics.json) - Machine-readable cohort tables and statistical tests.
 
-## Reproducing the Study
-
 The collection and analysis commands are in [_internal/README.md](../_internal/README.md#historical-trends). Reading of the findings: [Job market trends](../role/04-trends.md).

@@ -30,6 +30,4 @@ All files are in [output/2026-12-05/](output/2026-12-05/). They're generated, so
 - [experience_years_date_valid.csv](output/2026-12-05/experience_years_date_valid.csv), [seniority.csv](output/2026-12-05/seniority.csv), [geography.csv](output/2026-12-05/geography.csv)
 - [companies.csv](output/2026-12-05/companies.csv), [role_classes.csv](output/2026-12-05/role_classes.csv), [adjacent_titles.csv](output/2026-12-05/adjacent_titles.csv)
 
-## Reproducing the Tables
-
 [_internal/](../../_internal/README.md) has the commands, the title and requirement rules, and the code map. The same input files always produce the same tables, and the `check` command fails if the committed output no longer matches the data.
