@@ -1,0 +1,180 @@
+company:
+  name: IG Group
+  focus: global fintech trading platform
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As our Data Engineer, you'll own that platform. You'll design, build and maintain the BigQuery pipelines and Airflow orchestration that ingest, process and
+  - who depend on the data you ship.
+  family: data_delivery
+  support_activity: null
+  primary_output: BigQuery data pipelines and feeds powering analytics and reporting
+  consumer: analysts, reporting, marketing activation
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own the data pipelines. Design, build and maintain that ingest data from upstream systems into BigQuery, orchestrated in Airflow (Cloud Composer) and'
+  - tag: warehousing_and_lakehouse
+    evidence: deliver data reliably at scale — and make sure they're resilient, monitored and built to last. You'll play a central role as we evolve our warehouse into a
+  - tag: modeling_and_metrics
+    evidence: '- Power reporting and activation. Build and maintain the reliable data feeds behind our Looker reporting and the pipelines that drive Braze segmentation and'
+  - tag: quality_and_reliability
+    evidence: '- Make data trustworthy. Implement data quality checks, monitoring and alerting; investigate and resolve pipeline and data issues quickly, and fix root causes'
+  - tag: governance_and_security
+    evidence: '- Document what matters. Maintain lineage, pipeline documentation and runbooks so analysts, engineers and stakeholders can use the data with confidence.'
+  - tag: streaming
+    evidence: '- Experience building streaming or event-driven pipelines, ideally consuming event data from Kafka topics.'
+  - tag: ai_ml_data
+    evidence: platform and pipelines that our analysts, dashboards, and AI tools rely on.
+  duties:
+  - action: build
+    object: ingestion pipelines into BigQuery
+    evidence: '- Own the data pipelines. Design, build and maintain that ingest data from upstream systems into BigQuery, orchestrated in Airflow (Cloud Composer) and'
+  - action: scale
+    object: global multi-region data platform
+    evidence: '- Scale the platform. Help evolve our data platform and pipelines into a global setup that supports multiple regions, treating geography as a dimension rather'
+  - action: maintain
+    object: Looker data feeds and Braze pipelines
+    evidence: '- Power reporting and activation. Build and maintain the reliable data feeds behind our Looker reporting and the pipelines that drive Braze segmentation and'
+  - action: implement
+    object: data quality checks and monitoring
+    evidence: '- Make data trustworthy. Implement data quality checks, monitoring and alerting; investigate and resolve pipeline and data issues quickly, and fix root causes'
+  - action: manage
+    object: upstream dependencies and data contracts
+    evidence: '- Manage upstream dependencies. Work with Central Data and Engineering to understand source changes, agree data contracts, and protect downstream reporting from'
+  - action: document
+    object: lineage, pipeline docs and runbooks
+    evidence: '- Document what matters. Maintain lineage, pipeline documentation and runbooks so analysts, engineers and stakeholders can use the data with confidence.'
+  - action: review
+    object: code and pipeline changes
+    evidence: '- Enable the team. Review code and pipeline changes, raise the bar on engineering practice, and support the team''s use of AI-assisted analysis tools connected'
+  - action: optimise
+    object: query cost, CI/CD and deployment workflows
+    evidence: '- Improve how we work. Look for opportunities to simplify, automate and optimise — from query cost and pipeline performance to CI/CD and deployment workflows.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL with an eye for performance and cost, strong Python for data processing and automation, and Git.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL with an eye for performance and cost, strong Python for data processing and automation, and Git.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Strong SQL with an eye for performance and cost, strong Python for data processing and automation, and Git.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Production experience with BigQuery and building, scheduling and monitoring pipelines in Airflow (or Cloud Composer).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the data pipelines. Design, build and maintain that ingest data from upstream systems into BigQuery, orchestrated in Airflow (Cloud Composer) and'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Production experience with BigQuery and building, scheduling and monitoring pipelines in Airflow (or Cloud Composer).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the data pipelines. Design, build and maintain that ingest data from upstream systems into BigQuery, orchestrated in Airflow (Cloud Composer) and'
+      alternative_group: null
+  - name: Cloud Composer
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Production experience with BigQuery and building, scheduling and monitoring pipelines in Airflow (or Cloud Composer).'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid grounding in data engineering fundamentals: ingestion patterns, ETL/ELT schema evolution and data contracts, plus CI/CD for data workloads.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid grounding in data engineering fundamentals: ingestion patterns, ETL/ELT schema evolution and data contracts, plus CI/CD for data workloads.'
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid grounding in data engineering fundamentals: ingestion patterns, ETL/ELT schema evolution and data contracts, plus CI/CD for data workloads.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with the wider Google Cloud Platform.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience building streaming or event-driven pipelines, ideally consuming event data from Kafka topics.'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Power reporting and activation. Build and maintain the reliable data feeds behind our Looker reporting and the pipelines that drive Braze segmentation and'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Interest in how AI and LLM tools can be used safely on top of well-governed, reliable data.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Make data trustworthy. Implement data quality checks, monitoring and alerting; investigate and resolve pipeline and data issues quickly, and fix root causes'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12143617'
+  url: https://builtin.com/job/analytics-engineer/12143617
+  scraped_date: '2026-12-05'
+  raw_file: 12143617_IG_Group_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T23:54:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - City of London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b5828426701f52706f5d3056901f44e52f6bec8772a4f536ea45928653f2c420
+  extracted_at: '2026-12-05T13:07:14Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

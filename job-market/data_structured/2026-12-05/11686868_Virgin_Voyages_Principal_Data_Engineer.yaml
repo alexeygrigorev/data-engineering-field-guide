@@ -1,0 +1,221 @@
+company:
+  name: Virgin Voyages
+  focus: cruise line offering adult voyages
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Virgin Voyages is looking for a Principal Data Engineer to set the technical direction for how we build, run, and modernize our data platform. You'll own
+  - This is a senior individual contributor role with no formal people management. You'll work with a high degree of autonomy across Data Engineering, MLOps, and
+  - '- Own and evolve the technical direction of the data engineering platform, including architecture, standards, and long-term platform evolution.'
+  - '- Design and guide the development of scalable, reliable data pipelines and platform capabilities that support analytics and AI use cases.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: a modernized data engineering platform with reusable frameworks and AI-driven development pipeline
+  consumer: data engineers, analytics and ML teams
+  tags:
+  - tag: self_service_platform
+    evidence: '- Create reusable frameworks, architecture patterns, and best practices that the wider data engineering function can build on.'
+  - tag: quality_and_reliability
+    evidence: '- Improve platform reliability, testing practices, and data quality across production systems.'
+  - tag: ai_assisted_coding
+    evidence: 'You will use tools like Claude Code, Cursor, and Codex every day, and you know how to pair them with solid engineering discipline: version control, code review,'
+  - tag: ai_ml_data
+    evidence: analytics and AI.
+  - tag: governance_and_security
+    evidence: '- Build and improve observability across production data environments, including monitoring, alerting, logging, and lineage.'
+  duties:
+  - action: own
+    object: data platform technical direction
+    evidence: '- Own and evolve the technical direction of the data engineering platform, including architecture, standards, and long-term platform evolution.'
+  - action: design
+    object: scalable reliable data pipelines
+    evidence: '- Design and guide the development of scalable, reliable data pipelines and platform capabilities that support analytics and AI use cases.'
+  - action: lead
+    object: data platform modernization
+    evidence: '- Lead the modernization of the data platform toward more scalable, managed solutions.'
+  - action: champion
+    object: AI-assisted engineering adoption
+    evidence: '- Champion AI-assisted engineering across the team, driving daily use of tools such as Claude Code, Cursor, and Codex, and defining howAI-generated code is'
+  - action: build
+    object: AI-driven development pipeline
+    evidence: '- Design and build an end-to-end, AI-driven development pipeline for the data engineering team, connecting AI agents and tools across planning, coding, testing,'
+  - action: define
+    object: engineering standards and CI/CD
+    evidence: '- Define and enforce engineering standards, including version control workflows, code review practices, automated testing, and CI/CD for data pipelines and'
+  - action: build
+    object: observability for production data environments
+    evidence: '- Build and improve observability across production data environments, including monitoring, alerting, logging, and lineage.'
+  - action: improve
+    object: platform reliability and data quality
+    evidence: '- Improve platform reliability, testing practices, and data quality across production systems.'
+  - action: create
+    object: reusable frameworks and architecture patterns
+    evidence: '- Create reusable frameworks, architecture patterns, and best practices that the wider data engineering function can build on.'
+  - action: partner
+    object: with ML teams on AI platform enablement
+    evidence: '- Partner with machine learning and related technical teams to support AI platform enablement and help shape MLOps practices.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills.'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Experience building and maintaining CI/CD pipelines for data and platform code, with familiarity with Scala, Maven, and Bitbucket Pipelines.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: 'You will use tools like Claude Code, Cursor, and Codex every day, and you know how to pair them with solid engineering discipline: version control, code review,'
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: 'You will use tools like Claude Code, Cursor, and Codex every day, and you know how to pair them with solid engineering discipline: version control, code review,'
+      alternative_group: null
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: 'You will use tools like Claude Code, Cursor, and Codex every day, and you know how to pair them with solid engineering discipline: version control, code review,'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid software engineering practices: Git-based version control, code review, and automated testing (unit, integration, and data quality tests).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience building and maintaining CI/CD pipelines for data and platform code, with familiarity with Scala, Maven, and Bitbucket Pipelines.'
+      alternative_group: null
+  - name: Maven
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience building and maintaining CI/CD pipelines for data and platform code, with familiarity with Scala, Maven, and Bitbucket Pipelines.'
+      alternative_group: null
+  - name: Bitbucket Pipelines
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience building and maintaining CI/CD pipelines for data and platform code, with familiarity with Scala, Maven, and Bitbucket Pipelines.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong experience implementing observability in production data environments, including monitoring, alerting, logging, and lineage.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid software engineering practices: Git-based version control, code review, and automated testing (unit, integration, and data quality tests).'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP, including BigQuery.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP, including BigQuery.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with dbt or other modern data transformation frameworks.'
+      alternative_group: null
+  - name: Cloud Run
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Ops or DevOps knowledge, including familiarity with Cloud Run and Kubernetes.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Ops or DevOps knowledge, including familiarity with Cloud Run and Kubernetes.'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience building AI agents and agentic workflows, including Model Context Protocol (MCP) servers that connect AI tools to data platforms and internal'
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with LLM application patterns such as RAG, embeddings, and vector search, plus evaluating and monitoring AI systems in production.'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 10+ years of experience in data engineering or related data platform roles.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11686868'
+  url: https://builtin.com/job/sr-data-engineer/11686868
+  scraped_date: '2026-12-05'
+  raw_file: 11686868_Virgin_Voyages_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T07:29:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - PAN
+  - TUN
+  - GAB
+  - ISR
+  - NCL
+  - Texas, USA
+  - Florida, USA
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4a45a3b9213c461bf760653f593f133ecb356dfdb0b4c6fd0c04d685c0a98e8e
+  extracted_at: '2026-12-05T13:01:08Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

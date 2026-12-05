@@ -1,0 +1,145 @@
+company:
+  name: Valiant Solutions
+  focus: Cybersecurity and IT services for federal government customers
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer supports AirHub business lines by designing, documenting, analyzing, integrating, and migrating complex environmental datasets.
+  - Develop migration specifications.
+  - Develop logical and physical data models.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated and modeled legacy environmental datasets integrated into AirHub
+  consumer: AirHub business lines and business stakeholders
+  tags:
+  - tag: migration
+    evidence: Develop migration specifications.
+  - tag: modeling_and_metrics
+    evidence: Develop logical and physical data models.
+  - tag: ingestion_and_integration
+    evidence: Build API integrations.
+  - tag: governance_and_security
+    evidence: Support data governance.
+  duties:
+  - action: analyze
+    object: legacy databases
+    evidence: Analyze legacy databases.
+  - action: develop
+    object: logical and physical data models
+    evidence: Develop logical and physical data models.
+  - action: document
+    object: data mappings and business rules
+    evidence: Document data mappings.
+  - action: develop
+    object: migration specifications
+    evidence: Develop migration specifications.
+  - action: build
+    object: API integrations
+    evidence: Build API integrations.
+  - action: support
+    object: data governance
+    evidence: Support data governance.
+  - action: support
+    object: testing activities
+    evidence: Support testing activities.
+  - action: develop
+    object: technical documentation
+    evidence: Develop technical documentation.
+  - action: collaborate with
+    object: business stakeholders
+    evidence: Collaborate with business stakeholders.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong PostgreSQL experience.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience designing and implementing ETL/ELT processes.
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience designing and implementing ETL/ELT processes.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong data modeling experience.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build API integrations.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Support data governance.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience documenting data mappings and business rules.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience working in Agile delivery environments.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of data engineering experience.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11293999'
+  url: https://builtin.com/job/senior-data-engineer/11293999
+  scraped_date: '2026-12-05'
+  raw_file: 11293999_Valiant_Solutions_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-22'
+  valid_through: '2026-10-22T03:09:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 74a650d4e677720cee72c1c7e6944b20b799b171843b92bcd9037ccf044ecee0
+  extracted_at: '2026-12-05T12:49:43Z'
+  attempts: 1

@@ -1,0 +1,213 @@
+company:
+  name: Woodmark Group GmbH
+  focus: consulting firm for AI, data, and analytics
+position:
+  title: Cloud Data Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - As part of a DevOps team, you’ll independently develop cloud-based and on-premises data pipelines to serve as the foundation for data platforms.
+  - Based on business requirements, you’ll create technical data engineering concepts and implement them in code.
+  family: data_delivery
+  support_activity: null
+  primary_output: cloud and on-premises data pipelines and client project implementations
+  consumer: clients and their business departments
+  tags:
+  - tag: ingestion_and_integration
+    evidence: coding, ETL, data prep, streaming
+  - tag: warehousing_and_lakehouse
+    evidence: Knowledge of various data storage technologies (SQL databases, data lakes, lakehouses)
+  - tag: streaming
+    evidence: their processing options (API, batch, messaging, streaming)
+  - tag: client_implementation
+    evidence: implement client requirements in projects
+  - tag: ai_ml_data
+    evidence: knowledge of related services such as streaming, machine learning, and reporting
+  duties:
+  - action: develop
+    object: cloud and on-premises data pipelines
+    evidence: you’ll independently develop cloud-based and on-premises data pipelines to serve as the foundation for data platforms
+  - action: implement
+    object: technical concepts from business requirements
+    evidence: Based on business requirements, you’ll create technical data engineering concepts and implement them in code
+  - action: deliver
+    object: client proofs-of-concept and project requirements
+    evidence: support clients with proof-of-concepts and implement client requirements in projects
+  - action: manage
+    object: smaller projects or subprojects
+    evidence: independently execute and manage smaller projects or subprojects as a technical project manager
+  - action: mentor
+    object: less experienced team members
+    evidence: support less experienced team members within the team
+  - action: coordinate
+    object: stakeholders and client expectations
+    evidence: your clients, to ensure professional expectation management and client satisfaction
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of Python, SQL, Java, or Scala
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of Python, SQL, Java, or Scala
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of Python, SQL, Java, or Scala
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of Python, SQL, Java, or Scala
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: the appropriate tools (coding, ETL, data prep, streaming)
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: their processing options (API, batch, messaging, streaming)
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: state-of-the-art modeling techniques
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: particularly with AWS Lambda, Glue, Databricks, Snowflake, Microsoft Fabric, or dbt
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of container technologies such as Docker
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of code version control and CI/CD pipelines
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of code version control and CI/CD pipelines
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Knowledge of big data processing and analysis with Spark
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, or Step Functions
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: their processing options (API, batch, messaging, streaming)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: a solid understanding of data engineering services
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: You have at least 2 years of project experience, a solid understanding of data engineering services
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12367122'
+  url: https://builtin.com/job/cloud-data-engineer-m-f-d/12367122
+  scraped_date: '2026-12-05'
+  raw_file: 12367122_Woodmark_Group_GmbH_Cloud_Data_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T11:10:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  - Berlin, Berlin, DEU
+  - Grasbrunn, Bavaria, DEU
+  - Düsseldorf, North-Rhine-Westphalia, DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 34eb6e975bc27b5f17d1ecf07189ecb62c6fb552de145701923215159a1092d9
+  extracted_at: '2026-12-05T13:14:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

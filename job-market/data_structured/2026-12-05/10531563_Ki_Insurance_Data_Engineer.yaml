@@ -1,0 +1,202 @@
+company:
+  name: Ki Insurance
+  focus: Algorithmic digital insurance underwriting at Lloyd's of London
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - design, build, optimise and maintain production grade data pipelines to feed the Ki algorithm
+  - Work with data architects to design and engineer data models and supporting infrastructure
+  - Create frameworks, infrastructure and systems to manage and govern Ki’s data asset
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and models feeding the underwriting algorithm and insights
+  consumer: Actuaries, data scientists, portfolio and exposure management teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: understand how we can make best use of new internal and external data sources
+  - tag: modeling_and_metrics
+    evidence: design and engineer data models and supporting infrastructure
+  - tag: warehousing_and_lakehouse
+    evidence: A background in working with storage solutions such as PostgreSQL, MySQL, and BigQuery
+  - tag: streaming
+    evidence: moving from database logging to a versioned event stream
+  - tag: quality_and_reliability
+    evidence: best practices for data quality and governance
+  - tag: ai_ml_data
+    evidence: production grade data pipelines to feed the Ki algorithm
+  duties:
+  - action: build
+    object: production data pipelines feeding the underwriting algorithm
+    evidence: design, build, optimise and maintain production grade data pipelines to feed the Ki algorithm
+  - action: design
+    object: data models and supporting infrastructure
+    evidence: Work with data architects to design and engineer data models and supporting infrastructure which can support our ambitions for growth and scale
+  - action: create
+    object: data governance frameworks and systems
+    evidence: Create frameworks, infrastructure and systems to manage and govern Ki’s data asset
+  - action: develop
+    object: data and MLOps capability infrastructure
+    evidence: Work with the broader Engineering community to develop our data and MLOps capability infrastructure
+  - action: integrate
+    object: new internal and external data sources
+    evidence: understand how we can make best use of new internal and external data sources
+  - action: build
+    object: versioned event stream for algorithm decision data
+    evidence: moving from database logging to a versioned event stream with purpose-built views for each customer use case
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proficiency in a language such as Python for API development, data engineering and automation tasks
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: storage solutions such as PostgreSQL, MySQL, and BigQuery
+      alternative_group: alt1
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: storage solutions such as PostgreSQL, MySQL, and BigQuery
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: storage solutions such as PostgreSQL, MySQL, and BigQuery
+      alternative_group: alt1
+  - name: FastAPI
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: API development using tools such as FastAPI or Flask
+      alternative_group: alt2
+  - name: Flask
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: API development using tools such as FastAPI or Flask
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with dbt or Dataform, building modular, tested data models
+      alternative_group: alt3
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with dbt or Dataform, building modular, tested data models
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestrating data pipelines with a modern orchestrator such as Dagster, Airflow, or Prefect
+      alternative_group: alt4
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestrating data pipelines with a modern orchestrator such as Dagster, Airflow, or Prefect
+      alternative_group: alt4
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestrating data pipelines with a modern orchestrator such as Dagster, Airflow, or Prefect
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid knowledge of cloud platforms (GCP and/or AWS)
+      alternative_group: alt5
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid knowledge of cloud platforms (GCP and/or AWS)
+      alternative_group: alt5
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with IAC and CI/CD pipelines
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with IAC and CI/CD pipelines to ensure reliable, repeatable, and automated deployments
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: An understanding of data modelling, ETL/ELT processes
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: An understanding of data modelling, ETL/ELT processes
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: An understanding of data modelling, ETL/ELT processes, and best practices for data quality and governance
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: best practices for data quality and governance
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: systems to manage and govern Ki’s data asset
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10531563'
+  url: https://builtin.com/job/data-engineer/10531563
+  scraped_date: '2026-12-05'
+  raw_file: 10531563_Ki_Insurance_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-05'
+  valid_through: '2026-09-04T16:44:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9328af81800d2dbdb460b9d1e1d9811d901faad61a4d90ab5002b0c0ef3a0941
+  extracted_at: '2026-12-05T12:37:37Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

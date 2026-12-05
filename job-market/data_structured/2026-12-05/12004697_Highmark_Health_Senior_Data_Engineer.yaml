@@ -1,0 +1,299 @@
+company:
+  name: Highmark Health
+  focus: health insurance and health services organization
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This role is an integral senior member of a technical team, responsible for supporting the design, development, and maintenance of the organization's data
+  - '- Design, develop, and maintain robust data processes and solutions to ensure the efficient movement and transformation of data across multiple systems'
+  - '- Develop and maintain data models, databases, and data warehouses to support business intelligence and analytics needs'
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines, models and warehouses for analytics
+  consumer: analysts, BI, product and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, develop, and maintain robust data processes and solutions to ensure the efficient movement and transformation of data across multiple systems'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain data models, databases, and data warehouses to support business intelligence and analytics needs'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Develop and maintain data models, databases, and data warehouses to support business intelligence and analytics needs'
+  - tag: quality_and_reliability
+    evidence: optimize data pipelines, ensuring data quality and integrity. The ideal candidate is adaptable, solution-oriented, and capable of collaborating across multiple
+  - tag: governance_and_security
+    evidence: '- Implement and manage data governance practices, ensuring data quality, integrity, and compliance with relevant regulations.'
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: '- Design, develop, and maintain robust data processes and solutions to ensure the efficient movement and transformation of data across multiple systems'
+  - action: maintain
+    object: data models and warehouses
+    evidence: '- Develop and maintain data models, databases, and data warehouses to support business intelligence and analytics needs'
+  - action: gather
+    object: stakeholder requirements
+    evidence: '- Collaborate with stakeholders across IT, product, analytics, and business teams to gather requirements and provide data solutions that meet organizational'
+  - action: implement
+    object: data governance practices
+    evidence: '- Implement and manage data governance practices, ensuring data quality, integrity, and compliance with relevant regulations.'
+  - action: design
+    object: data security measures
+    evidence: '- Collaborate on the design and implementation of data security measures, including access controls, encryption, and data masking'
+  - action: mentor
+    object: junior data engineers
+    evidence: '- Mentor other associate and intermediate data engineers as needed'
+  - action: perform
+    object: data analysis for insights
+    evidence: '- Perform data analysis and provide insights to support decision-making across various departments'
+  - action: monitor
+    object: production schedule and issues
+    evidence: '- Monitor work against production schedule, provide progress updates, and report any issues or technical difficulties to lead developers regularly'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in SQL and experience with database technologies (e.g., MySQL, PostgreSQL, MongoDB).'
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in SQL and experience with database technologies (e.g., MySQL, PostgreSQL, MongoDB).'
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in SQL and experience with database technologies (e.g., MySQL, PostgreSQL, MongoDB).'
+      alternative_group: alt3
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in SQL and experience with database technologies (e.g., MySQL, PostgreSQL, MongoDB).'
+      alternative_group: alt5
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in data warehousing concepts and experience with data warehouse solutions (e.g., Snowflake, Redshift, BigQuery)'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in data warehousing concepts and experience with data warehouse solutions (e.g., Snowflake, Redshift, BigQuery)'
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in data warehousing concepts and experience with data warehouse solutions (e.g., Snowflake, Redshift, BigQuery)'
+      alternative_group: alt5
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- 5 years of experience with Python and Spark framework'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 5 years of experience with Python and Spark framework'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 2 years of experience with Databricks7 years of experience with data pipeline and workflow management tools (e.g., Apache Airflow, AWS Glue, Azure Data'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 2 years of experience with Databricks7 years of experience with data pipeline and workflow management tools (e.g., Apache Airflow, AWS Glue, Azure Data'
+      alternative_group: alt2
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- 2 years of experience with Databricks7 years of experience with data pipeline and workflow management tools (e.g., Apache Airflow, AWS Glue, Azure Data'
+      alternative_group: alt4
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Factory).
+      alternative_group: alt6
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 7 years of experience with cloud platforms (AWS, Azure, GCP) and their respective data services'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 7 years of experience with cloud platforms (AWS, Azure, GCP) and their respective data services'
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 7 years of experience with cloud platforms (AWS, Azure, GCP) and their respective data services'
+      alternative_group: alt6
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 5 years of experience in a data engineering, ETL development, or data management role.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 7 years of experience in data governance, data quality, and data security best practices'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- 7 years of experience in data governance, data quality, and data security best practices'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5 years of experience in a data engineering, ETL development, or data management role.'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- 5 years of experience in SQL and experience with database technologies (e.g., MySQL, PostgreSQL, MongoDB).'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: data warehousing
+    requirement: required
+    evidence: '- 5 years of experience in data warehousing concepts and experience with data warehouse solutions (e.g., Snowflake, Redshift, BigQuery)'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python and Spark
+    requirement: preferred
+    evidence: '- 5 years of experience with Python and Spark framework'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Databricks
+    requirement: preferred
+    evidence: '- 2 years of experience with Databricks7 years of experience with data pipeline and workflow management tools (e.g., Apache Airflow, AWS Glue, Azure Data'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: data pipeline and workflow management tools
+    requirement: preferred
+    evidence: '- 2 years of experience with Databricks7 years of experience with data pipeline and workflow management tools (e.g., Apache Airflow, AWS Glue, Azure Data'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: cloud platforms
+    requirement: preferred
+    evidence: '- 7 years of experience with cloud platforms (AWS, Azure, GCP) and their respective data services'
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 7 years of experience in producing data-related code that is fault-tolerant, efficient, and maintainable'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in Computer Science, Information Systems, Data Science, Computer Engineering or related field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12004697'
+  url: https://builtin.com/job/senior-data-engineer/12004697
+  scraped_date: '2026-12-05'
+  raw_file: 12004697_Highmark_Health_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T04:17:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Tennessee, USA
+  - Home, Kansas, USA
+  - Alaska, USA
+  - Maine, Maine, USA
+  - Vermont, USA
+  - Home, Michigan, USA
+  - Montana, USA
+  - Oklahoma, USA
+  - Home, Minnesota, USA
+  - Delaware, USA
+  - Kentucky, USA
+  - Home, Pennsylvania, USA
+  - New Jersey, USA
+  - Home, Washington, USA
+  - Home, South Dakota, USA
+  - Home, West Virginia, USA
+  - Wyoming, Wyoming, USA
+  - Sinaloa, MEX
+  - New Mexico, USA
+  - Connecticut, USA
+  - Homeplace, Utah, USA
+  - Arkansas, Arkansas, USA
+  - North Dakota, USA
+  - Rhode Island, USA
+  - Massachusetts, USA
+  - Distrito Capital, COL
+  - New York, New York, USA
+  - Homewood, Mississippi, USA
+  - New Hampshire, USA
+  - Home Place, Maryland, USA
+  - Saint Johns, Missouri, USA
+  - Carolina, North Carolina, USA
+  - Homewood, South Carolina, USA
+  - Home Creek, Virginia, USA
+  - Cincinnati, Ohio, USA
+  - King, Wisconsin, USA
+  - Sahar, Bihar, IND
+  - City of Homedale, Idaho, USA
+  - City of New Home, Texas, USA
+  - Home Junction, California, USA
+  - Home Farm Colony, Hawaii, USA
+  - City of Homeland, Georgia, USA
+  - City of Homewood, Alabama, USA
+  - Louisiana, Sinaloa, MEX
+  - City of Sweet Home, Oregon, USA
+  - El Colorado, Sinaloa, MEX
+  - City of Omaha, Nebraska, USA
+  - Village of Homewood, Illinois, USA
+  - Buckeye, Arizona, USA
+  - Wörzing, Upper Austria, AUT
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9c3d12a4c3c2c836d97114d150ba1931cff6c79dab7714bc40e67e28318b22da
+  extracted_at: '2026-12-05T13:07:37Z'
+  attempts: 4
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

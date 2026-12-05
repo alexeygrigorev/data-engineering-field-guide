@@ -1,0 +1,128 @@
+company:
+  name: Thomson Reuters
+  focus: Trusted content and technology for legal, tax and compliance professionals
+position:
+  title: Distinguished Engineer, Data & AI Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'We are hiring the top engineer for the Thomson Reuters enterprise data platform: one technical authority for how enterprise data is built, governed and made'
+  - This is a hands-on role. You will write and review code, prototype hard problems, and make the build-versus-buy calls that shape platform cost for years.
+  - the AI services built on them. Publish reference designs every team builds from.
+  - '- Deep, hands-on expertise in cloud data platforms: Snowflake strongly preferred, plus AWS, dbt and modern ingestion and streaming tools.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data and AI platform standards, reference designs and shared foundations
+  consumer: Internal platform teams, AI engineers, business systems and AI products
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Technical direction for data and AI: set the target design and engineering standards across the data layers (Bronze, Silver, Gold, Certified) on Snowflake and'
+  - tag: governance_and_security
+    evidence: '- Has designed governed data access at scale: data contracts, fine-grained access control, lineage and data quality built into delivery.'
+  - tag: quality_and_reliability
+    evidence: '- Reliability and cost by design: build disaster recovery, test environments, observability and cost controls into the standards rather than adding them after'
+  - tag: ai_ml_data
+    evidence: '- Context for AI: shape how business definitions and certified metrics are exposed to AI agents, working closely with the teams that own enterprise definitions.'
+  - tag: self_service_platform
+    evidence: the AI services built on them. Publish reference designs every team builds from.
+  - tag: streaming
+    evidence: '- Deep, hands-on expertise in cloud data platforms: Snowflake strongly preferred, plus AWS, dbt and modern ingestion and streaming tools.'
+  duties:
+  - action: set
+    object: data and AI platform engineering standards
+    evidence: '- Technical direction for data and AI: set the target design and engineering standards across the data layers (Bronze, Silver, Gold, Certified) on Snowflake and'
+  - action: publish
+    object: reference designs for platform teams
+    evidence: the AI services built on them. Publish reference designs every team builds from.
+  - action: make
+    object: build-versus-buy platform tool decisions
+    evidence: '- Build-versus-buy decisions: make the call on platform tools and vendors, with total cost of ownership, exit cost and lock-in made explicit. Retire tools and'
+  - action: define
+    object: governed access to certified data
+    evidence: '- Govern access to certified data: define how certified data leaves the platform safely for CRM, marketing systems, customer-facing products and AI agents. This'
+  - action: set
+    object: standards for AI services and model access
+    evidence: '- AI platform foundations: set the standards for governed model access, MCP servers, retrieval, evaluation and observability, so every AI use case reuses the'
+  - action: shape
+    object: exposure of certified metrics to AI agents
+    evidence: '- Context for AI: shape how business definitions and certified metrics are exposed to AI agents, working closely with the teams that own enterprise definitions.'
+  - action: review
+    object: platform and integration designs before go-live
+    evidence: '- Design review before production: review designs for platform, integration and FDE work before it goes live. Make sure reusable work comes back into the'
+  - action: build
+    object: DR, observability and cost controls into standards
+    evidence: '- Reliability and cost by design: build disaster recovery, test environments, observability and cost controls into the standards rather than adding them after'
+  - action: write
+    object: code and prototypes for hard problems
+    evidence: This is a hands-on role. You will write and review code, prototype hard problems, and make the build-versus-buy calls that shape platform cost for years.
+  - action: mentor
+    object: senior engineers across US and India
+    evidence: '- Engineering talent: raise the bar through code review, design review and mentoring. Help hire senior engineers across the US and India.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Technical direction for data and AI: set the target design and engineering standards across the data layers (Bronze, Silver, Gold, Certified) on Snowflake and'
+      alternative_group: null
+    - context: required
+      evidence: '- Deep, hands-on expertise in cloud data platforms: Snowflake strongly preferred, plus AWS, dbt and modern ingestion and streaming tools.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in cloud data platforms: Snowflake strongly preferred, plus AWS, dbt and modern ingestion and streaming tools.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in cloud data platforms: Snowflake strongly preferred, plus AWS, dbt and modern ingestion and streaming tools.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 15
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 15+ years in software and data engineering, including 5+ years as the senior technical authority (Principal, Distinguished or Fellow level) for an enterprise'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 15+ years in software and data engineering, including 5+ years as the senior technical authority (Principal, Distinguished or Fellow level) for an enterprise'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12729260'
+  url: https://builtin.com/job/distinguished-engineer-data-ai-platform/12729260
+  scraped_date: '2026-12-05'
+  raw_file: 12729260_Thomson_Reuters_Distinguished_Engineer_Data_AI_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T02:41:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Eagan, Minnesota, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d106ed0dbf79024fcae8c2b66c7fc43f3f04623cc5e1a294d4bc4acd589ac9c9
+  extracted_at: '2026-12-05T13:21:24Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

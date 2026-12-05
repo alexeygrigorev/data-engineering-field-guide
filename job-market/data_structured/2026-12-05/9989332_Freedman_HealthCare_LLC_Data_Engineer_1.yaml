@@ -1,0 +1,171 @@
+company:
+  name: Freedman HealthCare LLC
+  focus: Healthcare data consulting for state policymakers
+position:
+  title: Data Engineer 1
+  role_type: data_engineering
+  role_evidence:
+  - Develop and maintain data pipelines, ETL processes, and workflows to collect, clean, and transform
+  - Design, develop, and maintain databases, data models, and schemas for efficient storage and
+  - Ensure data integrity, quality, and accuracy throughout the data processing lifecycle
+  family: data_delivery
+  support_activity: null
+  primary_output: Healthcare data pipelines, databases, and reports for policy analysis
+  consumer: Health policy experts, analysts, and healthcare stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and maintain data pipelines, ETL processes, and workflows to collect, clean, and transform
+  - tag: modeling_and_metrics
+    evidence: Design, develop, and maintain databases, data models, and schemas for efficient storage and
+  - tag: quality_and_reliability
+    evidence: Ensure data integrity, quality, and accuracy throughout the data processing lifecycle
+  - tag: ai_ml_data
+    evidence: Solid understanding of statistical analysis, data mining, and machine learning concepts
+  duties:
+  - action: develop
+    object: data pipelines and ETL workflows
+    evidence: Develop and maintain data pipelines, ETL processes, and workflows to collect, clean, and transform
+  - action: ensure
+    object: data quality and integrity
+    evidence: Ensure data integrity, quality, and accuracy throughout the data processing lifecycle
+  - action: analyze
+    object: healthcare claims data
+    evidence: Analyze and interpret healthcare claims data and related data sets to identify patterns, trends, and
+  - action: generate
+    object: reports and dashboards
+    evidence: Generate reports, dashboards, and visualizations to communicate findings effectively to nontechnical stakeholders
+  - action: design
+    object: databases, data models, and schemas
+    evidence: Design, develop, and maintain databases, data models, and schemas for efficient storage and
+  - action: translate
+    object: business requirements into data solutions
+    evidence: Collaborate with cross-functional teams to understand business requirements and translate them
+  - action: identify
+    object: data infrastructure improvements
+    evidence: Identify opportunities to improve data infrastructure, processes, and analytics capabilities
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in data analysis and data visualization using tools such as SQL, Python, R, Excel, or
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in data analysis and data visualization using tools such as SQL, Python, R, Excel, or
+      alternative_group: alt1
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in data analysis and data visualization using tools such as SQL, Python, R, Excel, or
+      alternative_group: alt1
+  - name: Excel
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Strong proficiency in data analysis and data visualization using tools such as SQL, Python, R, Excel, or
+      alternative_group: alt1
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficiency in data profiling, manipulation, and transformation using tools like Pandas, SQL, or
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with data visualization tools like Tableau or Power BI
+      alternative_group: alt3
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with data visualization tools like Tableau or Power BI
+      alternative_group: alt3
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Familiarity with data modeling, database management, and cloud-based data solutions (e.g., AWS,
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with data modeling, database management, and cloud-based data solutions (e.g., AWS,
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with data modeling, database management, and cloud-based data solutions (e.g., AWS,
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with data modeling, database management, and cloud-based data solutions (e.g., AWS,
+      alternative_group: alt4
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain data pipelines, ETL processes, and workflows to collect, clean, and transform
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure data integrity, quality, and accuracy throughout the data processing lifecycle
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Solid understanding of statistical analysis, data mining, and machine learning concepts
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 2+ years of experience as a data analyst in the healthcare industry, preferably in claims
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: Bachelor's or Master’s degree in healthcare administration, data science, statistics, or equivalent
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9989332'
+  url: https://builtin.com/job/data-engineer-1/9989332
+  scraped_date: '2026-12-05'
+  raw_file: 9989332_Freedman_HealthCare_LLC_Data_Engineer_1.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T00:15:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8ab7e8f8e6dbc343346742c16232ea3705b73fbe33376110a87167023de4d3a6
+  extracted_at: '2026-12-05T12:47:25Z'
+  attempts: 2
+  normalization_notes:
+  - seniority junior not supported by its excerpt or the title; reset to unknown

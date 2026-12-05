@@ -1,0 +1,262 @@
+company:
+  name: Attentive
+  focus: AI-powered SMS and multi-channel marketing personalization platform
+position:
+  title: Senior Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - '- Expand and enhance our self-service platform, collaborating with cross-functional teams to fuel our AI, ML, and analytics goals'
+  - '- Unify data from diverse systems, paving the way for experimentation and innovation while empowering teams with intuitive tools and frameworks'
+  - '- Perform data modeling, data access, and data replication techniques, such as CDC'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: self-service data platform capabilities for AI, ML and analytics
+  consumer: cross-functional teams, AI/ML and analytics teams
+  tags:
+  - tag: self_service_platform
+    evidence: '- Expand and enhance our self-service platform, collaborating with cross-functional teams to fuel our AI, ML, and analytics goals'
+  - tag: ai_ml_data
+    evidence: '- Expand and enhance our self-service platform, collaborating with cross-functional teams to fuel our AI, ML, and analytics goals'
+  - tag: streaming
+    evidence: '- 3 years of professional experience designing and supporting distributed data processing systems utilizing Spark, Flink, or Kafka'
+  - tag: warehousing_and_lakehouse
+    evidence: '- 3 years of professional experience designing and supporting data warehouse and query engine technologies including Snowflake or Trino'
+  - tag: ingestion_and_integration
+    evidence: '- Perform data modeling, data access, and data replication techniques, such as CDC'
+  - tag: modeling_and_metrics
+    evidence: '- Perform data modeling, data access, and data replication techniques, such as CDC'
+  - tag: governance_and_security
+    evidence: '- Tackle complex distributed data challenges, streamline system integrations, and uphold high standards of quality and governance'
+  duties:
+  - action: architect
+    object: high-throughput scalable solutions
+    evidence: '- Architect high-throughput solutions that power our most critical operations, ensuring scalability and efficiency'
+  - action: expand
+    object: self-service data platform
+    evidence: '- Expand and enhance our self-service platform, collaborating with cross-functional teams to fuel our AI, ML, and analytics goals'
+  - action: solve
+    object: distributed data challenges and integrations
+    evidence: '- Tackle complex distributed data challenges, streamline system integrations, and uphold high standards of quality and governance'
+  - action: unify
+    object: data from diverse systems
+    evidence: '- Unify data from diverse systems, paving the way for experimentation and innovation while empowering teams with intuitive tools and frameworks'
+  - action: perform
+    object: data modeling and CDC replication
+    evidence: '- Perform data modeling, data access, and data replication techniques, such as CDC'
+  - action: maintain
+    object: infrastructure as code
+    evidence: '- Architect applications at scale and maintain infrastructure as code via Terraform.'
+  - action: debug
+    object: issues across application and infrastructure layers
+    evidence: Hudi, and others to debug issues across layers-from application logic to infrastructure bottlenecks and understand the tradeoffs in system design
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: alt1
+    - context: required
+      evidence: '- 3 years of professional experience designing and supporting distributed data processing systems utilizing Spark, Flink, or Kafka'
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: alt1
+    - context: required
+      evidence: '- 3 years of professional experience designing and supporting distributed data processing systems utilizing Spark, Flink, or Kafka'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: alt1
+    - context: required
+      evidence: '- 3 years of professional experience designing and supporting distributed data processing systems utilizing Spark, Flink, or Kafka'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and supporting data warehouse and query engine technologies including Snowflake or Trino'
+      alternative_group: alt3
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and supporting data warehouse and query engine technologies including Snowflake or Trino'
+      alternative_group: alt3
+  - name: Clickhouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: alt4
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: alt4
+  - name: Arrow
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Leverage expertise in Spark, Flink, and/or Kafka, as well as other complex technologies such as Snowflake, Clickhouse, Trino, Apache Iceberg, Parquet, Arrow,'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: alt4
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Hudi, and others to debug issues across layers-from application logic to infrastructure bottlenecks and understand the tradeoffs in system design
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: alt4
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Perform data modeling, data access, and data replication techniques, such as CDC'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Architect applications at scale and maintain infrastructure as code via Terraform.'
+      alternative_group: null
+    - context: required
+      evidence: '- 1 year of professional experience developing and supporting cloud-based infrastructure utilizing AWS, Kubernetes, and Infrastructure-as-Code tools, including'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- 1 year of professional experience developing and supporting cloud-based infrastructure utilizing AWS, Kubernetes, and Infrastructure-as-Code tools, including'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- 1 year of professional experience developing and supporting cloud-based infrastructure utilizing AWS, Kubernetes, and Infrastructure-as-Code tools, including'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Perform data modeling, data access, and data replication techniques, such as CDC'
+      alternative_group: null
+    - context: required
+      evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Platform
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: Bachelor’s degree or U.S. equivalent in Computer Science, Computer Engineering, or a related field and 5 years of professional experience as a Software
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: distributed computing performance troubleshooting
+    requirement: required
+    evidence: '- 5 years of professional experience troubleshooting application and infrastructure performance issues in distributed computing environments'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: system architecture and engineering tradeoffs
+    requirement: required
+    evidence: '- 5 years of professional experience evaluating system architecture and engineering tradeoffs related to performance, scalability, reliability, and'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data warehouse and query engine technologies
+    requirement: required
+    evidence: '- 3 years of professional experience designing and supporting data warehouse and query engine technologies including Snowflake or Trino'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data storage, modeling and replication
+    requirement: required
+    evidence: '- 3 years of professional experience designing and implementing data storage, data modeling, and data replication solutions utilizing Apache Iceberg, Parquet,'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: distributed data processing systems
+    requirement: required
+    evidence: '- 3 years of professional experience designing and supporting distributed data processing systems utilizing Spark, Flink, or Kafka'
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 3 years of professional experience designing, implementing, and optimizing distributed systems to support high-throughput, scalable, and reliable data'
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: cloud infrastructure with Kubernetes and IaC
+    requirement: required
+    evidence: '- 1 year of professional experience developing and supporting cloud-based infrastructure utilizing AWS, Kubernetes, and Infrastructure-as-Code tools, including'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree or U.S. equivalent in Computer Science, Computer Engineering, or a related field and 5 years of professional experience as a Software
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12434792'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/12434792
+  scraped_date: '2026-12-05'
+  raw_file: 12434792_Attentive_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T05:00:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 592e3cc9742d31f29ecfcecf55e355a8b188971535e3d7386291962186e3a20d
+  extracted_at: '2026-12-05T13:19:51Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

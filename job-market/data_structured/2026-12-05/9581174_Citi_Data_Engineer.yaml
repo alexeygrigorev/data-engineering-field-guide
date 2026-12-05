@@ -1,0 +1,176 @@
+company:
+  name: Citi
+  focus: global banking and financial services
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - establish and implement new or revised applications systems and programs to meet specific business needs
+  - Data Warehouse/ETL design and development methodologies knowledge and experience required
+  - Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines and data warehouse systems supporting business applications
+  consumer: business users and client-facing systems
+  tags:
+  - tag: ingestion_and_integration
+    evidence: ETL expertise on AbInitio tool (EME, GDE, Co-op) bringing together all components like Unix, Oracle, Storage
+  - tag: warehousing_and_lakehouse
+    evidence: Data Warehouse/ETL design and development methodologies knowledge and experience required
+  - tag: quality_and_reliability
+    evidence: Monitor and control all phases of development process and analysis, design, construction, testing, and implementation
+  - tag: governance_and_security
+    evidence: Recommend and develop security measures in post implementation analysis of business usage
+  - tag: ai_ml_data
+    evidence: Exposure to AI trends & technologies
+  duties:
+  - action: build
+    object: ETL pipelines and data warehouse solutions
+    evidence: Data Warehouse/ETL design and development methodologies knowledge and experience required
+  - action: monitor
+    object: development lifecycle phases
+    evidence: Monitor and control all phases of development process and analysis, design, construction, testing, and implementation
+  - action: support
+    object: applications for business users
+    evidence: provide user and operational support on applications to business users
+  - action: develop
+    object: security measures
+    evidence: Recommend and develop security measures in post implementation analysis of business usage
+  - action: consult
+    object: users, clients and technology groups
+    evidence: Consult with users/clients and other technology groups on issues, recommend advanced programming solutions
+  - action: mentor
+    object: junior analysts
+    evidence: Serve as advisor or coach to new or lower level analysts
+  - action: define
+    object: operating standards and processes
+    evidence: Ensure essential procedures are followed and help define operating standards and processes
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Database expertise on Database systems - MongoDB, Oracle, PostgreSQL
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Unix shell scripting, Python, PySpark
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Unix shell scripting, Python, PySpark
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expertise in Unix shell scripting, Python, PySpark
+      alternative_group: null
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+      alternative_group: null
+  - name: AWS Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Database expertise on Database systems - MongoDB, Oracle, PostgreSQL
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Database expertise on Database systems - MongoDB, Oracle, PostgreSQL
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Database expertise on Database systems - MongoDB, Oracle, PostgreSQL
+      alternative_group: null
+  - name: Ab Initio
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: ETL expertise on AbInitio tool (EME, GDE, Co-op)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Data Warehouse/ETL design and development methodologies knowledge and experience required
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: The Sr Data Engineer, AVP is an intermediate level position
+  experience:
+  - min_years: 5
+    max_years: 8
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: 5-8 years of relevant experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree/University degree or equivalent experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9581174'
+  url: https://builtin.com/job/data-engineer/9581174
+  scraped_date: '2026-12-05'
+  raw_file: 9581174_Citi_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:21:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Tampa, Florida, USA
+  - Irving, Texas, USA
+  - New York, New York, USA
+  - Jersey City, New Jersey, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a683f09d5661bdda4449e57231df8ea5162957ce19466b5cf4b182a6120ba063
+  extracted_at: '2026-12-05T12:23:12Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

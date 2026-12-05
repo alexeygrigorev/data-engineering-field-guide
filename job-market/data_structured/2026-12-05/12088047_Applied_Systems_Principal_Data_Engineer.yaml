@@ -1,0 +1,123 @@
+company:
+  name: Applied Systems
+  focus: Software for insurance professionals
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Define large-scale data architecture decisions - batch/streaming platforms,'
+  - '- Architect observability, alerting, and incident-response frameworks'
+  - '- Design data modeling standards across OLAP/warehouse (dimensional'
+  - '- Define and enforce data engineering standards, best practices, and design'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data architecture standards and AI-enabled data platform patterns
+  consumer: Data and analytics engineering teams across the company
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Define large-scale data architecture decisions - batch/streaming platforms,'
+  - tag: streaming
+    evidence: '- Define large-scale data architecture decisions - batch/streaming platforms,'
+  - tag: modeling_and_metrics
+    evidence: '- Design data modeling standards across OLAP/warehouse (dimensional'
+  - tag: governance_and_security
+    evidence: '- Partner across Applied teams to define standards for data quality, lineage'
+  - tag: quality_and_reliability
+    evidence: '- Architect observability, alerting, and incident-response frameworks'
+  - tag: ai_ml_data
+    evidence: modeling), OLTP/transactional, streaming/real-time, and AI/vector/feature-store
+  - tag: ai_assisted_coding
+    evidence: '- Define patterns for embedding AI and agent-supported workflows across'
+  duties:
+  - action: define
+    object: large-scale data architecture decisions
+    evidence: '- Define large-scale data architecture decisions - batch/streaming platforms,'
+  - action: architect
+    object: observability and incident-response frameworks
+    evidence: '- Architect observability, alerting, and incident-response frameworks'
+  - action: define
+    object: data governance standards
+    evidence: '- Partner across Applied teams to define standards for data quality, lineage'
+  - action: design
+    object: data modeling standards
+    evidence: '- Design data modeling standards across OLAP/warehouse (dimensional'
+  - action: define
+    object: AI and agent-supported workflow patterns
+    evidence: '- Define patterns for embedding AI and agent-supported workflows across'
+  - action: enforce
+    object: data engineering standards and design patterns
+    evidence: '- Define and enforce data engineering standards, best practices, and design'
+  - action: mentor
+    object: engineers through reviews and guidance
+    evidence: '- Mentor and grow engineers through code reviews, design discussions, and'
+  skills:
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Expertise across data and software technologies - GCP BigQuery and dbt a'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Expertise across data and software technologies - GCP BigQuery and dbt a'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modeling concepts including dimensional'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data governance; experience implementing data'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modeling concepts including dimensional'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Applied Systems is looking for a Principal Data Engineer to shape the architectural
+  experience:
+  - min_years: 15
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 15+ years in software/data engineering or architecture with outstanding'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Degree in Computer Science, a related field, or equivalent combination of'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12088047'
+  url: https://builtin.com/job/principal-data-engineer/12088047
+  scraped_date: '2026-12-05'
+  raw_file: 12088047_Applied_Systems_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T04:12:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8c2307adc8aa8202c1a8932beb0d66fd008e726a892348219f53f801a0116440
+  extracted_at: '2026-12-05T13:05:38Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

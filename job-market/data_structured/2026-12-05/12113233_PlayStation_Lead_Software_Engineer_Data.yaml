@@ -1,0 +1,185 @@
+company:
+  name: PlayStation
+  focus: PlayStation game development and game analytics services
+position:
+  title: Lead Software Engineer - Data
+  role_type: data_engineering
+  role_evidence:
+  - As a Lead Software Engineer with experience in data pipelines, you’ll work in our cross-disciplinary Data Platform team to develop integrations and APIs
+  - supporting our Data Platform. These will include working with our data pipelines. You’ll work closely with our Game Analytics data engineers, who process this
+  - data to gain valuable insights both during game development and post-launch. As a lead, you’ll scale our platform and help us define its technical direction,
+  - '- Own integrations with our data platform, including BI tooling, APIs, internal websites and other tooling'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Integrations, APIs and self-service tooling for a game analytics data platform
+  consumer: Game analytics data engineers and PlayStation game studios
+  tags:
+  - tag: self_service_platform
+    evidence: '- Enable studio self-service on our platform'
+  - tag: ingestion_and_integration
+    evidence: '- You have experience building data integrations between different platforms, including APIs and pipelines'
+  - tag: ai_assisted_coding
+    evidence: '- Has made use of AI during the development cycle, including use of Claude Code, Codex or other harnesses'
+  - tag: quality_and_reliability
+    evidence: '- Support our existing tooling, improving quality and documentation'
+  duties:
+  - action: own
+    object: data platform integrations
+    evidence: '- Own integrations with our data platform, including BI tooling, APIs, internal websites and other tooling'
+  - action: develop
+    object: APIs and integrations for the data platform
+    evidence: As a Lead Software Engineer with experience in data pipelines, you’ll work in our cross-disciplinary Data Platform team to develop integrations and APIs
+  - action: enable
+    object: studio self-service on the platform
+    evidence: '- Enable studio self-service on our platform'
+  - action: support
+    object: existing tooling, quality and documentation
+    evidence: '- Support our existing tooling, improving quality and documentation'
+  - action: define
+    object: platform technical direction
+    evidence: data to gain valuable insights both during game development and post-launch. As a lead, you’ll scale our platform and help us define its technical direction,
+  - action: build
+    object: scalable and resilient services
+    evidence: '- You are experienced in building robust, scalable, and resilient services'
+  - action: share
+    object: technical expertise with colleagues
+    evidence: '- Be a technical expert and share than knowledge with your colleagues'
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You are adept at writing code in Go, or write Python with a willingness to learn Go'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You are adept at writing code in Go, or write Python with a willingness to learn Go'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Data Firehose
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS services, such as Amazon S3, Lambda, Redshift, Kinesis, Data Firehose, Athena and AWS Glue'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Has made use of AI during the development cycle, including use of Claude Code, Codex or other harnesses'
+      alternative_group: alt2
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Has made use of AI during the development cycle, including use of Claude Code, Codex or other harnesses'
+      alternative_group: alt2
+  - name: Omni Analytics
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience integrating with with Omni Analytics, or a similar BI tool (Looker, Tableau etc)'
+      alternative_group: alt3
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience integrating with with Omni Analytics, or a similar BI tool (Looker, Tableau etc)'
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience integrating with with Omni Analytics, or a similar BI tool (Looker, Tableau etc)'
+      alternative_group: alt3
+  - name: GitHub
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- GitHub and GitHub Actions experience'
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- GitHub and GitHub Actions experience'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Software Engineer - Data
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12113233'
+  url: https://builtin.com/job/lead-software-engineer-data/12113233
+  scraped_date: '2026-12-05'
+  raw_file: 12113233_PlayStation_Lead_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T00:24:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d639e08f397683d239182d8858e286a17da890ee12fd4bca3bf9f8b1c0fc5b0a
+  extracted_at: '2026-12-05T13:06:32Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -10,6 +10,8 @@ The [held-out labels](taxonomy-holdout.csv) were recorded before checking the pr
 
 The published audit counts top-level agreement and joint agreement on the role and engineering family. It lists disagreements by job ID so readers can compare each judgment with the posting. Boundary and ambiguous cases are outside the agreement denominator.
 
+The final extraction agreed on the top-level role for 16 of 17 scored holdout postings and on both role and family for 14. In the diagnostic set, both labels agreed on all 13 scored postings. The holdout disagreements concern an architecture posting with sparse duties and two delivery roles with shared infrastructure in scope. [Audit results](../analysis/current/output/2026-12-05/llm_audit.json)
+
 ## Skill Context
 
 The work and skill descriptions come from the same raw YAML. Each published evidence excerpt can be checked against its posting. This checks that the evidence exists. Deciding whether a clause makes a skill mandatory remains a judgment.
@@ -17,3 +19,7 @@ The work and skill descriptions come from the same raw YAML. Each published evid
 The [Huzzle posting](https://builtin.com/job/data-engineer/12126482) makes SQL an independent requirement and offers Python, Java or Scala for a programming-language requirement. It also offers separate choices of cloud providers, warehouses and orchestrators. Grouping all four lists together would incorrectly imply that one warehouse could satisfy a programming requirement. The extraction keeps each choice with its own clause.
 
 In the skill tables, each posting contributes at most once to a skill's count in any one context. A required option contributes to the option column. A separate required mention contributes to the standalone column. The dated cohort consists of postings with a Built In end date on or after December 5.
+
+## Duty Tags
+
+I checked eight examples each of the AI/ML data and AI-assisted coding tags in the dated cohort. Three AI/ML data examples had evidence about applying AI to a workflow, a list of AWS services or ordinary data quality. The AI-assisted coding sample also included broader AI workflow evidence. The tag table keeps these as model labels for finding examples. The skills page uses the requirement-extraction counts. [Duty tags](../analysis/current/output/2026-12-05/llm_tags.csv)

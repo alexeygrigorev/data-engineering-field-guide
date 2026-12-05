@@ -1,0 +1,224 @@
+company:
+  name: Fund for Public Health in New York, Inc.
+  focus: Non-profit supporting public health initiatives for New York City
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking to fill data engineer positions for integrating and analyzing data collected across critical agency systems. It is expected that each position
+  - • Build and oversee automated data extraction, transfer, and load processes to support analytics databases
+  - • Build resources to ingest, extract, or analyze data housed in a data lake environment
+  family: data_delivery
+  support_activity: null
+  primary_output: Automated data pipelines and cloud data infrastructure supporting agency analytics databases
+  consumer: public health agency analysts and data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Build and oversee automated data extraction, transfer, and load processes to support analytics databases
+  - tag: warehousing_and_lakehouse
+    evidence: 3+ years of Data Lake analytics platforms such as Azure Synapse or Databricks
+  - tag: migration
+    evidence: • Aid migration of complex Python applications from on-premise environments to Azure including transformation of applications to cloud native architecture
+  - tag: ai_ml_data
+    evidence: • Design, implement, test, deploy, update, and document statistical, machine learning, and deep learning models
+  duties:
+  - action: support
+    object: Python application infrastructure
+    evidence: • Provide data engineering and infrastructure configuration support for complex Python applications
+  - action: migrate
+    object: on-premise Python apps to Azure
+    evidence: • Aid migration of complex Python applications from on-premise environments to Azure including transformation of applications to cloud native architecture
+  - action: build
+    object: automated ETL processes
+    evidence: • Build and oversee automated data extraction, transfer, and load processes to support analytics databases
+  - action: build
+    object: data lake ingestion resources
+    evidence: • Build resources to ingest, extract, or analyze data housed in a data lake environment
+  - action: design
+    object: hybrid on-premise/cloud architecture
+    evidence: • Design, build, and document scalable hybrid technology architecture using both on-premise and cloud resources on Azure
+  - action: build
+    object: ML and statistical models
+    evidence: • Design, implement, test, deploy, update, and document statistical, machine learning, and deep learning models
+  - action: improve
+    object: data science infrastructure and processes
+    evidence: Propose and implement improvements to the DOHMH data science infrastructure and processes
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years of hands-on experience with Python version 3.x
+      alternative_group: null
+    - context: preferred
+      evidence: 5+ years of hands-on experience in Python
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years of hands-on experience with SQL databases
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 2+ years of hands-on experience performing data science tasks using cloud-based technologies
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 2+ years of experience building Python applications that leverage cloud-based technologies such as docker or Azure Container Apps or Azure App Service
+      alternative_group: alt1
+  - name: Azure Container Apps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 2+ years of experience building Python applications that leverage cloud-based technologies such as docker or Azure Container Apps or Azure App Service
+      alternative_group: alt3
+  - name: Azure App Service
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 2+ years of experience building Python applications that leverage cloud-based technologies such as docker or Azure Container Apps or Azure App Service
+      alternative_group: alt5
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 3+ years of Data Lake analytics platforms such as Azure Synapse or Databricks
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 3+ years of Data Lake analytics platforms such as Azure Synapse or Databricks
+      alternative_group: alt3
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 3+ years of experience building applications in Python web frameworks such as FastAPI, Django, or Flask
+      alternative_group: alt2
+  - name: Django
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 3+ years of experience building applications in Python web frameworks such as FastAPI, Django, or Flask
+      alternative_group: alt4
+  - name: Flask
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 3+ years of experience building applications in Python web frameworks such as FastAPI, Django, or Flask
+      alternative_group: alt6
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 3+ years of experience using ETL platforms such as Azure Data Factory or Airflow
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: 3+ years of experience using ETL platforms such as Azure Data Factory or Airflow
+      alternative_group: alt4
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Build and oversee automated data extraction, transfer, and load processes to support analytics databases
+      alternative_group: null
+  - name: ai_and_ml
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 3+ years of hands-on experience with mathematical, statistical, machine learning, or artificial intelligence models in Python
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: 3+ years of hands-on experience with Python version 3.x
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: 3+ years of hands-on experience with SQL databases
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: machine learning models in Python
+    requirement: required
+    evidence: 3+ years of hands-on experience with mathematical, statistical, machine learning, or artificial intelligence models in Python
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: data science using cloud technologies
+    requirement: required
+    evidence: 2+ years of hands-on experience performing data science tasks using cloud-based technologies
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Python applications on cloud
+    requirement: required
+    evidence: 2+ years of experience building Python applications that leverage cloud-based technologies such as docker or Azure Container Apps or Azure App Service
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data lake analytics platforms
+    requirement: required
+    evidence: 3+ years of Data Lake analytics platforms such as Azure Synapse or Databricks
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: data science using cloud technologies
+    requirement: preferred
+    evidence: 5+ years of experience performing data science tasks using cloud-based technologies
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: preferred
+    evidence: 5+ years of hands-on experience in Python
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Undergraduate degree or certificate in Data Science, Mathematics, Applied Mathematics, Statistics, Applied Statistics, Computer Science, Computer Engineering,
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11656742'
+  url: https://builtin.com/job/data-engineer/11656742
+  scraped_date: '2026-12-05'
+  raw_file: 11656742_Fund_for_Public_Health_in_New_York_Inc_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T04:58:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Queens, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 32e26dfdf1f54a851dad7384c1e75b6d248927d6609becbaa492e644e55f9cdd
+  extracted_at: '2026-12-05T12:57:47Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

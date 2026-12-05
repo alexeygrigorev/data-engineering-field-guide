@@ -1,0 +1,125 @@
+company:
+  name: Trexquant Investment
+  focus: quantitative trading and systematic research
+position:
+  title: Senior Data Engineer (USA)
+  role_type: data_engineering
+  role_evidence:
+  - build and maintain the core data infrastructure that powers our quantitative research platform
+  - Design, build, and maintain scalable ingestion pipelines for market, reference, tick, and alternative data
+  - Own the normalization, validation, storage, and lifecycle management of research datasets
+  family: data_delivery
+  support_activity: null
+  primary_output: Research-ready financial and alternative datasets and ingestion pipelines
+  consumer: quantitative researchers and simulation platforms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain scalable ingestion pipelines for market, reference, tick, and alternative data from a diverse set of external vendors.
+  - tag: modeling_and_metrics
+    evidence: Own the normalization, validation, storage, and lifecycle management of research datasets
+  - tag: quality_and_reliability
+    evidence: Build monitoring, automation, and operational tooling to ensure the reliability, performance, and scalability
+  - tag: warehousing_and_lakehouse
+    evidence: Familiarity with modern data storage formats and technologies such as Parquet, Arrow, object storage, and columnar databases.
+  duties:
+  - action: build
+    object: vendor data ingestion pipelines
+    evidence: Design, build, and maintain scalable ingestion pipelines for market, reference, tick, and alternative data from a diverse set of external vendors.
+  - action: own
+    object: research dataset storage and lifecycle
+    evidence: Own the normalization, validation, storage, and lifecycle management of research datasets
+  - action: develop
+    object: Python and SQL processing workflows
+    evidence: Develop and optimize Python- and SQL-based data processing workflows supporting multiple asset classes
+  - action: partner
+    object: with researchers on dataset onboarding
+    evidence: Partner with quantitative researchers, data architects, and infrastructure teams to onboard new datasets, improve data quality
+  - action: build
+    object: monitoring and operational tooling
+    evidence: Build monitoring, automation, and operational tooling to ensure the reliability, performance, and scalability of the firm's data platform.
+  - action: document
+    object: pipelines and best practices
+    evidence: Document data pipelines and engineering best practices while contributing to the ongoing evolution of Trexquant's research data infrastructure.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Develop and optimize Python- and SQL-based data processing workflows
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Develop and optimize Python- and SQL-based data processing workflows
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong Linux experience, including scripting, automation, and operating production data processing systems.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Python and SQL development experience in building large-scale data ingestion and ETL pipelines.
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Familiarity with modern data storage formats and technologies such as Parquet, Arrow, object storage, and columnar databases.
+      alternative_group: null
+  - name: Apache Arrow
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Familiarity with modern data storage formats and technologies such as Parquet, Arrow, object storage, and columnar databases.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: including normalization, validation, and quality control
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Trexquant is seeking an experienced Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of data engineering experience within a systematic trading, quantitative research, hedge fund, or financial technology environment.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor's or Master's degree in Computer Science, Engineering, Mathematics, or a related quantitative field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10185209'
+  url: https://builtin.com/job/senior-data-engineer/10185209
+  scraped_date: '2026-12-05'
+  raw_file: 10185209_Trexquant_Investment_Senior_Data_Engineer_USA.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-09'
+  valid_through: '2026-09-08T00:05:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Stamford, Connecticut, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3beffa112ca4afffe11e1a190075f51a07956c258430a6ed116701645c9334d6
+  extracted_at: '2026-12-05T12:29:11Z'
+  attempts: 1

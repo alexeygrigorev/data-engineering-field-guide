@@ -1,0 +1,177 @@
+company:
+  name: GuidePoint Security
+  focus: Cybersecurity consulting and solutions provider
+position:
+  title: SecOps Data & Analytics Engineer - North Central region (Remote in the U.S.)
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a skilled Security Data and Analytics Engineer to support the implementation, optimization, and operational support of data pipelines and
+  - analytics platforms. This role will engage in the development of data-source integrations, transformation workflows, and data-quality controls while providing
+  - downstream platforms and teams. We design and implement data pipelines that collect, route, transform, enrich, govern, and deliver data across complex client
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Data pipelines and integrations delivering client security and observability data
+  consumer: clients, security teams, downstream platforms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Configure and support data ingestion from applications, infrastructure, cloud services, security tools, and business systems using agents, APIs, webhooks,'
+  - tag: quality_and_reliability
+    evidence: '- Validate data completeness, consistency, accuracy, timeliness, and destination delivery while troubleshooting malformed, duplicated, delayed, or missing data.'
+  - tag: client_implementation
+    evidence: '- Execute technical work across multiple client environments while managing delivery priorities, dependencies, and source-system coordination.'
+  duties:
+  - action: configure and support
+    object: data ingestion from varied sources
+    evidence: '- Configure and support data ingestion from applications, infrastructure, cloud services, security tools, and business systems using agents, APIs, webhooks,'
+  - action: develop and maintain
+    object: data collection and routing pipelines
+    evidence: '- Develop and maintain pipelines that collect, route, filter, enrich, transform, mask, aggregate, and deliver data to supported destinations.'
+  - action: implement
+    object: parsing and normalization logic
+    evidence: '- Implement parsing, field extraction, schema mapping, timestamp handling, data-type conversion, and normalization for structured and unstructured data.'
+  - action: validate
+    object: data completeness and delivery
+    evidence: '- Validate data completeness, consistency, accuracy, timeliness, and destination delivery while troubleshooting malformed, duplicated, delayed, or missing data.'
+  - action: contribute
+    object: reusable pipeline patterns and standards
+    evidence: '- Contribute to reusable pipeline patterns, parsers, transformation logic, validation routines, data dictionaries, and implementation standards.'
+  - action: participate
+    object: data architecture assessments
+    evidence: '- Participate in data architecture assessments and document source inventories, data flows, dependencies, ownership, quality issues, and recommendations.'
+  - action: communicate
+    object: data-quality issues and risks
+    evidence: '- Communicate data-quality issues, technical risks, progress, and scope considerations to technical leads, project managers, and client stakeholders.'
+  - action: support
+    object: SIEM and detection pipeline needs
+    evidence: '- Support regional delivery priorities and collaborate with SecOps engineers when data pipelines support SIEM, detection, investigation, or automation'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Basic scripting experience with Python, PowerShell, JavaScript, or a similar language.'
+      alternative_group: alt1
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Basic scripting experience with Python, PowerShell, JavaScript, or a similar language.'
+      alternative_group: alt1
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Basic scripting experience with Python, PowerShell, JavaScript, or a similar language.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Familiarity with SQL, platform-specific query languages, or data transformation languages.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Understanding of APIs, authentication, certificates, service accounts, network connectivity, and integration concepts.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud certification from AWS, Microsoft Azure, or Google Cloud.'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud certification from AWS, Microsoft Azure, or Google Cloud.'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud certification from AWS, Microsoft Azure, or Google Cloud.'
+      alternative_group: alt2
+  - name: Splunk
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Observability certification from Datadog, Dynatrace, Splunk, Elastic, or comparable provider.'
+      alternative_group: alt3
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Observability certification from Datadog, Dynatrace, Splunk, Elastic, or comparable provider.'
+      alternative_group: alt3
+  - name: Dynatrace
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Observability certification from Datadog, Dynatrace, Splunk, Elastic, or comparable provider.'
+      alternative_group: alt3
+  - name: Elastic
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Observability certification from Datadog, Dynatrace, Splunk, Elastic, or comparable provider.'
+      alternative_group: alt3
+  - name: Cribl
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Data pipeline or routing certification from Cribl, Onum, Databahn, or comparable provider.'
+      alternative_group: alt4
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Validate data completeness, consistency, accuracy, timeliness, and destination delivery while troubleshooting malformed, duplicated, delayed, or missing data.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one data pipeline, analytics, log-management, or observability platform.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Two to five years of experience in data engineering, log management, observability, analytics engineering, platform engineering, or a related field.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in data engineering, information technology, computer science, cybersecurity, or a related field, or equivalent professional and military'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11184738'
+  url: https://builtin.com/job/secops-data-analytics-engineer-north-central-region-remote-u-s/11184738
+  scraped_date: '2026-12-05'
+  raw_file: 11184738_GuidePoint_Security_SecOps_Data_Analytics_Engineer_North_Central_region_Remote_in_the_U_S.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-15'
+  valid_through: '2026-10-15T15:12:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2aa14b924721a7de53c60ff897d7e1c1a64a8fa1da6dfe7685648253ef4e0bc0
+  extracted_at: '2026-12-05T12:54:35Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

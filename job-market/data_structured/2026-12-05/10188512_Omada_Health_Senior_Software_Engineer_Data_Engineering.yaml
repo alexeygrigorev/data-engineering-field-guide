@@ -1,0 +1,253 @@
+company:
+  name: Omada Health
+  focus: Virtual chronic disease care combining human-led coaching with connected devices and AI
+position:
+  title: Senior Software Engineer, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - designing, building, and maintaining robust data architectures and engineering data models and pipelines
+  - 'Pipeline Engineering: Design, build, and optimize ETL (Extract, Transform, Load) processes and data pipelines'
+  - You are passionate about building data-driven systems to enable Data Scientist, Data Analysts and AI/ML Engineers.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, models, and architecture for analytics
+  consumer: Data scientists, analysts, and other stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Integrate diverse data sources, including APIs, databases, and third-party data, into a unified data platform.
+  - tag: modeling_and_metrics
+    evidence: Create and maintain logical and physical data models to support business intelligence, analytics, and reporting requirements.
+  - tag: warehousing_and_lakehouse
+    evidence: Familiarity with cloud-based data warehouses (Amazon Redshift preferred)
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, validation processes, and governance frameworks
+  - tag: governance_and_security
+    evidence: Experience working with sensitive data i.e. PHI / PII & security best practices
+  - tag: ai_ml_data
+    evidence: implement and maintain a high level of data quality monitoring in our analytics & ML ecosystem
+  - tag: ai_assisted_coding
+    evidence: Experience using Generative AI tools or technologies to improve engineering workflows, automation, analytics, or data platform capabilities.
+  duties:
+  - action: design
+    object: scalable data solutions
+    evidence: 'Data Architecture: Design, develop, and implement scalable, secure, and efficient data solutions'
+  - action: create
+    object: logical and physical data models
+    evidence: Create and maintain logical and physical data models to support business intelligence, analytics, and reporting requirements.
+  - action: build
+    object: ETL processes and pipelines
+    evidence: Design, build, and optimize ETL (Extract, Transform, Load) processes and data pipelines
+  - action: integrate
+    object: diverse data sources
+    evidence: Integrate diverse data sources, including APIs, databases, and third-party data, into a unified data platform.
+  - action: optimize
+    object: data system performance
+    evidence: Monitor and optimize the performance of data systems and pipelines to ensure low latency and high throughput.
+  - action: implement
+    object: data quality checks and governance
+    evidence: Implement data quality checks, validation processes, and governance frameworks to ensure the accuracy and reliability of data.
+  - action: monitor
+    object: production data delivery against SLAs
+    evidence: Monitor and manage production environment to deliver data within defined SLAs
+  - action: maintain
+    object: data architecture documentation
+    evidence: Maintain comprehensive documentation of data architectures, models, and pipelines
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL and experience with relational databases (e.g., MySQL, PostgreSQL).
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in programming languages such as Python, Java, or Scala.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in programming languages such as Python, Java, or Scala.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in programming languages such as Python, Java, or Scala.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with workflow management tools (Airflow preferred)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL and experience with relational databases (e.g., MySQL, PostgreSQL).
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL and experience with relational databases (e.g., MySQL, PostgreSQL).
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: experience working with massive parallel processing (MPP) databases (e.g., Redshift, BigQuery, Snowflake).
+      alternative_group: alt2
+    - context: team_stack
+      evidence: 'Technologies we use: Ruby on Rails, Redshift, Athena, Postgres, SQL, Python, Apache Airflow'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: experience working with massive parallel processing (MPP) databases (e.g., Redshift, BigQuery, Snowflake).
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: experience working with massive parallel processing (MPP) databases (e.g., Redshift, BigQuery, Snowflake).
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: OpenMetadata, Databricks
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Familiarity with big data technologies (e.g., Lambda, Iceberg or Delta Lake, Spark, or Kafka)
+      alternative_group: alt3
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Familiarity with big data technologies (e.g., Lambda, Iceberg or Delta Lake, Spark, or Kafka)
+      alternative_group: alt3
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: Appflow, S3, SNS, SQS, Kafka, Docker, Kubernetes, AWS infrastructure
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with big data technologies (e.g., Lambda, Iceberg or Delta Lake, Spark, or Kafka)
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with big data technologies (e.g., Lambda, Iceberg or Delta Lake, Spark, or Kafka)
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Cloud platforms such as Amazon AWS
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Appflow, S3, SNS, SQS, Kafka, Docker, Kubernetes, AWS infrastructure
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Appflow, S3, SNS, SQS, Kafka, Docker, Kubernetes, AWS infrastructure
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience implementing data pipelines and improving the performance of ETL processes and related SQL queries.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience in data modeling for OLTP and OLAP applications
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Implement data quality checks, validation processes, and governance frameworks
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with data governance practices and principles.
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Serverless, Tableau, Bugsnag, Datadog, GitLabCI, Cursor
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Integrate diverse data sources, including APIs, databases, and third-party data
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Engineering
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience building, maintaining, and orchestrating scalable data pipelines.
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience as a data engineer developing or maintaining integration with software such as Airflow
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: Bachelor’s degree in Computer Science or a similar discipline preferred.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10188512'
+  url: https://builtin.com/job/senior-software-engineer-data-engineering/10188512
+  scraped_date: '2026-12-05'
+  raw_file: 10188512_Omada_Health_Senior_Software_Engineer_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-09'
+  valid_through: '2026-09-08T00:09:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b3fdd7b460a9182e73979a31bf54538a92a9f384b4af68db02b8b6ef2721ba80
+  extracted_at: '2026-12-05T12:35:32Z'
+  attempts: 3

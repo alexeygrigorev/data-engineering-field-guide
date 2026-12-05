@@ -52,6 +52,23 @@ _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 _PHONE = re.compile(r"(?<![\w.])(?:\+?\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)|\d{2,4})[\s.-]\d{3,4}[\s.-]\d{3,4}(?!\w)")
 _URL = re.compile(r"https?://|www\.", re.I)
 _YEARS_EVIDENCE = re.compile(r"year|yr|month|decade", re.I)
+OPTION_WORDS = re.compile(r"\bor\b|\bone of\b|\bany of\b|\bsuch as\b|\be\.g\.|\bequivalent\b", re.I)
+YEAR_WORDS = {
+    word: value for value, word in enumerate(
+        ("zero one two three four five six seven eight nine ten eleven twelve "
+         "thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty").split()
+    )
+}
+_YEAR_WORD = "|".join(YEAR_WORDS)
+YEAR_WORD_PATTERN = re.compile(
+    rf"\b({_YEAR_WORD})(?:\s+to\s+({_YEAR_WORD}))?\s+(?:or more\s+)?(?:years?|yrs?)\b",
+    re.I,
+)
+MONTH_COUNT = re.compile(
+    r"\b(\d+(?:\.\d+)?)(?:\s*(?:to|[-–])\s*(\d+(?:\.\d+)?))?"
+    r"\s*(?:\+\s*|or more\s+)?months?\b",
+    re.I,
+)
 
 
 class Invalid(ValueError):
@@ -165,6 +182,7 @@ def validate_reply(reply, title: str, description: str) -> dict:
     out["skills"] = []
     alt_users: dict[str, set[str]] = {}
     alt_context: dict[str, str] = {}
+    alt_evidence: dict[str, list[str]] = {}
     names: set[str] = set()
     for i, s in enumerate(skills):
         _need(isinstance(s, dict) and set(s) == {"name", "group", "mentions"}, f"skill {i}: needs name, group and mentions")
@@ -189,10 +207,14 @@ def validate_reply(reply, title: str, description: str) -> dict:
                 _need(alt_context.setdefault(group, m["context"]) == m["context"],
                       f"{group} mixes contexts; one alternative group sits in one context")
                 alt_users.setdefault(group, set()).add(name.casefold())
+                alt_evidence.setdefault(group, []).append(span)
             mentions.append({"context": m["context"], "evidence": span, "alternative_group": group})
         out["skills"].append({"name": name, "group": s["group"], "mentions": mentions})
     for group, users in alt_users.items():
-        _need(len(users) >= 2, f"{group} has only one skill; an alternative group names two or more options")
+        _need(
+            len(users) >= 2 or any(OPTION_WORDS.search(span) for span in alt_evidence[group]),
+            f"{group} has only one skill and lacks evidence of an alternative",
+        )
 
     sen = reply["seniority"]
     _need(isinstance(sen, dict) and set(sen) == {"level", "evidence"}, "seniority needs level and evidence")
@@ -219,6 +241,8 @@ def validate_reply(reply, title: str, description: str) -> dict:
         span = check_span(e["evidence"], sources, f"experience {i}")
         _need(_YEARS_EVIDENCE.search(span), f"experience {i}: the evidence must contain the years phrase")
         digits = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", span)}
+        digits.update(YEAR_WORDS[word.casefold()] for pair in YEAR_WORD_PATTERN.findall(span) for word in pair if word)
+        digits.update(float(number) / 12 for pair in MONTH_COUNT.findall(span) for number in pair if number)
         if digits:
             for v in (lo, hi):
                 _need(v is None or float(v) in digits, f"experience {i}: {v} does not appear in its evidence")

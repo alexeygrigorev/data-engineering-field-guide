@@ -1,0 +1,128 @@
+company:
+  name: Outmarket AI
+  focus: AI platform automating insurance workflows for brokerages
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are hiring a Data Engineer to own the data plane that powers our analytics and AI products
+  - Build and operate ingestion pipelines from agency management systems, carriers, and documents.
+  - You will turn fragmented source-system data into clean, trustworthy datasets that drive insights and automation.
+  family: data_delivery
+  support_activity: null
+  primary_output: Ingestion, transformation, and serving pipelines delivering trustworthy insurance datasets
+  consumer: analytics teams, AI products, customers' dashboards and insights
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and operate ingestion pipelines from agency management systems, carriers, and documents.
+  - tag: modeling_and_metrics
+    evidence: Design transformation layers (bronze → silver → fact) and the models that serve insights and dashboards.
+  - tag: quality_and_reliability
+    evidence: Define dataset configurations, KPIs, and reconciliation checks that keep numbers trustworthy.
+  duties:
+  - action: build
+    object: ingestion pipelines from source systems and documents
+    evidence: Build and operate ingestion pipelines from agency management systems, carriers, and documents.
+  - action: design
+    object: transformation layers and serving models
+    evidence: Design transformation layers (bronze → silver → fact) and the models that serve insights and dashboards.
+  - action: model
+    object: data in Postgres and ClickHouse
+    evidence: Model and tune data across Postgres and ClickHouse for correctness, performance, and cost.
+  - action: define
+    object: KPIs and reconciliation checks
+    evidence: Define dataset configurations, KPIs, and reconciliation checks that keep numbers trustworthy.
+  - action: orchestrate
+    object: reliable and observable data jobs
+    evidence: Orchestrate reliable, observable data jobs and own data quality end to end.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 2+ years building production data pipelines with strong SQL and Python.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 2+ years building production data pipelines with strong SQL and Python.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Solid relational modeling experience (Postgres) and comfort with large analytical datasets.
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with ClickHouse or another columnar/analytical store.
+      alternative_group: null
+    - context: responsibility
+      evidence: Model and tune data across Postgres and ClickHouse for correctness, performance, and cost.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with workflow orchestration (e.g., Temporal, Airflow, Dagster).
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with workflow orchestration (e.g., Temporal, Airflow, Dagster).
+      alternative_group: alt1
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with workflow orchestration (e.g., Temporal, Airflow, Dagster).
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid relational modeling experience (Postgres) and comfort with large analytical datasets.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 2+ years building production data pipelines with strong SQL and Python.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10641846'
+  url: https://builtin.com/job/data-engineer/10641846
+  scraped_date: '2026-12-05'
+  raw_file: 10641846_Outmarket_AI_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T16:24:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 469d4d5c53c4a4db08867c739d34a628f8b932a9f7386444134758632ebc3ec8
+  extracted_at: '2026-12-05T12:36:33Z'
+  attempts: 1

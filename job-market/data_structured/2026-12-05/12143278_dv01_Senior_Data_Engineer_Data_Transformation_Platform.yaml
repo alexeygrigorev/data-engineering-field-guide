@@ -1,0 +1,175 @@
+company:
+  name: dv01
+  focus: Structured finance data analytics platform for lenders and investors
+position:
+  title: Senior Data Engineer, Data Transformation Platform
+  role_type: data_engineering
+  role_evidence:
+  - A Senior Data Engineer on the Data Transformation Platform team builds and maintains the data pipelines that turn billions of dollars of loan and bond data into
+  - '- Own the architecture and data modeling of pipelines and schemas that scale'
+  - '- Work with analysts, product and other engineering teams to turn data requirements into correct, maintainable transformations'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and datasets powering the dv01 platform
+  consumer: analysts, product teams, other engineers, platform users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+  - tag: modeling_and_metrics
+    evidence: '- Own the architecture and data modeling of pipelines and schemas that scale'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+  - tag: quality_and_reliability
+    evidence: '- Keep production healthy: monitor and troubleshoot pipeline jobs, take part in the on-duty rotation, and fix root causes'
+  - tag: ai_assisted_coding
+    evidence: '- Review code, mentor engineers and analysts, and improve the team''s tooling, including AI-assisted development with tools such as Claude Code'
+  duties:
+  - action: build
+    object: production data pipelines
+    evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+  - action: own
+    object: pipeline architecture and data modeling
+    evidence: '- Own the architecture and data modeling of pipelines and schemas that scale'
+  - action: optimize
+    object: large data jobs for performance and cost
+    evidence: '- Profile and optimize large data jobs for performance and cost'
+  - action: deliver
+    object: roadmap projects including legacy pipeline migration
+    evidence: '- Deliver roadmap projects end to end, from building new pipelines and migrating legacy ones to modernizing the platform they run on'
+  - action: monitor
+    object: production pipeline jobs and on-duty rotation
+    evidence: '- Keep production healthy: monitor and troubleshoot pipeline jobs, take part in the on-duty rotation, and fix root causes'
+  - action: mentor
+    object: engineers and analysts, improve team tooling
+    evidence: '- Review code, mentor engineers and analysts, and improve the team''s tooling, including AI-assisted development with tools such as Claude Code'
+  - action: translate
+    object: data requirements into transformations
+    evidence: '- Work with analysts, product and other engineering teams to turn data requirements into correct, maintainable transformations'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Fluent in Python and SQL, with hands-on experience in dbt and Spark; Scala or Java is a plus'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+      alternative_group: null
+    - context: preferred
+      evidence: '- An experienced data engineer, with 7+ years of experience building and operating production data pipelines and platforms on a major cloud provider, preferably'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on with Databricks for pipelines and analytics, including workspace administration.'
+      alternative_group: null
+  - name: Dataproc
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and maintain production data pipelines in Python, SQL and dbt on Google Cloud (BigQuery, Cloud Composer, Dataproc) and Databricks'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Comfortable managing deployment and orchestration for complex production pipelines'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- A rigorous data modeler who designs data pipelines and schemas that other engineers can maintain and extend'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Keep production healthy: monitor and troubleshoot pipeline jobs, take part in the on-duty rotation, and fix root causes'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- Review code, mentor engineers and analysts, and improve the team''s tooling, including AI-assisted development with tools such as Claude Code'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: A Senior Data Engineer on the Data Transformation Platform team builds and maintains the data pipelines that turn billions of dollars of loan and bond data into
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- An experienced data engineer, with 7+ years of experience building and operating production data pipelines and platforms on a major cloud provider, preferably'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12143278'
+  url: https://builtin.com/job/senior-data-engineer-data-transformation-platform/12143278
+  scraped_date: '2026-12-05'
+  raw_file: 12143278_dv01_Senior_Data_Engineer_Data_Transformation_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-09'
+  valid_through: '2026-12-09T21:58:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 550879a769bea960d13aba5766e60d19f26d100fd2274e1baeefbb49db824597
+  extracted_at: '2026-12-05T13:07:05Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,296 @@
+company:
+  name: Cisco
+  focus: Networking and security technology company
+position:
+  title: Staff Software Engineer - Data & Scalability Platform (hybrid)
+  role_type: data_engineering
+  role_evidence:
+  - As a Staff Software Engineer on the Data & Scalability Platform team, you will provide technical leadership for the architecture, scalability, and cost of the
+  - Define and drive the multi-quarter technical roadmap for the data platform — storage, streaming, compute, and the tooling that measures them.
+  - '- Lead the architecture and evolution of the data plane, including storage engine selection, sharding and tenancy models, and control/data plane boundaries.'
+  - '- Design and build the internal frameworks and performance tooling — load testing, profiling, and benchmarking — that other engineers rely on to support design'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable, cost-efficient data platform architecture, standards and performance tooling
+  consumer: Internal engineering teams building on the data platform
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience operating and tuning both an OLTP database (e.g., PostgreSQL, MySQL) and an analytical, columnar, or time-series store (e.g., ClickHouse, Druid,'
+  - tag: streaming
+    evidence: '- Deep production experience with streaming or queueing systems (e.g., Kafka, RabbitMQ, Pulsar, Kinesis) — partitioning, consumer-group semantics, delivery'
+  - tag: quality_and_reliability
+    evidence: '- Lead the capacity and performance model, and define the SLOs that set the definition of what correct and fast mean.'
+  - tag: governance_and_security
+    evidence: '- Experience with backup and restore, tested disaster-recovery drills against stated RPO/RTO, and data retention or deletion compliance (e.g., GDPR/DSR hard'
+  - tag: self_service_platform
+    evidence: '- Design and build the internal frameworks and performance tooling — load testing, profiling, and benchmarking — that other engineers rely on to support design'
+  - tag: migration
+    evidence: '- Experience leading a significant data migration or storage-engine transition in production without customer-visible impact.'
+  - tag: ai_ml_data
+    evidence: The Splunk Agent Resilience team is defining the future of AI resilience. Our team provides scalable, cost-effective evaluation and guardrails that ensure AI
+  duties:
+  - action: define
+    object: multi-quarter data platform roadmap
+    evidence: Define and drive the multi-quarter technical roadmap for the data platform — storage, streaming, compute, and the tooling that measures them.
+  - action: lead
+    object: data plane architecture and evolution
+    evidence: '- Lead the architecture and evolution of the data plane, including storage engine selection, sharding and tenancy models, and control/data plane boundaries.'
+  - action: establish
+    object: platform-wide data standards
+    evidence: '- Establish platform-wide standards for schema design, migration safety, retention of data, and lead the review process that enforces them.'
+  - action: define
+    object: capacity model and SLOs
+    evidence: '- Lead the capacity and performance model, and define the SLOs that set the definition of what correct and fast mean.'
+  - action: lead
+    object: scalability and performance initiatives
+    evidence: '- Lead major scalability and performance initiatives spanning data stores, streaming pipelines, and distributed worker fleets.'
+  - action: drive
+    object: cost efficiency and quota design
+    evidence: '- Drive cost efficiency, the cost per unit of telemetry, cost attribution, and quota and rate-limit design.'
+  - action: build
+    object: performance and load-testing tooling
+    evidence: '- Design and build the internal frameworks and performance tooling — load testing, profiling, and benchmarking — that other engineers rely on to support design'
+  - action: establish
+    object: platform observability standards
+    evidence: '- Establish observability standards for the platform so signals are correct, complete, and affordable.'
+  - action: lead
+    object: production investigations and remediation
+    evidence: '- Lead the most production investigations and drive systemic remediation rather than point fixes.'
+  - action: mentor
+    object: engineers via design reviews
+    evidence: '- Mentor engineers and raise the engineering bar through design reviews, technical standards, and documentation.'
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Backend software engineering experience with either Go, Java, Rust, C++, and/or Python. Experience with cloud-native technologies, containerized environments'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Backend software engineering experience with either Go, Java, Rust, C++, and/or Python. Experience with cloud-native technologies, containerized environments'
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Backend software engineering experience with either Go, Java, Rust, C++, and/or Python. Experience with cloud-native technologies, containerized environments'
+      alternative_group: alt1
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Backend software engineering experience with either Go, Java, Rust, C++, and/or Python. Experience with cloud-native technologies, containerized environments'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Backend software engineering experience with either Go, Java, Rust, C++, and/or Python. Experience with cloud-native technologies, containerized environments'
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: (Kubernetes), and public cloud platforms (AWS, GCP, or similar)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: (Kubernetes), and public cloud platforms (AWS, GCP, or similar)
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: (Kubernetes), and public cloud platforms (AWS, GCP, or similar)
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience operating and tuning both an OLTP database (e.g., PostgreSQL, MySQL) and an analytical, columnar, or time-series store (e.g., ClickHouse, Druid,'
+      alternative_group: alt3
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience operating and tuning both an OLTP database (e.g., PostgreSQL, MySQL) and an analytical, columnar, or time-series store (e.g., ClickHouse, Druid,'
+      alternative_group: alt3
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience running ClickHouse or a comparable columnar store at scale — sharding and replication topology, materialized views, merge and mutation'
+      alternative_group: alt4
+  - name: Druid
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience operating and tuning both an OLTP database (e.g., PostgreSQL, MySQL) and an analytical, columnar, or time-series store (e.g., ClickHouse, Druid,'
+      alternative_group: alt4
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: BigQuery, Snowflake) at production grade at scale — schema design, indexing, query tuning, and migration safety.
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: BigQuery, Snowflake) at production grade at scale — schema design, indexing, query tuning, and migration safety.
+      alternative_group: alt4
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Deep production experience with streaming or queueing systems (e.g., Kafka, RabbitMQ, Pulsar, Kinesis) — partitioning, consumer-group semantics, delivery'
+      alternative_group: alt5
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Deep production experience with streaming or queueing systems (e.g., Kafka, RabbitMQ, Pulsar, Kinesis) — partitioning, consumer-group semantics, delivery'
+      alternative_group: alt5
+  - name: Pulsar
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Deep production experience with streaming or queueing systems (e.g., Kafka, RabbitMQ, Pulsar, Kinesis) — partitioning, consumer-group semantics, delivery'
+      alternative_group: alt5
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Deep production experience with streaming or queueing systems (e.g., Kafka, RabbitMQ, Pulsar, Kinesis) — partitioning, consumer-group semantics, delivery'
+      alternative_group: alt5
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with distributed task frameworks and worker orchestration (e.g., Celery, Temporal, Flink, custom consumer fleets) at production scale.'
+      alternative_group: alt6
+  - name: Spark Streaming
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming databases, stream processing frameworks, or distributed query engines (e.g., RisingWave, Flink, Spark Streaming, Trino/Presto) and'
+      alternative_group: alt6
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with distributed task frameworks and worker orchestration (e.g., Celery, Temporal, Flink, custom consumer fleets) at production scale.'
+      alternative_group: alt6
+  - name: Celery
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with distributed task frameworks and worker orchestration (e.g., Celery, Temporal, Flink, custom consumer fleets) at production scale.'
+      alternative_group: alt6
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience building observability instrumentation and pipelines (OpenTelemetry, collectors, metrics/tracing backends) rather than only consuming dashboards.'
+      alternative_group: null
+  - name: Pyroscope
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: workflows (e.g., Pyroscope), or benchmarking suites.
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming databases, stream processing frameworks, or distributed query engines (e.g., RisingWave, Flink, Spark Streaming, Trino/Presto) and'
+      alternative_group: alt7
+  - name: Presto
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming databases, stream processing frameworks, or distributed query engines (e.g., RisingWave, Flink, Spark Streaming, Trino/Presto) and'
+      alternative_group: alt7
+  - name: RisingWave
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming databases, stream processing frameworks, or distributed query engines (e.g., RisingWave, Flink, Spark Streaming, Trino/Presto) and'
+      alternative_group: alt7
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Establish platform-wide standards for schema design, migration safety, retention of data, and lead the review process that enforces them.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Experience defining SLOs for data services and driving an organization to meet them.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with a capacity model or a FinOps practice at platform scope: cost per.unit of telemetry, cardinality governance, and quota or rate-limit design.'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: As a Staff Software Engineer on the Data & Scalability Platform team, you will provide technical leadership for the architecture, scalability, and cost of the
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- Bachelor''s degree with 8+ years of related experience, or Master''s degree with 6+ years, or PhD with 3+ years, in Computer Science, Software Engineering, or a'
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: related field — including at least 6 years building and/or operating data-intensive backend services and/or platforms.
+  - min_years: 6
+    max_years: null
+    scope: specific_skill
+    subject: data-intensive backend services and platforms
+    requirement: required
+    evidence: related field — including at least 6 years building and/or operating data-intensive backend services and/or platforms.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree with 8+ years of related experience, or Master''s degree with 6+ years, or PhD with 3+ years, in Computer Science, Software Engineering, or a'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11724077'
+  url: https://builtin.com/job/staff-software-engineer-data-scalability-platform/11724077
+  scraped_date: '2026-12-05'
+  raw_file: 11724077_Cisco_Staff_Software_Engineer_Data_Scalability_Platform_hybrid.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T21:08:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - San Jose, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 898429bb8da94d8a8f5cd987a6c728abb1721e8db13bfe19f1ead382ab22ab8c
+  extracted_at: '2026-12-05T13:03:34Z'
+  attempts: 4
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

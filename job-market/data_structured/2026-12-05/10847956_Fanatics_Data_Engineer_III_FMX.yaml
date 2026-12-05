@@ -1,0 +1,149 @@
+company:
+  name: Fanatics
+  focus: Global sports platform selling fan gear, collectibles, betting and events
+position:
+  title: Data Engineer III - FMX
+  role_type: data_engineering
+  role_evidence:
+  - Implement new ingestion sources end-to-end against a senior engineer's design — connector code, DAG, schema, monitoring, and catalog registration
+  - You'll implement features and fixes against a given design, handle known classes of pipeline issues on your own
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable ingestion pipelines delivering decision-ready data in the warehouse
+  consumer: Internal stakeholders and downstream data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Implement new ingestion sources end-to-end against a senior engineer's design — connector code, DAG, schema, monitoring, and catalog registration
+  - tag: warehousing_and_lakehouse
+    evidence: tracing data lineage from source to warehouse and communicating back what you found
+  - tag: quality_and_reliability
+    evidence: Investigate pipeline failures independently, recognize known classes of issues, and ship the documented fix
+  - tag: governance_and_security
+    evidence: Support data security and governance work (e.g., PII masking, access controls)
+  duties:
+  - action: implement
+    object: new ingestion sources end-to-end
+    evidence: Implement new ingestion sources end-to-end against a senior engineer's design — connector code, DAG, schema, monitoring, and catalog registration
+  - action: investigate
+    object: pipeline failures
+    evidence: Investigate pipeline failures independently, recognize known classes of issues, and ship the documented fix without needing to escalate
+  - action: identify
+    object: downstream consumers before shipping pipelines
+    evidence: Before shipping a new pipeline, identify downstream consumers and what would break if data were late or wrong
+  - action: review
+    object: peers' pipeline PRs
+    evidence: Review peers' pipeline PRs and catch non-obvious issues (e.g., missing idempotency checks, race conditions) that could cause incorrect downstream data
+  - action: trace
+    object: data lineage investigations
+    evidence: Turn ambiguous "why is this data wrong?" questions into structured investigations — tracing data lineage from source to warehouse
+  - action: support
+    object: data security and governance work
+    evidence: Support data security and governance work (e.g., PII masking, access controls) and contribute to data delivery work, including reverse ETL integrations
+  - action: mentor
+    object: DE2 engineers
+    evidence: Mentor DE2s on their first significant projects — pairing on tricky decisions and helping them apply team conventions
+  - action: clarify
+    object: requirements with stakeholders
+    evidence: Build strong working relationships with internal stakeholders and help scope and clarify requirements for new work
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: You'll work within our stack — Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python skills, with solid experience building and operating production data pipelines
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with workflow orchestration tools (Airflow or similar)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: a cloud data warehouse/lakehouse (Snowflake, Databricks, or similar)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: a cloud data warehouse/lakehouse (Snowflake, Databricks, or similar)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Exposure to reverse ETL tools or patterns, PII masking, or data access governance (RBAC)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Solid understanding of data pipeline concepts: idempotency, schema evolution, backfills, and data quality/testing'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Exposure to observability/monitoring tooling (e.g., Datadog) for pipeline health and alerting
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Exposure to reverse ETL tools or patterns, PII masking, or data access governance (RBAC)
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: tracing data lineage from source to warehouse and communicating back what you found
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3–5 years of professional software or data engineering experience
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10847956'
+  url: https://builtin.com/job/data-engineer-iii-fmx/10847956
+  scraped_date: '2026-12-05'
+  raw_file: 10847956_Fanatics_Data_Engineer_III_FMX.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-26'
+  valid_through: '2026-09-25T13:19:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fc5034e6d7b64a1a6a00e513ddae038c328ce17de0c0057eb5ff755a1fa3c7f9
+  extracted_at: '2026-12-05T12:40:05Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

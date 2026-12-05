@@ -1,0 +1,209 @@
+company:
+  name: Neuberger Berman
+  focus: asset management firm investing in private equity and private debt strategies
+position:
+  title: Senior Developer I - Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable ETL/ELT data pipelines that ingest and normalize large volumes of structured and unstructured data
+  - Develop and optimize data models in the data warehouse for analytics, reporting, and operational workloads
+  - Implement data quality checks, monitoring, and alerting to ensure the reliability and accuracy of data across the platform.
+  family: data_delivery
+  support_activity: null
+  primary_output: Warehouse data models and ETL/ELT pipelines for private markets fund data
+  consumer: fund administration, operations, and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain scalable ETL/ELT data pipelines that ingest and normalize large volumes of structured and unstructured data
+  - tag: modeling_and_metrics
+    evidence: Advanced SQL skills and experience designing dimensional data models (star schema, snowflake schema).
+  - tag: warehousing_and_lakehouse
+    evidence: Experience with Snowflake and cloud services (AWS or Azure).
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, monitoring, and alerting to ensure the reliability and accuracy of data across the platform.
+  - tag: governance_and_security
+    evidence: Contribute to data governance practices including documentation, lineage tracking, cataloging, and access controls
+  - tag: ai_assisted_coding
+    evidence: Demonstrated fluency with AI tools — co-pilot tools, LLM-assisted development, or AI-augmented data workflows
+  duties:
+  - action: develop
+    object: warehouse data models
+    evidence: Develop and optimize data models in the data warehouse for analytics, reporting, and operational workloads
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Design, build, and maintain scalable ETL/ELT data pipelines that ingest and normalize large volumes of structured and unstructured data
+  - action: implement
+    object: data quality checks and alerting
+    evidence: Implement data quality checks, monitoring, and alerting to ensure the reliability and accuracy of data across the platform.
+  - action: collaborate
+    object: data requirements with users
+    evidence: Collaborate with users and development teams to understand data requirements and deliver well-modeled, accessible datasets.
+  - action: optimize
+    object: query and pipeline performance
+    evidence: Optimize query performance, pipeline throughput, and storage costs across the data platform.
+  - action: contribute
+    object: data governance practices
+    evidence: Contribute to data governance practices including documentation, lineage tracking, cataloging, and access controls
+  - action: leverage
+    object: AI for coding and process design
+    evidence: Leverage AI to drive efficient coding and process design
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills and experience designing dimensional data models
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and experience with data processing frameworks such as Apache Spark, Pandas, or Polars.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: experience with data processing frameworks such as Apache Spark, Pandas, or Polars
+      alternative_group: alt2
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: experience with data processing frameworks such as Apache Spark, Pandas, or Polars
+      alternative_group: alt2
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: experience with data processing frameworks such as Apache Spark, Pandas, or Polars
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with orchestration tools such as Apache Airflow
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake and cloud services (AWS or Azure).
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake and cloud services (AWS or Azure).
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake and cloud services (AWS or Azure).
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Familiarity with data transformation tools like dbt and version-controlled analytics workflows.
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid understanding of software engineering best practices including Git, CI/CD, testing, and containerization.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: software engineering best practices including Git, CI/CD, testing, and containerization
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming data architecture using Kafka
+      alternative_group: null
+  - name: OpenShift
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with OpenShift platform
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience designing dimensional data models (star schema, snowflake schema)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable ETL/ELT data pipelines
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement data quality checks, monitoring, and alerting
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Contribute to data governance practices including documentation, lineage tracking, cataloging, and access controls
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: documentation, lineage tracking, cataloging, and access controls
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Demonstrated fluency with AI tools — co-pilot tools, LLM-assisted development, or AI-augmented data workflows
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Developer I - Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of professional experience in data engineering, building and maintaining production data pipelines.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in Computer Science, Data Engineering, Information Systems, or a related field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9603072'
+  url: https://builtin.com/job/senior-developer-i-data-engineer/9603072
+  scraped_date: '2026-12-05'
+  raw_file: 9603072_Neuberger_Berman_Senior_Developer_I_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6bca440afdd6e1c2405ee23e1b43093e58b6d9702a1087e971db3785b3ef3630
+  extracted_at: '2026-12-05T12:23:47Z'
+  attempts: 2

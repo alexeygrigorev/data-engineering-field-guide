@@ -1,0 +1,170 @@
+company:
+  name: Valon
+  focus: AI-native mortgage servicing SaaS platform for regulated finance
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Senior Analytics Engineer to take ownership of our client reporting data models and pipelines. This crucial role involves managing the layer of
+  - our data models responsible for transforming raw data into reliable, structured, and performant assets for reporting, analysis, and AI initiatives. This role
+  - You will own client reporting, standardize our data modeling practices, manage the orchestration of analytical workflows, and provide hands-on analytical
+  - 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production-grade client reporting data models, pipelines and analytical assets
+  consumer: internal operational leaders, client success team, external customers, AI initiatives
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+  - tag: warehousing_and_lakehouse
+    evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+  - tag: quality_and_reliability
+    evidence: 'Data Governance & Quality: Partner with engineering and product teams to define and implement data contracts and observability frameworks to guarantee data'
+  - tag: governance_and_security
+    evidence: 'Data Governance & Quality: Partner with engineering and product teams to define and implement data contracts and observability frameworks to guarantee data'
+  - tag: ai_ml_data
+    evidence: our data models responsible for transforming raw data into reliable, structured, and performant assets for reporting, analysis, and AI initiatives. This role
+  - tag: client_implementation
+    evidence: external clients and our internal client success team to effectively manage and triage inbound requests. Partner with Valon Technologies' data team to improve
+  duties:
+  - action: own
+    object: client reporting data models and pipelines
+    evidence: We are seeking a Senior Analytics Engineer to take ownership of our client reporting data models and pipelines. This crucial role involves managing the layer of
+  - action: build
+    object: production data models in BigQuery, dbt, Airflow
+    evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+  - action: maintain
+    object: existing reporting pipelines
+    evidence: 'Client Reporting & Infrastructure: Scope and develop new client reports, while also maintaining and enhancing existing reporting pipelines. Collaborate with'
+  - action: standardize
+    object: data modeling practices
+    evidence: You will own client reporting, standardize our data modeling practices, manage the orchestration of analytical workflows, and provide hands-on analytical
+  - action: manage
+    object: orchestration of analytical workflows
+    evidence: You will own client reporting, standardize our data modeling practices, manage the orchestration of analytical workflows, and provide hands-on analytical
+  - action: implement
+    object: data contracts and observability frameworks
+    evidence: 'Data Governance & Quality: Partner with engineering and product teams to define and implement data contracts and observability frameworks to guarantee data'
+  - action: write
+    object: complex SQL queries and dashboards
+    evidence: 'Analytical Support: Write complex SQL queries, build dashboards (in tools like Hex or Looker), and conduct ad hoc analysis to empower operational leaders and'
+  - action: collaborate
+    object: with external clients on reporting requests
+    evidence: external clients and our internal client success team to effectively manage and triage inbound requests. Partner with Valon Technologies' data team to improve
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Technical Stack: Expertise in SQL (required), strong proficiency in Python, and proven experience with core modern data stack tools like dbt and Airflow.'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Analytical Support: Write complex SQL queries, build dashboards (in tools like Hex or Looker), and conduct ad hoc analysis to empower operational leaders and'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Technical Stack: Expertise in SQL (required), strong proficiency in Python, and proven experience with core modern data stack tools like dbt and Airflow.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Technical Stack: Expertise in SQL (required), strong proficiency in Python, and proven experience with core modern data stack tools like dbt and Airflow.'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Technical Stack: Expertise in SQL (required), strong proficiency in Python, and proven experience with core modern data stack tools like dbt and Airflow.'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Analytical Tools: Experience with data visualization tools (Hex, Looker, or equivalent) and proficiency in Google Sheets/Microsoft Excel.'
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Analytical Tools: Experience with data visualization tools (Hex, Looker, or equivalent) and proficiency in Google Sheets/Microsoft Excel.'
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Architecture & Quality: Deep understanding of data architecture patterns (e.g. medallion architecture) and experience implementing data quality frameworks,'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Architecture & Quality: Deep understanding of data architecture patterns (e.g. medallion architecture) and experience implementing data quality frameworks,'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: 'Data Modeling & Transformation: Design, build, and maintain the production-grade data models and analytical layers using our existing stack of BigQuery, dbt,'
+      alternative_group: null
+  - name: Microsoft Excel
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Analytical Tools: Experience with data visualization tools (Hex, Looker, or equivalent) and proficiency in Google Sheets/Microsoft Excel.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 'Experience: 7+ years of combined experience in data engineering, analytics engineering, or a highly technical data analytics role, ideally at a technology'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s Degree or equivalent professional experience in Computer Science, Data Analytics, or a similar field.t professional experience in Computer Science,
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11846108'
+  url: https://builtin.com/job/senior-analytics-engineer/11846108
+  scraped_date: '2026-12-05'
+  raw_file: 11846108_Valon_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T18:34:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c3e43544e158a3adf9f22680ac54b9674f47236e6ff4eefb4f11399f3a316bf6
+  extracted_at: '2026-12-05T13:01:19Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,117 @@
+company:
+  name: Citadel Securities
+  focus: Securities trading firm reliant on low-latency market data
+position:
+  title: C++ Market Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, implement, and own high-performance market data systems, including feed handlers, order book construction, distribution frameworks, and research-facing tools and services.
+  - take end-to-end ownership of core components of our market data stack
+  family: data_delivery
+  support_activity: null
+  primary_output: High-performance market data systems feeding trading and research
+  consumer: trading and quantitative research teams
+  tags:
+  - tag: streaming
+    evidence: Deep understanding of large-scale, real-time, low-latency systems
+  - tag: operational_data_serving
+    evidence: the high-performance systems that power our production trading environment
+  - tag: quality_and_reliability
+    evidence: Continuously improve data quality, completeness, and internal consistency across the platform.
+  - tag: ingestion_and_integration
+    evidence: Drive exchange protocol upgrades, venue onboarding, and behavioral changes
+  duties:
+  - action: design and own
+    object: market data systems and feed handlers
+    evidence: Design, implement, and own high-performance market data systems, including feed handlers, order book construction, distribution frameworks
+  - action: drive
+    object: exchange protocol upgrades and venue onboarding
+    evidence: Drive exchange protocol upgrades, venue onboarding, and behavioral changes while preserving strict determinism and latency guarantees.
+  - action: expand
+    object: market and asset class coverage
+    evidence: Expand market and asset class coverage to support trading growth across equities, futures, options, and adjacent products.
+  - action: improve
+    object: data quality and consistency
+    evidence: Continuously improve data quality, completeness, and internal consistency across the platform.
+  - action: optimize
+    object: system throughput and latency
+    evidence: Optimize systems for throughput, latency, and resiliency under extreme production load.
+  - action: partner with
+    object: trading and research stakeholders
+    evidence: Partner with trading and quantitative research teams to translate business requirements into robust, performant technical solutions.
+  - action: contribute to
+    object: architectural direction
+    evidence: Contribute to architectural direction and raise engineering standards across the team.
+  skills:
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience in modern C++ within performance-critical systems.
+      alternative_group: null
+  - name: ITCH
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with exchange protocols (e.g., ITCH, PITCH, iMpact, OUCH, etc.).
+      alternative_group: alt1
+  - name: PITCH
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with exchange protocols (e.g., ITCH, PITCH, iMpact, OUCH, etc.).
+      alternative_group: alt1
+  - name: OUCH
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with exchange protocols (e.g., ITCH, PITCH, iMpact, OUCH, etc.).
+      alternative_group: alt1
+  - name: Networking
+    group: other
+    mentions:
+    - context: required
+      evidence: including multithreading, memory management, and networking
+      alternative_group: null
+  - name: Multithreading
+    group: other
+    mentions:
+    - context: required
+      evidence: including multithreading, memory management, and networking
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are seeking a self-driven Senior Market Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9354553'
+  url: https://builtin.com/job/c-market-data-engineer/9354553
+  scraped_date: '2026-12-05'
+  raw_file: 9354553_Citadel_Securities_C_Market_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:18:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Miami, Florida, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d978cb398f1091ba6ef4edd4f136bd0196a4dc36e1d0432f9db3b4593be37083
+  extracted_at: '2026-12-05T12:24:17Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

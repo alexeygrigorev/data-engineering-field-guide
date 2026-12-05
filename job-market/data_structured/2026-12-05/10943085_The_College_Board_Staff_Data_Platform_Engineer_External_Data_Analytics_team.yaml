@@ -1,0 +1,252 @@
+company:
+  name: The College Board
+  focus: Nonprofit providing educational and career opportunities, exams, and AP programs
+position:
+  title: Staff Data Platform Engineer, External Data Analytics team
+  role_type: data_engineering
+  role_evidence:
+  - Own the technical direction, architecture, evolution, and reliability of a shared enterprise data and analytics platform
+  - Lead the hands-on design and implementation of streaming and batch data pipelines supporting real-time and historical analysis
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared enterprise data and analytics platform with curated analytical data products
+  consumer: reporting and decision-making stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Lead the hands-on design and implementation of streaming and batch data pipelines
+  - tag: modeling_and_metrics
+    evidence: Design curated, governed analytical data products that provide consistent and trusted information
+  - tag: quality_and_reliability
+    evidence: Respond to incidents and drive platform reliability across the team's services
+  - tag: governance_and_security
+    evidence: Embed security, access controls, lineage, classification, auditability, monitoring, and operational readiness into the platform
+  - tag: ai_assisted_coding
+    evidence: Establish and enforce responsible AI-assisted coding practices for the team
+  - tag: streaming
+    evidence: streaming and batch data pipelines supporting real-time and historical analysis
+  - tag: warehousing_and_lakehouse
+    evidence: Strong experience with analytical data modeling and curated, layered data architectures (e.g., medallion-style)
+  duties:
+  - action: own
+    object: technical direction and architecture of shared data platform
+    evidence: Own the technical direction, architecture, evolution, and reliability of a shared enterprise data and analytics platform
+  - action: build
+    object: streaming and batch data pipelines
+    evidence: Lead the hands-on design and implementation of streaming and batch data pipelines supporting real-time and historical analysis
+  - action: design
+    object: curated governed analytical data products
+    evidence: Design curated, governed analytical data products that provide consistent and trusted information for reporting and decision-making
+  - action: establish
+    object: data contracts with contributing teams
+    evidence: Establish data contracts with contributing teams, including expectations for schemas, data quality, service levels, and change management
+  - action: embed
+    object: security, lineage and monitoring controls
+    evidence: Embed security, access controls, lineage, classification, auditability, monitoring, and operational readiness into the platform
+  - action: ensure
+    object: platform scalability and reliability
+    evidence: Ensure the platform can scale efficiently while meeting expectations for performance, availability, reliability, and cost
+  - action: mentor
+    object: engineers and coding standards
+    evidence: Lead code and design reviews, set and enforce coding standards, mentor engineers across varying experience levels
+  - action: enforce
+    object: responsible AI-assisted coding practices
+    evidence: Establish and enforce responsible AI-assisted coding practices for the team, including reviewing AI-generated code and setting guardrails
+  - action: respond
+    object: incidents across team services
+    evidence: Respond to incidents and drive platform reliability across the team's services.
+  - action: evaluate
+    object: emerging tools and architectural patterns
+    evidence: Evaluate emerging tools and architectural patterns and recommend changes when they improve outcomes
+  skills:
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong, current, hands-on coding experience in TypeScript and/or JavaScript with AWS CDK is required
+      alternative_group: alt1
+    - context: responsibility
+      evidence: independently writing production infrastructure-as-code (CDK/TypeScript)
+      alternative_group: null
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong, current, hands-on coding experience in TypeScript and/or JavaScript with AWS CDK is required
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong, current, hands-on coding experience in TypeScript and/or JavaScript with AWS CDK is required
+      alternative_group: null
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong, current, hands-on coding experience in TypeScript and/or JavaScript with AWS CDK is required
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: EventBridge
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: SNS
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: EMR
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: built on technologies such as Kinesis, Data Firehose, Flink, Lambda, EventBridge, SNS/SQS, Redshift, Athena, Glue, EMR, S3, DynamoDB, or comparable
+      alternative_group: null
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: plus monitoring/observability (CloudWatch, Grafana, InfluxDB, or similar) as a core part of platform design
+      alternative_group: alt2
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: plus monitoring/observability (CloudWatch, Grafana, InfluxDB, or similar) as a core part of platform design
+      alternative_group: alt2
+  - name: InfluxDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: plus monitoring/observability (CloudWatch, Grafana, InfluxDB, or similar) as a core part of platform design
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong experience with analytical data modeling and curated, layered data architectures (e.g., medallion-style)
+      alternative_group: null
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Helpful but not required: SaaS/multi-tenant or cell-based architecture, DuckDB, ML/AI-enabled analytics tools (e.g., SageMaker)'
+      alternative_group: null
+  - name: SageMaker
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: 'Helpful but not required: SaaS/multi-tenant or cell-based architecture, DuckDB, ML/AI-enabled analytics tools (e.g., SageMaker)'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience establishing data contracts and implementing schema evolution, data quality, access control, classification, lineage, and auditability practices
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience establishing data contracts and implementing schema evolution, data quality, access control, classification, lineage, and auditability practices
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: promote strong practices in data engineering, automation, observability, and platform reliability
+      alternative_group: null
+  - name: AI coding tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: A strong point of view on how to use AI coding tools responsibly at the team level
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Platform Engineer, External Data Analytics team
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10943085'
+  url: https://builtin.com/job/lead-data-platform-engineer/10943085
+  scraped_date: '2026-12-05'
+  raw_file: 10943085_The_College_Board_Staff_Data_Platform_Engineer_External_Data_Analytics_team.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-09'
+  valid_through: '2026-12-09T23:06:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a93dc0353c356fafbbfc2b7660906f1fc4ac5a6469c1fbef12cf787fcb3d3719
+  extracted_at: '2026-12-05T12:42:10Z'
+  attempts: 2

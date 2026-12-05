@@ -1,0 +1,286 @@
+company:
+  name: Nelnet
+  focus: Student loan servicing, payments processing, and education services company
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This role owns the data foundation underpinning Nelnet’s GenAI solutions for higher education and SLED clients. The Data Engineer builds and maintains the data
+  - '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+  - '- Build and maintain ELT/ETL processes for batch ingestion of client source system data (SIS, ERP, casework systems) into Google Cloud analytics and RAG data'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and classified, governed client data for GenAI solutions
+  consumer: GenAI delivery team, agentic AI solutions, higher education and SLED clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain ELT/ETL processes for batch ingestion of client source system data (SIS, ERP, casework systems) into Google Cloud analytics and RAG data'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+  - tag: governance_and_security
+    evidence: '- Classify and tag client data using Dataplex and Cloud Data Loss Prevention (DLP) to identify sensitive and regulated data, such as FERPA-protected student'
+  - tag: ai_ml_data
+    evidence: '- Partner with the GCP/Gemini Enterprise Engineer on data structure and access needed for agentic solutions and retrieval-augmented generation (RAG) pipelines.'
+  - tag: quality_and_reliability
+    evidence: '- Conduct data quality reviews and testing to maintain reliability standards across the practice.'
+  - tag: client_implementation
+    evidence: '- Partner with client technical teams to understand source system constraints and negotiate data access and extraction approaches.'
+  - tag: modeling_and_metrics
+    evidence: '- Design data models and schemas that support both current client use cases and reusable, repeatable data patterns across engagements.'
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+  - action: maintain
+    object: ELT/ETL batch ingestion
+    evidence: '- Build and maintain ELT/ETL processes for batch ingestion of client source system data (SIS, ERP, casework systems) into Google Cloud analytics and RAG data'
+  - action: monitor
+    object: pipeline reliability and cost
+    evidence: '- Monitor pipeline reliability, performance, and cost, optimizing BigQuery usage and Dataflow jobs as engagements scale.'
+  - action: classify
+    object: sensitive client data
+    evidence: '- Classify and tag client data using Dataplex and Cloud Data Loss Prevention (DLP) to identify sensitive and regulated data, such as FERPA-protected student'
+  - action: enforce
+    object: access controls and governance policies
+    evidence: '- Define and enforce data access controls and governance policies appropriate for higher education and SLED data sensitivity.'
+  - action: design
+    object: data models and schemas
+    evidence: '- Design data models and schemas that support both current client use cases and reusable, repeatable data patterns across engagements.'
+  - action: document
+    object: data flows and classification decisions
+    evidence: '- Maintain technical documentation of data flows, schemas, and classification decisions for internal reuse and audit purposes.'
+  - action: conduct
+    object: data quality reviews and testing
+    evidence: '- Conduct data quality reviews and testing to maintain reliability standards across the practice.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience with Python for pipeline development and data transformation.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience with Python for pipeline development and data transformation.'
+      alternative_group: null
+  - name: C#.net
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Basic knowledge of C#.net for SSIS scripting
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Proficient in ETL design and development in at least one tool, such as SSIS
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain ELT/ETL processes for batch ingestion of client source system data (SIS, ERP, casework systems) into Google Cloud analytics and RAG data'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+      alternative_group: null
+    - context: preferred
+      evidence: Redshift, Synapse) — required. Direct experience with BigQuery and Dataflow (or Cloud Composer/Apache Airflow) strongly preferred; candidates with strong
+      alternative_group: alt1
+  - name: Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain data pipelines using BigQuery and Dataflow (or Cloud Composer/Apache Airflow) to ingest, transform, and serve client data for'
+      alternative_group: alt2
+  - name: Cloud Composer
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Redshift, Synapse) — required. Direct experience with BigQuery and Dataflow (or Cloud Composer/Apache Airflow) strongly preferred; candidates with strong
+      alternative_group: alt1
+  - name: Dataplex
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Classify and tag client data using Dataplex and Cloud Data Loss Prevention (DLP) to identify sensitive and regulated data, such as FERPA-protected student'
+      alternative_group: alt3
+  - name: Cloud DLP
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Classify and tag client data using Dataplex and Cloud Data Loss Prevention (DLP) to identify sensitive and regulated data, such as FERPA-protected student'
+      alternative_group: alt3
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: DLP, or equivalent tools such as Collibra, Alation, AWS Macie); direct experience with Google's tools strongly preferred.
+      alternative_group: alt4
+  - name: Alation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: DLP, or equivalent tools such as Collibra, Alation, AWS Macie); direct experience with Google's tools strongly preferred.
+      alternative_group: alt4
+  - name: AWS Macie
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: DLP, or equivalent tools such as Collibra, Alation, AWS Macie); direct experience with Google's tools strongly preferred.
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Cloud, working closely with the GCP/Gemini Enterprise Engineer to ensure data is structured, classified, and access-controlled appropriately for AI use. Given
+      alternative_group: null
+  - name: Cloud Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: alt5
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: alt5
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: alt6
+  - name: SNS
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: alt6
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: alt6
+  - name: IAM
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of cloud storage, messaging, and access-control concepts (e.g., Cloud Storage/S3, Pub/Sub/SNS/SQS, IAM) sufficient to ramp quickly on Google'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building data pipelines and ELT/ETL processes for analytics or GenAI use cases on a major cloud data platform (e.g., BigQuery, Snowflake,'
+      alternative_group: alt7
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building data pipelines and ELT/ETL processes for analytics or GenAI use cases on a major cloud data platform (e.g., BigQuery, Snowflake,'
+      alternative_group: alt7
+  - name: Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building data pipelines and ELT/ETL processes for analytics or GenAI use cases on a major cloud data platform (e.g., BigQuery, Snowflake,'
+      alternative_group: alt7
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Proficient in ETL design and development in at least one tool, such as SSIS
+      alternative_group: null
+  - name: Netezza
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: • Netezza, Postgres SQL experience would be helpful
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: • Netezza, Postgres SQL experience would be helpful
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- Partner with the GCP/Gemini Enterprise Engineer on data structure and access needed for agentic solutions and retrieval-augmented generation (RAG) pipelines.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: • Data base design and modeling experience, preferred
+      alternative_group: null
+  - name: JIRA
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • JIRA/TFS experience, preferred
+      alternative_group: alt8
+  - name: TFS
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • JIRA/TFS experience, preferred
+      alternative_group: alt8
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Conduct data quality reviews and testing to maintain reliability standards across the practice.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in related field or equivalent work experience
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12754228'
+  url: https://builtin.com/job/data-engineer/12754228
+  scraped_date: '2026-12-05'
+  raw_file: 12754228_Nelnet_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T23:20:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d2cc3f719f22f672164783e7978fab8646a817ce39fabfe874d1f47f5c3e669a
+  extracted_at: '2026-12-05T13:22:00Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

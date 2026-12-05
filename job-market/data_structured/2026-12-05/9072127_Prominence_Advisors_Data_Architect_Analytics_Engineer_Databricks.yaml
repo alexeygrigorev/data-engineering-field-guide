@@ -1,0 +1,169 @@
+company:
+  name: Prominence Advisors
+  focus: Data enablement consulting firm serving healthcare provider organizations
+position:
+  title: Data Architect / Analytics Engineer (Databricks)
+  role_type: data_engineering
+  role_evidence:
+  - Work with raw data to transform it into meaningful, actionable information.
+  - Design data models that scale in size and complexity.
+  - Develop and deploy analytics solutions to meet customer needs.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models and deployed analytics solutions for healthcare customers
+  consumer: healthcare provider customers
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Deep knowledge of relational data modeling. Ability to think at an architectural level in creating, growing, maintaining, and documenting scalable data models.
+  - tag: client_implementation
+    evidence: Guide customers through complex, new or unfamiliar technology requirements and compile ambiguous information into actionable plans.
+  - tag: warehousing_and_lakehouse
+    evidence: hands-on experience with Databricks to design and deploy advanced analytics solutions
+  duties:
+  - action: transform
+    object: raw data into actionable information
+    evidence: Work with raw data to transform it into meaningful, actionable information.
+  - action: design
+    object: scalable data models
+    evidence: Design data models that scale in size and complexity.
+  - action: develop
+    object: customer analytics solutions
+    evidence: Develop and deploy analytics solutions to meet customer needs.
+  - action: write
+    object: SQL queries and Python scripts
+    evidence: Write, debug, and optimize SQL queries and Python scripts.
+  - action: document
+    object: data models
+    evidence: creating, growing, maintaining, and documenting scalable data models
+  - action: guide
+    object: customers through technology requirements
+    evidence: Guide customers through complex, new or unfamiliar technology requirements and compile ambiguous information into actionable plans.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong experience in reading and writing SQL. Ability to write, debug and tune SQL queries.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Write, debug, and optimize SQL queries and Python scripts.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience in C#, Python, or general programming.
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience in C#, Python, or general programming.
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Microsoft SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Experience with one or more of the following technologies:'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: complementary technologies such as Microsoft Fabric, Azure Synapse, AWS Redshift, Snowflake, Apache Spark, or similar platforms
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep knowledge of relational data modeling.
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with reporting tools such as Power BI or Tableau.
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with reporting tools such as Power BI or Tableau.
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of cloud-based services (AWS, Azure).
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of cloud-based services (AWS, Azure).
+      alternative_group: alt4
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9072127'
+  url: https://builtin.com/job/data-architect-cloud-architect/9072127
+  scraped_date: '2026-12-05'
+  raw_file: 9072127_Prominence_Advisors_Data_Architect_Analytics_Engineer_Databricks.yaml
+  role_class: adjacent
+  title_rule: A0-stack-specific
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:22:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 80dc6a3c445a427aa02fe08700c3b2778ab45646cb3b910562a33866bdd358b5
+  extracted_at: '2026-12-05T12:20:16Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,127 @@
+company:
+  name: Xeneta
+  focus: Freight rate benchmarking and market analytics platform for ocean and air freight
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Own the pipelines that feed the Xeneta platform with data, and decide what gets rebuilt, evolved or retired.'
+  - '- Redesign our data models in Snowflake and dbt so a data scientist or engineer can go from an idea to shipped model in hours, not days - without messing up the'
+  - 'You will cut the time it takes to build and ship a data model from days to hours. You will own our data architecture end to end: modelling, pipelines,'
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Redesigned data architecture: Snowflake/dbt models, pipelines and governance'
+  consumer: data scientists, engineers, AI agents, platform customers
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Redesign our data models in Snowflake and dbt so a data scientist or engineer can go from an idea to shipped model in hours, not days - without messing up the'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Redesign our data models in Snowflake and dbt so a data scientist or engineer can go from an idea to shipped model in hours, not days - without messing up the'
+  - tag: governance_and_security
+    evidence: '- Set the governance rules for how data is defined, owned and accessed, and build them into the stack instead of writing them into a policy.'
+  - tag: quality_and_reliability
+    evidence: '- Automate the repetitive work: access provisioning and approvals, onboarding new data sources, adding data quality checks, and keeping documentation and'
+  - tag: ai_ml_data
+    evidence: '- Make our data usable by AI agents: clean semantics, documented lineage, and metadata that Claude Code and other AI tools can read and act on reliably.'
+  - tag: ai_assisted_coding
+    evidence: '- Experience using AI tools like Claude Code as the default way you write, review and maintain systems.'
+  duties:
+  - action: own
+    object: platform data pipelines
+    evidence: '- Own the pipelines that feed the Xeneta platform with data, and decide what gets rebuilt, evolved or retired.'
+  - action: redesign
+    object: Snowflake and dbt data models
+    evidence: '- Redesign our data models in Snowflake and dbt so a data scientist or engineer can go from an idea to shipped model in hours, not days - without messing up the'
+  - action: make
+    object: data usable by AI agents
+    evidence: '- Make our data usable by AI agents: clean semantics, documented lineage, and metadata that Claude Code and other AI tools can read and act on reliably.'
+  - action: set
+    object: data governance rules
+    evidence: '- Set the governance rules for how data is defined, owned and accessed, and build them into the stack instead of writing them into a policy.'
+  - action: automate
+    object: access provisioning, source onboarding and quality checks
+    evidence: '- Automate the repetitive work: access provisioning and approvals, onboarding new data sources, adding data quality checks, and keeping documentation and'
+  - action: educate
+    object: tech and data teams on AI tools
+    evidence: '- Educate the tech and data teams as well as the wider organisation on using data with AI tools.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proven expertise in modeling data using advanced SQL.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: build data products with tools like Claude Code, but the AI agents are only as good as the data they can reach. Our data stack (Snowflake, dbt, AWS,
+      alternative_group: null
+    - context: required
+      evidence: '- Expertise with data pipeline tools, cloud services, and Snowflake ecosystem.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: build data products with tools like Claude Code, but the AI agents are only as good as the data they can reach. Our data stack (Snowflake, dbt, AWS,
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: build data products with tools like Claude Code, but the AI agents are only as good as the data they can reach. Our data stack (Snowflake, dbt, AWS,
+      alternative_group: null
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: OpenMetadata) is already top-of-class and has been recognised by peers at conferences - your job is to take it to the next level.
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Experience using AI tools like Claude Code as the default way you write, review and maintain systems.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in a Data Engineer role, with a proven track record in designing scalable and reliable data architecture.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in Computer Science, Engineering, Mathematics, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11746890'
+  url: https://builtin.com/job/senior-data-engineer/11746890
+  scraped_date: '2026-12-05'
+  raw_file: 11746890_Xeneta_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T14:29:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Bucharest, București, ROU
+  - City of London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: aaacd3d2ba1a6e5107a49dea08d3e6f29bb436c1e6b094f6057133f1aebaf59f
+  extracted_at: '2026-12-05T12:59:22Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

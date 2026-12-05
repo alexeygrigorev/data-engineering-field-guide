@@ -1,0 +1,160 @@
+company:
+  name: Infinity Constellation
+  focus: Data and AI consultancy building modern data platforms for clients
+position:
+  title: Senior Data Engineer - Paradox Machines
+  role_type: data_engineering
+  role_evidence:
+  - 'You''ll design and ship the data infrastructure at the core of what we sell: modern data platforms, scalable pipelines, and the reporting and AI layers our clients run their businesses on.'
+  - You'll architect and implement data platforms end-to-end.
+  - This role is client facing - you'll be leading customer projects, implementing solutions, and act as their trusted partner.
+  family: data_delivery
+  support_activity: null
+  primary_output: Client data platforms, pipelines, and data models for analytics and AI consumption
+  consumer: Client business stakeholders, analysts, applications, and AI agents
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: you've implemented Snowflake, BigQuery, or Databricks in production
+  - tag: modeling_and_metrics
+    evidence: You've worked with star schema, Data Vault, OBT, etc. and you can argue for the right approach given the business context
+  - tag: streaming
+    evidence: You've implemented streaming pipelines in production, and are familiar with popular technologies such as Kafka, Flink, Redpanda, or similar
+  - tag: ingestion_and_integration
+    evidence: 'Hands-on knowledge of building scalable and secure data pipelines: orchestration, transformation frameworks (dbt or similar)'
+  - tag: client_implementation
+    evidence: You'll work directly with client teams - scoping requirements, presenting architecture decisions
+  - tag: ai_ml_data
+    evidence: semantic layers, metadata, and governance built so LLMs and agents can consume data reliably
+  - tag: governance_and_security
+    evidence: semantic layers, metadata, and governance built so LLMs and agents can consume data reliably
+  duties:
+  - action: architect
+    object: end-to-end client data platforms
+    evidence: You'll architect and implement data platforms end-to-end.
+  - action: design
+    object: data models for analytics and AI consumption
+    evidence: You design models for business, analytics and AI consumption.
+  - action: build
+    object: scalable and secure data pipelines
+    evidence: 'Hands-on knowledge of building scalable and secure data pipelines: orchestration, transformation frameworks (dbt or similar)'
+  - action: implement
+    object: streaming pipelines
+    evidence: You've implemented streaming pipelines in production, and are familiar with popular technologies such as Kafka, Flink, Redpanda, or similar.
+  - action: scope
+    object: client requirements and architecture decisions
+    evidence: You'll work directly with client teams - scoping requirements, presenting architecture decisions, and walking stakeholders through tradeoffs
+  - action: advise
+    object: clients on platform and tooling choices
+    evidence: Our customers will look to you for recommendations - you should have an equally strong understanding of both first principles data engineering and modern tooling.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: you've implemented Snowflake, BigQuery, or Databricks in production
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: you've implemented Snowflake, BigQuery, or Databricks in production
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: you've implemented Snowflake, BigQuery, or Databricks in production
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience implementing streaming pipelines with Kafka, Flink, Redpanda, or similar.
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience implementing streaming pipelines with Kafka, Flink, Redpanda, or similar.
+      alternative_group: alt1
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience implementing streaming pipelines with Kafka, Flink, Redpanda, or similar.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: transformation frameworks (dbt or similar)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud infrastructure (AWS or GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud infrastructure (AWS or GCP)
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: modern data architecture - warehouse vs. data lake, table formats, ELT patterns, semantic layers, orchestration
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong opinions on data modeling best practices - Kimball, star schema, Data Vault
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You've worked with star schema, Data Vault, OBT, etc.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong opinions on data modeling best practices - Kimball, star schema, Data Vault
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a senior engineering role at a data and AI company
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11006266'
+  url: https://builtin.com/job/senior-data-engineer-paradox-machines/11006266
+  scraped_date: '2026-12-05'
+  raw_file: 11006266_Infinity_Constellation_Senior_Data_Engineer_Paradox_Machines.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-18'
+  valid_through: '2026-10-18T00:49:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7d2c7ca7519685b861337e2ac93e80d9739f3322f330069b1b3fb817c8bacd23
+  extracted_at: '2026-12-05T12:43:18Z'
+  attempts: 1

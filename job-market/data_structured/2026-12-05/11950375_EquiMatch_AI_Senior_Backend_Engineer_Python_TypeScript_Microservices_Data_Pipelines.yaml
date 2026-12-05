@@ -1,0 +1,337 @@
+company:
+  name: EquiMatch AI
+  focus: AI-powered M&A origination platform connecting dealmakers with acquisition targets
+position:
+  title: Senior Backend Engineer (Python & TypeScript, Microservices & Data Pipelines)
+  role_type: data_engineering
+  role_evidence:
+  - '* Build and maintain data pipelines — crawling, enrichment, company analysis, scoring — orchestrated with Prefect.'
+  - '* Design, build, and operate Python and Node.js (TypeScript/Encore) microservices: define service boundaries, APIs, data flows, and integrations.'
+  - '* Model data and optimize queries on PostgreSQL (schema design, migrations, indexing, query performance).'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and backend microservices delivering enriched company data for the M&A platform
+  consumer: Product users (PE firms, M&A advisors) and internal platform services
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '* Build and maintain data pipelines — crawling, enrichment, company analysis, scoring — orchestrated with Prefect.'
+  - tag: ai_ml_data
+    evidence: '* Integrate LLM APIs into production workflows (extraction, classification, summarization) and make them reliable, observable, and cost-efficient.'
+  - tag: modeling_and_metrics
+    evidence: '* Model data and optimize queries on PostgreSQL (schema design, migrations, indexing, query performance).'
+  - tag: quality_and_reliability
+    evidence: '* Improve observability and performance across services and LLM calls: tracing, metrics, slow-query analysis, failure-rate monitoring.'
+  duties:
+  - action: build
+    object: data pipelines (crawl, enrichment, scoring)
+    evidence: '* Build and maintain data pipelines — crawling, enrichment, company analysis, scoring — orchestrated with Prefect.'
+  - action: design
+    object: microservices, APIs and data flows
+    evidence: '* Design, build, and operate Python and Node.js (TypeScript/Encore) microservices: define service boundaries, APIs, data flows, and integrations.'
+  - action: model
+    object: PostgreSQL schemas and query performance
+    evidence: '* Model data and optimize queries on PostgreSQL (schema design, migrations, indexing, query performance).'
+  - action: integrate
+    object: LLM APIs into production workflows
+    evidence: '* Integrate LLM APIs into production workflows (extraction, classification, summarization) and make them reliable, observable, and cost-efficient.'
+  - action: build
+    object: async messaging and job queue processing
+    evidence: '* Work with asynchronous messaging (NSQ) and background job queues to build resilient, idempotent processing.'
+  - action: improve
+    object: observability and performance monitoring
+    evidence: '* Improve observability and performance across services and LLM calls: tracing, metrics, slow-query analysis, failure-rate monitoring.'
+  - action: own
+    object: features end-to-end through deployment
+    evidence: '* Own features end-to-end: requirements, technical design, implementation, testing, deployment on Railway, and monitoring.'
+  - action: drive
+    object: architecture decisions and mentoring
+    evidence: '* Drive architecture decisions, write technical designs, and mentor other engineers through reviews and pairing.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '* 6+ years of professional backend experience, with at least 4 years of Python in production.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '* Build and maintain data pipelines — crawling, enrichment, company analysis, scoring — orchestrated with Prefect.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '* 2+ years of professional TypeScript/Node.js experience building backend services (Encore, NestJS, Fastify, Express, or similar).'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '* Model data and optimize queries on PostgreSQL (schema design, migrations, indexing, query performance).'
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: required
+      evidence: '* Deep experience with modern Python tooling: async/await, type hints, FastAPI or similar, Pydantic, pytest.'
+      alternative_group: alt1
+  - name: Pydantic
+    group: other
+    mentions:
+    - context: required
+      evidence: '* Deep experience with modern Python tooling: async/await, type hints, FastAPI or similar, Pydantic, pytest.'
+      alternative_group: null
+  - name: pytest
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '* Deep experience with modern Python tooling: async/await, type hints, FastAPI or similar, Pydantic, pytest.'
+      alternative_group: null
+  - name: Encore
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '* Encore experience specifically.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Backend: Python microservices, Encore (TypeScript/Node.js) services'
+      alternative_group: null
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '* Build and maintain data pipelines — crawling, enrichment, company analysis, scoring — orchestrated with Prefect.'
+      alternative_group: null
+  - name: Celery
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '* Experience with message queues or workflow orchestration (Prefect, Celery, NSQ, RabbitMQ, Kafka, or similar).'
+      alternative_group: alt1
+  - name: NSQ
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '* Work with asynchronous messaging (NSQ) and background job queues to build resilient, idempotent processing.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Orchestration & messaging: Prefect, NSQ, background job queues, n8n'
+      alternative_group: null
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '* Experience with message queues or workflow orchestration (Prefect, Celery, NSQ, RabbitMQ, Kafka, or similar).'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '* Experience with message queues or workflow orchestration (Prefect, Celery, NSQ, RabbitMQ, Kafka, or similar).'
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '* Production experience with PostgreSQL — schema design, migrations, query optimization.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Data: PostgreSQL, ClickHouse (analytics)'
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '* Analytics tooling (PostHog, ClickHouse).'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Data: PostgreSQL, ClickHouse (analytics)'
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '* 2+ years of professional TypeScript/Node.js experience building backend services (Encore, NestJS, Fastify, Express, or similar).'
+      alternative_group: null
+  - name: LLM APIs
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '* Integrate LLM APIs into production workflows (extraction, classification, summarization) and make them reliable, observable, and cost-efficient.'
+      alternative_group: null
+  - name: n8n
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '* Contribute to automation (n8n) and internal tooling where needed.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Orchestration & messaging: Prefect, NSQ, background job queues, n8n'
+      alternative_group: null
+  - name: Railway
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '* Own features end-to-end: requirements, technical design, implementation, testing, deployment on Railway, and monitoring.'
+      alternative_group: null
+    - context: preferred
+      evidence: '* Docker and cloud deployment (Railway, AWS, GCP); Infrastructure as Code basics.'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '* Docker and cloud deployment (Railway, AWS, GCP); Infrastructure as Code basics.'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '* Docker and cloud deployment (Railway, AWS, GCP); Infrastructure as Code basics.'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '* Docker and cloud deployment (Railway, AWS, GCP); Infrastructure as Code basics.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Infrastructure: Railway, Docker, GitHub Actions'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: '* Infrastructure: Railway, Docker, GitHub Actions'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '* Improve observability and performance across services and LLM calls: tracing, metrics, slow-query analysis, failure-rate monitoring.'
+      alternative_group: null
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '* Observability stacks (Grafana, Tempo, OpenTelemetry).'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Observability: Grafana, Tempo, LangWatch, Arize Phoenix (LLM tracing & evaluation)'
+      alternative_group: null
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '* Observability stacks (Grafana, Tempo, OpenTelemetry).'
+      alternative_group: null
+  - name: PostHog
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '* Analytics tooling (PostHog, ClickHouse).'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Analytics & tooling: PostHog, Linear, internal skills/MCP system'
+      alternative_group: null
+  - name: LangWatch
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '* LLM observability and evaluation tooling (LangWatch, Arize Phoenix, or similar).'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Observability: Grafana, Tempo, LangWatch, Arize Phoenix (LLM tracing & evaluation)'
+      alternative_group: null
+  - name: Arize Phoenix
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '* LLM observability and evaluation tooling (LangWatch, Arize Phoenix, or similar).'
+      alternative_group: null
+    - context: team_stack
+      evidence: '* Observability: Grafana, Tempo, LangWatch, Arize Phoenix (LLM tracing & evaluation)'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '* Model data and optimize queries on PostgreSQL (schema design, migrations, indexing, query performance).'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '* Design, build, and operate Python and Node.js (TypeScript/Encore) microservices: define service boundaries, APIs, data flows, and integrations.'
+      alternative_group: null
+  - name: Web scraping
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '* Web scraping and crawling at scale: rate limiting, proxies, anti-bot handling, content extraction.'
+      alternative_group: null
+  - name: OAuth2/JWT
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '* Security best practices (OWASP, OAuth2/JWT, secrets management, GDPR-aware data handling).'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '* Habitual use of AI tools in day-to-day development; ability to apply AI effectively (prompting strategies, code/test generation, agentic workflows).'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We’re looking for a Senior Backend Engineer who is strong in Python, solid in TypeScript, and used to owning distributed systems in production. You’ll split
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '* 6+ years of professional backend experience, with at least 4 years of Python in production.'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: '* 6+ years of professional backend experience, with at least 4 years of Python in production.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: TypeScript
+    requirement: required
+    evidence: '* 2+ years of professional TypeScript/Node.js experience building backend services (Encore, NestJS, Fastify, Express, or similar).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11950375'
+  url: https://builtin.com/job/senior-backend-engineer-python-typescript-microservices-data-pipelines/11950375
+  scraped_date: '2026-12-05'
+  raw_file: 11950375_EquiMatch_AI_Senior_Backend_Engineer_Python_TypeScript_Microservices_Data_Pipelines.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T00:56:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 26e8e171105a31ce58530471d75ef15b5d06e6a18dc83c23cd3f4a782f131006
+  extracted_at: '2026-12-05T13:04:14Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

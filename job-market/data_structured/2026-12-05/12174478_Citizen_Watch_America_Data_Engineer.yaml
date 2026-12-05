@@ -1,0 +1,306 @@
+company:
+  name: Citizen Watch America
+  focus: watch and timepiece brand retailer and manufacturer
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, develop, and maintain scalable ETL/ELT pipelines for structured and semi-structured data.'
+  - '- Build and optimize data warehouses, data lakes, and data models.'
+  - '- Collaborate with Data Scientists to operationalize machine learning models and AI solutions.'
+  family: mixed
+  support_activity: null
+  primary_output: ETL pipelines, data platform models, and operationalized AI/ML services
+  consumer: data scientists, analysts, business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop automated data ingestion, transformation, and orchestration workflows.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and optimize data warehouses, data lakes, and data models.'
+  - tag: modeling_and_metrics
+    evidence: '- Build and optimize data warehouses, data lakes, and data models.'
+  - tag: quality_and_reliability
+    evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+  - tag: ai_ml_data
+    evidence: '- Collaborate with Data Scientists to operationalize machine learning models and AI solutions.'
+  - tag: governance_and_security
+    evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+  duties:
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: '- Design, develop, and maintain scalable ETL/ELT pipelines for structured and semi-structured data.'
+  - action: build
+    object: warehouses, lakes and data models
+    evidence: '- Build and optimize data warehouses, data lakes, and data models.'
+  - action: develop
+    object: ingestion and orchestration workflows
+    evidence: '- Develop automated data ingestion, transformation, and orchestration workflows.'
+  - action: manage
+    object: data platforms like Snowflake and Databricks
+    evidence: '- Manage and optimize data platforms such as Snowflake, Databricks, or equivalent.'
+  - action: ensure
+    object: data quality and observability
+    evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+  - action: deploy
+    object: cloud data workloads
+    evidence: '- Deploy and manage data workloads on AWS or similar cloud platforms (Azure/GCP).'
+  - action: support
+    object: AI/ML applications in production
+    evidence: '- Support deployment, monitoring, and maintenance of AI/ML applications and services in production environments.'
+  - action: implement
+    object: MLOps practices
+    evidence: '- Implement basic MLOps practices using tools such as MLflow, SageMaker, Kubeflow, or equivalent platforms.'
+  - action: monitor
+    object: data drift and model performance
+    evidence: '- Monitor AI application health, data drift, model performance, and system reliability.'
+  - action: participate
+    object: code reviews and CI/CD
+    evidence: '- Participate in code reviews, documentation, testing, and CI/CD processes.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong experience with SQL and database optimization.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building and maintaining ETL/ELT pipelines.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building and maintaining ETL/ELT pipelines.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Snowflake, Databricks, or equivalent modern data platforms.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Manage and optimize data platforms such as Snowflake, Databricks, or equivalent.'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Snowflake, Databricks, or equivalent modern data platforms.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Manage and optimize data platforms such as Snowflake, Databricks, or equivalent.'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS or similar cloud platforms.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Deploy and manage data workloads on AWS or similar cloud platforms (Azure/GCP).'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Deploy and manage data workloads on AWS or similar cloud platforms (Azure/GCP).'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Deploy and manage data workloads on AWS or similar cloud platforms (Azure/GCP).'
+      alternative_group: alt3
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Kubernetes or equivalent container orchestration technologies.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Support and maintain Kubernetes-based deployments and related cloud services.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with Git and software development best practices.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Understanding data warehousing, data lakes, and modern data architectures.'
+      alternative_group: null
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ML lifecycle tools such as MLflow, Kubeflow, SageMaker, or Databricks ML.'
+      alternative_group: alt5
+    - context: responsibility
+      evidence: '- Implement basic MLOps practices using tools such as MLflow, SageMaker, Kubeflow, or equivalent platforms.'
+      alternative_group: alt4
+  - name: SageMaker
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ML lifecycle tools such as MLflow, Kubeflow, SageMaker, or Databricks ML.'
+      alternative_group: alt5
+    - context: responsibility
+      evidence: '- Implement basic MLOps practices using tools such as MLflow, SageMaker, Kubeflow, or equivalent platforms.'
+      alternative_group: alt4
+  - name: Kubeflow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ML lifecycle tools such as MLflow, Kubeflow, SageMaker, or Databricks ML.'
+      alternative_group: alt5
+    - context: responsibility
+      evidence: '- Implement basic MLOps practices using tools such as MLflow, SageMaker, Kubeflow, or equivalent platforms.'
+      alternative_group: alt4
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with orchestration tools such as Airflow, Dagster, or Prefect.'
+      alternative_group: alt6
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with orchestration tools such as Airflow, Dagster, or Prefect.'
+      alternative_group: alt6
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with orchestration tools such as Airflow, Dagster, or Prefect.'
+      alternative_group: alt6
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of Docker and containerized application deployment.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with CI/CD pipelines and Infrastructure as Code (Terraform, CloudFormation).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Participate in code reviews, documentation, testing, and CI/CD processes.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with CI/CD pipelines and Infrastructure as Code (Terraform, CloudFormation).'
+      alternative_group: alt7
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with CI/CD pipelines and Infrastructure as Code (Terraform, CloudFormation).'
+      alternative_group: alt7
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to monitoring tools such as Prometheus, Grafana, CloudWatch, or Datadog.'
+      alternative_group: alt8
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to monitoring tools such as Prometheus, Grafana, CloudWatch, or Datadog.'
+      alternative_group: alt8
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to monitoring tools such as Prometheus, Grafana, CloudWatch, or Datadog.'
+      alternative_group: alt8
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to monitoring tools such as Prometheus, Grafana, CloudWatch, or Datadog.'
+      alternative_group: alt8
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming technologies such as Kafka is a plus.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure data quality, reliability, governance, and observability across data pipelines.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 1
+    max_years: 3
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 1–3 years of experience in Data Engineering, DataOps, ML Ops, or a related role.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s degree in Computer Science, Engineering, Information Systems, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12174478'
+  url: https://builtin.com/job/data-engineer/12174478
+  scraped_date: '2026-12-05'
+  raw_file: 12174478_Citizen_Watch_America_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T01:19:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d9a1538dad371524b35743382173ef21dd5ce66bf6ad5f5835d3449c5e914f5c
+  extracted_at: '2026-12-05T13:08:00Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,135 @@
+company:
+  name: Ignite Reading
+  focus: One-to-one virtual reading tutoring for elementary students
+position:
+  title: Senior Engineering Manager, Infrastructure & Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - 'Lead, manage, and grow two teams: DevOps (cloud infrastructure, CI/CD, observability, incident response) and Data Engineering (pipelines, warehouse, data platform).'
+  - Ensure the data platform serves both of its customers well — product engineering and our analytics/data science team — with clear intake, prioritization, and data quality standards.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Cloud infrastructure and a data platform serving engineering and analytics teams
+  consumer: product engineering teams and the analytics/data science team
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Data Engineering (pipelines, warehouse, data platform)
+  - tag: quality_and_reliability
+    evidence: Oversee system monitoring, alerting, on-call, and incident response to maintain high availability and performance.
+  - tag: governance_and_security
+    evidence: 'Own the annual SOC2 audit cycle and annual penetration test: planning, evidence collection, vendor and auditor coordination, and remediation tracking.'
+  - tag: ai_assisted_coding
+    evidence: Coach both teams on AI-assisted development practices; identify and remove barriers to adoption.
+  duties:
+  - action: lead
+    object: DevOps and Data Engineering teams
+    evidence: 'Lead, manage, and grow two teams: DevOps (cloud infrastructure, CI/CD, observability, incident response) and Data Engineering (pipelines, warehouse, data platform).'
+  - action: mentor
+    object: six engineers
+    evidence: Provide technical guidance, mentorship, and career development for six engineers, including developing technical leads within each team.
+  - action: drive
+    object: unified platform roadmap
+    evidence: Set and drive a unified platform roadmap in partnership with the Director of Engineering and VP of Data
+  - action: ensure
+    object: secure cloud infrastructure on AWS
+    evidence: Ensure reliable, scalable, secure cloud infrastructure on AWS and smooth, efficient deployment pipelines for the entire engineering organization.
+  - action: ensure
+    object: data platform with quality standards
+    evidence: with clear intake, prioritization, and data quality standards
+  - action: oversee
+    object: monitoring and incident response
+    evidence: Oversee system monitoring, alerting, on-call, and incident response to maintain high availability and performance.
+  - action: own
+    object: SOC2 audit and penetration test
+    evidence: 'Own the annual SOC2 audit cycle and annual penetration test: planning, evidence collection, vendor and auditor coordination, and remediation tracking.'
+  - action: coach
+    object: AI-assisted development practices
+    evidence: Coach both teams on AI-assisted development practices; identify and remove barriers to adoption.
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Ensure reliable, scalable, secure cloud infrastructure on AWS
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: DevOps (cloud infrastructure, CI/CD, observability, incident response)
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: cloud infrastructure/DevOps (AWS, IaC, CI/CD, containerization, observability)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: modern data engineering (orchestration, warehousing, pipelines-as-code, data quality)
+      alternative_group: null
+  - name: SOC2
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with security and compliance standards such as SOC2
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Model effective use of AI coding and analysis tools (GitHub Copilot, Cursor, Claude, etc.)
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Model effective use of AI coding and analysis tools (GitHub Copilot, Cursor, Claude, etc.)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Engineering Manager, Infrastructure & Data Engineering
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years in software, infrastructure, or data engineering, including 2+ years directly managing engineers (not solely projects or tech leadership).
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: including 2+ years directly managing engineers (not solely projects or tech leadership)
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '10985638'
+  url: https://builtin.com/job/senior-engineering-manager-infrastructure-data-engineering/10985638
+  scraped_date: '2026-12-05'
+  raw_file: 10985638_Ignite_Reading_Senior_Engineering_Manager_Infrastructure_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-02'
+  valid_through: '2026-10-02T18:35:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9fab800ada794f307440069c28d1c72872fa4000a237fb601dc6bd22c9a35759
+  extracted_at: '2026-12-05T12:42:35Z'
+  attempts: 1

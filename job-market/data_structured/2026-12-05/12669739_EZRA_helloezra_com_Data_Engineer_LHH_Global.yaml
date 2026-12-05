@@ -1,0 +1,173 @@
+company:
+  name: EZRA (helloezra.com)
+  focus: Career transition and talent mobility coaching and platform services
+position:
+  title: Data Engineer, LHH (Global)
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer will build and maintain the trusted data foundation that powers LHH’s Career Transition & Mobility products, reporting, Career Science and AI
+  - '- Builds and runs the data pipelines that bring together candidate, coaching, platform and client data across Career Studio and our new products.'
+  - '- Designs the CT&M data model and analytics layer with the Career Science Lead and Data Scientist, so data is consistent and reusable across propositions.'
+  - '- Prepares the data our AI products need, such as evaluation datasets and knowledge sources, with the Head of AI Products.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted, reusable data pipelines, data models and reporting feeding career products, AI and client reporting
+  consumer: Clients, product teams, leadership, data science and AI products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Builds and runs the data pipelines that bring together candidate, coaching, platform and client data across Career Studio and our new products.'
+  - tag: modeling_and_metrics
+    evidence: '- Designs the CT&M data model and analytics layer with the Career Science Lead and Data Scientist, so data is consistent and reusable across propositions.'
+  - tag: quality_and_reliability
+    evidence: '- Automates, documents and monitors pipelines so they are reliable and easy to maintain.'
+  - tag: governance_and_security
+    evidence: '- Puts data quality, privacy, consent and GDPR controls in place, working within Group data and security standards.'
+  - tag: ai_ml_data
+    evidence: '- Prepares the data our AI products need, such as evaluation datasets and knowledge sources, with the Head of AI Products.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience working with modern cloud data platforms and architectures, such as Microsoft Azure, Microsoft Fabric, Databricks, Snowflake or equivalent.'
+  duties:
+  - action: build
+    object: cross-platform data pipelines
+    evidence: '- Builds and runs the data pipelines that bring together candidate, coaching, platform and client data across Career Studio and our new products.'
+  - action: design
+    object: data model and analytics layer
+    evidence: '- Designs the CT&M data model and analytics layer with the Career Science Lead and Data Scientist, so data is consistent and reusable across propositions.'
+  - action: deliver
+    object: reporting and dashboards
+    evidence: '- Delivers trusted reporting and dashboards for clients, product teams and leadership, including LHH Connect client reporting.'
+  - action: prepare
+    object: AI evaluation datasets and knowledge sources
+    evidence: '- Prepares the data our AI products need, such as evaluation datasets and knowledge sources, with the Head of AI Products.'
+  - action: implement
+    object: data quality, privacy and GDPR controls
+    evidence: '- Puts data quality, privacy, consent and GDPR controls in place, working within Group data and security standards.'
+  - action: automate
+    object: pipeline monitoring and documentation
+    evidence: '- Automates, documents and monitors pipelines so they are reliable and easy to maintain.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL and Python or another relevant programming language for data engineering and automation.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL and Python or another relevant programming language for data engineering and automation.'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Demonstrated experience developing and maintaining ETL/ELT pipelines, automated workflows and production data processes.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Demonstrated experience developing and maintaining ETL/ELT pipelines, automated workflows and production data processes.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience integrating structured and unstructured data from applications, digital platforms, APIs and third-party systems.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience working with modern cloud data platforms and architectures, such as Microsoft Azure, Microsoft Fabric, Databricks, Snowflake or equivalent.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Microsoft Azure or Microsoft Fabric certification.'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience working with modern cloud data platforms and architectures, such as Microsoft Azure, Microsoft Fabric, Databricks, Snowflake or equivalent.'
+      alternative_group: alt2
+    - context: preferred
+      evidence: '- Microsoft Azure or Microsoft Fabric certification.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience working with modern cloud data platforms and architectures, such as Microsoft Azure, Microsoft Fabric, Databricks, Snowflake or equivalent.'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Databricks Data Engineer certification.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience working with modern cloud data platforms and architectures, such as Microsoft Azure, Microsoft Fabric, Databricks, Snowflake or equivalent.'
+      alternative_group: alt4
+    - context: preferred
+      evidence: '- Snowflake or equivalent cloud data certification.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proven experience designing data models and analytics layers that create consistent, reusable data for reporting, analytics and products.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proven experience implementing data quality, validation, monitoring and lineage controls to ensure data is accurate and reliable.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Proven experience implementing data quality, validation, monitoring and lineage controls to ensure data is accurate and reliable.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data privacy, consent, security and governance, including GDPR or comparable data-protection requirements.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree or equivalent professional experience in Computer Science, Data Engineering, Software Engineering, Information Systems, Mathematics or a'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12669739'
+  url: https://builtin.com/job/career-transition-reskilling-proposition-lead-lhh-global/12669739
+  scraped_date: '2026-12-05'
+  raw_file: 12669739_EZRA_helloezra_com_Data_Engineer_LHH_Global.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T15:42:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  - Munich, Bavaria, DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 35fe716b04d635ae6d27b9973e3f96f1ee58abe991054125e6d1604c9288ec90
+  extracted_at: '2026-12-05T13:21:04Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

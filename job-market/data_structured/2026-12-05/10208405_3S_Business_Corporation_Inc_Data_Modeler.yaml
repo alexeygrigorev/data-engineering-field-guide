@@ -1,0 +1,150 @@
+company:
+  name: 3S Business Corporation Inc
+  focus: IT staffing and consulting services placing candidates with enterprise clients
+position:
+  title: Data Modeler
+  role_type: data_engineering
+  role_evidence:
+  - Created, documented and maintained logical and physical database models in compliance with enterprise standards
+  - Developed mapping spreadsheets for (ETL) team with source to target data mapping
+  family: data_delivery
+  support_activity: null
+  primary_output: Logical and physical data warehouse models with source-to-target mappings and metadata
+  consumer: ETL teams, business and technical stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Practical understanding of the Data modeling (Dimensional & Relational) concepts like Star-Schema Modeling
+  - tag: warehousing_and_lakehouse
+    evidence: Expertise in Data modeling for Data Warehouse/Data Mart development
+  - tag: ingestion_and_integration
+    evidence: Experience in extracting, transforming and loading (ETL) data from spreadsheets, database tables
+  duties:
+  - action: model
+    object: logical and physical warehouse models
+    evidence: Created, documented and maintained logical and physical database models in compliance with enterprise standards
+  - action: develop
+    object: source-to-target ETL mappings
+    evidence: Developed mapping spreadsheets for (ETL) team with source to target data mapping with physical naming standards
+  - action: facilitate
+    object: data requirement meetings
+    evidence: Facilitated data requirement meetings with business and technical stakeholders
+  - action: implement
+    object: slowly changing dimensions
+    evidence: Implemented Slowly Changing Dimensions - Type I & II in Dimension tables as per the requirements.
+  - action: maintain
+    object: corporate metadata definitions
+    evidence: maintained corporate metadata definitions for enterprise data stores within a metadata repository
+  - action: document
+    object: business entities and relationships
+    evidence: Established and maintained comprehensive data model documentation including detailed descriptions of business entities
+  - action: extract
+    object: data with SSIS and Informatica
+    evidence: using Microsoft SSIS and Informatica
+  skills:
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise in Data modeling for Data Warehouse/Data Mart development
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: concepts like Star-Schema Modeling, Snowflake Schema Modeling, Fact and Dimension tables
+      alternative_group: null
+  - name: ERwin
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Data Modeling Tools: Erwin and ER studio'
+      alternative_group: alt1
+  - name: ER/Studio
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Data Modeling Tools: Erwin and ER studio'
+      alternative_group: alt2
+  - name: SAP Business Objects
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'OLAP Tools: SAP Business Objects'
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'ETL Tools: Microsoft SSIS and Informatica 7.1.3'
+      alternative_group: alt1
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'ETL Tools: Microsoft SSIS and Informatica 7.1.3'
+      alternative_group: alt2
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Database Tools: Microsoft SQL Server 2000/2005/2008,2012'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience in extracting, transforming and loading (ETL) data from spreadsheets, database tables
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Good understanding of views, Synonyms, Indexes, Joins and Partitioning.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: maintained corporate metadata definitions for enterprise data stores within a metadata repository
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 10+ years in Information Technology with Expertise in Data modeling for Data Warehouse/Data Mart development
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: unknown
+  customer_facing: customer_facing
+meta:
+  job_id: '10208405'
+  url: https://builtin.com/job/data-modeler/10208405
+  scraped_date: '2026-12-05'
+  raw_file: 10208405_3S_Business_Corporation_Inc_Data_Modeler.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T00:25:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 10813adf018d8518e60f131781251894aec1910dfec3fa687a5e3289491c6d2d
+  extracted_at: '2026-12-05T12:29:25Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

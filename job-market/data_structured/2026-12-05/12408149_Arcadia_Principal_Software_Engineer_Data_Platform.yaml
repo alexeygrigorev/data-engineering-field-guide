@@ -1,0 +1,174 @@
+company:
+  name: Arcadia
+  focus: healthcare data platform for providers and payers
+position:
+  title: Principal Software Engineer - Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - '- Write a meaningful share of the production code.'
+  - The data platform provides building blocks, from catalog and pipelines to databases, queues, and storage, that come pre-wired with connectivity, logging,
+  - '- Set technical direction, evolve the platform, and coach other engineers through design partnership and review.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared internal data platform building blocks and capabilities other teams build on
+  consumer: internal engineering and analytics teams building pipelines and data products
+  tags:
+  - tag: self_service_platform
+    evidence: '- Partner with internal teams to prioritize, implement, and roll out features they depend on—from enabling self-service ETL authoring to provisioning new data'
+  - tag: quality_and_reliability
+    evidence: and cost-effective. Internal teams that build on it need to be able to configure their own SLIs/SLOs and focus on data quality.
+  - tag: migration
+    evidence: '- Drive migrations to completion: track usage, automate instead of handing out checklists, push through the final 20%, and sunset legacy systems.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep experience in data engineering—from columnar stores to data lakes, from distributed processing to SQL optimization.'
+  - tag: ai_ml_data
+    evidence: '- Building data engineering tooling on top of our internal AI platform.'
+  - tag: governance_and_security
+    evidence: metrics, tracing, alerts, encryption, access controls, backups, and cost tags—all with sensible defaults.
+  duties:
+  - action: build
+    object: platform building blocks and capabilities
+    evidence: The data platform provides building blocks, from catalog and pipelines to databases, queues, and storage, that come pre-wired with connectivity, logging,
+  - action: write
+    object: production code
+    evidence: '- Write a meaningful share of the production code.'
+  - action: roll out
+    object: new platform features for internal teams
+    evidence: '- Partner with internal teams to prioritize, implement, and roll out features they depend on—from enabling self-service ETL authoring to provisioning new data'
+  - action: evaluate
+    object: new technologies and architectures
+    evidence: '- Evaluate new technologies and architectures, prototype them, and roll them out as new capabilities across the platform.'
+  - action: push
+    object: quality attributes into the platform
+    evidence: '- Push quality attributes into the platform, especially as AI increases the volume of changes. We need the platform itself to be stable, resilient, performant,'
+  - action: run
+    object: platform roadmap as an internal product
+    evidence: '- Run the platform as an internal product: find what slows teams down, pick the few capabilities worth building, publish the roadmap, and measure adoption,'
+  - action: drive
+    object: migrations and legacy sunsets
+    evidence: '- Drive migrations to completion: track usage, automate instead of handing out checklists, push through the final 20%, and sunset legacy systems.'
+  - action: coach
+    object: other engineers via design review
+    evidence: '- Set technical direction, evolve the platform, and coach other engineers through design partnership and review.'
+  - action: build
+    object: data engineering tooling on internal AI platform
+    evidence: '- Building data engineering tooling on top of our internal AI platform.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in software engineering—CI/CD, testing, architecture, source control, automation, observability, modularity and reuse, and fluency in Python, Java,'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in software engineering—CI/CD, testing, architecture, source control, automation, observability, modularity and reuse, and fluency in Python, Java,'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in software engineering—CI/CD, testing, architecture, source control, automation, observability, modularity and reuse, and fluency in Python, Java,'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep experience in data engineering—from columnar stores to data lakes, from distributed processing to SQL optimization.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expertise in software engineering—CI/CD, testing, architecture, source control, automation, observability, modularity and reuse, and fluency in Python, Java,'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Reliability you''ve owned: SLOs, observability, on-call, and incident response.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Modern data stack experience (e.g. data contracts and data products, dbt, Spark, Dagster, Iceberg and Parquet, notebooks and BI, data catalogs and data'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Modern data stack experience (e.g. data contracts and data products, dbt, Spark, Dagster, Iceberg and Parquet, notebooks and BI, data catalogs and data'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Modern data stack experience (e.g. data contracts and data products, dbt, Spark, Dagster, Iceberg and Parquet, notebooks and BI, data catalogs and data'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Modern data stack experience (e.g. data contracts and data products, dbt, Spark, Dagster, Iceberg and Parquet, notebooks and BI, data catalogs and data'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Modern data stack experience (e.g. data contracts and data products, dbt, Spark, Dagster, Iceberg and Parquet, notebooks and BI, data catalogs and data'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong AWS experience since the platform is built on its network, storage, and compute primitives.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: quality).
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Partner with internal teams to prioritize, implement, and roll out features they depend on—from enabling self-service ETL authoring to provisioning new data'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Software Engineer - Data Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12408149'
+  url: https://builtin.com/job/principal-software-engineer-data-platform/12408149
+  scraped_date: '2026-12-05'
+  raw_file: 12408149_Arcadia_Principal_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T02:09:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 61f535d44ec401c89318ab4ebc265e25a714f2cd32ee724bddce12e8b3170b8d
+  extracted_at: '2026-12-05T13:15:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

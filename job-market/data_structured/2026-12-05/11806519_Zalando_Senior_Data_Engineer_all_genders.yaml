@@ -1,0 +1,195 @@
+company:
+  name: Zalando
+  focus: European fashion and lifestyle e-commerce technology platform
+position:
+  title: Senior Data Engineer (all genders)
+  role_type: data_engineering
+  role_evidence:
+  - As the Senior Data Engineer, you will design and implement a greenfield Databricks Lakehouse for our CRM domain, connecting Salesforce and other key data
+  - '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+  - '- You will lead the implementation of data monitoring dashboards and BI solutions (Databricks SQL/MicroStrategy) and architect the bi-directional data flow'
+  family: data_delivery
+  support_activity: null
+  primary_output: Databricks lakehouse and pipelines for CRM domain data
+  consumer: CRM teams, BI analysts, business forecasting
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+  - tag: warehousing_and_lakehouse
+    evidence: Datalake into a high-quality Medallion architecture.
+  - tag: modeling_and_metrics
+    evidence: Datalake into a high-quality Medallion architecture.
+  - tag: governance_and_security
+    evidence: '- You will apply Infrastructure as Code (Terraform) to provision, configure, and secure the Databricks workspace and Unity Catalog to enforce strict GDPR and'
+  - tag: quality_and_reliability
+    evidence: excellence (e.g., alerting, performance optimization).
+  - tag: ai_ml_data
+    evidence: sources. You will establish scalable pipelines and the ML infrastructure needed to drive advanced customer forecasting and strategic business decisions.
+  duties:
+  - action: design and implement
+    object: Databricks lakehouse for CRM domain
+    evidence: As the Senior Data Engineer, you will design and implement a greenfield Databricks Lakehouse for our CRM domain, connecting Salesforce and other key data
+  - action: build
+    object: ETL/ELT pipelines into Medallion architecture
+    evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+  - action: provision
+    object: Databricks workspace via Terraform
+    evidence: '- You will apply Infrastructure as Code (Terraform) to provision, configure, and secure the Databricks workspace and Unity Catalog to enforce strict GDPR and'
+  - action: enforce
+    object: GDPR and PII compliance policies
+    evidence: PII compliance policies for partner data.
+  - action: lead
+    object: data monitoring dashboards and BI solutions
+    evidence: '- You will lead the implementation of data monitoring dashboards and BI solutions (Databricks SQL/MicroStrategy) and architect the bi-directional data flow'
+  - action: architect
+    object: Reverse ETL flow for CRM activation
+    evidence: required for CRM activation (Reverse ETL) and advanced customer forecasting.
+  - action: mentor
+    object: colleagues and code reviews
+    evidence: '- You will be the go-to technical expert, mentoring colleagues, reviewing code, and ensuring engineering best practices are defined and followed for operational'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience as a Data Engineer, with 3+ years specifically working with Databricks, Spark, and Delta Lake in a production environment.'
+      alternative_group: null
+    - context: responsibility
+      evidence: As the Senior Data Engineer, you will design and implement a greenfield Databricks Lakehouse for our CRM domain, connecting Salesforce and other key data
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience as a Data Engineer, with 3+ years specifically working with Databricks, Spark, and Delta Lake in a production environment.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience as a Data Engineer, with 3+ years specifically working with Databricks, Spark, and Delta Lake in a production environment.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- You will act as the technical design authority and driver for the end-to-end data pipelines (ETL/ELT), transforming raw data from Salesforce, Redshift, and'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Infrastructure as Code (Terraform), advanced Python programming, and CI/CD for building scalable ETL/ELT pipelines and ML infrastructure'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Infrastructure as Code (Terraform), advanced Python programming, and CI/CD for building scalable ETL/ELT pipelines and ML infrastructure'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Infrastructure as Code (Terraform), advanced Python programming, and CI/CD for building scalable ETL/ELT pipelines and ML infrastructure'
+      alternative_group: null
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (MLflow, Databricks Genie).
+      alternative_group: null
+  - name: Databricks Genie
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (MLflow, Databricks Genie).
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- You will apply Infrastructure as Code (Terraform) to provision, configure, and secure the Databricks workspace and Unity Catalog to enforce strict GDPR and'
+      alternative_group: null
+  - name: MicroStrategy
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- You will lead the implementation of data monitoring dashboards and BI solutions (Databricks SQL/MicroStrategy) and architect the bi-directional data flow'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Expert knowledge in data governance, security, and quality management principles (e.g., Unity Catalog, PII handling) to establish standards for highly'
+      alternative_group: null
+  - name: Reverse ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: required for CRM activation (Reverse ETL) and advanced customer forecasting.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (all genders)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience as a Data Engineer, with 3+ years specifically working with Databricks, Spark, and Delta Lake in a production environment.'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Databricks, Spark, and Delta Lake
+    requirement: required
+    evidence: '- 5+ years of experience as a Data Engineer, with 3+ years specifically working with Databricks, Spark, and Delta Lake in a production environment.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11806519'
+  url: https://builtin.com/job/senior-data-engineer-all-genders/11806519
+  scraped_date: '2026-12-05'
+  raw_file: 11806519_Zalando_Senior_Data_Engineer_all_genders.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T08:59:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b38de200931d59cea7908743ec7d4d9a3ea1470bd405a5b4458afd7cf3cc3149
+  extracted_at: '2026-12-05T13:00:18Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

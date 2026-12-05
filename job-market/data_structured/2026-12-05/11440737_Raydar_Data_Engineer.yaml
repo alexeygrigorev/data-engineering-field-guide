@@ -1,0 +1,142 @@
+company:
+  name: Raydar
+  focus: AI-powered legal software for research and litigation workflows
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will own the data pipelines that ingest, normalize, and enrich caselaw and docket records. Legal source data is messy, often arriving as scanned filings or
+  - • Build and maintain production pipelines for PACER, NYSCEF, state court systems, published opinions, and other legal records.
+  family: data_delivery
+  support_activity: null
+  primary_output: Production pipelines that ingest, normalize, and enrich legal caselaw records
+  consumer: Downstream research and AI product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Build and maintain production pipelines for PACER, NYSCEF, state court systems, published opinions, and other legal records.
+  - tag: quality_and_reliability
+    evidence: • Run statistical analyses, improve data quality, and optimize SQL queries.
+  - tag: ai_ml_data
+    evidence: • Support RAG and semantic search workflows in partnership with full-stack engineers.
+  - tag: ai_assisted_coding
+    evidence: • Works fully autonomously and thrives with minimal management direction; stays curious about messy data problems and critically reviews AI-assisted code and
+  duties:
+  - action: build
+    object: production legal records pipelines
+    evidence: • Build and maintain production pipelines for PACER, NYSCEF, state court systems, published opinions, and other legal records.
+  - action: transform
+    object: unstructured legal documents
+    evidence: • Turn PDFs, scanned filings, XML, and HTML into clean, queryable data.
+  - action: create
+    object: LLM-assisted extraction workflows
+    evidence: • Create LLM-assisted extraction workflows for legal text and validate results against source documents.
+  - action: improve
+    object: data quality and SQL performance
+    evidence: • Run statistical analyses, improve data quality, and optimize SQL queries.
+  - action: support
+    object: RAG and semantic search workflows
+    evidence: • Support RAG and semantic search workflows in partnership with full-stack engineers.
+  - action: operate
+    object: AWS S3 and RDS data systems
+    evidence: • Operate and improve AWS S3 and RDS data systems within established security and compliance guardrails.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong Python and SQL skills for pipeline engineering and data analysis.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong Python and SQL skills for pipeline engineering and data analysis.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Operate and improve AWS S3 and RDS data systems within established security and compliance guardrails.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: • Operate and improve AWS S3 and RDS data systems within established security and compliance guardrails.
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience with AI for data, including RAG, semantic search, and LLM-assisted extraction, plus PDF parsing, OCR, and document extraction tooling.
+      alternative_group: null
+  - name: OCR
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience with AI for data, including RAG, semantic search, and LLM-assisted extraction, plus PDF parsing, OCR, and document extraction tooling.
+      alternative_group: null
+  - name: Pinecone
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: • Experience with vector databases or semantic-search tooling such as Pinecone or Voyage AI.
+      alternative_group: null
+  - name: Voyage AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: • Experience with vector databases or semantic-search tooling such as Pinecone or Voyage AI.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: • Run statistical analyses, improve data quality, and optimize SQL queries.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Build and maintain production pipelines for PACER, NYSCEF, state court systems, published opinions, and other legal records.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: 8
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: • 4-8 years of experience building and operating production data pipelines with large, dirty datasets, and quickly finding signal in them.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: • A bachelor's degree in Computer Science, Data Science, or a related field.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11440737'
+  url: https://builtin.com/job/data-engineer/11440737
+  scraped_date: '2026-12-05'
+  raw_file: 11440737_Raydar_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-30'
+  valid_through: '2026-10-30T15:32:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e51573100f8ffbc81caccdbae2cbff15ec5ade4478ade8111bc9ec15afda7f1a
+  extracted_at: '2026-12-05T12:57:42Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,183 @@
+company:
+  name: Udio (udio.com)
+  focus: Generative audio AI models and music creation
+position:
+  title: Senior Backend Engineer, Data Modeling and Ingestion Platform
+  role_type: data_engineering
+  role_evidence:
+  - Your work will create the foundational dataset that powers our research by building robust, scalable systems for linking, deduplicating, reconciling, and enriching data at massive scale.
+  - Build high-throughput bulk ingestion workflows to integrate datasets from multiple external providers.
+  family: data_delivery
+  support_activity: null
+  primary_output: A unified, high-quality canonical dataset powering generative audio research
+  consumer: ML researchers and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build high-throughput bulk ingestion workflows to integrate datasets from multiple external providers.
+  - tag: quality_and_reliability
+    evidence: Define and track data quality indicators, such as overlap metrics, match precision/recall, duplicate rates, and completeness.
+  - tag: ai_ml_data
+    evidence: Prepare training-ready datasets in formats such as TFRecords, and structure data to meet ML research requirements.
+  - tag: modeling_and_metrics
+    evidence: Create and refine matching logic, decision rules, and similarity functions to align datasets with high accuracy and strong coverage.
+  duties:
+  - action: build
+    object: bulk ingestion workflows
+    evidence: Build high-throughput bulk ingestion workflows to integrate datasets from multiple external providers.
+  - action: design
+    object: entity-resolution solutions
+    evidence: Design and implement scalable entity-resolution solutions, including record linking, deduplication, clustering, and conflict arbitration.
+  - action: refine
+    object: matching logic and similarity functions
+    evidence: Create and refine matching logic, decision rules, and similarity functions to align datasets with high accuracy and strong coverage.
+  - action: define
+    object: data quality indicators
+    evidence: Define and track data quality indicators, such as overlap metrics, match precision/recall, duplicate rates, and completeness.
+  - action: prepare
+    object: training-ready datasets
+    evidence: Prepare training-ready datasets in formats such as TFRecords, and structure data to meet ML research requirements.
+  - action: develop
+    object: Dataflow processing components
+    evidence: Develop processing components using Dataflow (Beam) and manage large analytical workloads in BigQuery.
+  - action: leverage
+    object: Ray for large-scale experiments
+    evidence: Leverage frameworks like Ray to accelerate large-scale experiments, feature extraction, and research-oriented data preparation.
+  - action: collaborate
+    object: with ML researchers
+    evidence: Collaborate with ML researchers to anticipate downstream requirements and evolve linkage strategies as new sources and use cases emerge.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python, with an emphasis on efficient, scalable data processing.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with BigQuery, Google Dataflow/Apache Beam, or similar batch-processing frameworks.
+      alternative_group: null
+    - context: responsibility
+      evidence: Develop processing components using Dataflow (Beam) and manage large analytical workloads in BigQuery.
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with BigQuery, Google Dataflow/Apache Beam, or similar batch-processing frameworks.
+      alternative_group: null
+    - context: responsibility
+      evidence: Develop processing components using Dataflow (Beam) and manage large analytical workloads in BigQuery.
+      alternative_group: null
+  - name: TFRecords
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Prepare training-ready datasets in formats such as TFRecords, and structure data to meet ML research requirements.
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with TFRecords or other high-volume training data formats.
+      alternative_group: null
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Leverage frameworks like Ray to accelerate large-scale experiments, feature extraction, and research-oriented data preparation.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with distributed compute frameworks such as Ray, Spark, or Flink.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed compute frameworks such as Ray, Spark, or Flink.
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed compute frameworks such as Ray, Spark, or Flink.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of architecting Google Cloud Platform systems at scale
+      alternative_group: null
+  - name: JAX
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Understanding of JAX-based ML pipelines, multihost training setups, or large-scale data preparation for accelerator-backed workflows.
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Go, NextJS, and/or React Native to contribute to full-stack development
+      alternative_group: null
+  - name: NextJS
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with Go, NextJS, and/or React Native to contribute to full-stack development
+      alternative_group: null
+  - name: React Native
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with Go, NextJS, and/or React Native to contribute to full-stack development
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define and track data quality indicators, such as overlap metrics, match precision/recall, duplicate rates, and completeness.
+      alternative_group: null
+  - name: Entity Resolution
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong background in entity resolution, deduplication, data unification, or related large-scale data integration techniques.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Familiarity with data validation, normalization, reconciliation, and building consistent views across diverse data sources.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Backend Engineer, Data Modeling and Ingestion Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '7991150'
+  url: https://builtin.com/job/senior-backend-engineer-data-modeling-and-ingestion-platform/7991150
+  scraped_date: '2026-12-05'
+  raw_file: 7991150_Udio_udio_com_Senior_Backend_Engineer_Data_Modeling_and_Ingestion_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T00:18:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ad4fc70604f30a3f765cf1fbc14d4bfa6e1d466d2c1c2d0ae14179bf823fb751
+  extracted_at: '2026-12-05T12:17:00Z'
+  attempts: 1

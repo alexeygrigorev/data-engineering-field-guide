@@ -1,0 +1,219 @@
+company:
+  name: Methods
+  focus: consultancy delivering data and AI services to public and enterprise clients
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build and improve ETL and ELT pipelines that support data ingestion, profiling, reconciliation, cleansing and reporting across enterprise source systems.
+  - You will support complex client engagements where data engineering is used to stabilise business-critical processes
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: ETL/ELT pipelines, reconciled datasets and data foundations for client engagements
+  consumer: client business stakeholders, process owners and leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build and improve ETL and ELT pipelines that support data ingestion, profiling, reconciliation, cleansing and reporting
+  - tag: modeling_and_metrics
+    evidence: Develop data models to handle enterprise-level analytical needs
+  - tag: quality_and_reliability
+    evidence: Implement robust data quality frameworks and monitoring solutions
+  - tag: governance_and_security
+    evidence: Understanding of data ownership, stewardship, lineage, metadata, controls and data quality monitoring
+  - tag: client_implementation
+    evidence: Working on client data foundation engagements that combine discovery, stabilisation and remediation
+  - tag: warehousing_and_lakehouse
+    evidence: Deep understanding of data warehouse design principles and methodologies
+  duties:
+  - action: build
+    object: ETL and ELT pipelines
+    evidence: Design, build and improve ETL and ELT pipelines that support data ingestion, profiling, reconciliation, cleansing and reporting across enterprise source systems.
+  - action: build
+    object: data catalogues and trusted source views
+    evidence: Building data catalogues, data flows, interface views and trusted source views
+  - action: design
+    object: modern data solutions and architectures
+    evidence: Design and architect modern data solutions that align with business objectives and technical requirements
+  - action: develop
+    object: enterprise data models
+    evidence: Develop data models to handle enterprise-level analytical needs
+  - action: implement
+    object: data quality frameworks and monitoring
+    evidence: Implement robust data quality frameworks and monitoring solutions
+  - action: optimise
+    object: large-scale data processing systems
+    evidence: Optimise large-scale data processing systems for performance and cost-efficiency
+  - action: identify
+    object: data and reconciliation issues
+    evidence: identifying data and reconciliation issues, supporting tactical fixes
+  - action: translate
+    object: business requirements into technical specifications
+    evidence: Collaborate with stakeholders to translate business requirements into technical specifications
+  - action: present
+    object: technical solutions to stakeholders
+    evidence: Present technical solutions to leadership and non-technical stakeholders
+  - action: establish
+    object: reusable engineering standards and patterns
+    evidence: Establish reusable engineering standards, patterns and documentation that support quality, maintainability and repeatable Data Foundations delivery across future engagements.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in SQL and Python for handling complex data problems
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in SQL and Python for handling complex data problems
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Apache Spark (PySpark or Spark SQL)
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with the Azure data stack
+      alternative_group: null
+  - name: Azure Data Factory
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Knowledge of workflow orchestration tools like Azure Data Factory or Apache Airflow
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Knowledge of workflow orchestration tools like Azure Data Factory or Apache Airflow
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerisation technologies like Docker
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficiency in dimensional modelling techniques
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with CI/CD pipelines for data solutions
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build and improve ETL and ELT pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build and improve ETL and ELT pipelines
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with data quality frameworks and implementation
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with data visualisation tools like Power BI or Apache Superset
+      alternative_group: alt2
+  - name: Apache Superset
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with data visualisation tools like Power BI or Apache Superset
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with other cloud data platforms like AWS, GCP or Oracle
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with other cloud data platforms like AWS, GCP or Oracle
+      alternative_group: alt3
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with other cloud data platforms like AWS, GCP or Oracle
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with modern unified data platforms like Databricks or Microsoft Fabric
+      alternative_group: alt4
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with modern unified data platforms like Databricks or Microsoft Fabric
+      alternative_group: alt4
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Kubernetes for container orchestration
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Understanding of streaming technologies (Apache Kafka, event-based architectures)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Methods is recruiting for a permanent Mid/Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10582135'
+  url: https://builtin.com/job/mid-senior-data-engineer/10582135
+  scraped_date: '2026-12-05'
+  raw_file: 10582135_Methods_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-07'
+  valid_through: '2026-09-06T16:46:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Bristol, England, GBR
+  - London, England, GBR
+  - Sheffield, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 041fb257060ab26fe56137666e531d1c91ccc5a3d4f226a879fe32afc21e1c0a
+  extracted_at: '2026-12-05T12:38:44Z'
+  attempts: 2

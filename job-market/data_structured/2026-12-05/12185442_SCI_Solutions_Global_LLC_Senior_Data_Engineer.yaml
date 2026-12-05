@@ -1,0 +1,221 @@
+company:
+  name: SCI Solutions Global LLC
+  focus: null
+position:
+  title: Senior Data  Engineer
+  role_type: data_engineering
+  role_evidence:
+  - healthcare data integration. The ideal candidate will have extensive hands-on experience developing ETL pipelines, designing data warehouse solutions,
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines and healthcare data warehouse solutions
+  consumer: enterprise healthcare data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: healthcare data integration. The ideal candidate will have extensive hands-on experience developing ETL pipelines, designing data warehouse solutions,
+  - tag: warehousing_and_lakehouse
+    evidence: 8+ years of experience in Data Engineering, with a strong focus on data warehousing.
+  - tag: modeling_and_metrics
+    evidence: 3+ years of experience in data warehouse modeling.
+  - tag: ai_ml_data
+    evidence: 2+ years of experience working with structured and unstructured data.
+  duties:
+  - action: develop
+    object: ETL pipelines
+    evidence: healthcare data integration. The ideal candidate will have extensive hands-on experience developing ETL pipelines, designing data warehouse solutions,
+  - action: design
+    object: data warehouse solutions
+    evidence: healthcare data integration. The ideal candidate will have extensive hands-on experience developing ETL pipelines, designing data warehouse solutions,
+  - action: process
+    object: structured and unstructured data
+    evidence: processing structured and unstructured data, and working with healthcare interoperability standards such as HL7 and FHIR.
+  - action: integrate
+    object: healthcare interoperability data (HL7/FHIR)
+    evidence: processing structured and unstructured data, and working with healthcare interoperability standards such as HL7 and FHIR.
+  - action: prepare
+    object: ETL specifications
+    evidence: 3+ years of experience preparing ETL specifications based on business and technical requirements.
+  - action: model
+    object: data warehouses
+    evidence: 3+ years of experience in data warehouse modeling.
+  skills:
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience with Azure Data Factory (ADF) and Databricks.
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience with Azure Data Factory (ADF) and Databricks.
+      alternative_group: alt1
+  - name: Informatica PowerCenter
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of ETL experience using Informatica PowerCenter, SSIS, or Azure Data Factory.
+      alternative_group: alt2
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of ETL experience using Informatica PowerCenter, SSIS, or Azure Data Factory.
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of ETL experience using Informatica PowerCenter, SSIS, or Azure Data Factory.
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of experience with Oracle, Snowflake, or SQL Server.
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of experience with Oracle, Snowflake, or SQL Server.
+      alternative_group: alt3
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of experience with Oracle, Snowflake, or SQL Server.
+      alternative_group: alt3
+  - name: PL/SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years of experience developing stored procedures using PL/SQL, T-SQL, or Snowflake SQL.
+      alternative_group: alt4
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years of experience developing stored procedures using PL/SQL, T-SQL, or Snowflake SQL.
+      alternative_group: alt4
+  - name: Snowflake SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years of experience developing stored procedures using PL/SQL, T-SQL, or Snowflake SQL.
+      alternative_group: alt4
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years of Python programming experience.
+      alternative_group: null
+  - name: Azure DevOps
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 3+ years of experience with Azure DevOps, GitHub, or SVN.
+      alternative_group: alt5
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 3+ years of experience with Azure DevOps, GitHub, or SVN.
+      alternative_group: alt5
+  - name: SVN
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 3+ years of experience with Azure DevOps, GitHub, or SVN.
+      alternative_group: alt5
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years of experience with batch scripting or PowerShell.
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience processing HL7 and FHIR files.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience processing HL7 and FHIR files.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 3+ years of experience in data warehouse modeling.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in Data Engineering, with a strong focus on data warehousing.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Azure Data Factory and Databricks
+    requirement: required
+    evidence: 5+ years of hands-on experience with Azure Data Factory (ADF) and Databricks.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: ETL
+    requirement: required
+    evidence: 5+ years of ETL experience using Informatica PowerCenter, SSIS, or Azure Data Factory.
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: 3+ years of Python programming experience.
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data warehouse modeling
+    requirement: required
+    evidence: 3+ years of experience in data warehouse modeling.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12185442'
+  url: https://builtin.com/job/senior-data-engineer/12185442
+  scraped_date: '2026-12-05'
+  raw_file: 12185442_SCI_Solutions_Global_LLC_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T00:28:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f4c1fe7880ca11e71b49b296bfa15464abc5acadada47566956b1a0ee3b812c3
+  extracted_at: '2026-12-05T13:08:44Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

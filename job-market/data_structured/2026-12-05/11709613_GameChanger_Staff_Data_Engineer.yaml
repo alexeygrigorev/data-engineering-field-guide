@@ -1,0 +1,175 @@
+company:
+  name: GameChanger
+  focus: Youth sports streaming, scoring and communication app
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - the platform that collects that data for analytics use cases and puts it to work for our commercial and product teams. As a Staff Data Engineer, you’ll set
+  - Architect and build scalable, robust and efficient data platforms serving analytic and operational needs across the organization. Review relevant specs and PRs
+  - Improve existing systems' performance, observability, reliability, and scalability, identifying new infrastructure and software patterns as needed
+  - Take part in DE’s on-call rotation. Debug and troubleshoot complex problems across multiple systems and services.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data platform and self-service frameworks for company analytics
+  consumer: Commercial, product, engineering and business teams
+  tags:
+  - tag: self_service_platform
+    evidence: technical direction, lead complex initiatives across teams, and stay hands-on building data systems and self-service frameworks. You’ll partner with engineering
+  - tag: ai_assisted_coding
+    evidence: Champion the changes that will enable AI-assisted self-service analytics and AI-assisted development
+  - tag: quality_and_reliability
+    evidence: Improve existing systems' performance, observability, reliability, and scalability, identifying new infrastructure and software patterns as needed
+  - tag: streaming
+    evidence: Proficient with K8s/Kafka and streaming data pipelines
+  - tag: ai_ml_data
+    evidence: Prior experience with building CDC platforms, front-end behavior tracking, MLOps platforms, or AI self-service tooling
+  duties:
+  - action: set
+    object: multi-quarter data platform technical direction
+    evidence: Set multi-quarter technical direction for the data platform, in partnership with the Data Engineering Manager. Turn project ideas into execution plans and drive
+  - action: architect
+    object: scalable data platforms for analytic and operational needs
+    evidence: Architect and build scalable, robust and efficient data platforms serving analytic and operational needs across the organization. Review relevant specs and PRs
+  - action: lead
+    object: AI-assisted self-service analytics and development adoption
+    evidence: Champion the changes that will enable AI-assisted self-service analytics and AI-assisted development
+  - action: improve
+    object: system performance, observability, reliability and scalability
+    evidence: Improve existing systems' performance, observability, reliability, and scalability, identifying new infrastructure and software patterns as needed
+  - action: review
+    object: specs and PRs across the company
+    evidence: across the company to influence strong design decisions.
+  - action: share
+    object: knowledge through docs, reviews, mentoring and standards
+    evidence: Raise the bar for the company. Share your knowledge through technical documentation, code reviews, tech talks, mentoring, and proposing new standards.
+  - action: join
+    object: data engineering on-call rotation
+    evidence: Take part in DE’s on-call rotation. Debug and troubleshoot complex problems across multiple systems and services.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python for data pipelines and maintainable production software
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise with SQL and cloud data warehousing in Snowflake or BigQuery.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Expertise with SQL and cloud data warehousing in Snowflake or BigQuery.
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Expertise with SQL and cloud data warehousing in Snowflake or BigQuery.
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Proficient with containers and orchestration tools, preferably Airflow
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient with K8s/Kafka and streaming data pipelines
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficient with K8s/Kafka and streaming data pipelines
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient with IaC tools like Terraform.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient with cloud computing services such as AWS, Google Cloud, or Azure.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient with cloud computing services such as AWS, Google Cloud, or Azure.
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient with cloud computing services such as AWS, Google Cloud, or Azure.
+      alternative_group: alt3
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Prior experience with building CDC platforms, front-end behavior tracking, MLOps platforms, or AI self-service tooling
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Expertise with AI-assisted software development
+      alternative_group: null
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Prior experience with building CDC platforms, front-end behavior tracking, MLOps platforms, or AI self-service tooling
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 8+ years building data or backend systems, including experience with leading technical work that spans multiple teams
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11709613'
+  url: https://builtin.com/job/staff-data-engineer/11709613
+  scraped_date: '2026-12-05'
+  raw_file: 11709613_GameChanger_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T18:08:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e8a5d5ea2081d0bd22e6d38237200eb85e54982652d6771e6c4e4791f1fbb418
+  extracted_at: '2026-12-05T12:59:55Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

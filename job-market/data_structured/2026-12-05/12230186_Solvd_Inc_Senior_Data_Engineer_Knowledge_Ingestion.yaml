@@ -1,0 +1,198 @@
+company:
+  name: Solvd, Inc.
+  focus: AI-native consulting and technology services firm for enterprise transformation
+position:
+  title: Senior Data Engineer — Knowledge Ingestion
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Data Engineer to build the four source connectors and ingestion pipeline that turns raw knowledge content into a governed,
+  - permission-tagged corpus in S3 and Amazon Bedrock Knowledge Bases. You’ll own the ingestion workstream end to end inside an architecture set by the Solution
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Four source connectors and an ingestion pipeline delivering a governed, permission-tagged corpus
+  consumer: Client teams using the Bedrock knowledge index; client IT after handoff
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build the iKNOW connector against Oracle B2C Service knowledge APIs — full inventory extract, then incremental sync by modified date with article status and
+  - tag: ai_ml_data
+    evidence: Working knowledge of Amazon Bedrock Knowledge Bases data sources and sync behavior, or a comparable vector ingestion path on OpenSearch.
+  - tag: governance_and_security
+    evidence: and group membership as permission metadata on every item.
+  - tag: quality_and_reliability
+    evidence: Instrument every pipeline stage with CloudWatch metrics and write the ingestion runbooks.
+  - tag: client_implementation
+    evidence: Pair with client IT during weeks 7–10 so they can run, re-run, and extend the pipelines after transition.
+  duties:
+  - action: build
+    object: Oracle B2C Service knowledge connector
+    evidence: Build the iKNOW connector against Oracle B2C Service knowledge APIs — full inventory extract, then incremental sync by modified date with article status and
+  - action: build
+    object: SharePoint, OneDrive, and Teams connectors
+    evidence: Build SharePoint, OneDrive, and Teams connectors on Microsoft Graph — site and drive enumeration, delta queries for incremental change, and capture of sharing
+  - action: build
+    object: Sitecore content connector
+    evidence: Build the Sitecore connector against its content APIs for public web content in scope.
+  - action: implement
+    object: ingestion pipeline into S3 and Bedrock
+    evidence: metadata enrichment from taxonomy, and Bedrock Knowledge Base data source sync with chunking parameters set by the architect.
+  - action: produce
+    object: inventory extracts for disposition reviews
+    evidence: Produce inventory extracts for content disposition reviews and counts that feed the end-of-Phase-1 re-baselining.
+  - action: implement
+    object: retirement handling on sync
+    evidence: Implement retirement handling — items marked retired or deleted at source are removed from the index on the next sync.
+  - action: handle
+    object: throttling, backoff, and idempotent re-runs
+    evidence: Handle throttling and backoff for Oracle and Microsoft APIs, idempotent re-runs, and failure isolation per source so one connector’s outage does not stall the
+  - action: instrument
+    object: pipeline stages with metrics and runbooks
+    evidence: Instrument every pipeline stage with CloudWatch metrics and write the ingestion runbooks.
+  - action: pair
+    object: with client IT for transition
+    evidence: Pair with client IT during weeks 7–10 so they can run, re-run, and extend the pipelines after transition.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 4+ years building data pipelines in production, at least 2 of them on AWS with Python.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 4+ years building data pipelines in production, at least 2 of them on AWS with Python.
+      alternative_group: null
+  - name: Microsoft Graph API
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on with Microsoft Graph API for SharePoint and Teams content — delta queries, permissions, and throttling — or equivalent enterprise content platform
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience landing unstructured content (HTML, Office documents, PDF, chat transcripts) into S3 and preparing it for search or vector indexing.
+      alternative_group: null
+  - name: Amazon Bedrock Knowledge Bases
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Working knowledge of Amazon Bedrock Knowledge Bases data sources and sync behavior, or a comparable vector ingestion path on OpenSearch.
+      alternative_group: alt1
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Working knowledge of Amazon Bedrock Knowledge Bases data sources and sync behavior, or a comparable vector ingestion path on OpenSearch.
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code experience with Terraform or AWS CDK and CI for pipeline deployment into a client-owned account.
+      alternative_group: alt2
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code experience with Terraform or AWS CDK and CI for pipeline deployment into a client-owned account.
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code experience with Terraform or AWS CDK and CI for pipeline deployment into a client-owned account.
+      alternative_group: null
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Instrument every pipeline stage with CloudWatch metrics and write the ingestion runbooks.
+      alternative_group: null
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS Glue, Step Functions, or EventBridge for orchestration, and with document parsing libraries for Office and PDF formats.
+      alternative_group: alt3
+  - name: Step Functions
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS Glue, Step Functions, or EventBridge for orchestration, and with document parsing libraries for Office and PDF formats.
+      alternative_group: alt3
+  - name: EventBridge
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS Glue, Step Functions, or EventBridge for orchestration, and with document parsing libraries for Office and PDF formats.
+      alternative_group: alt3
+  - name: Oracle B2C Service
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Prior integration with Oracle B2C Service or another Oracle Service Cloud product.
+      alternative_group: null
+  - name: Sitecore
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Prior integration with Sitecore XM or XP content APIs.
+      alternative_group: null
+  - name: AWS Certified Data Engineer Associate
+    group: other
+    mentions:
+    - context: preferred
+      evidence: AWS Certified Data Engineer Associate.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer — Knowledge Ingestion
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years building data pipelines in production, at least 2 of them on AWS with Python.
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: AWS with Python
+    requirement: required
+    evidence: 4+ years building data pipelines in production, at least 2 of them on AWS with Python.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12230186'
+  url: https://builtin.com/job/senior-data-engineer-knowledge-ingestion/12230186
+  scraped_date: '2026-12-05'
+  raw_file: 12230186_Solvd_Inc_Senior_Data_Engineer_Knowledge_Ingestion.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:49:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - POL
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d659fd12d97e853d80c58b32777deed537eebc17be0fff2ebf5360272107093f
+  extracted_at: '2026-12-05T13:10:05Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

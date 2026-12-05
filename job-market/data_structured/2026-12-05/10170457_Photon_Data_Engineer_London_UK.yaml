@@ -1,0 +1,97 @@
+company:
+  name: Photon
+  focus: null
+position:
+  title: Data Engineer | London, UK
+  role_type: data_engineering
+  role_evidence:
+  - Support ledger migration activities, including data extraction, transformation, reconciliation and validation.
+  - Work on data lake clean-up, data quality checks, reporting pipelines and downstream feeds.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated and validated ledger data across lake, reporting and feeds
+  consumer: engineering, product and business teams
+  tags:
+  - tag: migration
+    evidence: Support ledger migration activities, including data extraction, transformation, reconciliation and validation.
+  - tag: quality_and_reliability
+    evidence: Perform regression testing on batch processes to ensure data accuracy and completeness before and after migration.
+  - tag: ingestion_and_integration
+    evidence: Work on data lake clean-up, data quality checks, reporting pipelines and downstream feeds.
+  duties:
+  - action: support
+    object: ledger migration activities
+    evidence: Support ledger migration activities, including data extraction, transformation, reconciliation and validation.
+  - action: perform
+    object: data lake clean-up and quality checks
+    evidence: Work on data lake clean-up, data quality checks, reporting pipelines and downstream feeds.
+  - action: develop
+    object: SQL queries and batch jobs
+    evidence: Develop, enhance and validate SQL queries, batch jobs and data processing logic.
+  - action: run
+    object: regression testing on batch processes
+    evidence: Perform regression testing on batch processes to ensure data accuracy and completeness before and after migration.
+  - action: document
+    object: data mapping and validation rules
+    evidence: Document data mapping, validation rules, test results and migration exceptions clearly.
+  - action: support
+    object: production readiness and defect triage
+    evidence: Support production readiness, defect triage and post-migration validation activities.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with SQL and data analysis across large datasets.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Working knowledge of Spark or similar distributed data processing technologies.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, controls, validation and auditability in enterprise environments.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Support ledger migration activities, including data extraction, transformation, reconciliation and validation.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10170457'
+  url: https://builtin.com/job/data-engineer-london-uk/10170457
+  scraped_date: '2026-12-05'
+  raw_file: 10170457_Photon_Data_Engineer_London_UK.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-09'
+  valid_through: '2026-09-08T00:05:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f8d49a126504eb64b69bcf17ac4ea964f6c1d4bb1cb226f363df7641da55cf8d
+  extracted_at: '2026-12-05T12:29:19Z'
+  attempts: 2

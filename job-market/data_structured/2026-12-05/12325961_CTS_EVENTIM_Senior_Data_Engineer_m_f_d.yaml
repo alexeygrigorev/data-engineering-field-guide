@@ -1,0 +1,142 @@
+company:
+  name: CTS EVENTIM
+  focus: Live entertainment ticketing and events platform
+position:
+  title: (Senior) Data Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - (Senior) Data Engineer (m/f/d)
+  - '- Data marts: Design, build and operate customer-facing data marts in BigQuery for analytics and reporting.'
+  - '- Data product ownership: Independently own data products from requirements and design through delivery, monitoring and improvement, including as requirements'
+  family: data_delivery
+  support_activity: null
+  primary_output: Customer-facing data marts and data products for analytics
+  consumer: Analysts, business stakeholders and reporting teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data marts: Design, build and operate customer-facing data marts in BigQuery for analytics and reporting.'
+  - tag: modeling_and_metrics
+    evidence: '- Data modelling: Translate business requirements and source-system behaviour into clear data definitions and dimensional models.'
+  - tag: quality_and_reliability
+    evidence: '- Data quality: Validate data against source systems and business expectations, investigate discrepancies and continuously improve data quality.'
+  duties:
+  - action: build and operate
+    object: customer-facing data marts
+    evidence: '- Data marts: Design, build and operate customer-facing data marts in BigQuery for analytics and reporting.'
+  - action: translate
+    object: business requirements into dimensional models
+    evidence: '- Data modelling: Translate business requirements and source-system behaviour into clear data definitions and dimensional models.'
+  - action: transform
+    object: integrated Data Vault data for reporting
+    evidence: '- Data Vault and reporting: Work with Data Vault 2.0 models and transform integrated data into practical models for reporting and analysis.'
+  - action: develop
+    object: dbt models, tests and documentation
+    evidence: '- dbt development: Develop and maintain dbt models, tests and documentation.'
+  - action: validate
+    object: data quality against source systems
+    evidence: '- Data quality: Validate data against source systems and business expectations, investigate discrepancies and continuously improve data quality.'
+  - action: own
+    object: data products end to end
+    evidence: '- Data product ownership: Independently own data products from requirements and design through delivery, monitoring and improvement, including as requirements'
+  - action: align
+    object: definitions with stakeholders and platform teams
+    evidence: '- Collaboration: Work with stakeholders, analysts and platform teams to align definitions and support adoption of the data products.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL and cloud data warehousing: Strong SQL skills and practical experience with BigQuery or a comparable cloud data warehouse.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- SQL and cloud data warehousing: Strong SQL skills and practical experience with BigQuery or a comparable cloud data warehouse.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Data marts: Design, build and operate customer-facing data marts in BigQuery for analytics and reporting.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- dbt and dimensional modelling: Experience with dbt and dimensional modelling, including facts, dimensions and reporting-ready datasets.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- dbt development: Develop and maintain dbt models, tests and documentation.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- dbt and dimensional modelling: Experience with dbt and dimensional modelling, including facts, dimensions and reporting-ready datasets.'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Vault 2.0: A practical understanding of Data Vault 2.0 and how to turn integrated data into useful consumption models.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Data Vault and reporting: Work with Data Vault 2.0 models and transform integrated data into practical models for reporting and analysis.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Technical decisions: Make sound decisions about model design, query performance, cost and maintainability in GCP.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Engineering practices: Familiarity with GCP, version control, code review, automated testing and documentation.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Data quality: Validate data against source systems and business expectations, investigate discrepancies and continuously improve data quality.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Engineering practices: Familiarity with GCP, version control, code review, automated testing and documentation.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: (Senior) Data Engineer (m/f/d)
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12325961'
+  url: https://builtin.com/job/senior-data-engineer-m-f-d/12325961
+  scraped_date: '2026-12-05'
+  raw_file: 12325961_CTS_EVENTIM_Senior_Data_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T00:18:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Bremen, Bremen, DEU
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1c96574d6814bdf2ca5dae1398d57ef826a2376436a3574d932dc7476f79902c
+  extracted_at: '2026-12-05T13:13:58Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

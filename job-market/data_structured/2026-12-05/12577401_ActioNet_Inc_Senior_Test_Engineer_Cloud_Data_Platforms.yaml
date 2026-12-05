@@ -1,0 +1,196 @@
+company:
+  name: ActioNet, Inc.
+  focus: IT services provider for government and enterprise systems
+position:
+  title: Senior Test Engineer – Cloud & Data Platforms
+  role_type: other
+  role_evidence:
+  - '- Lead and manage the execution of test events across all phases, including planning, execution, analysis, reporting, and closure'
+  - '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+  - '- Hands-on experience in cloud-native application environments, including testing microservices, APIs, databases, and containerized applications'
+  family: null
+  support_activity: null
+  primary_output: Test strategies, automated test cases, and validated cloud data systems
+  consumer: development teams, government stakeholders, management
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Monitor cloud-based environments for system reliability, performance metrics, and error logs, leveraging AWS CloudWatch and similar observability tools'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+  duties:
+  - action: develop
+    object: test strategies and plans
+    evidence: '- Develop comprehensive test strategies and plans aligned with functional, non-functional, security, and performance requirements for cloud-native systems'
+  - action: design
+    object: test cases and procedures
+    evidence: '- Design, document, and maintain test cases, test procedures, and operational mission-based scenarios that map to system requirements and objectives'
+  - action: lead
+    object: test event execution
+    evidence: '- Lead and manage the execution of test events across all phases, including planning, execution, analysis, reporting, and closure'
+  - action: conduct
+    object: system, integration, performance and security testing
+    evidence: '- Conduct system, integration, regression, performance, load, and security testing for applications built using React or other JavaScript frameworks,'
+  - action: validate
+    object: AWS-deployed microservices
+    evidence: '- Validate cloud-native microservices and containerized applications deployed on AWS services such as EC2, S3, RDS/Aurora, Lambda, ECS, EMR, Step Functions, and'
+  - action: test
+    object: database integrity and ETL processes
+    evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+  - action: integrate
+    object: automated testing into CI/CD pipelines
+    evidence: '- Collaborate with developers, solution architects, and DevOps teams to integrate automated testing into CI/CD pipelines using GitHub, Bitbucket, Jenkins, or'
+  - action: monitor
+    object: cloud environments and logs
+    evidence: '- Monitor cloud-based environments for system reliability, performance metrics, and error logs, leveraging AWS CloudWatch and similar observability tools'
+  - action: mentor
+    object: junior testers
+    evidence: '- Mentor junior testers, provide guidance on testing best practices, and ensure consistency in test execution across teams'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Validate cloud-native microservices and containerized applications deployed on AWS services such as EC2, S3, RDS/Aurora, Lambda, ECS, EMR, Step Functions, and'
+      alternative_group: null
+  - name: EC2
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Validate cloud-native microservices and containerized applications deployed on AWS services such as EC2, S3, RDS/Aurora, Lambda, ECS, EMR, Step Functions, and'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Validate cloud-native microservices and containerized applications deployed on AWS services such as EC2, S3, RDS/Aurora, Lambda, ECS, EMR, Step Functions, and'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Validate cloud-native microservices and containerized applications deployed on AWS services such as EC2, S3, RDS/Aurora, Lambda, ECS, EMR, Step Functions, and'
+      alternative_group: null
+  - name: Oracle RAC
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+      alternative_group: alt1
+  - name: MariaDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Java/Python back-end services, and RESTful APIs
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Java/Python back-end services, and RESTful APIs
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Java/Python back-end services, and RESTful APIs
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Collaborate with developers, solution architects, and DevOps teams to integrate automated testing into CI/CD pipelines using GitHub, Bitbucket, Jenkins, or'
+      alternative_group: null
+  - name: Jenkins
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: GitLab CI/CD
+      alternative_group: alt1
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: GitLab CI/CD
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Monitor cloud-based environments for system reliability, performance metrics, and error logs, leveraging AWS CloudWatch and similar observability tools'
+      alternative_group: null
+  - name: Jira
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with configuration management and issue tracking tools such as Jira, Confluence, or equivalent'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Test database integrity, data flows, and ETL processes across Oracle RAC, PostgreSQL, MariaDB, Aurora, and cloud-native storage platforms'
+      alternative_group: null
+  - name: Swagger/OpenAPI
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Validate API functionality, performance, security, and integration using tools such as Swagger/OpenAPI and automated testing frameworks'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Test Engineer – Cloud & Data Platforms
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in quality assurance or software/system testing'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in Computer Science, IT Security, or a related field'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12577401'
+  url: https://builtin.com/job/senior-test-engineer-cloud-data-platforms/12577401
+  scraped_date: '2026-12-05'
+  raw_file: 12577401_ActioNet_Inc_Senior_Test_Engineer_Cloud_Data_Platforms.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T20:22:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5fdc154f28754226d34fdfc0fc6b478a6e449fa96d152035e7bf7df95bab0a48
+  extracted_at: '2026-12-05T13:19:01Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

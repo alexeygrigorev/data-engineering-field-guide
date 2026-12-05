@@ -1,0 +1,131 @@
+company:
+  name: The Knot Worldwide
+  focus: Online wedding marketplace and celebration planning services
+position:
+  title: Lead Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Principal Analytics Engineer will architect the data and analytics infrastructure that lets our data science and analytics teams build on shared, trusted
+  - foundations across Growth & Lifecycle, Marketplace, eCommerce, WeddingWire, and International. You will own the business-context layer on top of Data
+  - '- Design the shared data model and semantic layer, so analytical teams reference shared datasets instead of rebuilding them.'
+  - '- Architect the self-serve layer that lets stakeholders answer their own questions in BI tools without filing a data request.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Shared data models, semantic layer, and self-serve analytics standards
+  consumer: Data science, analytics teams, executives, business stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design the shared data model and semantic layer, so analytical teams reference shared datasets instead of rebuilding them.'
+  - tag: governance_and_security
+    evidence: '- Define the authoritative source of truth for core business metrics and govern how those definitions change, so executives see one set of numbers across teams.'
+  - tag: quality_and_reliability
+    evidence: '- Set and enforce standards for dataset structure, naming, documentation, testing, and Tier 1 vs. Tier 2+ reporting, with playbooks that teams follow.'
+  - tag: self_service_platform
+    evidence: '- Architect the self-serve layer that lets stakeholders answer their own questions in BI tools without filing a data request.'
+  - tag: ai_ml_data
+    evidence: '- A track record of building reusable datasets and standards that multiple teams adopt, and of enabling AI tools for non-technical stakeholders.'
+  duties:
+  - action: design
+    object: shared data model and semantic layer
+    evidence: '- Design the shared data model and semantic layer, so analytical teams reference shared datasets instead of rebuilding them.'
+  - action: define
+    object: authoritative metric definitions
+    evidence: '- Define the authoritative source of truth for core business metrics and govern how those definitions change, so executives see one set of numbers across teams.'
+  - action: set
+    object: dataset structure and documentation standards
+    evidence: '- Set and enforce standards for dataset structure, naming, documentation, testing, and Tier 1 vs. Tier 2+ reporting, with playbooks that teams follow.'
+  - action: architect
+    object: self-serve BI layer
+    evidence: '- Architect the self-serve layer that lets stakeholders answer their own questions in BI tools without filing a data request.'
+  - action: partner
+    object: on data contracts and warehouse performance
+    evidence: '- Partner with Data Engineering on the shared roadmap, data contracts, and warehouse performance and cost. Own data and BI issues end to end, from root cause to'
+  - action: own
+    object: data and BI issues end to end
+    evidence: resolution, and escalate when they stall.
+  - action: coach
+    object: practitioners on dimensional modeling
+    evidence: '- Coach Data Science and Analytics practitioners on dimensional modeling, semantic layer use, and self-serve analytics.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level data modeling (dimensional modeling, star schema, fact and dimension tables) and SQL, with experience in a cloud warehouse such as Snowflake.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert-level data modeling (dimensional modeling, star schema, fact and dimension tables) and SQL, with experience in a cloud warehouse such as Snowflake.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert-level experience with dbt and data pipeline orchestration (Airflow or equivalent).'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Expert-level experience with dbt and data pipeline orchestration (Airflow or equivalent).'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert-level data modeling (dimensional modeling, star schema, fact and dimension tables) and SQL, with experience in a cloud warehouse such as Snowflake.'
+      alternative_group: alt1
+  - name: Cube
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Expert-level experience with semantic layers and BI tools (Cube, Semantic Views, Preset, Looker, or equivalent).'
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Expert-level experience with semantic layers and BI tools (Cube, Semantic Views, Preset, Looker, or equivalent).'
+      alternative_group: alt1
+  seniority:
+    level: lead
+    evidence: Lead Analytics Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of experience building analytics infrastructure, data platforms, or data engineering at scale.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12179873'
+  url: https://builtin.com/job/lead-analytics-engineer/12179873
+  scraped_date: '2026-12-05'
+  raw_file: 12179873_The_Knot_Worldwide_Lead_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T06:59:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 892548c1ca1181ac1fc0df1af3cbe897af2c78339b1a9143ac6202bfed360078
+  extracted_at: '2026-12-05T13:08:07Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

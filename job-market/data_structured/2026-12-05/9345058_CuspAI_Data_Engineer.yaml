@@ -1,0 +1,163 @@
+company:
+  name: CuspAI
+  focus: AI-driven discovery of new materials
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build scalable data ingestion, processing, and cleaning pipelines to handle both structured and complex unstructured data.
+  - you will build the foundational data systems and platforms that enable our materials scientists, machine learning engineers, and partners to collaborate on diverse datasets at scale
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data pipelines, APIs, and web tools making materials data accessible
+  consumer: materials scientists, ML engineers, and partners
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build scalable data ingestion, processing, and cleaning pipelines to handle both structured and complex unstructured data.
+  - tag: modeling_and_metrics
+    evidence: You will empower researchers and machine learning models with clean, structured, and accessible data
+  - tag: quality_and_reliability
+    evidence: Implement robust orchestration systems to automate pipeline execution and manage data flows.
+  - tag: governance_and_security
+    evidence: Maintain strict standards for data privacy, governance, and security across all data architectures.
+  - tag: ai_ml_data
+    evidence: You will empower researchers and machine learning models with clean, structured, and accessible data
+  - tag: operational_data_serving
+    evidence: Develop data-intensive Python APIs and intuitive web applications/UIs that allow team members and partners to query, export, analyse, and visualise data.
+  duties:
+  - action: own
+    object: lifecycle of data-rich tools and services
+    evidence: Own the full software lifecycle of data-rich tools, services, and web applications from design through to deployment and security.
+  - action: build
+    object: data ingestion and cleaning pipelines
+    evidence: Build scalable data ingestion, processing, and cleaning pipelines to handle both structured and complex unstructured data.
+  - action: develop
+    object: Python APIs and data web applications
+    evidence: Develop data-intensive Python APIs and intuitive web applications/UIs that allow team members and partners to query, export, analyse, and visualise data.
+  - action: implement
+    object: pipeline orchestration systems
+    evidence: Implement robust orchestration systems to automate pipeline execution and manage data flows.
+  - action: maintain
+    object: data privacy and governance standards
+    evidence: Maintain strict standards for data privacy, governance, and security across all data architectures.
+  - action: deploy
+    object: containerised data services
+    evidence: Deploy and manage containerised data services using basic infrastructure tooling.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep fluency in Python.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with at least two database paradigms (e.g., Relational, Document, Columnar, Key-Value).
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven track record writing data-rich Python APIs and surfacing data through web applications with a UI.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build scalable data ingestion, processing, and cleaning pipelines to handle both structured and complex unstructured data.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with at least one modern orchestration framework (e.g., Dagster, Flyte, Prefect, Ray).
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with at least one modern orchestration framework (e.g., Dagster, Flyte, Prefect, Ray).
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Fundamental infrastructure experience with basic Docker and Kubernetes.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Fundamental infrastructure experience with basic Docker and Kubernetes.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Maintain strict standards for data privacy, governance, and security across all data architectures.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with modern data lakehouse / warehouse technologies (e.g., Apache Iceberg, Delta Lake, Apache Hudi).
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with modern data lakehouse / warehouse technologies (e.g., Apache Iceberg, Delta Lake, Apache Hudi).
+      alternative_group: alt2
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with modern data lakehouse / warehouse technologies (e.g., Apache Iceberg, Delta Lake, Apache Hudi).
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience working with complex unstructured data, large-scale datasets, and implementing data privacy standards.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9345058'
+  url: https://builtin.com/job/data-engineer/9345058
+  scraped_date: '2026-12-05'
+  raw_file: 9345058_CuspAI_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T11:36:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Amsterdam, Noord-Holland, NLD
+  - London, England, GBR
+  - Cambridge, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 880eeb2b969721451f9eaf555dee18f5e2c036ac446179e39b4a4c44051b3480
+  extracted_at: '2026-12-05T12:26:26Z'
+  attempts: 5
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,126 @@
+company:
+  name: STAFIDE
+  focus: staffing and consulting firm placing engineers on client projects
+position:
+  title: Data Migration Engineer (ID:4007)
+  role_type: data_engineering
+  role_evidence:
+  - '- Lead data migration activities for Azure-based applications and COTS platforms.'
+  - '- Design, develop, and execute ETL processes and data migration strategies.'
+  - '- Develop and execute SQL scripts for data extraction, transformation, validation, and migration.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated, validated datasets for Azure-based applications
+  consumer: technical and business stakeholders
+  tags:
+  - tag: migration
+    evidence: '- Lead data migration activities for Azure-based applications and COTS platforms.'
+  - tag: ingestion_and_integration
+    evidence: '- Design, develop, and execute ETL processes and data migration strategies.'
+  - tag: quality_and_reliability
+    evidence: '- Identify data quality issues and implement appropriate solutions.'
+  duties:
+  - action: lead
+    object: data migration activities
+    evidence: '- Lead data migration activities for Azure-based applications and COTS platforms.'
+  - action: design
+    object: ETL processes and migration strategies
+    evidence: '- Design, develop, and execute ETL processes and data migration strategies.'
+  - action: analyze
+    object: source and target data structures
+    evidence: '- Analyze source and target data structures to ensure accurate and consistent migration.'
+  - action: resolve
+    object: data quality issues
+    evidence: '- Identify data quality issues and implement appropriate solutions.'
+  - action: develop
+    object: SQL scripts for migration and validation
+    evidence: '- Develop and execute SQL scripts for data extraction, transformation, validation, and migration.'
+  - action: write
+    object: shell scripts for data processing
+    evidence: '- Use Unix Shell Scripting and text-processing tools to support data processing and migration activities.'
+  - action: troubleshoot
+    object: migration issues
+    evidence: '- Troubleshoot migration issues and provide practical solutions.'
+  skills:
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with ETL processes and data migration concepts.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL scripting and database operations.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience working with Microsoft Azure-based applications, particularly COTS environments.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Azure DevOps.'
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Knowledge of MySQL.'
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Experience with Unix Shell Scripting and text-processing tools.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data quality assessment, cleansing, validation, and remediation.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 4+ years of professional experience in data migration and related data engineering activities.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12602048'
+  url: https://builtin.com/job/data-migration-engineer-id-4007/12602048
+  scraped_date: '2026-12-05'
+  raw_file: 12602048_STAFIDE_Data_Migration_Engineer_ID_4007.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T12:41:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 67b23dd2976fc0026069b321201d206b91cb1c73f03a02030eae97a8d27aaf41
+  extracted_at: '2026-12-05T13:19:36Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

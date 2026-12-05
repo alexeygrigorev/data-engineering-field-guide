@@ -1,0 +1,188 @@
+company:
+  name: Our Future Health UK
+  focus: Large-scale UK health research programme collecting genetic data from volunteers
+position:
+  title: Data Engineer (Genetics)
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a Data Engineer with a background in bioinformatics to help build and evolve the pipelines supporting Our Future Health’s genetic data
+  - '- You will work with genetic data and build pipelines and systems to process data, control quality, and create data releases for researchers.'
+  - '- You’ll be part of a multidisciplinary team that’s creating pipelines that didn’t exist before, owning them in production and improving them over time.'
+  - '- Support the build of data pipelines from data providers to our primary data store and Trusted Research Environment.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Genetic data pipelines and quality-controlled data releases for researchers
+  consumer: internal researchers and specialists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Support the build of data pipelines from data providers to our primary data store and Trusted Research Environment.'
+  - tag: modeling_and_metrics
+    evidence: '- Produce logic for data transformation steps as code, which meets the requirements for our end users and builds well-curated, accessible and quality controlled'
+  - tag: quality_and_reliability
+    evidence: '- Experience in validating and QC''ing complex genomic datasets.'
+  - tag: ai_ml_data
+    evidence: '- You will work with genetic data and build pipelines and systems to process data, control quality, and create data releases for researchers.'
+  duties:
+  - action: build
+    object: data pipelines into data store and TRE
+    evidence: '- Support the build of data pipelines from data providers to our primary data store and Trusted Research Environment.'
+  - action: produce
+    object: transformation logic as code
+    evidence: '- Produce logic for data transformation steps as code, which meets the requirements for our end users and builds well-curated, accessible and quality controlled'
+  - action: develop
+    object: prototypes for complex transformations
+    evidence: '- Developing prototypes for pipelines for complex transformations drawing on existing workflows developed in industry and academia.'
+  - action: provide
+    object: technical input on upstream data transfer
+    evidence: '- Providing technical input into the upstream parts of the data pipeline, including the specification and transfer of data from data providers.'
+  - action: write
+    object: bespoke ETL cleaning scripts
+    evidence: '- Routine ad-hoc data curation activities requiring hands on development of bespoke ETL cleaning scripts using languages such as Python.'
+  - action: validate
+    object: complex genomic datasets via QC
+    evidence: '- Experience in validating and QC''ing complex genomic datasets.'
+  - action: maintain
+    object: scalable production pipelines
+    evidence: '- Experience building and maintaining robust, scalable and efficient pipelines capable of processing very large amounts of data from one or multiple systems.'
+  - action: support
+    object: researcher data requirements
+    evidence: '- Working with researchers to understand the data requirements and work with them to deliver the data needed for their projects.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Highly proficient in Python.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with version control (Git/GitHub).'
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with version control (Git/GitHub).'
+      alternative_group: alt1
+  - name: Nextflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience of workflow management tools, e.g. Nextflow, WDL/Cromwell, Airflow, Prefect, Dagster'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience of workflow management tools, e.g. Nextflow, WDL/Cromwell, Airflow, Prefect, Dagster'
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience of workflow management tools, e.g. Nextflow, WDL/Cromwell, Airflow, Prefect, Dagster'
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience of workflow management tools, e.g. Nextflow, WDL/Cromwell, Airflow, Prefect, Dagster'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Understanding of containerisation (e.g. Docker) and deployment (e.g. Kubernetes).'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Understanding of containerisation (e.g. Docker) and deployment (e.g. Kubernetes).'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Good understanding of cloud environments (ideally Azure), distributed computing and scaling workflows and pipelines.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Routine ad-hoc data curation activities requiring hands on development of bespoke ETL cleaning scripts using languages such as Python.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience in validating and QC''ing complex genomic datasets.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of information governance and data security approaches appropriate for sensitive health data (ISO 270001).'
+      alternative_group: null
+  - name: PLINK
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience using bioinformatics file standards (VCF, BGEN etc) and tools (PLINK, bcftools, QCtools etc)'
+      alternative_group: alt3
+  - name: bcftools
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience using bioinformatics file standards (VCF, BGEN etc) and tools (PLINK, bcftools, QCtools etc)'
+      alternative_group: alt3
+  - name: VCF
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience using bioinformatics file standards (VCF, BGEN etc) and tools (PLINK, bcftools, QCtools etc)'
+      alternative_group: alt4
+  - name: BGEN
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience using bioinformatics file standards (VCF, BGEN etc) and tools (PLINK, bcftools, QCtools etc)'
+      alternative_group: alt4
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12538591'
+  url: https://builtin.com/job/data-engineer-bioinformatics/12538591
+  scraped_date: '2026-12-05'
+  raw_file: 12538591_Our_Future_Health_UK_Data_Engineer_Genetics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T00:23:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6236ba095329bbfbfbaa72f581fb60e9f4feb142059576d67d2b18cd320bcd0d
+  extracted_at: '2026-12-05T13:18:39Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

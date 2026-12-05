@@ -1,0 +1,215 @@
+company:
+  name: Suno (suno.com)
+  focus: AI music creation and entertainment platform
+position:
+  title: Senior / Staff Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Suno is growing fast, and we’re hiring Staff and Senior Software Engineers to build and scale the foundational systems that power our data platform and
+  - This is a high-impact, senior role at the intersection of Data Infrastructure and ML. You’ll partner closely with Engineering, Data, and ML teams to build the
+  - that are observable and easy to extend, enabling teams to experiment quickly and improve how people discover and engage with music. You’ll own major systems end
+  - to end, from design through production operation, and drive architecture and technical direction across teams.
+  family: data_delivery
+  support_activity: null
+  primary_output: Streaming and batch data infrastructure powering recommendations and ML features
+  consumer: ML, data, and product engineering teams
+  tags:
+  - tag: streaming
+    evidence: Design streaming pipelines that transform user interactions and content signals into fresh features for recommendation models.
+  - tag: ai_ml_data
+    evidence: content signals into reliable, fresh data for model training and real-time personalization.
+  - tag: ingestion_and_integration
+    evidence: Partner with backend and product engineers to define event schemas, data contracts, and ingestion patterns from production systems.
+  - tag: quality_and_reliability
+    evidence: Improve the reliability and observability of data pipelines through monitoring, alerting, lineage tracking, and automated recovery mechanisms.
+  - tag: warehousing_and_lakehouse
+    evidence: Optimize pipelines and storage for performance, cost efficiency, and scalability across AWS and Snowflake.
+  duties:
+  - action: build
+    object: recommendation data infrastructure
+    evidence: Build and scale the data infrastructure behind personalized recommendations and music discovery, working closely with ML and product engineers.
+  - action: design
+    object: streaming feature pipelines
+    evidence: Design streaming pipelines that transform user interactions and content signals into fresh features for recommendation models.
+  - action: develop
+    object: offline/online feature serving infrastructure
+    evidence: Develop infrastructure for computing, storing, and serving features across offline model training and online inference, with attention to consistency,
+  - action: enable
+    object: experimentation logging
+    evidence: Enable recommendation experimentation through reliable impression and interaction logging, supporting model evaluation and measurement of recommendation
+  - action: own
+    object: streaming and batch infrastructure architecture
+    evidence: Own the architecture and reliability of core streaming and batch infrastructure, using technologies such as Kinesis, Firehose, Lambda, S3, Flink, and Glue.
+  - action: maintain
+    object: Dagster data workflows
+    evidence: Build and maintain data workflows and orchestration using Dagster, ensuring pipelines are modular, testable, and observable.
+  - action: define
+    object: event schemas and data contracts
+    evidence: Partner with backend and product engineers to define event schemas, data contracts, and ingestion patterns from production systems.
+  - action: improve
+    object: pipeline observability and recovery
+    evidence: Improve the reliability and observability of data pipelines through monitoring, alerting, lineage tracking, and automated recovery mechanisms.
+  - action: optimize
+    object: pipeline performance and cost
+    evidence: Optimize pipelines and storage for performance, cost efficiency, and scalability across AWS and Snowflake.
+  - action: implement
+    object: infrastructure as code
+    evidence: Implement infrastructure as code (e.g., Terraform) to manage AWS and Snowflake resources in a consistent, reproducible way.
+  - action: contribute
+    object: data platform standards
+    evidence: Contribute to data platform standards, including schema evolution, data quality enforcement, and pipeline reliability best practices.
+  - action: mentor
+    object: other engineers
+    evidence: Mentor other engineers and raise the bar for engineering quality, reliability, and maintainability.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills, preferably in Python, and experience building and operating production-grade distributed systems.
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Own the architecture and reliability of core streaming and batch infrastructure, using technologies such as Kinesis, Firehose, Lambda, S3, Flink, and Glue.
+      alternative_group: null
+    - context: required
+      evidence: Experience with streaming and cloud data infrastructure, such as Flink, Kinesis, Kafka, or equivalent technologies.
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Own the architecture and reliability of core streaming and batch infrastructure, using technologies such as Kinesis, Firehose, Lambda, S3, Flink, and Glue.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with AWS services such as Kinesis, Firehose, Lambda, S3, and Glue.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with streaming and cloud data infrastructure, such as Flink, Kinesis, Kafka, or equivalent technologies.
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Own the architecture and reliability of core streaming and batch infrastructure, using technologies such as Kinesis, Firehose, Lambda, S3, Flink, and Glue.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with AWS services such as Kinesis, Firehose, Lambda, S3, and Glue.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Optimize pipelines and storage for performance, cost efficiency, and scalability across AWS and Snowflake.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Optimize pipelines and storage for performance, cost efficiency, and scalability across AWS and Snowflake.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Snowflake or a similar cloud data warehouse, including performance and cost optimization.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain data workflows and orchestration using Dagster, ensuring pipelines are modular, testable, and observable.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Dagster, Airflow, or similar orchestration frameworks.
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with Dagster, Airflow, or similar orchestration frameworks.
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with dbt for transformations, testing, and modular data modeling.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Implement infrastructure as code (e.g., Terraform) to manage AWS and Snowflake resources in a consistent, reproducible way.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Terraform or similar infrastructure-as-code tools.
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS services such as Kinesis, Firehose, Lambda, S3, and Glue.
+      alternative_group: null
+  - name: Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS services such as Kinesis, Firehose, Lambda, S3, and Glue.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data modeling, schema evolution, and data quality.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience designing reliable, observable systems, including monitoring, logging, alerting, and recovery.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Suno is growing fast, and we’re hiring Staff and Senior Software Engineers to build and scale the foundational systems that power our data platform and
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of relevant experience in software engineering, data infrastructure, or distributed systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11997151'
+  url: https://builtin.com/job/senior-staff-software-engineer-data-infrastructure/11997151
+  scraped_date: '2026-12-05'
+  raw_file: 11997151_Suno_suno_com_Senior_Staff_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T21:22:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Boston, Massachusetts, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 72b37470b799edb25f24971cf981c49adca5b49680584b188ee551d32c9ae8f9
+  extracted_at: '2026-12-05T13:04:17Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

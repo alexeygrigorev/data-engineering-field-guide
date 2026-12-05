@@ -1,0 +1,157 @@
+company:
+  name: Statista
+  focus: Business data and analytics platform providing data products worldwide
+position:
+  title: Senior Data Platform Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - Own the platform architecture. Shape and evolve the target architecture across infrastructure utilities, data product experience and federated governance,
+  - Build the Platform-as-a-Product. A standard ingestion framework, roles and permissions, cost monitoring per product and team, and agent/AI readiness.
+  - Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Internal data platform with ingestion framework, governance and output ports
+  consumer: Internal data domain teams and data consumers, including agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build the Platform-as-a-Product. A standard ingestion framework, roles and permissions, cost monitoring per product and team, and agent/AI readiness.
+  - tag: governance_and_security
+    evidence: Make governance computational. Data contracts, quality gates, lineage and policies as code, enforced in the pipeline instead of by review. Monitoring, alerting,
+  - tag: quality_and_reliability
+    evidence: SLAs and incident handling.
+  - tag: operational_data_serving
+    evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+  - tag: self_service_platform
+    evidence: 'Built self-serve capabilities other teams use without hand-holding: templates, config-driven onboarding, clear docs, policies as code and cost governance'
+  - tag: ai_ml_data
+    evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+  duties:
+  - action: own
+    object: platform target architecture
+    evidence: Own the platform architecture. Shape and evolve the target architecture across infrastructure utilities, data product experience and federated governance,
+  - action: build
+    object: standard ingestion framework and platform services
+    evidence: Build the Platform-as-a-Product. A standard ingestion framework, roles and permissions, cost monitoring per product and team, and agent/AI readiness.
+  - action: implement
+    object: data contracts, quality gates and policies as code
+    evidence: Make governance computational. Data contracts, quality gates, lineage and policies as code, enforced in the pipeline instead of by review. Monitoring, alerting,
+  - action: operate
+    object: monitoring, SLAs and incident handling
+    evidence: SLAs and incident handling.
+  - action: deliver
+    object: standard output ports and data catalogue
+    evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+  - action: support
+    object: data domain teams with reference products and onboarding
+    evidence: Work with domain teams and stakeholders. Reference products, onboarding playbook and hands-on support for data domain teams. Bring the technical view into
+  - action: build
+    object: Infrastructure as code and CI/CD for data workloads
+    evidence: Built Infrastructure as code and CI/CD for data workloads with Terraform
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on depth in Snowflake and AWS
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on depth in Snowflake and AWS
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Built Infrastructure as code and CI/CD for data workloads with Terraform
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Built Infrastructure as code and CI/CD for data workloads with Terraform
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+      alternative_group: null
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+      alternative_group: null
+  - name: MCP server
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+      alternative_group: null
+  - name: A2A
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Deliver data assets to consumers. Standard output ports (API, MCP server, A2A, Kafka events) and a OpenMetaData catalogue for humans and agents.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Data governance in practice: data contracts, quality checks, lineage, access management, data catalogues'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Data governance in practice: data contracts, quality checks, lineage, access management, data catalogues'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Data governance in practice: data contracts, quality checks, lineage, access management, data catalogues'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer (m/f/d)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years in data or platform engineering
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12183949'
+  url: https://builtin.com/job/senior-data-platform-engineer-m-f-d/12183949
+  scraped_date: '2026-12-05'
+  raw_file: 12183949_Statista_Senior_Data_Platform_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T22:49:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 421b233ea6ad7057362bf4a0afaaf080a5081907029a7e4fd43621e4fa4ca441
+  extracted_at: '2026-12-05T13:08:16Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

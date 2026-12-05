@@ -1,0 +1,232 @@
+company:
+  name: New York Life
+  focus: Mutual life insurance and financial services company
+position:
+  title: Senior Associate - Data Protection Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - The Data Protection Engineer strengthens New York Life's enterprise data protection capabilities by designing, implementing, automating, and maintaining
+  - classification, Data Security Posture Management (DSPM), data masking and tokenization, protection monitoring, and integration of enterprise data protection
+  - protection gaps, implement scalable solutions, improve visibility into sensitive data exposure, and drive adoption of data protection tools and practices.
+  - '- Drive adoption of data protection and governance tools through road-shows, training sessions, user enablement, and data owner and steward playbooks.'
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Automated data protection controls and integrations for sensitive data
+  consumer: Data Governance, Data Risk Management, Cybersecurity, business and technology stakeholders
+  tags:
+  - tag: governance_and_security
+    evidence: '- Design, implement, and maintain automated capabilities to discover, identify, and classify sensitive data, including Personally Identifiable Information (PII)'
+  - tag: quality_and_reliability
+    evidence: '- Implement and enhance DSPM capabilities to identify sensitive data exposure, security misconfigurations, and protection control gaps.'
+  - tag: ai_ml_data
+    evidence: '- Exposure to AI-assisted engineering, metadata enrichment, and AI-enabled governance accelerators (for example, using ChatGPT or Claude for research,'
+  - tag: ai_assisted_coding
+    evidence: '- Exposure to AI-assisted engineering, metadata enrichment, and AI-enabled governance accelerators (for example, using ChatGPT or Claude for research,'
+  - tag: client_implementation
+    evidence: '- Configure, integrate, and run day-to-day operations for Securiti.ai, Atlan, Anomalo, and Databricks, including building custom connectors, APIs, scripts, and'
+  duties:
+  - action: build
+    object: sensitive data discovery and classification capabilities
+    evidence: '- Design, implement, and maintain automated capabilities to discover, identify, and classify sensitive data, including Personally Identifiable Information (PII)'
+  - action: implement
+    object: data masking and tokenization controls
+    evidence: '- Develop and operationalize data protection controls, including masking, tokenization, and other appropriate techniques.'
+  - action: enhance
+    object: DSPM capabilities for exposure detection
+    evidence: '- Implement and enhance DSPM capabilities to identify sensitive data exposure, security misconfigurations, and protection control gaps.'
+  - action: develop
+    object: protection monitoring dashboards and reporting
+    evidence: '- Develop automated monitoring, dashboards, and reporting (for example, using Python, SQL, Streamlit, or Databricks) that show protection coverage, control'
+  - action: maintain
+    object: data protection workflows across cloud platforms
+    evidence: '- Design, develop, and maintain scalable data protection workflows across AWS and GCP, including Databricks, Amazon Redshift, BigQuery, and PostgreSQL.'
+  - action: integrate
+    object: governance and protection platforms with connectors and APIs
+    evidence: '- Configure, integrate, and run day-to-day operations for Securiti.ai, Atlan, Anomalo, and Databricks, including building custom connectors, APIs, scripts, and'
+  - action: drive
+    object: adoption of data protection and governance tools
+    evidence: '- Drive adoption of data protection and governance tools through road-shows, training sessions, user enablement, and data owner and steward playbooks.'
+  - action: support
+    object: investigation and remediation of protection findings
+    evidence: '- Support investigation and remediation of data protection findings, including root-cause analysis and corrective actions.'
+  - action: maintain
+    object: technical documentation and reusable components
+    evidence: '- Maintain technical documentation, implementation standards, operating procedures, and reusable engineering components.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL, including building automation, integrations, and data processing workflows.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL, including building automation, integrations, and data processing workflows.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with cloud-based data environments such as AWS, GCP, or Databricks.'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with cloud-based data environments such as AWS, GCP, or Databricks.'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with cloud-based data environments such as AWS, GCP, or Databricks.'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Hands-on experience with Securiti.ai, Databricks, Atlan, Anomalo, or comparable data protection and governance platforms.'
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Develop automated monitoring, dashboards, and reporting (for example, using Python, SQL, Streamlit, or Databricks) that show protection coverage, control'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, develop, and maintain scalable data protection workflows across AWS and GCP, including Databricks, Amazon Redshift, BigQuery, and PostgreSQL.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, develop, and maintain scalable data protection workflows across AWS and GCP, including Databricks, Amazon Redshift, BigQuery, and PostgreSQL.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with PostgreSQL, query optimization, indexing, connection pooling, and backend application development.'
+      alternative_group: null
+  - name: Securiti.ai
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Securiti.ai, Databricks, Atlan, Anomalo, or comparable data protection and governance platforms.'
+      alternative_group: null
+  - name: Atlan
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Securiti.ai, Databricks, Atlan, Anomalo, or comparable data protection and governance platforms.'
+      alternative_group: null
+  - name: Anomalo
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Securiti.ai, Databricks, Atlan, Anomalo, or comparable data protection and governance platforms.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience integrating enterprise platforms through APIs, custom connectors, or automated workflows.'
+      alternative_group: null
+  - name: AWS Secrets Manager
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of data security concepts, including authentication, authorization, secrets management (for example, AWS Secrets Manager), and secure data'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with SDLC practices, including CI/CD, unit and integration testing, deployment, and operational support.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Apply software engineering best practices, including version control, CI/CD, automated testing, deployment management, and operational monitoring.'
+      alternative_group: null
+  - name: Jira
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience working in Agile teams using Jira and Confluence.'
+      alternative_group: null
+  - name: Confluence
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience working in Agile teams using Jira and Confluence.'
+      alternative_group: null
+  - name: Harness
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with deployment automation tools such as Harness, and with SharePoint.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data governance concepts, including metadata management, data lineage, data quality, and critical data elements.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data governance concepts, including metadata management, data lineage, data quality, and critical data elements.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Associate - Data Protection Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of professional experience in software engineering, data engineering, data security engineering, or a related technical discipline.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: data protection, data security, or DSPM
+    requirement: required
+    evidence: '- 2+ years of hands-on experience implementing data protection, data security, or DSPM capabilities (for example, sensitive data discovery, classification,'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Information Technology, Engineering, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12723938'
+  url: https://builtin.com/job/senior-associate-data-protection-engineer/12723938
+  scraped_date: '2026-12-05'
+  raw_file: 12723938_New_York_Life_Senior_Associate_Data_Protection_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T00:06:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 80858b707f947afcebd0c831d24302c5fd256d4db52444b7ac94e9f06603d28d
+  extracted_at: '2026-12-05T13:21:17Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Amazon Redshift' mapped to 'Redshift'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,133 @@
+company:
+  name: Nebius
+  focus: AI-focused cloud infrastructure platform
+position:
+  title: Senior Site Reliability Engineer (Data Platform)
+  role_type: data_engineering_support
+  role_evidence:
+  - Own and improve the reliability, performance, and capacity of our YTsaurus clusters
+  - Investigate failures across Linux, networking, Kubernetes, and distributed storage and compute. Participate in on-call
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Reliable, well-monitored multi-tenant data platform clusters and operational tooling
+  consumer: internal platform teams and workloads using the data platform
+  tags:
+  - tag: quality_and_reliability
+    evidence: Own and improve the reliability, performance, and capacity of our YTsaurus clusters
+  - tag: warehousing_and_lakehouse
+    evidence: we provide storage, compute, and analytics capabilities inside one platform
+  duties:
+  - action: own
+    object: cluster reliability and capacity
+    evidence: Own and improve the reliability, performance, and capacity of our YTsaurus clusters
+  - action: develop
+    object: Kubernetes automation and operational tooling
+    evidence: Develop services, Kubernetes automation, and operational tooling in Go to simplify cluster provisioning, upgrades, and maintenance.
+  - action: improve
+    object: monitoring, alerting and diagnostics
+    evidence: Improve monitoring, alerting, and diagnostic tools so we can detect problems early
+  - action: investigate
+    object: production failures and incidents
+    evidence: Investigate failures across Linux, networking, Kubernetes, and distributed storage and compute. Participate in on-call
+  - action: improve
+    object: resource utilization and workload isolation
+    evidence: Improve resource utilization and workload isolation as the platform grows
+  - action: collaborate
+    object: architectural decisions with platform developers and users
+    evidence: Work with platform developers and users to make architectural decisions, deliver changes safely
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills and experience building maintainable software. We primarily use Go
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Practical Kubernetes experience: deploying, operating, and troubleshooting production workloads.'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong Linux and networking fundamentals
+      alternative_group: null
+  - name: YTsaurus
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+    - context: team_stack
+      evidence: based on YTsaurus
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: alt1
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: alt1
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Improve monitoring, alerting, and diagnostic tools so we can detect problems early
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Site Reliability Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12306572'
+  url: https://builtin.com/job/senior-site-reliability-engineer-data-platform/12306572
+  scraped_date: '2026-12-05'
+  raw_file: 12306572_Nebius_Senior_Site_Reliability_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T04:13:21+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - ISR
+  - Prague, Prague, CZE
+  - Berlin, Berlin, DEU
+  - Amsterdam, North Holland, NLD
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9254467f46c786fdb30b26262621fba58729541e5f56427010fb228b07b83c30
+  extracted_at: '2026-12-05T13:12:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

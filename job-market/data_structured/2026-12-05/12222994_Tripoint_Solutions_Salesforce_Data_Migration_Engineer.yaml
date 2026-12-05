@@ -1,0 +1,160 @@
+company:
+  name: Tripoint Solutions
+  focus: Technology consulting for federal government digital transformation
+position:
+  title: Salesforce Data Migration Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking an experienced Salesforce Data Migration Engineer to support the migration, transformation, validation, and integration of data into Salesforce.
+  - '- Design and execute data migration strategies into Salesforce.'
+  - '- Develop and maintain ETL processes and data migration workflows.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Salesforce data migration and integration deliverables
+  consumer: Salesforce architects, developers, business stakeholders
+  tags:
+  - tag: migration
+    evidence: '- Design and execute data migration strategies into Salesforce.'
+  - tag: ingestion_and_integration
+    evidence: '- Extract, transform, cleanse, map, and load data from legacy and external systems.'
+  - tag: quality_and_reliability
+    evidence: '- Perform data validation, reconciliation, and quality checks.'
+  - tag: client_implementation
+    evidence: '- Work with Salesforce Architects, Developers, and business stakeholders to resolve data issues.'
+  duties:
+  - action: design
+    object: data migration strategies
+    evidence: '- Design and execute data migration strategies into Salesforce.'
+  - action: develop
+    object: ETL processes
+    evidence: '- Develop and maintain ETL processes and data migration workflows.'
+  - action: create
+    object: data mapping specifications
+    evidence: '- Create data mapping specifications and transformation rules.'
+  - action: perform
+    object: data validation and reconciliation
+    evidence: '- Perform data validation, reconciliation, and quality checks.'
+  - action: build
+    object: Salesforce API integrations
+    evidence: '- Develop and optimize integrations using Salesforce APIs and related technologies.'
+  - action: document
+    object: migration procedures
+    evidence: '- Document migration processes, data mappings, procedures, and results.'
+  skills:
+  - name: Salesforce
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Salesforce data models, APIs, Data Loader, and SOQL.'
+      alternative_group: null
+  - name: Data Loader
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Salesforce data models, APIs, Data Loader, and SOQL.'
+      alternative_group: null
+  - name: SOQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Salesforce data models, APIs, Data Loader, and SOQL.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience working with relational databases.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with ETL tools and data transformation processes.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with ETL tools such as Informatica, Talend, or similar technologies.'
+      alternative_group: null
+  - name: MuleSoft
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with MuleSoft or other enterprise integration platforms.'
+      alternative_group: null
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ETL tools such as Informatica, Talend, or similar technologies.'
+      alternative_group: alt1
+  - name: Talend
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ETL tools such as Informatica, Talend, or similar technologies.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS, Azure, or other cloud platforms.'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS, Azure, or other cloud platforms.'
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Salesforce data models, APIs, Data Loader, and SOQL.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data cleansing, validation, reconciliation, and quality management.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Salesforce data migration
+    requirement: required
+    evidence: '- 3+ years of experience with Salesforce data migration or data engineering.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Information Systems, or related field, or equivalent experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12222994'
+  url: https://builtin.com/job/salesforce-data-migration-engineer/12222994
+  scraped_date: '2026-12-05'
+  raw_file: 12222994_Tripoint_Solutions_Salesforce_Data_Migration_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:14:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c7675dfd7cb5b832aa8a21b4834097a7e06e6f388def5eb4164cd91a1b7bd4ea
+  extracted_at: '2026-12-05T13:09:22Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

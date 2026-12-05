@@ -1,0 +1,202 @@
+company:
+  name: Daintta
+  focus: Cyber, telecom and data consultancy serving UK government clients
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - develop and implement data engineering pipelines to support data science and business/mission intelligence use cases
+  - Designing, evaluating, and implementing on-premise, cloud-based and hybrid data engineering solutions
+  - Identifying data sources, data extraction, transformation, and loading (ETL/ELT) concepts and methods
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and engineered data solutions for public sector clients
+  consumer: public sector clients, data science and BI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Harvesting and ingesting structured and unstructured data in different formats and standards
+  - tag: modeling_and_metrics
+    evidence: Modelling, structuring and storing data along with their data flows
+  - tag: warehousing_and_lakehouse
+    evidence: designing schemas for data warehouses/data marts to support the relevant ingest and queries
+  - tag: quality_and_reliability
+    evidence: integrate the relevant data quality checks into data pipelines
+  - tag: migration
+    evidence: Migrating and converting data
+  - tag: ai_ml_data
+    evidence: for uses including — but not limited to — analytics, machine learning, data mining
+  - tag: governance_and_security
+    evidence: Ensuring appropriate storage of data in line with relevant legislation
+  duties:
+  - action: assess
+    object: client technical needs
+    evidence: Assessing your clients’ technical needs and understanding how their needs are different to wants
+  - action: design
+    object: cloud and hybrid data solutions
+    evidence: Designing, evaluating, and implementing on-premise, cloud-based and hybrid data engineering solutions
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Identifying data sources, data extraction, transformation, and loading (ETL/ELT) concepts and methods
+  - action: model
+    object: data structures and flows
+    evidence: Modelling, structuring and storing data along with their data flows
+  - action: ingest
+    object: structured and unstructured data
+    evidence: Harvesting and ingesting structured and unstructured data in different formats and standards
+  - action: cleanse
+    object: and consolidate data
+    evidence: Integrating, consolidating and cleansing data
+  - action: migrate
+    object: legacy data
+    evidence: Migrating and converting data
+  - action: add
+    object: data quality checks
+    evidence: can integrate the relevant data quality checks into data pipelines
+  - action: design
+    object: warehouse and database schemas
+    evidence: experience in designing schemas for data warehouses/data marts to support the relevant ingest and queries
+  - action: support
+    object: client pitches and presentations
+    evidence: Supporting client engagements, including pitches and presentations
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proven experience in their technologies (e.g. Spark, cloud-based ETL services, Python, Kafka, SQL, Airflow)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proven experience in their technologies (e.g. Spark, cloud-based ETL services, Python, Kafka, SQL, Airflow)
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: proven experience in their technologies (e.g. Spark, cloud-based ETL services, Python, Kafka, SQL, Airflow)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: proven experience in their technologies (e.g. Spark, cloud-based ETL services, Python, Kafka, SQL, Airflow)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: proven experience in their technologies (e.g. Spark, cloud-based ETL services, Python, Kafka, SQL, Airflow)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Identifying data sources, data extraction, transformation, and loading (ETL/ELT) concepts and methods
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: data analysis, extraction, transformation, and loading
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have experience working on cloud-based infrastructure (e.g. AWS, Azure, GCP)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have experience working on cloud-based infrastructure (e.g. AWS, Azure, GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have experience working on cloud-based infrastructure (e.g. AWS, Azure, GCP)
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You have experience with using CI/CD tooling to analyse, build, test and deploy your pipelines
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: database technologies including writing complex queries against their (relational and non-relational) data stores (e.g. Postgres, Hadoop, Elasticsearch, Graph databases)
+      alternative_group: alt2
+  - name: Hadoop
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: database technologies including writing complex queries against their (relational and non-relational) data stores (e.g. Postgres, Hadoop, Elasticsearch, Graph databases)
+      alternative_group: alt2
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: database technologies including writing complex queries against their (relational and non-relational) data stores (e.g. Postgres, Hadoop, Elasticsearch, Graph databases)
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience in designing schemas for data warehouses/data marts to support the relevant ingest and queries
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: experience in assessing the relevant data quality issues based on data sources & uses cases
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: error handling, logging, monitoring, validation and alerting
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: You have 3+ years of degree level industry experience in data engineering
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: You have 3+ years of degree level industry experience in data engineering
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '3867102'
+  url: https://builtin.com/job/data-engineer-consultant/3867102
+  scraped_date: '2026-12-05'
+  raw_file: 3867102_Daintta_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:14:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c67b12be3acf905c36111a3ae9dd47d90dd465e458de2aeb93d1f06f2a22c076
+  extracted_at: '2026-12-05T12:14:07Z'
+  attempts: 3

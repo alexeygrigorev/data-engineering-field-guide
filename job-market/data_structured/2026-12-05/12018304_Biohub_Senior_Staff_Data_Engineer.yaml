@@ -1,0 +1,156 @@
+company:
+  name: Biohub
+  focus: Nonprofit combining frontier AI and biology to accelerate disease research
+position:
+  title: Senior Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Staff Data Engineer at Biohub, you'll be designing systems that ingest data from public repositories, transform heterogeneous biological formats
+  - into AI-ready datasets, combine that with proprietary datasets, and deliver training datasets to researchers pushing the boundaries of what's possible in
+  - '- Design and build data pipelines that process genomic and imaging data at petabyte scale'
+  - biological AI. The infrastructure you build will directly shape what our models can learn.
+  family: mixed
+  support_activity: null
+  primary_output: AI-ready biological training datasets and large-scale data platform tooling
+  consumer: AI research teams and scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: As a Senior Staff Data Engineer at Biohub, you'll be designing systems that ingest data from public repositories, transform heterogeneous biological formats
+  - tag: ai_ml_data
+    evidence: into AI-ready datasets, combine that with proprietary datasets, and deliver training datasets to researchers pushing the boundaries of what's possible in
+  - tag: quality_and_reliability
+    evidence: '- Improve pipeline reliability and observability, working toward 99%+ success rates without manual intervention'
+  - tag: ai_assisted_coding
+    evidence: We're a small team with significant resources and long time horizons. We use AI tools aggressively in our own work—Claude Code, agents for workflow automation,
+  duties:
+  - action: build
+    object: petabyte-scale genomic and imaging pipelines
+    evidence: '- Design and build data pipelines that process genomic and imaging data at petabyte scale'
+  - action: transform
+    object: heterogeneous biological formats into AI-ready datasets
+    evidence: As a Senior Staff Data Engineer at Biohub, you'll be designing systems that ingest data from public repositories, transform heterogeneous biological formats
+  - action: build
+    object: agent-based dataset curation and QC systems
+    evidence: '- Build agent-based systems for automated dataset curation, quality control, and workflow generation'
+  - action: create
+    object: data cataloging and registration tooling
+    evidence: '- Create tooling for data cataloging and registration that makes datasets discoverable and accessible'
+  - action: collaborate
+    object: with AI research teams on data specifications
+    evidence: '- Collaborate with AI Research teams to translate model requirements into data specifications, and with our scientists to integrate public and internal data'
+  - action: improve
+    object: pipeline reliability and observability
+    evidence: '- Improve pipeline reliability and observability, working toward 99%+ success rates without manual intervention'
+  - action: solve
+    object: performance and bandwidth challenges
+    evidence: '- Solve performance and bandwidth challenges with creative engineering'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience deploying distributed computing frameworks like Databricks, Spark, or Ray for large-scale data processing'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience deploying distributed computing frameworks like Databricks, Spark, or Ray for large-scale data processing'
+      alternative_group: alt1
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience deploying distributed computing frameworks like Databricks, Spark, or Ray for large-scale data processing'
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building and deploying large scale data platform solutions using infrastructure as code like Terraform or CDK'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud infrastructure (AWS preferred) and on prem infrastructure'
+      alternative_group: null
+  - name: FASTQ
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Background in computational biology, bioinformatics, or life sciences and experience with genomics datasets and formats (FASTQ, BAM, VCF) or'
+      alternative_group: alt2
+  - name: BAM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Background in computational biology, bioinformatics, or life sciences and experience with genomics datasets and formats (FASTQ, BAM, VCF) or'
+      alternative_group: alt2
+  - name: VCF
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Background in computational biology, bioinformatics, or life sciences and experience with genomics datasets and formats (FASTQ, BAM, VCF) or'
+      alternative_group: alt2
+  - name: OME-Zarr
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: imaging formats (OME-Zarr, HDF5)
+      alternative_group: alt3
+  - name: HDF5
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: imaging formats (OME-Zarr, HDF5)
+      alternative_group: alt3
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Improve pipeline reliability and observability, working toward 99%+ success rates without manual intervention'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Staff Data Engineer
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 12+ years of experience building reliable, operable data systems at petabyte scale'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12018304'
+  url: https://builtin.com/job/senior-staff-data-engineer/12018304
+  scraped_date: '2026-12-05'
+  raw_file: 12018304_Biohub_Senior_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-02'
+  valid_through: '2026-12-02T20:53:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Redwood, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: da1a013b875bbb173242dde1acdf2c086f26dee406a9298589ec611111aad67e
+  extracted_at: '2026-12-05T13:04:35Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

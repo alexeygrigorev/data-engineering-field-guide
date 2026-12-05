@@ -1,0 +1,132 @@
+company:
+  name: Tripledot Studios
+  focus: Mobile games developer with multiple studios and a large player base
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Join Tripledot Studios' central AI team to help build a game event data hub, bringing together data from multiple studios. This is a new senior role, with an
+  - '- Help build the game event data hub and ingest data from multiple studios.'
+  - '- Develop and orchestrate data ingestion, preparation, quality checks and backfills.'
+  - '- Centralize dataset metadata and data quality information using tools such as OpenMetadata, giving the team visibility into the health of its data assets.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Game event data hub pipelines with ingestion, quality checks and monitoring
+  consumer: Central AI team, ML pipelines, studio teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Help build the game event data hub and ingest data from multiple studios.'
+  - tag: quality_and_reliability
+    evidence: 'initial focus on data ingestion, preparation and quality: making sure the team knows the health of its data assets and can alert the right people when something'
+  - tag: governance_and_security
+    evidence: '- Centralize dataset metadata and data quality information using tools such as OpenMetadata, giving the team visibility into the health of its data assets.'
+  - tag: ai_ml_data
+    evidence: with their teams' patterns. Over time, you'll rotate into other areas of the team's work, including productionizing and maintaining machine learning pipelines.
+  duties:
+  - action: build
+    object: game event data hub ingestion
+    evidence: '- Help build the game event data hub and ingest data from multiple studios.'
+  - action: develop
+    object: ingestion, quality checks and backfills
+    evidence: '- Develop and orchestrate data ingestion, preparation, quality checks and backfills.'
+  - action: centralize
+    object: dataset metadata and quality info
+    evidence: '- Centralize dataset metadata and data quality information using tools such as OpenMetadata, giving the team visibility into the health of its data assets.'
+  - action: improve
+    object: pipeline monitoring and notifications
+    evidence: '- Improve monitoring and notifications so teams know when pipelines or data assets need attention.'
+  - action: coordinate
+    object: changes with studio data engineers
+    evidence: '- Coordinate changes with studio data engineers to keep shared solutions aligned with their needs and patterns.'
+  - action: maintain
+    object: production ML pipelines
+    evidence: '- Contribute to productionizing machine learning pipelines, monitoring them and making fixes as you rotate across the team''s responsibilities.'
+  skills:
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Kubernetes, Airflow, SQL and Spark.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Kubernetes, Airflow, SQL and Spark.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Kubernetes, Airflow, SQL and Spark.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Kubernetes, Airflow, SQL and Spark.'
+      alternative_group: null
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Centralize dataset metadata and data quality information using tools such as OpenMetadata, giving the team visibility into the health of its data assets.'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with change data capture or streaming.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with change data capture or streaming.'
+      alternative_group: null
+  - name: Kubeflow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of Kubeflow.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience building and operating data pipelines, including ingestion, preparation, data quality checks, backfills and orchestration.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Join Tripledot Studios' central AI team to help build a game event data hub, bringing together data from multiple studios. This is a new senior role, with an
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11568469'
+  url: https://builtin.com/job/senior-data-engineer/11568469
+  scraped_date: '2026-12-05'
+  raw_file: 11568469_Tripledot_Studios_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T10:09:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 453edf92b6e9e030dd0dc25b79376ac3eb7d766238d317446265f141038fe4fa
+  extracted_at: '2026-12-05T12:56:21Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

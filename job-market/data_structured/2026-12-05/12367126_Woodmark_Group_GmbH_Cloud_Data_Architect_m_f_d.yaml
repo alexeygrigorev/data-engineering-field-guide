@@ -1,0 +1,187 @@
+company:
+  name: Woodmark Group GmbH
+  focus: Consulting firm for AI, data and analytics
+position:
+  title: Cloud Data Architect (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - 'organization: As part of a DevOps team, you’ll independently develop cloud-based and on-premises data platforms and data supply processes.'
+  - 'Translating and Implementing Requirements: Based on business requirements, you’ll create technical data engineering concepts, implement them in code, and'
+  - implement client requirements in projects.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Cloud and on-premises data platforms and data supply processes for clients
+  consumer: Clients, business units and project stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: integrate them into overarching architectures. You’ll apply your knowledge of technologies and supporting tools (coding, ETL, data prep, streaming), data
+  - tag: modeling_and_metrics
+    evidence: '- a deep understanding of various data structures (relational, JSON, XML) and the ability to derive appropriate storage formats in layer models (3NF, Data'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Knowledge of multiple data storage technologies (SQL databases, data lakes, data lakehouses, document databases, node databases)'
+  - tag: streaming
+    evidence: '- a broad understanding of data engineering services and their seamless integration with other services such as streaming, machine learning, and reporting'
+  - tag: client_implementation
+    evidence: implement client requirements in projects.
+  duties:
+  - action: develop
+    object: cloud and on-prem data platforms
+    evidence: 'organization: As part of a DevOps team, you’ll independently develop cloud-based and on-premises data platforms and data supply processes.'
+  - action: create
+    object: technical data engineering concepts
+    evidence: 'Translating and Implementing Requirements: Based on business requirements, you’ll create technical data engineering concepts, implement them in code, and'
+  - action: implement
+    object: client project requirements
+    evidence: implement client requirements in projects.
+  - action: support
+    object: client proof-of-concepts
+    evidence: storage systems (Blob stores, SQL, NoSQL, document, and Node databases), and state-of-the-art modeling techniques to support clients with proof-of-concepts and
+  - action: manage
+    object: larger projects as technical project manager
+    evidence: 'Taking on Responsibility: You can independently execute and manage larger projects as a technical project manager. Drawing on your extensive experience, you’ll'
+  - action: guide
+    object: less experienced team members
+    evidence: set the direction for data engineering processes and help guide less experienced team members.
+  - action: coordinate
+    object: collaboration with architects and stakeholders
+    evidence: 'Teamwork as a Key to Success: Project-based coordination and collaboration with architects, business units, and decision-makers lead to the successful'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Comprehensive knowledge of SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills in Python, Java, or Scala, and familiarity with Spark'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills in Python, Java, or Scala, and familiarity with Spark'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills in Python, Java, or Scala, and familiarity with Spark'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Programming skills in Python, Java, or Scala, and familiarity with Spark'
+      alternative_group: null
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: understanding of data and in-depth knowledge of data transformation, particularly in the cloud using AWS Glue or Databricks.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: understanding of data and in-depth knowledge of data transformation, particularly in the cloud using AWS Glue or Databricks.
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: integrate them into overarching architectures. You’ll apply your knowledge of technologies and supporting tools (coding, ETL, data prep, streaming), data
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: AWS Data Pipelines
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: Amazon EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: Amazon EventBridge
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: AWS Step Functions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- advanced knowledge of workflow management systems such as Airflow, AWS Data Pipelines, EKS, Lambda, EventBridge, or Step Functions'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- a deep understanding of various data structures (relational, JSON, XML) and the ability to derive appropriate storage formats in layer models (3NF, Data'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- a deep understanding of various data structures (relational, JSON, XML) and the ability to derive appropriate storage formats in layer models (3NF, Data'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'What you bring to the tableProject experience: Since you already have at least three years of experience in data engineering, you have an excellent'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12367126'
+  url: https://builtin.com/job/cloud-data-architect-m-f-d/12367126
+  scraped_date: '2026-12-05'
+  raw_file: 12367126_Woodmark_Group_GmbH_Cloud_Data_Architect_m_f_d.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T11:10:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  - Berlin, Berlin, DEU
+  - Manica, MOZ
+  - Düsseldorf, North-Rhine-Westphalia, DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 844e69aaba8f7714f28ab61d4957769f94445d3d8bf2d1bb2b235d6a363c7ee8
+  extracted_at: '2026-12-05T13:14:50Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

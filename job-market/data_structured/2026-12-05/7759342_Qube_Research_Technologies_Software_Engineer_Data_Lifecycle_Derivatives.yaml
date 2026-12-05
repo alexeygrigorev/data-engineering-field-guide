@@ -1,0 +1,95 @@
+company:
+  name: Qube Research & Technologies
+  focus: Global quantitative and systematic investment manager across liquid asset classes
+position:
+  title: Software Engineer - Data & Lifecycle (Derivatives)
+  role_type: data_engineering
+  role_evidence:
+  - Be involved in the design and implementation of scalable, high-performance solutions for trade and position lifecycle automations for derivative products
+  - Ensure the availability and quality of reference data for different types of derivatives traded by QRT.
+  family: data_delivery
+  support_activity: null
+  primary_output: Lifecycle automation systems and reference data for derivative trade and positions
+  consumer: trading, research and front office teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: Ensure the availability and quality of reference data for different types of derivatives traded by QRT.
+  - tag: ingestion_and_integration
+    evidence: maintain reference data, handle internal and external reporting and generate reports for Front office use
+  duties:
+  - action: build
+    object: derivative lifecycle automation solutions
+    evidence: design and implementation of scalable, high-performance solutions for trade and position lifecycle automations for derivative products
+  - action: ensure
+    object: reference data quality and availability
+    evidence: Ensure the availability and quality of reference data for different types of derivatives traded by QRT.
+  - action: maintain
+    object: internal and external reporting
+    evidence: maintain reference data, handle internal and external reporting and generate reports for Front office use
+  - action: partner
+    object: with business stakeholders
+    evidence: Partner closely with a variety of stakeholders and maintain alignment with business needs.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python or C# is a plus but should be willing to pick up.
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python or C# is a plus but should be willing to pick up.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Familiarity with SQL and relational databases.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of testing as part of continuous delivery and integration pipelines.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 4+ years of work experience in a quantitative trading environment
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '7759342'
+  url: https://builtin.com/job/software-engineer-data-lifecycle-derivatives/7759342
+  scraped_date: '2026-12-05'
+  raw_file: 7759342_Qube_Research_Technologies_Software_Engineer_Data_Lifecycle_Derivatives.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-02'
+  valid_through: '2026-09-01T00:11:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dc2479aebe28193f58ada132070929b5826b1419de9831609ce7c9092cfa2554
+  extracted_at: '2026-12-05T12:17:01Z'
+  attempts: 2

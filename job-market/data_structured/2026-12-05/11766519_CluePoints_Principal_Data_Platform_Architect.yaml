@@ -1,0 +1,139 @@
+company:
+  name: CluePoints
+  focus: Clinical trial risk-based quality management and data quality software
+position:
+  title: Principal Data Platform Architect
+  role_type: data_engineering
+  role_evidence:
+  - '- Own the design of the CluePoints data layer and build it hands-on, writing production code alongside the squad.'
+  - 'insights. This is a hands-on, player-coach role: you’ll own the design of the CluePoints data layer and build it with the squad. You’ll report to our GM, with a'
+  - '- Deliver a versioned, auditable query interface for our applications, with lineage and attributable change built in.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A metadata-driven data layer platform with a versioned, auditable query interface
+  consumer: Internal applications and the engineering squad building on it
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design a metadata-driven schema with a stable spine that absorbs change without breaking the applications built on it.'
+  - tag: governance_and_security
+    evidence: '• Audit-grade thinking: data lineage, versioning and attributable change, in any regulated domain.'
+  - tag: ai_assisted_coding
+    evidence: '- Set the squad’s engineering and AI-first practices, using AI tools with clear verification and evaluation.'
+  - tag: ai_ml_data
+    evidence: We’re looking for a Principal Architect to join our Data Layer squad and contribute to our mission of transforming clinical research through data-driven
+  duties:
+  - action: own and build
+    object: CluePoints data layer
+    evidence: '- Own the design of the CluePoints data layer and build it hands-on, writing production code alongside the squad.'
+  - action: design
+    object: metadata-driven schema
+    evidence: '- Design a metadata-driven schema with a stable spine that absorbs change without breaking the applications built on it.'
+  - action: build
+    object: semantic tier for study fields
+    evidence: '- Build a semantic tier that maps study fields to concepts, keeping structure and meaning cleanly separate.'
+  - action: deliver
+    object: versioned auditable query interface
+    evidence: '- Deliver a versioned, auditable query interface for our applications, with lineage and attributable change built in.'
+  - action: set
+    object: squad engineering and AI-first practices
+    evidence: '- Set the squad’s engineering and AI-first practices, using AI tools with clear verification and evaluation.'
+  - action: coach
+    object: engineers through code and design
+    evidence: '- Coach engineers through code and design, and partner with our GM and VP Engineering on direction.'
+  skills:
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '• Audit-grade thinking: data lineage, versioning and attributable change, in any regulated domain.'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Uses AI tools in day-to-day delivery with explicit verification and evaluation of the output.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: • Visible hands-on work, such as recent open-source commits, contributions to projects like OpenLineage, DataHub, Iceberg, HAPI FHIR or OHDSI, or conference
+      alternative_group: null
+  - name: DataHub
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Visible hands-on work, such as recent open-source commits, contributions to projects like OpenLineage, DataHub, Iceberg, HAPI FHIR or OHDSI, or conference
+      alternative_group: null
+  - name: OpenLineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Visible hands-on work, such as recent open-source commits, contributions to projects like OpenLineage, DataHub, Iceberg, HAPI FHIR or OHDSI, or conference
+      alternative_group: null
+  - name: FHIR
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • Familiarity with clinical and health data standards such as CDISC, ODM, FHIR or OMOP, or with GxP and 21 CFR Part 11 (clinical knowledge can be learned on the
+      alternative_group: null
+  - name: OMOP
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • Familiarity with clinical and health data standards such as CDISC, ODM, FHIR or OMOP, or with GxP and 21 CFR Part 11 (clinical knowledge can be learned on the
+      alternative_group: null
+  - name: CDISC
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • Familiarity with clinical and health data standards such as CDISC, ODM, FHIR or OMOP, or with GxP and 21 CFR Part 11 (clinical knowledge can be learned on the
+      alternative_group: null
+  - name: ODM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • Familiarity with clinical and health data standards such as CDISC, ODM, FHIR or OMOP, or with GxP and 21 CFR Part 11 (clinical knowledge can be learned on the
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: • Experience of multi-tenant SaaS with strong data segregation.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Platform Architect
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11766519'
+  url: https://builtin.com/job/principal-data-platform-architect/11766519
+  scraped_date: '2026-12-05'
+  raw_file: 11766519_CluePoints_Principal_Data_Platform_Architect.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-20'
+  valid_through: '2026-11-19T13:10:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 19e06dc8513f2640cf83d42667b27838c2539cf199b5fa415e6c308b34048ec1
+  extracted_at: '2026-12-05T13:01:02Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

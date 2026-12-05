@@ -1,0 +1,226 @@
+company:
+  name: Palmetto Clean Technology
+  focus: Consumer home energy platform for solar and energy services
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'You will own the technical design of the data platform that powers Palmetto''s products, partners, and AI agents. Our data spans the whole customer journey:'
+  - This is a high-leverage individual-contributor role. You'll set technical direction, write foundational code, and work closely with core platform and product
+  - '- Model the business. Build and own data products that deliver trustworthy data, from bronze to gold, for analysts, engineers, product teams, partners, and AI'
+  - '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Governed data platform and semantic data products with secure access paths
+  consumer: analysts, engineers, product teams, partners, AI agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: sales, lending, installation, interconnection, and years of system production. You will turn it into one governed, trustworthy view of the business, with each
+  - tag: ingestion_and_integration
+    evidence: '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+  - tag: governance_and_security
+    evidence: '- Build governance in. Treat classification, masking, access policy, and change control as code, and prepare the platform for SOC 2 and related compliance'
+  - tag: quality_and_reliability
+    evidence: '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+  - tag: ai_ml_data
+    evidence: '- Make data agent-ready. Shape the semantic context, documentation, and interfaces that let agents answer from governed definitions, with answers that trace'
+  - tag: ai_assisted_coding
+    evidence: '- Demonstrated agentic engineering beyond prompting: you run coding agents in loops checked by specs and tests, and stay curious about new tools.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Strong database fundamentals in a modern analytical warehouse (e.g., Snowflake, BigQuery): schema design, query plans, distributed computing.'
+  - tag: operational_data_serving
+    evidence: '- Build the access path. Design and operate the secure, authorized, low-latency interface through which products, partners, and agents consume data.'
+  duties:
+  - action: own
+    object: data platform technical design
+    evidence: 'You will own the technical design of the data platform that powers Palmetto''s products, partners, and AI agents. Our data spans the whole customer journey:'
+  - action: build
+    object: data products from bronze to gold
+    evidence: '- Model the business. Build and own data products that deliver trustworthy data, from bronze to gold, for analysts, engineers, product teams, partners, and AI'
+  - action: define
+    object: semantic context for agents
+    evidence: '- Make data agent-ready. Shape the semantic context, documentation, and interfaces that let agents answer from governed definitions, with answers that trace'
+  - action: implement
+    object: governance as code and compliance readiness
+    evidence: '- Build governance in. Treat classification, masking, access policy, and change control as code, and prepare the platform for SOC 2 and related compliance'
+  - action: operate
+    object: ingestion and orchestration pipelines
+    evidence: '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+  - action: design
+    object: secure low-latency data access interface
+    evidence: '- Build the access path. Design and operate the secure, authorized, low-latency interface through which products, partners, and agents consume data.'
+  - action: mentor
+    object: teammates and engineering standards
+    evidence: '- Raise the bar. Review code, mentor teammates, and give engineering teams templates and CI checks to ship trusted data.'
+  - action: partner
+    object: with finance, operations, product and engineering
+    evidence: '- Communicate. Partner with finance, operations, product and engineering to understand how their data requirements are evolving.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep experience in SQL and Python.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep experience in SQL and Python.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong database fundamentals in a modern analytical warehouse (e.g., Snowflake, BigQuery): schema design, query plans, distributed computing.'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong database fundamentals in a modern analytical warehouse (e.g., Snowflake, BigQuery): schema design, query plans, distributed computing.'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with dbt or an adjacent transformation framework (e.g., SQLMesh, Dataform).'
+      alternative_group: alt1
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with dbt or an adjacent transformation framework (e.g., SQLMesh, Dataform).'
+      alternative_group: alt2
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with dbt or an adjacent transformation framework (e.g., SQLMesh, Dataform).'
+      alternative_group: alt3
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with ETL orchestration (e.g., Fivetran, Airflow).'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with ETL orchestration (e.g., Fivetran, Airflow).'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with ETL orchestration (e.g., Fivetran, Airflow).'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code and container orchestration on a major cloud (AWS, GCP, or Azure).'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code and container orchestration on a major cloud (AWS, GCP, or Azure).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code and container orchestration on a major cloud (AWS, GCP, or Azure).'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code and container orchestration on a major cloud (AWS, GCP, or Azure).'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code and container orchestration on a major cloud (AWS, GCP, or Azure).'
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and run pipelines. Operate ingestion and orchestration as code, with CI/CD, observability, alerting, and SLAs.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of API design, authentication and authorization (e.g., OAuth/OIDC, RBAC), and PII handling.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Build governance in. Treat classification, masking, access policy, and change control as code, and prepare the platform for SOC 2 and related compliance'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of reporting tools such as Looker and Hex is a plus'
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of reporting tools such as Looker and Hex is a plus'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: '- 8+ years in data engineering, including time at a Staff or lead level owning a platform used by multiple teams.'
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years in data engineering, including time at a Staff or lead level owning a platform used by multiple teams.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11920839'
+  url: https://builtin.com/job/staff-data-engineer/11920839
+  scraped_date: '2026-12-05'
+  raw_file: 11920839_Palmetto_Clean_Technology_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T18:29:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f70b32654c5fb4313ba0551164d9a66a08c01dc6ebd25f958d97889a8fc20d78
+  extracted_at: '2026-12-05T13:07:15Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

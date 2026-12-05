@@ -1,0 +1,184 @@
+company:
+  name: Scalable Capital
+  focus: digital investment and banking platform for European retail investors
+position:
+  title: (Senior) Data Engineer (m/f/x)
+  role_type: data_engineering
+  role_evidence:
+  - building and maintaining robust data pipelines, making critical data available to various stakeholders throughout the company
+  - Develop the scalable, cloud-based data platform essential to our data-driven company
+  - Prepare and clean structured and unstructured data and develop high-quality data models for reporting, advanced analytics, and AI use cases
+  family: mixed
+  support_activity: null
+  primary_output: AWS data platform, lakehouse and data pipelines for reporting, analytics and AI
+  consumer: internal stakeholders, analytics, regulatory reporting and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: ingesting data from our internal backend services as well as from third parties
+  - tag: warehousing_and_lakehouse
+    evidence: Extend our lakehouse integrating data for regulatory use cases
+  - tag: modeling_and_metrics
+    evidence: develop high-quality data models for reporting, advanced analytics, and AI use cases
+  - tag: quality_and_reliability
+    evidence: Design and implement testing and monitoring components to ensure the accuracy, reliability, and performance of data pipelines
+  - tag: ai_ml_data
+    evidence: data models for reporting, advanced analytics, and AI use cases
+  - tag: streaming
+    evidence: Experience with data streaming technologies like Kafka, Kinesis, Flink and Spark Streaming is a plus
+  - tag: governance_and_security
+    evidence: Advanced knowledge about cloud networking & security (AWS IAM, VPC, Security Groups, ...)
+  duties:
+  - action: develop
+    object: cloud-based data platform
+    evidence: Develop the scalable, cloud-based data platform essential to our data-driven company
+  - action: shape
+    object: AWS data ingestion solution
+    evidence: Shape an AWS-based data processing solution, ingesting data from our internal backend services as well as from third parties
+  - action: extend
+    object: lakehouse for regulatory and decision-making use cases
+    evidence: Extend our lakehouse integrating data for regulatory use cases and empowering various teams in decision-making
+  - action: prepare
+    object: structured and unstructured data and data models
+    evidence: Prepare and clean structured and unstructured data and develop high-quality data models for reporting, advanced analytics, and AI use cases
+  - action: design
+    object: testing and monitoring components
+    evidence: Design and implement testing and monitoring components to ensure the accuracy, reliability, and performance of data pipelines
+  - action: share
+    object: data engineering best practices
+    evidence: share your expertise best practices within the company
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience designing and operating data pipelines in AWS with services like S3, Athena, DMS and Glue
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience designing and operating data pipelines in AWS with services like S3, Athena, DMS and Glue
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: with services like S3, Athena, DMS and Glue
+      alternative_group: null
+  - name: DMS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: with services like S3, Athena, DMS and Glue
+      alternative_group: null
+  - name: Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: with services like S3, Athena, DMS and Glue
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Excellent SQL skills, including advanced concepts such as window functions
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: experience with dbt is a plus
+      alternative_group: null
+  - name: AWS IAM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Advanced knowledge about cloud networking & security (AWS IAM, VPC, Security Groups, ...)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficient and experienced with Infrastructure as Code, ideally Terraform
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python, ideally including Airflow and data processing frameworks such as PySpark
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: ideally including Airflow and data processing frameworks such as PySpark
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: data processing frameworks such as PySpark
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data streaming technologies like Kafka, Kinesis, Flink and Spark Streaming is a plus
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data streaming technologies like Kafka, Kinesis, Flink and Spark Streaming is a plus
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data streaming technologies like Kafka, Kinesis, Flink and Spark Streaming is a plus
+      alternative_group: null
+  - name: Spark Streaming
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data streaming technologies like Kafka, Kinesis, Flink and Spark Streaming is a plus
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: develop high-quality data models for reporting, advanced analytics, and AI use cases
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: (Senior) Data Engineer (m/f/x)
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: University degree in computer science, mathematics, natural sciences, or a similar field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10436920'
+  url: https://builtin.com/job/senior-data-engineer-m-f-x/10436920
+  scraped_date: '2026-12-05'
+  raw_file: 10436920_Scalable_Capital_Senior_Data_Engineer_m_f_x.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:11:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e69d8891e6bf487b08f76d26028a1e6454964ae6db667be848984e978859b5d2
+  extracted_at: '2026-12-05T12:32:34Z'
+  attempts: 1

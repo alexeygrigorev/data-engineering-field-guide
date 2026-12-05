@@ -1,0 +1,213 @@
+company:
+  name: Blackstone
+  focus: Alternative asset management firm investing across real estate, private equity, credit and other strategies
+position:
+  title: BXTI, Site Reliability Engineer - Data, Cloud & Developer Experience
+  role_type: other
+  role_evidence:
+  - Blackstone’s Site Reliability Engineering team is responsible for improving the reliability of systems and services to meet the needs of the business. This is
+  - This position involves the selection, implementation, and maintenance of key observability tooling. It requires ongoing evaluation of the firm’s needs in
+  - '- Participate in on-call rotations and respond to system incidents to ensure service availability and minimize operational impact'
+  family: null
+  support_activity: null
+  primary_output: Reliable, observable services and platforms with monitoring, alerting, and incident response
+  consumer: Development and engineering teams, service owners, business users
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Ensuring monitoring and alerting that reflects the reliability of services for users and enables effective on-call operations'
+  - tag: ai_assisted_coding
+    evidence: '- Make effective use of coding assistants and chat models (Anthropic, Open AI)'
+  duties:
+  - action: maintain
+    object: observability tooling
+    evidence: This position involves the selection, implementation, and maintenance of key observability tooling. It requires ongoing evaluation of the firm’s needs in
+  - action: implement
+    object: instrumentation and performance insights
+    evidence: '- Implement instrumentation and provide comprehensive performance insights to service owners'
+  - action: ensure
+    object: monitoring and alerting
+    evidence: '- Ensuring monitoring and alerting that reflects the reliability of services for users and enables effective on-call operations'
+  - action: respond
+    object: system incidents and on-call
+    evidence: '- Participate in on-call rotations and respond to system incidents to ensure service availability and minimize operational impact'
+  - action: practice
+    object: disaster recovery
+    evidence: continuous improvement. We achieve the requisite reliability of services using clear definitions and measurable targets. We plan for and practice recovery from
+  - action: guide
+    object: postmortem process
+    evidence: disaster scenarios and respond in real time to incidents. We guide the postmortem process in order to mitigate risks, prevent future disruptions, and improve
+  - action: automate
+    object: SRE systems
+    evidence: '- Using automation to manage, maintain, and scale SRE systems with minimal human intervention'
+  - action: promote
+    object: SRE standards and methodologies
+    evidence: '- Provide technical leadership in the understanding and adoption of SRE methodologies across the firm'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Ability to write automation scripts, as well as read and troubleshoot code (Python, C#, Typescript, etc.),'
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Ability to write automation scripts, as well as read and troubleshoot code (Python, C#, Typescript, etc.),'
+      alternative_group: alt1
+  - name: Typescript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Ability to write automation scripts, as well as read and troubleshoot code (Python, C#, Typescript, etc.),'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency with public cloud providers (strong AWS experience required, preferred Azure experience)'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with public cloud providers (strong AWS experience required, preferred Azure experience)'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Configuration as code, infrastructure management, and CI/CD tooling (Terraform, Puppet, Gitlab CI)'
+      alternative_group: alt2
+  - name: Puppet
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Configuration as code, infrastructure management, and CI/CD tooling (Terraform, Puppet, Gitlab CI)'
+      alternative_group: alt2
+  - name: Gitlab CI
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Configuration as code, infrastructure management, and CI/CD tooling (Terraform, Puppet, Gitlab CI)'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Configuration as code, infrastructure management, and CI/CD tooling (Terraform, Puppet, Gitlab CI)'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hand on experience with Docker and container schedulers including AWS ECS & EKS'
+      alternative_group: null
+  - name: AWS ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hand on experience with Docker and container schedulers including AWS ECS & EKS'
+      alternative_group: null
+  - name: AWS EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hand on experience with Docker and container schedulers including AWS ECS & EKS'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hand on experience with Docker and container schedulers including AWS ECS & EKS'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with observability tools (Grafana, Prometheus, Splunk, etc)'
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with observability tools (Grafana, Prometheus, Splunk, etc)'
+      alternative_group: null
+  - name: Splunk
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with observability tools (Grafana, Prometheus, Splunk, etc)'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: solve new problems as they arise, deploy and maintain observability systems and pipelines, mature the operations and support of services and platforms, and
+      alternative_group: null
+  - name: Anthropic
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Make effective use of coding assistants and chat models (Anthropic, Open AI)'
+      alternative_group: alt3
+  - name: Open AI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Make effective use of coding assistants and chat models (Anthropic, Open AI)'
+      alternative_group: alt3
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Excellent troubleshooting skills for Linux, Windows, and Networking'
+      alternative_group: null
+  - name: Windows
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Excellent troubleshooting skills for Linux, Windows, and Networking'
+      alternative_group: null
+  - name: Networking
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Excellent troubleshooting skills for Linux, Windows, and Networking'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11676645'
+  url: https://builtin.com/job/bxti-site-reliability-engineer-data-cloud-developer-experience/11676645
+  scraped_date: '2026-12-05'
+  raw_file: 11676645_Blackstone_BXTI_Site_Reliability_Engineer_Data_Cloud_Developer_Experience.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-14'
+  valid_through: '2026-11-13T14:49:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e9262095579d8f404f4a6102333f947c51e6ddbfcd4e4e9638297311b3bf6537
+  extracted_at: '2026-12-05T12:58:02Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

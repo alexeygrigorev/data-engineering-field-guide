@@ -1,0 +1,128 @@
+company:
+  name: Rogo
+  focus: AI products for investment banks and investment firms
+position:
+  title: 'Data Engineer: Analytics'
+  role_type: data_engineering
+  role_evidence:
+  - 'Own analytics infrastructure: the ETL pipelines, Snowflake, dbt models, orchestration, and the reliability of all of it.'
+  - We’re hiring a Data Engineer to take full ownership of our Analytics infrastructure and build it into something that scales confidently with the company.
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Analytics infrastructure: ETL pipelines, dbt models, and KPI definitions'
+  consumer: internal analytics and product teams, enterprise customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Own analytics infrastructure: the ETL pipelines, Snowflake, dbt models, orchestration, and the reliability of all of it.'
+  - tag: modeling_and_metrics
+    evidence: 'Own core KPIs: the definitions, the pipelines that produce them, and the documentation that makes them legible.'
+  - tag: warehousing_and_lakehouse
+    evidence: Deep SQL proficiency and fluency in a modern cloud data warehouse (Snowflake preferred)
+  - tag: quality_and_reliability
+    evidence: design and run the evaluation and testing layer for our agentic analytics surfaces
+  - tag: ai_ml_data
+    evidence: internal agents that answer thousands of questions a quarter, and the customer-facing analytics our enterprise admins rely on
+  duties:
+  - action: own
+    object: analytics ETL pipelines and warehouse
+    evidence: 'Own analytics infrastructure: the ETL pipelines, Snowflake, dbt models, orchestration, and the reliability of all of it.'
+  - action: design
+    object: evaluation and testing layer for analytics agents
+    evidence: 'Analytics evals: design and run the evaluation and testing layer for our agentic analytics surfaces'
+  - action: own
+    object: core KPI definitions and pipelines
+    evidence: 'Own core KPIs: the definitions, the pipelines that produce them, and the documentation that makes them legible.'
+  - action: optimize
+    object: refresh cadence and partitioning strategies
+    evidence: partitioning strategies, incremental model design, storage tiering, etc.
+  - action: partner
+    object: turn analytics infrastructure into product features
+    evidence: 'Turn internal work into product: partner with engineering and product where our analytics infrastructure becomes a customer-facing feature.'
+  - action: own
+    object: a domain of analytics work
+    evidence: 'Pick up a lane of analytics work: as the foundation solidifies, take a domain of your own and go deep'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep SQL proficiency and fluency in a modern cloud data warehouse (Snowflake preferred)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep SQL proficiency and fluency in a modern cloud data warehouse (Snowflake preferred)
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Own analytics infrastructure: the ETL pipelines, Snowflake, dbt models, orchestration, and the reliability of all of it.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Hands-on dbt experience: models, tests, macros, incremental strategies, and a real point of view on what makes a well-structured transformation layer.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python for pipeline and transformation work, and comfort with orchestration and modern ETL tooling.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong Python for pipeline and transformation work, and comfort with orchestration and modern ETL tooling.
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Salesforce, Intercom, or usage-based billing data models (Metronome or similar).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Salesforce, Intercom, or usage-based billing data models (Metronome or similar).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional experience in data engineering, analytics engineering, or a closely related role
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9947999'
+  url: https://builtin.com/job/analytics-engineer/9947999
+  scraped_date: '2026-12-05'
+  raw_file: 9947999_Rogo_Data_Engineer_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:17:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1842af6825b5f34debf3afc204949af807c5279a8d5ab0fc1746ea8173e3abee
+  extracted_at: '2026-12-05T12:25:26Z'
+  attempts: 3

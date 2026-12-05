@@ -1,0 +1,150 @@
+company:
+  name: Immersive
+  focus: cyber resilience training and readiness platform
+position:
+  title: Senior Analytics Engineer - UK (Remote)
+  role_type: data_engineering
+  role_evidence:
+  - refactor analytical data models within our data warehouse.
+  - Design, build and maintain high quality datasets for engineers to build robust customer facing reporting
+  - Apply domain knowledge to develop semantic layers for business intelligence
+  family: data_delivery
+  support_activity: null
+  primary_output: analytical data models and datasets in the warehouse
+  consumer: engineers building customer-facing reporting and BI users
+  tags:
+  - tag: modeling_and_metrics
+    evidence: refactor analytical data models within our data warehouse.
+  - tag: warehousing_and_lakehouse
+    evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
+  - tag: quality_and_reliability
+    evidence: As a Senior Analytics Engineer within our team, you will lead initiatives on topics such as data quality, observability and model optimisation. Typical
+  duties:
+  - action: develop
+    object: analytical data models
+    evidence: refactor analytical data models within our data warehouse.
+  - action: maintain
+    object: high quality datasets
+    evidence: Design, build and maintain high quality datasets for engineers to build robust customer facing reporting
+  - action: build
+    object: semantic layers for BI
+    evidence: Apply domain knowledge to develop semantic layers for business intelligence
+  - action: mitigate
+    object: impact of upstream product changes
+    evidence: Collaborate closely with engineers to assess and mitigate the impact of upstream product changes
+  - action: lead
+    object: data quality and observability initiatives
+    evidence: As a Senior Analytics Engineer within our team, you will lead initiatives on topics such as data quality, observability and model optimisation. Typical
+  - action: mentor
+    object: junior engineers
+    evidence: Mentor junior engineers and, teaching them the SDLC process and engineering best practices
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt for data transformation layer
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with BI tooling such as Power BI or Looker
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with BI tooling such as Power BI or Looker
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure or GCP is a plus
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure or GCP is a plus
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure or GCP is a plus
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You are knowledgeable in data modelling, data access, and data storage techniques
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: You are proficient in transforming, testing, and documenting data while maintaining a robust data lineage.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You have experience following software engineering best practices like version control and continuous integration
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You have experience following software engineering best practices like version control and continuous integration
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer - UK (Remote)
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11751863'
+  url: https://builtin.com/job/senior-analytics-engineer-uk-remote/11751863
+  scraped_date: '2026-12-05'
+  raw_file: 11751863_Immersive_Senior_Analytics_Engineer_UK_Remote.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T17:17:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  - Bristol, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4a31e96c07cdaec291db5f1604f806205c2f5af69c933b1960915df480aac9ed
+  extracted_at: '2026-12-05T12:59:31Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

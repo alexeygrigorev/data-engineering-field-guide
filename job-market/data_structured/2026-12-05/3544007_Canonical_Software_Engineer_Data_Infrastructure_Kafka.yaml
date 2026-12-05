@@ -1,0 +1,166 @@
+company:
+  name: Canonical
+  focus: Open-source company publishing Ubuntu, building managed multi-cloud data solutions
+position:
+  title: Software Engineer - Data Infrastructure - Kafka
+  role_type: data_engineering
+  role_evidence:
+  - The data platform team is responsible for the automation of data platform operations, with the mission of managing and integrating Big Data platforms at scale.
+  - Write high-quality, idiomatic Python code to create new features
+  - This role is focused on the creation and automation of infrastructure features of data platforms
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Automation and infrastructure features for managed data platform operations
+  consumer: Internal Canonical teams and enterprise customers using managed data platforms
+  tags:
+  - tag: operational_data_serving
+    evidence: This includes ensuring fault-tolerant replication, TLS, installation, backups and much more
+  - tag: self_service_platform
+    evidence: intend to deliver the world's best automation solution for delivering managed data platforms
+  duties:
+  - action: build
+    object: infrastructure features for data platforms
+    evidence: Write high-quality, idiomatic Python code to create new features
+  - action: automate
+    object: data platform operations
+    evidence: ensuring fault-tolerant replication, TLS, installation, backups and much more
+  - action: debug
+    object: issues with upstream communities
+    evidence: Debug issues and interact with upstream communities publicly
+  - action: provide
+    object: domain expertise on data systems
+    evidence: provides domain-specific expertise on the actual data system to other teams within Canonical
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proven hands-on experience in software development using Python
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proven hands-on experience in distributed systems, such as Kafka and Spark
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proven hands-on experience in distributed systems, such as Kafka and Spark
+      alternative_group: alt1
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing other data platform technologies, SQL (MySQL, PostgreSQL, Oracle, etc)
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing other data platform technologies, SQL (MySQL, PostgreSQL, Oracle, etc)
+      alternative_group: alt2
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing other data platform technologies, SQL (MySQL, PostgreSQL, Oracle, etc)
+      alternative_group: alt2
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: and/or NoSQL (MongoDB, Redis, ElasticSearch, etc), similar to DBA level expertise
+      alternative_group: alt3
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: and/or NoSQL (MongoDB, Redis, ElasticSearch, etc), similar to DBA level expertise
+      alternative_group: alt3
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: and/or NoSQL (MongoDB, Redis, ElasticSearch, etc), similar to DBA level expertise
+      alternative_group: alt3
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Linux systems administration, package management, and infrastructure operations
+      alternative_group: null
+  - name: OpenStack
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with the public cloud or a private cloud solution like OpenStack
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with operating Kubernetes clusters and a belief that it can be used for serious persistent data services
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Have a Bachelor’s or equivalent in Computer Science, STEM, or a similar degree
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '3544007'
+  url: https://builtin.com/job/software-engineer-data-infrastructure-kafka/3544007
+  scraped_date: '2026-12-05'
+  raw_file: 3544007_Canonical_Software_Engineer_Data_Infrastructure_Kafka.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8f5b453272ff01b1b212e0d6082b6b4ef95f2d8fa3a2abb7ceed6a4b5a850074
+  extracted_at: '2026-12-05T12:13:37Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt2'

@@ -1,0 +1,106 @@
+company:
+  name: Actively AI
+  focus: AI revenue agents that research accounts and advance sales opportunities
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own internal metrics, dashboards, and reporting across product, GTM, and usage
+  - Translate messy, real-world data into clean, structured inputs for our reasoning agents
+  - Define and evolve our analytics stack — dbt, Snowflake, Mode, etc. — with an eye toward speed and clarity
+  family: data_delivery
+  support_activity: null
+  primary_output: Internal data and analytics platform with metrics, pipelines, and agent-ready inputs
+  consumer: Founders, engineering, GTM teams, and AI agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Own internal metrics, dashboards, and reporting across product, GTM, and usage
+  - tag: warehousing_and_lakehouse
+    evidence: Define and evolve our analytics stack — dbt, Snowflake, Mode, etc.
+  - tag: ai_ml_data
+    evidence: Translate messy, real-world data into clean, structured inputs for our reasoning agents
+  - tag: quality_and_reliability
+    evidence: Build systems to track, analyze, and interpret key signals across the customer and product journey
+  duties:
+  - action: own
+    object: internal metrics and dashboards
+    evidence: Own internal metrics, dashboards, and reporting across product, GTM, and usage
+  - action: build
+    object: signal tracking systems
+    evidence: Build systems to track, analyze, and interpret key signals across the customer and product journey
+  - action: implement
+    object: internal insight sensors
+    evidence: Help design and implement internal “sensors” to uncover buried insights
+  - action: transform
+    object: raw data into agent inputs
+    evidence: Translate messy, real-world data into clean, structured inputs for our reasoning agents
+  - action: define
+    object: analytics stack
+    evidence: Define and evolve our analytics stack — dbt, Snowflake, Mode, etc. — with an eye toward speed and clarity
+  - action: collaborate
+    object: cross-functional priorities
+    evidence: Work cross-functionally with founders, engineering, and forward-deployed teams to prioritize and act on what matters
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Comfortable with both SQL and Python, and fluent in the modern data stack
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Comfortable with both SQL and Python, and fluent in the modern data stack
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Define and evolve our analytics stack — dbt, Snowflake, Mode, etc.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Define and evolve our analytics stack — dbt, Snowflake, Mode, etc.
+      alternative_group: null
+  - name: Mode
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Define and evolve our analytics stack — dbt, Snowflake, Mode, etc.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9858787'
+  url: https://builtin.com/job/data-engineer/9858787
+  scraped_date: '2026-12-05'
+  raw_file: 9858787_Actively_AI_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:15:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 309ad1b9839e2e11c05a82b6ed0ebff8ddf384fb4ca101172098f1061ecf2e78
+  extracted_at: '2026-12-05T12:24:13Z'
+  attempts: 1

@@ -1,0 +1,125 @@
+company:
+  name: Baseten
+  focus: AI model inference infrastructure platform for AI companies
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - build and scale Baseten’s internal data platform
+  - transforming raw product and business data into reliable datasets that power decision-making
+  - Develop and orchestrate batch and streaming data pipelines
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models, pipelines and reliable datasets powering internal analytics
+  consumer: Product, Engineering, Finance, Marketing, and Sales teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design and maintain core data models and semantic layers
+  - tag: streaming
+    evidence: Develop and orchestrate batch and streaming data pipelines
+  - tag: warehousing_and_lakehouse
+    evidence: pipelines, and analytics infrastructure
+  - tag: quality_and_reliability
+    evidence: Ensure data reliability and quality through testing, documentation, and governance
+  - tag: self_service_platform
+    evidence: Enable self-service analytics through agents and tools
+  - tag: ai_ml_data
+    evidence: working with AI inference, infrastructure, and observability data
+  duties:
+  - action: design
+    object: core data models and semantic layers
+    evidence: Design and maintain core data models and semantic layers
+  - action: develop
+    object: batch and streaming pipelines
+    evidence: Develop and orchestrate batch and streaming data pipelines using technologies such as Apache Beam, Kafka, Airflow
+  - action: analyze
+    object: inference and infrastructure telemetry
+    evidence: Analyze inference and infrastructure telemetry, including data from OpenTelemetry, Grafana
+  - action: define
+    object: company-wide metrics
+    evidence: Define and maintain company-wide metrics across product usage, performance, and customer lifecycle
+  - action: enable
+    object: self-service analytics
+    evidence: Enable self-service analytics through agents and tools, with well-structured semantic layers and context
+  - action: ensure
+    object: data reliability and quality
+    evidence: Ensure data reliability and quality through testing, documentation, and governance
+  skills:
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Develop and orchestrate batch and streaming data pipelines using technologies such as Apache Beam, Kafka, Airflow
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Develop and orchestrate batch and streaming data pipelines using technologies such as Apache Beam, Kafka, Airflow
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Develop and orchestrate batch and streaming data pipelines using technologies such as Apache Beam, Kafka, Airflow
+      alternative_group: alt1
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Analyze inference and infrastructure telemetry, including data from OpenTelemetry, Grafana
+      alternative_group: null
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Analyze inference and infrastructure telemetry, including data from OpenTelemetry, Grafana
+      alternative_group: null
+  - name: Prophet
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Application of forecasting and predictive modeling (e.g., ARIMA, Prophet) to business processes
+      alternative_group: alt2
+  - name: ARIMA
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Application of forecasting and predictive modeling (e.g., ARIMA, Prophet) to business processes
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8795035'
+  url: https://builtin.com/job/data-engineer/8795035
+  scraped_date: '2026-12-05'
+  raw_file: 8795035_Baseten_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:15:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 17686182138ed5637edc3be1742c03560dc6f136d11865f789394bbb036aa60b
+  extracted_at: '2026-12-05T12:20:42Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Beam' mapped to 'Beam'

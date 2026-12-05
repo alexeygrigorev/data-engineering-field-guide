@@ -1,0 +1,284 @@
+company:
+  name: Revance
+  focus: aesthetics, skincare and therapeutics products company
+position:
+  title: Technical Lead, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - transforms source information into trusted data for reporting, analytics, and AI. This hands-on technical leadership role will guide integration and data
+  - '- Design and build scalable ETL/ELT pipelines from source systems into Snowflake using Azure Data Factory (ADF), ADLS Gen2, Snowflake OpenFlow, Snowpipe, and'
+  - '- Own solution architecture and technical design for integrations and data pipelines while writing production code alongside the team.'
+  family: mixed
+  support_activity: null
+  primary_output: Enterprise integrations and trusted data pipelines into Snowflake
+  consumer: reporting, analytics, data science and AI use cases
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design real-time synchronization, bulk data loads, and change data capture patterns.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design data models and warehouse layers (raw, curated, and analytics-ready) using dimensional modeling and modern data architecture practices.'
+  - tag: modeling_and_metrics
+    evidence: '- Design data models and warehouse layers (raw, curated, and analytics-ready) using dimensional modeling and modern data architecture practices.'
+  - tag: ai_ml_data
+    evidence: '- Build datasets, feature pipelines, and data products for AI and ML use cases, including lead scoring, Next Best Action, churn prediction, and personalization.'
+  - tag: quality_and_reliability
+    evidence: '- Implement robust error handling, retries, logging, alerting through Azure Monitor, and reconciliation processes.'
+  - tag: governance_and_security
+    evidence: '- Secure integrations using Azure Key Vault, Managed Identity, OAuth 2.0, and other Azure security services.'
+  duties:
+  - action: lead
+    object: Azure enterprise integrations
+    evidence: '- Lead the design, development, and delivery of enterprise integrations on Microsoft Azure using Logic Apps, Azure Functions, and API Management.'
+  - action: build
+    object: REST and SOAP APIs
+    evidence: '- Build and maintain secure, scalable REST and SOAP APIs to exchange data with Salesforce OCE (Orchestrated Customer Engagement), other CRM platforms, and ERP'
+  - action: design
+    object: CDC and bulk load patterns
+    evidence: '- Design real-time synchronization, bulk data loads, and change data capture patterns.'
+  - action: build
+    object: ETL/ELT pipelines into Snowflake
+    evidence: '- Design and build scalable ETL/ELT pipelines from source systems into Snowflake using Azure Data Factory (ADF), ADLS Gen2, Snowflake OpenFlow, Snowpipe, and'
+  - action: design
+    object: warehouse data models and layers
+    evidence: '- Design data models and warehouse layers (raw, curated, and analytics-ready) using dimensional modeling and modern data architecture practices.'
+  - action: develop
+    object: SQL and Snowpark transformations
+    evidence: '- Develop transformations with SQL and Snowpark Python, and orchestrate workflows with ADF or similar tools.'
+  - action: build
+    object: AI/ML feature pipelines and data products
+    evidence: '- Build datasets, feature pipelines, and data products for AI and ML use cases, including lead scoring, Next Best Action, churn prediction, and personalization.'
+  - action: own
+    object: solution architecture while writing production code
+    evidence: '- Own solution architecture and technical design for integrations and data pipelines while writing production code alongside the team.'
+  - action: mentor
+    object: engineers via reviews and pairing
+    evidence: '- Mentor engineers through code reviews, design reviews, and pairing, and help raise the team’s technical standards.'
+  - action: set
+    object: CI/CD pipelines and engineering standards
+    evidence: '- Set engineering standards, coding practices, and CI/CD pipelines using Azure DevOps or GitHub Actions for integrations and data pipelines.'
+  - action: own
+    object: production support and reliability
+    evidence: '- Own production support by monitoring, troubleshooting, and continuously improving reliability.'
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in Azure integration and data services, including Logic Apps, Azure Functions, API Management, ADF, ADLS Gen2, Key Vault, and Azure'
+      alternative_group: null
+  - name: Logic Apps
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Lead the design, development, and delivery of enterprise integrations on Microsoft Azure using Logic Apps, Azure Functions, and API Management.'
+      alternative_group: null
+  - name: Azure Functions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in Azure integration and data services, including Logic Apps, Azure Functions, API Management, ADF, ADLS Gen2, Key Vault, and Azure'
+      alternative_group: null
+  - name: API Management
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in Azure integration and data services, including Logic Apps, Azure Functions, API Management, ADF, ADLS Gen2, Key Vault, and Azure'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build scalable ETL/ELT pipelines from source systems into Snowflake using Azure Data Factory (ADF), ADLS Gen2, Snowflake OpenFlow, Snowpipe, and'
+      alternative_group: null
+  - name: ADLS Gen2
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in Azure integration and data services, including Logic Apps, Azure Functions, API Management, ADF, ADLS Gen2, Key Vault, and Azure'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on Snowflake skills, including advanced SQL, data modeling, Snowpark Python, OpenFlow, and performance tuning.'
+      alternative_group: null
+  - name: Snowpipe
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build scalable ETL/ELT pipelines from source systems into Snowflake using Azure Data Factory (ADF), ADLS Gen2, Snowflake OpenFlow, Snowpipe, and'
+      alternative_group: null
+  - name: Snowpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on Snowflake skills, including advanced SQL, data modeling, Snowpark Python, OpenFlow, and performance tuning.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python and SQL.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python and SQL.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong API and integration experience with REST, SOAP, JSON/XML, OAuth 2.0, error handling, and bulk data patterns.'
+      alternative_group: null
+  - name: SOAP
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong API and integration experience with REST, SOAP, JSON/XML, OAuth 2.0, error handling, and bulk data patterns.'
+      alternative_group: null
+  - name: OAuth 2.0
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong API and integration experience with REST, SOAP, JSON/XML, OAuth 2.0, error handling, and bulk data patterns.'
+      alternative_group: null
+  - name: Azure Key Vault
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Secure integrations using Azure Key Vault, Managed Identity, OAuth 2.0, and other Azure security services.'
+      alternative_group: null
+  - name: Azure Monitor
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on expertise in Azure integration and data services, including Logic Apps, Azure Functions, API Management, ADF, ADLS Gen2, Key Vault, and Azure'
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience integrating with Salesforce, particularly Salesforce OCE (IQVIA), using Salesforce REST and Bulk APIs, as well as other CRM and ERP systems.'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design real-time synchronization, bulk data loads, and change data capture patterns.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Data warehousing and ETL/ELT experience, including dimensional modeling, data quality, and large-volume data processing.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build scalable ETL/ELT pipelines from source systems into Snowflake using Azure Data Factory (ADF), ADLS Gen2, Snowflake OpenFlow, Snowpipe, and'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data warehousing and ETL/ELT experience, including dimensional modeling, data quality, and large-volume data processing.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data warehousing and ETL/ELT experience, including dimensional modeling, data quality, and large-volume data processing.'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Snowflake Cortex, Snowflake ML, or Azure OpenAI, and building production-grade data and AI/ML pipelines.'
+      alternative_group: alt1
+  - name: Snowflake ML
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Snowflake Cortex, Snowflake ML, or Azure OpenAI, and building production-grade data and AI/ML pipelines.'
+      alternative_group: alt1
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Snowflake Cortex, Snowflake ML, or Azure OpenAI, and building production-grade data and AI/ML pipelines.'
+      alternative_group: alt1
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Set engineering standards, coding practices, and CI/CD pipelines using Azure DevOps or GitHub Actions for integrations and data pipelines.'
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Set engineering standards, coding practices, and CI/CD pipelines using Azure DevOps or GitHub Actions for integrations and data pipelines.'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Set engineering standards, coding practices, and CI/CD pipelines using Azure DevOps or GitHub Actions for integrations and data pipelines.'
+      alternative_group: null
+  - name: JSON/XML
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong API and integration experience with REST, SOAP, JSON/XML, OAuth 2.0, error handling, and bulk data patterns.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: '- 10+ years in data engineering and integration, including 5+ years in a technical lead capacity.'
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 10+ years in data engineering and integration, including 5+ years in a technical lead capacity.'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 10+ years in data engineering and integration, including 5+ years in a technical lead capacity.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s degree.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12326502'
+  url: https://builtin.com/job/technical-lead-data-engineering/12326502
+  scraped_date: '2026-12-05'
+  raw_file: 12326502_Revance_Technical_Lead_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T00:40:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5f3a79fe83cc0c5510285d41ea35a9855bfc6dcb44c922a666c316def0b40e21
+  extracted_at: '2026-12-05T13:13:45Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

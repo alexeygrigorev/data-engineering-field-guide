@@ -1,0 +1,170 @@
+company:
+  name: Niche
+  focus: School and college search platform connecting students with schools
+position:
+  title: Sr. Analytics Engineer (Brazil and Argentina Only)
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Analytics Engineer to join the Data Engineering team. You’ll architect, build, and scale our enterprise data models, translating
+  - warehouse performance. You will lead the design and maintenance of modular dbt models, semantic layers, and BI views for consumption by business analysts, data
+  - '- Semantic Layer and AI Architecture: Design, build, and govern production-grade data models that power the enterprise semantic layer, enabling seamless AI/ML'
+  - alerting frameworks across all dbt transformation pipelines
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise data models, semantic layers and BI-ready datasets
+  consumer: Business analysts, data scientists and executive stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Dimensional Modeling Leadership: Architect, document, and maintain complex Kimball dimensional models, standardized metric definitions, enterprise warehouse'
+  - tag: warehousing_and_lakehouse
+    evidence: complex raw data into clean, business-ready datasets while driving data accuracy, comprehensive documentation, observability, semantic consistency, and optimal
+  - tag: quality_and_reliability
+    evidence: '- Observability, Quality & Standards: Establish and enforce best-in-class data quality, automated testing, lineage tracking, cost optimization, and proactive'
+  - tag: governance_and_security
+    evidence: '- Governance, Security & Mentorship: Drive enterprise data governance, metric standardization, and secure access controls, establishing single-source-of-truth'
+  - tag: ai_ml_data
+    evidence: '- Semantic Layer and AI Architecture: Design, build, and govern production-grade data models that power the enterprise semantic layer, enabling seamless AI/ML'
+  duties:
+  - action: architect
+    object: enterprise dimensional data models
+    evidence: '- Dimensional Modeling Leadership: Architect, document, and maintain complex Kimball dimensional models, standardized metric definitions, enterprise warehouse'
+  - action: build
+    object: modular dbt models and semantic layers
+    evidence: warehouse performance. You will lead the design and maintenance of modular dbt models, semantic layers, and BI views for consumption by business analysts, data
+  - action: establish
+    object: data quality, testing and lineage frameworks
+    evidence: alerting frameworks across all dbt transformation pipelines
+  - action: refactor
+    object: legacy business logic and query architectures
+    evidence: '- .Process Optimization & Scaling: Evaluate and refactor legacy business logic and fragmented query architectures, standardizing disparate analyst workflows'
+  - action: drive
+    object: data governance and access controls
+    evidence: '- Governance, Security & Mentorship: Drive enterprise data governance, metric standardization, and secure access controls, establishing single-source-of-truth'
+  - action: mentor
+    object: junior and mid-level engineers
+    evidence: definitions while mentoring junior and mid-level engineers in technical best practices
+  - action: lead
+    object: next-generation analytics platform workstreams
+    evidence: '- Lead critical workstreams in building our next-generation analytics platform, including advanced dbt models, semantic layer abstractions, and enterprise BI'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong software engineering background applied to data, including advanced git workflows, continuous integration/continuous deployment (CI/CD), modular'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in applying dimensional data modeling techniques (Star Schema, Kimball methodology) and leveraging dbt and advanced semantic layer tools to'
+      alternative_group: null
+    - context: responsibility
+      evidence: alerting frameworks across all dbt transformation pipelines
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in applying dimensional data modeling techniques (Star Schema, Kimball methodology) and leveraging dbt and advanced semantic layer tools to'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in SQL, dbt (including macros, packages, and performance tuning), Snowflake, Python, Git, and modern BI platforms (e.g., Looker, Tableau)'
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Extensive experience modeling complex business domains (e.g., Salesforce, Google Analytics, ad platforms), product usage metrics, and'
+      alternative_group: null
+  - name: Google Analytics
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep expertise with Google Analytics, marketing/ad/social media platforms, CRM/Salesforce systems, and designing custom semantic metrics at scale'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Observability, Quality & Standards: Establish and enforce best-in-class data quality, automated testing, lineage tracking, cost optimization, and proactive'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Observability, Quality & Standards: Establish and enforce best-in-class data quality, automated testing, lineage tracking, cost optimization, and proactive'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Sr. Analytics Engineer (Brazil and Argentina Only)
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of experience in analytics engineering, data engineering, or enterprise data modeling'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Data Science, Information Systems, or a related field (or equivalent practical experience)'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12722046'
+  url: https://builtin.com/job/sr-analytics-engineer-brazil-and-argentina-only/12722046
+  scraped_date: '2026-12-05'
+  raw_file: 12722046_Niche_Sr_Analytics_Engineer_Brazil_and_Argentina_Only.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T22:57:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 93c5a41cf4aa89805925ca48967346a2d3b481b25e66f010f4cbb3d99b33ff44
+  extracted_at: '2026-12-05T13:21:06Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

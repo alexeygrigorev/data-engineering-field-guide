@@ -1,0 +1,191 @@
+company:
+  name: uMed
+  focus: Clinical research network connecting patients, health data and research groups
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Engineer, you will support the development and operation of uMed’s data pipelines and analytics-ready datasets. You will work closely with the Senior
+  - '- Build and maintain data pipelines for structured and semi-structured data (e.g., surveys, EHR extracts, events, and operational systems).'
+  - '- Help maintain analytics-ready datasets in the data warehouse to support reporting and insights.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and analytics-ready warehouse datasets
+  consumer: Product and analytics teams, reporting and cross-study analysis
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Support ETL/ELT workflows from source ingestion through to analytics-ready outputs.'
+  - tag: modeling_and_metrics
+    evidence: '- Implement data transformations and models based on designs and guidance from the Senior Data Engineer and Product Architect.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Help maintain analytics-ready datasets in the data warehouse to support reporting and insights.'
+  - tag: quality_and_reliability
+    evidence: '- Assist in implementing data quality checks and validation rules.'
+  - tag: governance_and_security
+    evidence: '- Contribute to documentation and data lineage as part of standard delivery.'
+  - tag: ai_ml_data
+    evidence: '- Interest in analytics, insights, or AI-enabled data products.'
+  duties:
+  - action: build and maintain
+    object: pipelines for structured and semi-structured data
+    evidence: '- Build and maintain data pipelines for structured and semi-structured data (e.g., surveys, EHR extracts, events, and operational systems).'
+  - action: support
+    object: ETL/ELT workflows from ingestion to analytics outputs
+    evidence: '- Support ETL/ELT workflows from source ingestion through to analytics-ready outputs.'
+  - action: troubleshoot
+    object: pipeline failures and data issues
+    evidence: '- Troubleshoot pipeline failures and data issues, escalating and collaborating where needed.'
+  - action: implement
+    object: data transformations and models
+    evidence: '- Implement data transformations and models based on designs and guidance from the Senior Data Engineer and Product Architect.'
+  - action: maintain
+    object: analytics-ready datasets in the warehouse
+    evidence: '- Help maintain analytics-ready datasets in the data warehouse to support reporting and insights.'
+  - action: assist in implementing
+    object: data quality checks and validation rules
+    evidence: '- Assist in implementing data quality checks and validation rules.'
+  - action: contribute to
+    object: documentation and data lineage
+    evidence: '- Contribute to documentation and data lineage as part of standard delivery.'
+  - action: collaborate with
+    object: product and analytics teams on data requirements
+    evidence: '- Collaborate with product and analytics teams to understand data requirements.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Solid SQL skills and experience working with analytics-focused datasets.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building or maintaining data pipelines in a cloud environment (AWS preferred).'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- AWS: S3, Redshift, RDS, Athena, DocumentDB (or equivalent).'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- AWS: S3, Redshift, RDS, Athena, DocumentDB (or equivalent).'
+      alternative_group: null
+  - name: RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- AWS: S3, Redshift, RDS, Athena, DocumentDB (or equivalent).'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- AWS: S3, Redshift, RDS, Athena, DocumentDB (or equivalent).'
+      alternative_group: null
+  - name: DocumentDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- AWS: S3, Redshift, RDS, Athena, DocumentDB (or equivalent).'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: '- Data transformation tools (e.g., dbt or similar).'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Orchestration tools (e.g., Airflow, Step Functions, or similar).'
+      alternative_group: alt1
+  - name: Step Functions
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Orchestration tools (e.g., Airflow, Step Functions, or similar).'
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Python (or similar) for data processing and automation.'
+      alternative_group: alt1
+  - name: Zoho Analytics
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- BI tools and analytics enablement (e.g., Zoho Analytics, Tableau, Power BI, or similar).'
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- BI tools and analytics enablement (e.g., Zoho Analytics, Tableau, Power BI, or similar).'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- BI tools and analytics enablement (e.g., Zoho Analytics, Tableau, Power BI, or similar).'
+      alternative_group: alt3
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Support ETL/ELT workflows from source ingestion through to analytics-ready outputs.'
+      alternative_group: null
+  - name: JSON
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Familiarity with semi-structured data (e.g., JSON, event data).'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 4
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 3–4 years of experience in data engineering or closely related roles.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12610479'
+  url: https://builtin.com/job/data-engineer/12610479
+  scraped_date: '2026-12-05'
+  raw_file: 12610479_uMed_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T20:12:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ec8e436411ed647b15149442e9626c9a2716e65ad9763ca5af0eb78eed0277df
+  extracted_at: '2026-12-05T13:19:58Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

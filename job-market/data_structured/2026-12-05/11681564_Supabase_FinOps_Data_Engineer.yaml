@@ -1,0 +1,175 @@
+company:
+  name: Supabase
+  focus: Open-source backend-as-a-service platform for developers
+position:
+  title: FinOps Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'spent in the cloud, and cultivate a culture of cost awareness across engineering teams. This role owns the data side of that mission: the models, pipelines, and'
+  - 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+  - writing the dbt model or Python pipeline that ships the fix, building the cost-vs-revenue mart that answers a margin question once instead of every time, and
+  family: data_delivery
+  support_activity: null
+  primary_output: FinOps data pipelines and reconciled cost/margin mart tables
+  consumer: Finance, engineering teams, and leadership
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Build cost-vs-revenue and customer segmentation models: Model unit economics and margin by product line and customer segment, and extend coverage as new'
+  - tag: warehousing_and_lakehouse
+    evidence: 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+  - tag: quality_and_reliability
+    evidence: trustworthy mart tables, the foundation everything else in FinOps is built on.
+  - tag: governance_and_security
+    evidence: 'Build and maintain cost attribution: Tagging policies, cost allocation, and chargeback/showback so engineering teams can see and own their own spend. This is'
+  - tag: ai_ml_data
+    evidence: 'Apply data science to cost and usage data: Build forecasting models, detect anomalies statistically rather than by threshold alone, and quantify savings'
+  duties:
+  - action: build
+    object: FinOps billing data pipeline
+    evidence: 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+  - action: model
+    object: cost and margin mart tables
+    evidence: writing the dbt model or Python pipeline that ships the fix, building the cost-vs-revenue mart that answers a margin question once instead of every time, and
+  - action: identify
+    object: cloud cost savings
+    evidence: 'Find and ship savings across AWS and GCP: Analyze billing, usage, and cost trends to identify opportunities, rightsizing, storage lifecycle policies, data'
+  - action: build
+    object: cost attribution and chargeback
+    evidence: 'Build and maintain cost attribution: Tagging policies, cost allocation, and chargeback/showback so engineering teams can see and own their own spend. This is'
+  - action: automate
+    object: cost governance and alerting
+    evidence: 'Automate cost governance: Build automated cost reporting, anomaly detection, and alerting. Write the scripts and infrastructure-as-code (Python, Terraform,'
+  - action: build
+    object: forecasting and anomaly models
+    evidence: 'Apply data science to cost and usage data: Build forecasting models, detect anomalies statistically rather than by threshold alone, and quantify savings'
+  - action: build
+    object: finance dashboards
+    evidence: 'Work with Finance on forecasting and reporting: Support budget tracking and financial KPIs; build dashboards and self-serve analytics engineering and finance'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Have data engineering depth: dbt, BigQuery (or an equivalent modern warehouse), SQL at scale, and data modeling for analytics (dimensional modeling, incremental'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Have automation and scripting skills: Python, Terraform/ pulumi, Lambda, or Bash.'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Automate cost governance: Build automated cost reporting, anomaly detection, and alerting. Write the scripts and infrastructure-as-code (Python, Terraform,'
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: 'Have automation and scripting skills: Python, Terraform/ pulumi, Lambda, or Bash.'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Have data engineering depth: dbt, BigQuery (or an equivalent modern warehouse), SQL at scale, and data modeling for analytics (dimensional modeling, incremental'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Have data engineering depth: dbt, BigQuery (or an equivalent modern warehouse), SQL at scale, and data modeling for analytics (dimensional modeling, incremental'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Have data engineering depth: dbt, BigQuery (or an equivalent modern warehouse), SQL at scale, and data modeling for analytics (dimensional modeling, incremental'
+      alternative_group: alt2
+    - context: responsibility
+      evidence: 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Have automation and scripting skills: Python, Terraform/ pulumi, Lambda, or Bash.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: 'Automate cost governance: Build automated cost reporting, anomaly detection, and alerting. Write the scripts and infrastructure-as-code (Python, Terraform,'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Have strong AWS expertise and working GCP knowledge, including pricing models, billing structures, and cost optimization mechanics.
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Have strong AWS expertise and working GCP knowledge, including pricing models, billing structures, and cost optimization mechanics.
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Have automation and scripting skills: Python, Terraform/ pulumi, Lambda, or Bash.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: 'Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: models, testing).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11681564'
+  url: https://builtin.com/job/finops-engineer-data/11681564
+  scraped_date: '2026-12-05'
+  raw_file: 11681564_Supabase_FinOps_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-14'
+  valid_through: '2026-11-13T17:22:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - IND
+  - AUS
+  - IRL
+  - USA
+  - GBR
+  - Singapore, Singapore, SGP
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c17078e66a7e8cd5f4a0b8c80ebeaf1c23889737e00fa9520e974c774c8af914
+  extracted_at: '2026-12-05T12:58:20Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,183 @@
+company:
+  name: Flix
+  focus: Global bus and train mobility platform offering long-distance travel services
+position:
+  title: Data Platform Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - help build and operate the data infrastructure that powers Flix’s mobility platform
+  - Design, build, and maintain scalable data infrastructure running on AWS and Kubernetes
+  - Own features end-to-end, including development, testing, deployment, monitoring, and maintenance
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data platform infrastructure and components used across the company
+  consumer: Data analysts, data scientists, and other teams using the data platform
+  tags:
+  - tag: streaming
+    evidence: Develop and operate streaming and data platform components using technologies such as Kafka and Snowflake
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on experience with streaming technologies such as Kafka and data warehouses like Snowflake
+  - tag: quality_and_reliability
+    evidence: Implement monitoring, alerting, and operational tooling to ensure platform reliability and performance
+  - tag: self_service_platform
+    evidence: enabling other teams to work efficiently with data
+  duties:
+  - action: build
+    object: scalable data infrastructure
+    evidence: Design, build, and maintain scalable data infrastructure running on AWS and Kubernetes
+  - action: develop
+    object: streaming and platform components
+    evidence: Develop and operate streaming and data platform components using technologies such as Kafka and Snowflake
+  - action: implement
+    object: monitoring and alerting
+    evidence: Implement monitoring, alerting, and operational tooling to ensure platform reliability and performance
+  - action: own
+    object: features end-to-end
+    evidence: Own features end-to-end, including development, testing, deployment, monitoring, and maintenance
+  - action: maintain
+    object: Infrastructure as Code
+    evidence: Build and maintain Infrastructure as Code using Terraform and GitLab CI/CD
+  - action: collaborate
+    object: with analysts and stakeholders
+    evidence: Collaborate with data analysts, data scientists, and stakeholders to support data platform use cases
+  - action: participate
+    object: on-call rotations
+    evidence: Participate in on-call rotations to support the stability of the data platform
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable data infrastructure running on AWS and Kubernetes
+      alternative_group: null
+    - context: preferred
+      evidence: Practical experience with cloud platforms (preferably AWS)
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable data infrastructure running on AWS and Kubernetes
+      alternative_group: null
+    - context: required
+      evidence: container platforms such as Kubernetes
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Develop and operate streaming and data platform components using technologies such as Kafka and Snowflake
+      alternative_group: null
+    - context: required
+      evidence: Hands-on experience with streaming technologies such as Kafka
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Develop and operate streaming and data platform components using technologies such as Kafka and Snowflake
+      alternative_group: null
+    - context: required
+      evidence: data warehouses like Snowflake
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain Infrastructure as Code using Terraform and GitLab CI/CD
+      alternative_group: null
+    - context: required
+      evidence: Experience with Infrastructure as Code tools (e.g., Terraform)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain Infrastructure as Code using Terraform and GitLab CI/CD
+      alternative_group: null
+    - context: required
+      evidence: CI/CD pipelines (e.g., GitLab)
+      alternative_group: null
+  - name: GitLab
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: CI/CD pipelines (e.g., GitLab)
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with monitoring and observability tools (e.g., Datadog or similar)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid programming skills in Python and interest in writing clean, maintainable code
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with advanced SQL or data transformation tools (e.g., dbt)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with advanced SQL or data transformation tools (e.g., dbt)
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data processing frameworks (e.g., PySpark)
+      alternative_group: null
+  - name: English
+    group: other
+    mentions:
+    - context: required
+      evidence: Fluent in English
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience building or operating data infrastructure or data platforms
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10577559'
+  url: https://builtin.com/job/data-platform-engineer-m-f-d/10577559
+  scraped_date: '2026-12-05'
+  raw_file: 10577559_Flix_Data_Platform_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-07'
+  valid_through: '2026-09-06T12:55:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: de5e95fec5ca0554463810e7577b6f5e1fe40bf4b8b269caf4e2ff167af3e89c
+  extracted_at: '2026-12-05T12:35:31Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

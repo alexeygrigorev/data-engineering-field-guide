@@ -1,0 +1,161 @@
+company:
+  name: uMed
+  focus: clinical research network connecting patients, health data and research groups
+position:
+  title: BI & Analytics Developer
+  role_type: data_engineering
+  role_evidence:
+  - The role will primarily work within Zoho Analytics, building and maintaining data preparation processes, data models, query tables, datasets, pipelines,
+  - '- Build and maintain data preparation processes, pipelines and other transformations within Zoho Analytics to support reporting and analytics.'
+  - '- Design and maintain data models within Zoho Analytics, including defining appropriate relationships between tables and selecting the correct relationship'
+  - '- Develop reusable datasets and reporting solutions where appropriate, reducing duplication and enabling greater self-service across the business.'
+  family: data_delivery
+  support_activity: null
+  primary_output: BI datasets, data models, pipelines, reports and dashboards
+  consumer: business, operations, clinical research, product and management teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design and maintain data models within Zoho Analytics, including defining appropriate relationships between tables and selecting the correct relationship'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Use SQL to interrogate underlying datasets and warehouse data, including where analysis cannot be performed directly within Zoho Analytics.'
+  - tag: quality_and_reliability
+    evidence: '- Implement appropriate data quality checks and monitoring within the BI environment.'
+  - tag: self_service_platform
+    evidence: '- Develop reusable datasets and reporting solutions where appropriate, reducing duplication and enabling greater self-service across the business.'
+  duties:
+  - action: build
+    object: datasets, reports and dashboards in Zoho Analytics
+    evidence: '- Design, build, and maintain datasets, reports, and dashboards within Zoho Analytics.'
+  - action: maintain
+    object: data preparation pipelines and transformations
+    evidence: '- Build and maintain data preparation processes, pipelines and other transformations within Zoho Analytics to support reporting and analytics.'
+  - action: create
+    object: SQL query tables for reporting data
+    evidence: '- Create and maintain query tables, using SQL to combine, transform, and prepare data for reporting and analysis.'
+  - action: design
+    object: data models with table relationships and cardinality
+    evidence: fields and cardinality, such as one-to-one and one-to-many relationships.
+  - action: perform
+    object: ad hoc analysis on business and research questions
+    evidence: '- Perform ad hoc analysis to answer business, operational, and research-related questions using available data.'
+  - action: monitor
+    object: refreshes, pipelines and data quality issues
+    evidence: '- Regularly monitor BI datasets, data preparation processes, pipelines, scheduled refreshes, reports and dashboards to ensure data remains current and reliable.'
+  - action: investigate
+    object: report discrepancies and upstream data issues
+    evidence: '- Investigate discrepancies or unexpected results within reports and dashboards and determine whether issues originate within the BI layer or upstream.'
+  - action: validate
+    object: BI changes and post-release reporting outputs
+    evidence: '- Perform appropriate validation following BI changes and releases.'
+  - action: document
+    object: data models, transformation logic and metrics definitions
+    evidence: '- Maintain clear and up-to-date documentation for data models, datasets, data preparation processes, query tables, pipelines, reports and dashboards.'
+  - action: troubleshoot
+    object: failed refreshes and broken reports
+    evidence: '- Troubleshoot BI-related issues including failed refreshes, broken reports, incorrect calculations, and unexpected data.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills, with experience querying, joining, transforming, and validating data.'
+      alternative_group: null
+  - name: Zoho Analytics
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Hands-on experience with Zoho Analytics, including data preparation, data modeling, Query Tables, pipelines, reports and dashboards.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
+      alternative_group: alt2
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
+      alternative_group: alt2
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of relational data modeling, including table relationships, keys, joins, cardinality, and the impact of data model design on reporting'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience implementing or maintaining data quality checks and monitoring.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12750214'
+  url: https://builtin.com/job/bi-analytics-developer/12750214
+  scraped_date: '2026-12-05'
+  raw_file: 12750214_uMed_BI_Analytics_Developer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T20:12:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 33340a1a294c7ae257a4d3bd1a67ade044205a9bba0c4a3f7a1d59cb90bfe7ae
+  extracted_at: '2026-12-05T13:21:44Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

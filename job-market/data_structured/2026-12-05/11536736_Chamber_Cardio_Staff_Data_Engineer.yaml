@@ -1,0 +1,225 @@
+company:
+  name: Chamber Cardio
+  focus: Technology and operational platform for cardiology population health
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Staff-level Data Engineer who is passionate about creating scalable, secure, and efficient data systems. You will play a pivotal role in
+  - designing and implementing the data architecture that powers our core products, which provide actionable insights to cardiologists, care teams, and patients.
+  - Design, build, and maintain scalable ETL pipelines and data models to support our analytics and product needs.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable ETL pipelines, data models and cloud data infrastructure
+  consumer: cardiologists, care teams, patients, product and engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop robust data integration workflows, enabling seamless data exchange between internal systems and external data sources.
+  - tag: modeling_and_metrics
+    evidence: Design, build, and maintain scalable ETL pipelines and data models to support our analytics and product needs.
+  - tag: warehousing_and_lakehouse
+    evidence: Optimize and scale cloud-hosted databases and data infrastructure to handle complex healthcare datasets efficiently.
+  - tag: governance_and_security
+    evidence: Ensure data security and compliance with healthcare industry standards (e.g., HIPAA, HITRUST).
+  - tag: quality_and_reliability
+    evidence: Create documentation and implement monitoring solutions to ensure data reliability and transparency.
+  - tag: ai_assisted_coding
+    evidence: Experience with AI software development tools (e.g., Claude Code, Cursor) and an AI forward mindset
+  duties:
+  - action: build and maintain
+    object: ETL pipelines and data models
+    evidence: Design, build, and maintain scalable ETL pipelines and data models to support our analytics and product needs.
+  - action: develop
+    object: data integration workflows with external sources
+    evidence: Develop robust data integration workflows, enabling seamless data exchange between internal systems and external data sources.
+  - action: optimize and scale
+    object: cloud-hosted databases and data infrastructure
+    evidence: Optimize and scale cloud-hosted databases and data infrastructure to handle complex healthcare datasets efficiently.
+  - action: ensure
+    object: data security and healthcare compliance
+    evidence: Ensure data security and compliance with healthcare industry standards (e.g., HIPAA, HITRUST).
+  - action: define and implement
+    object: data requirements with cross-functional teams
+    evidence: Collaborate with product, engineering, and clinical teams to define and implement data requirements.
+  - action: create
+    object: documentation and monitoring for data reliability
+    evidence: Create documentation and implement monitoring solutions to ensure data reliability and transparency.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong expertise in SQL and Python.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong expertise in SQL and Python.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing technologies (e.g., Snowflake, BigQuery, Redshift).
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing technologies (e.g., Snowflake, BigQuery, Redshift).
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing technologies (e.g., Snowflake, BigQuery, Redshift).
+      alternative_group: alt1
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data pipeline and workflow orchestration tools (e.g., Temporal, Airflow, Prefect, Dagster).
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data pipeline and workflow orchestration tools (e.g., Temporal, Airflow, Prefect, Dagster).
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data pipeline and workflow orchestration tools (e.g., Temporal, Airflow, Prefect, Dagster).
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data pipeline and workflow orchestration tools (e.g., Temporal, Airflow, Prefect, Dagster).
+      alternative_group: alt2
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with AI software development tools (e.g., Claude Code, Cursor) and an AI forward mindset
+      alternative_group: alt3
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with AI software development tools (e.g., Claude Code, Cursor) and an AI forward mindset
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms such as AWS (preferred), GCP, or Azure.
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms such as AWS (preferred), GCP, or Azure.
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms such as AWS (preferred), GCP, or Azure.
+      alternative_group: alt4
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable ETL pipelines and data models to support our analytics and product needs.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with DBT for data transformation and modeling.
+      alternative_group: null
+  - name: SFTPGo
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with lightweight, cloud-hosted secure data transfer solutions such as SFTPGo.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare interoperability standards such as FHIR and HL7 event formats.
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare interoperability standards such as FHIR and HL7 event formats.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Solid understanding of data security principles and familiarity with healthcare data compliance requirements.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Create documentation and implement monitoring solutions to ensure data reliability and transparency.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Create documentation and implement monitoring solutions to ensure data reliability and transparency.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: We are seeking a Staff-level Data Engineer who is passionate about creating scalable, secure, and efficient data systems. You will play a pivotal role in
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience as a data engineer or similar role, with at least 3 years of experience in a health tech or value based care start-up.
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: health tech or value based care
+    requirement: required
+    evidence: 7+ years of experience as a data engineer or similar role, with at least 3 years of experience in a health tech or value based care start-up.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11536736'
+  url: https://builtin.com/job/staff-data-engineer/11536736
+  scraped_date: '2026-12-05'
+  raw_file: 11536736_Chamber_Cardio_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-07'
+  valid_through: '2026-11-06T00:39:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a3d442ca44ab5a32ddc81043f932a5099e21ca6b0eaaf254c38d6132dfcc96de
+  extracted_at: '2026-12-05T12:56:06Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

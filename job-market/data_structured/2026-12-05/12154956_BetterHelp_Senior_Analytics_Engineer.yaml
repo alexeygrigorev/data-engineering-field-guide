@@ -1,0 +1,222 @@
+company:
+  name: BetterHelp
+  focus: Online therapy and mental health care services
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Employ your strong SQL and data modeling skills to propose, design, and build trusted tables in our data warehouse via dbt, serving as a single source of'
+  - '- Lead end-to-end dimensional modeling efforts, from requirements gathering through implementation, testing, and delivery, creating high-quality data'
+  - '- Design and extend our semantic layer: the governed, metric-driven interface (built as Snowflake semantic views in dbt) that powers Looker and our'
+  - We are looking for a Senior Analytics Engineer to help us build best-in-class data products that deliver high-quality, trustworthy data and keep pace with our
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted warehouse tables, semantic layer metrics and Looker data products
+  consumer: Business intelligence, data science, machine learning and business teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Lead end-to-end dimensional modeling efforts, from requirements gathering through implementation, testing, and delivery, creating high-quality data'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Employ your strong SQL and data modeling skills to propose, design, and build trusted tables in our data warehouse via dbt, serving as a single source of'
+  - tag: governance_and_security
+    evidence: '- Uphold data governance and privacy in a healthcare environment, applying PII/PHI classification, masking policies, and data contracts so our data assets stay'
+  - tag: quality_and_reliability
+    evidence: '- Strong knowledge of data testing, including assertion design, coverage, orchestration, and data contracts'
+  - tag: self_service_platform
+    evidence: '- Contribute to BetterHelp''s data-driven culture by supporting self-service, improving data discovery and lineage, and fostering trust in our data assets.'
+  - tag: ai_ml_data
+    evidence: natural-language BI chatbot, so stakeholders and AI agents get the same trusted answer to the same question. This includes defining canonical metrics,
+  - tag: streaming
+    evidence: '- Strong familiarity with stream event analytics and web event tracking tools (for example Snowplow, Mixpanel, or Amplitude)'
+  duties:
+  - action: build
+    object: trusted warehouse tables via dbt
+    evidence: '- Employ your strong SQL and data modeling skills to propose, design, and build trusted tables in our data warehouse via dbt, serving as a single source of'
+  - action: lead
+    object: end-to-end dimensional modeling efforts
+    evidence: '- Lead end-to-end dimensional modeling efforts, from requirements gathering through implementation, testing, and delivery, creating high-quality data'
+  - action: design
+    object: semantic layer and canonical metrics
+    evidence: '- Design and extend our semantic layer: the governed, metric-driven interface (built as Snowflake semantic views in dbt) that powers Looker and our'
+  - action: translate
+    object: stakeholder needs into data models and Looker experiences
+    evidence: '- Use your experience with business partners and your empathy for users to translate stakeholder needs into well-structured data models and downstream'
+  - action: enable
+    object: self-serve dashboards and analyses for cross-functional teams
+    evidence: '- Act as a subject matter expert (SME) for cross-functional teams, enabling data-driven decision-making through dashboards, self-serve tooling, and ad-hoc'
+  - action: uphold
+    object: data governance, PII/PHI classification and masking policies
+    evidence: '- Uphold data governance and privacy in a healthcare environment, applying PII/PHI classification, masking policies, and data contracts so our data assets stay'
+  - action: optimize
+    object: warehouse performance and cost at scale
+    evidence: '- Build for performance and cost at "big data" scale, using incrementality patterns, sound warehouse and clustering choices, and query optimization so our'
+  - action: improve
+    object: data discovery and lineage
+    evidence: '- Contribute to BetterHelp''s data-driven culture by supporting self-service, improving data discovery and lineage, and fostering trust in our data assets.'
+  - action: mentor
+    object: collaborative development and team PR reviews
+    evidence: '- Experience providing mentorship, supporting collaborative development, and conducting team pull request (PR) reviews'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong technical abilities in SQL, including "big data" scale query design, incrementality patterns, and performance optimization'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with data pipelines and analytics using a scripting language, preferably Python'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 3 years of experience using dbt for in-warehouse data transformations'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of frameworks and tradeoffs in building analytical data models (for example star schemas, analytics-ready design patterns, and dimensional'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Significant experience with dimensional modeling, including building fact and dimension tables at "big data" scale using Kimball-style or denormalized design'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- At least 4 years of experience working with business intelligence (BI) tools, preferably Looker or Omni'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- At least 4 years of experience working with business intelligence (BI) tools, preferably Looker or Omni'
+      alternative_group: alt1
+  - name: LookML
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Experience building or maintaining a semantic or metrics layer (for example Snowflake semantic views, the dbt Semantic Layer, or LookML as a semantic layer),'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+  - name: Snowplow
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Partner closely with data and machine learning engineers in our modern data stack, which includes dbt, Looker, Snowflake, Airflow, Snowplow, and Fivetran.'
+      alternative_group: null
+    - context: mentioned
+      evidence: '- Strong familiarity with stream event analytics and web event tracking tools (for example Snowplow, Mixpanel, or Amplitude)'
+      alternative_group: null
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Strong familiarity with stream event analytics and web event tracking tools (for example Snowplow, Mixpanel, or Amplitude)'
+      alternative_group: null
+  - name: Amplitude
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Strong familiarity with stream event analytics and web event tracking tools (for example Snowplow, Mixpanel, or Amplitude)'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with version control using Git in a collaborative team environment'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of data testing, including assertion design, coverage, orchestration, and data contracts'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Uphold data governance and privacy in a healthcare environment, applying PII/PHI classification, masking policies, and data contracts so our data assets stay'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Familiarity with data privacy and governance in a regulated or healthcare setting'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- At least 5 years of experience in analytics engineering, data engineering, data analytics, or a related field'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: business intelligence tools
+    requirement: required
+    evidence: '- At least 4 years of experience working with business intelligence (BI) tools, preferably Looker or Omni'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: dbt
+    requirement: required
+    evidence: '- At least 3 years of experience using dbt for in-warehouse data transformations'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: '- BS/MA in a quantitative discipline such as Computer Science, Statistics, Mathematics, or Engineering'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12154956'
+  url: https://builtin.com/job/senior-analytics-engineer/12154956
+  scraped_date: '2026-12-05'
+  raw_file: 12154956_BetterHelp_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T03:37:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5c8a5661b49aebac223814d32e80b8956aefb954e75648d7320d1ecdcf94b71d
+  extracted_at: '2026-12-05T13:08:01Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

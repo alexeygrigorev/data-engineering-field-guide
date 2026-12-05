@@ -1,0 +1,114 @@
+company:
+  name: Raydar
+  focus: Software company hiring via a recruiting agency
+position:
+  title: Platform and Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - pipelines and database management. The role builds secure links between the platform and external data stores and works closely with data and security
+  - '- Build secure connections between the platform and external data warehouses.'
+  - '- Manage production relational databases and their reliability.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Secure platform connections to external data stores and reliable production databases
+  consumer: Platform teams, data and security stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build secure connections between the platform and external data warehouses.'
+  - tag: quality_and_reliability
+    evidence: '- Manage production relational databases and their reliability.'
+  - tag: ai_assisted_coding
+    evidence: '- Work with generative code assistants as a regular part of development and check what they produce.'
+  duties:
+  - action: own
+    object: platform infrastructure and deployment pipelines
+    evidence: '- Own platform infrastructure, from cloud environments to deployment pipelines.'
+  - action: build
+    object: secure connections to external data warehouses
+    evidence: '- Build secure connections between the platform and external data warehouses.'
+  - action: manage
+    object: production relational databases
+    evidence: '- Manage production relational databases and their reliability.'
+  - action: partner
+    object: with data and security stakeholders on access and audits
+    evidence: '- Partner with data and security stakeholders on access requests, reviews and audits.'
+  - action: use
+    object: generative code assistants in development
+    evidence: '- Work with generative code assistants as a regular part of development and check what they produce.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and TypeScript (Node).'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and TypeScript (Node).'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Production experience with a cloud data warehouse and with Postgres.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience setting up CI/CD pipelines, infrastructure as code and container builds.'
+      alternative_group: null
+  - name: Infrastructure as Code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience setting up CI/CD pipelines, infrastructure as code and container builds.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience setting up CI/CD pipelines, infrastructure as code and container builds.'
+      alternative_group: null
+  - name: Generative Code Assistants
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Uses generative code assistants every day in a self-built process and checks what they produce.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12731333'
+  url: https://builtin.com/job/platform-and-data-engineer/12731333
+  scraped_date: '2026-12-05'
+  raw_file: 12731333_Raydar_Platform_and_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T04:14:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 909d9668a3dced1f125ec4108228d5725b11cea08539922d69cab6f7eb4ee5ba
+  extracted_at: '2026-12-05T13:26:56Z'
+  attempts: 5
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,214 @@
+company:
+  name: Armanino LLP
+  focus: Accounting and consulting services firm
+position:
+  title: Senior Data & AI Platform Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - You will architect, operate, and continuously improve cloud data and analytics platforms
+  - 'Lead onboarding and enablement for engineering and client teams: patterns, guardrails, and reusable solutions rather than one-off answers.'
+  - Review the work of other engineers for security and governance before it reaches clients.
+  family: null
+  support_activity: mixed
+  primary_output: Reliable, governed cloud data and BI platform operations with standards and runbooks
+  consumer: internal engineering teams and client teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: Own platform reliability. Design monitoring and alerting, set SLOs where they matter
+  - tag: governance_and_security
+    evidence: PII handling, row- and column-level security, and environment separation
+  - tag: client_implementation
+    evidence: Lead onboarding and enablement for engineering and client teams
+  - tag: ai_ml_data
+    evidence: Hands-on AI/ML/GenAI enablement experience (model lifecycle, AI Search, Azure OpenAI integration, or MLOps)
+  duties:
+  - action: own
+    object: cloud data platform operations
+    evidence: 'Own the design and day-to-day operation of cloud data platforms: workspace and project architecture, access models, capacity planning, configuration standards, and troubleshooting.'
+  - action: build
+    object: CI/CD workflows for data assets
+    evidence: Design, build, and own CI/CD workflows for data and analytics assets (pipelines, jobs, semantic models, reports)
+  - action: lead
+    object: team onboarding and enablement
+    evidence: 'Lead onboarding and enablement for engineering and client teams: patterns, guardrails, and reusable solutions'
+  - action: resolve
+    object: platform performance issues
+    evidence: diagnose and resolve query, job, refresh, and capacity issues
+  - action: maintain
+    object: runbook library
+    evidence: Build and maintain the runbook library (standard operating procedures, known issues, escalation paths)
+  - action: lead
+    object: incident response
+    evidence: 'Lead incident response: drive triage, own the resolution, run the post-incident review'
+  - action: enforce
+    object: access and governance standards
+    evidence: Define and enforce least-privilege access and secure secret handling (e.g., Key Vault, secret scopes) across environments.
+  - action: review
+    object: other engineers' work
+    evidence: Review the work of other engineers for security and governance before it reaches clients.
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Deep, production-grade command of a cloud data platform: Snowflake (preferred), Microsoft Fabric, or Databricks'
+      alternative_group: alt1
+    - context: mentioned
+      evidence: (e.g., Microsoft Fabric, Snowflake, Databricks)
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Snowflake (preferred), Microsoft Fabric, or Databricks
+      alternative_group: alt5
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Deep, production-grade command of a cloud data platform: Snowflake (preferred), Microsoft Fabric, or Databricks'
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Strong command of a BI platform: Power BI or Tableau, including data modeling, security, and refresh architecture.'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Strong command of a BI platform: Power BI or Tableau, including data modeling, security, and refresh architecture.'
+      alternative_group: alt2
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'CI/CD ownership: Git, branching and PR discipline, and building pipelines, not just running them.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'CI/CD ownership: Git, branching and PR discipline, and building pipelines, not just running them.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid scripting in Python or PowerShell.
+      alternative_group: alt3
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid scripting in Python or PowerShell.
+      alternative_group: alt3
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Strong SQL and performance skills: indexing and partitioning strategy, query plans, and capacity tuning.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Relevant certifications (Azure, Snowflake, Databricks, etc.) are a plus.
+      alternative_group: null
+    - context: mentioned
+      evidence: Azure OpenAI integration
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: including data modeling, security, and refresh architecture.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Own data governance in practice: PII handling, row- and column-level security, and environment separation'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design monitoring and alerting, set SLOs where they matter, and reduce operational toil.
+      alternative_group: null
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: AI Search, Azure OpenAI integration, or MLOps) is a strong plus.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a senior engineering role.
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum 6 years in data engineering, platform engineering, analytics engineering, or cloud operations
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: accounting
+    requirement: required
+    evidence: Minimum 2 years of representative accounting experience, whether implementing accounting systems or working in direct accounting roles.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10606145'
+  url: https://builtin.com/job/senior-data-ai-platform-engineer/10606145
+  scraped_date: '2026-12-05'
+  raw_file: 10606145_Armanino_LLP_Senior_Data_AI_Platform_Engineer.yaml
+  role_class: adjacent
+  title_rule: A5-ml-data-platform
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T19:20:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Boise, Idaho, USA
+  - Austin, Texas, USA
+  - Dallas, Texas, USA
+  - Duluth, Georgia, USA
+  - Atlanta, Georgia, USA
+  - Irvine, California, USA
+  - Denver, Colorado, USA
+  - Chicago, Illinois, USA
+  - St Louis, Missouri, USA
+  - Brunswick, Georgia, USA
+  - Pasadena, California, USA
+  - Nashville, Tennessee, USA
+  - Boca Raton, Florida, USA
+  - San Ramon, California, USA
+  - Bellevue, Washington, USA
+  - San Jose, California, USA
+  - Garden City, New York, USA
+  - California, Maryland, USA
+  - El Segundo, California, USA
+  - Salt Lake City, Utah, USA
+  - Philadelphia, Pennsylvania, USA
+  - Woodland Hills, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0c689c579a6e548d9b578ab75e144e2ae422473adeee3c66be0abbb384e8d904
+  extracted_at: '2026-12-05T12:49:31Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'

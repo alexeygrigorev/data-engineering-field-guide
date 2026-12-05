@@ -1,0 +1,302 @@
+company:
+  name: GuidePoint Security
+  focus: Cybersecurity value-added reseller and professional services firm
+position:
+  title: Senior Security Engineer – Data Pipeline & Observability - Mid-Atlantic region (Remote)
+  role_type: data_engineering
+  role_evidence:
+  - '- Architect, deploy, and optimize telemetry pipelines with Cribl Stream, Edge, Lake, and Search, and with comparable platforms such as SentinelOne AI Data'
+  - '- Onboard, parse, and normalize data from syslog, agents, cloud provider logs, SaaS APIs, identity (Microsoft Entra ID, Okta), EDR, and network sources into'
+  - cost storage, and support replay on demand
+  - '- Lead the data workstream of SIEM and platform migrations (for example Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike Falcon Next-Gen SIEM,'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Telemetry pipelines and migrations delivering normalized security data to client SIEM platforms
+  consumer: Client security teams, detection engineers, and technical and financial stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Onboard, parse, and normalize data from syslog, agents, cloud provider logs, SaaS APIs, identity (Microsoft Entra ID, Okta), EDR, and network sources into'
+  - tag: modeling_and_metrics
+    evidence: common schemas (OCSF, Splunk CIM, Elastic ECS, Google UDM)
+  - tag: quality_and_reliability
+    evidence: '- Improving data quality, accessibility, and processing efficiency.'
+  - tag: governance_and_security
+    evidence: '- Build governance into the data flow with masking and redaction of sensitive data, role-based access control, TLS/PKI, and retention policy'
+  - tag: migration
+    evidence: '- Lead the data workstream of SIEM and platform migrations (for example Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike Falcon Next-Gen SIEM,'
+  - tag: client_implementation
+    evidence: '- Support pre-sales by joining scoping calls with Solutions Architects and account teams, estimate level of effort, and contribute to statements of work'
+  - tag: ai_ml_data
+    evidence: '- Work alongside Detection & Response and Automation & AI engineers to establish clean and well routed data to help make detection content, automation, and AI'
+  duties:
+  - action: architect and deploy
+    object: telemetry pipelines
+    evidence: '- Architect, deploy, and optimize telemetry pipelines with Cribl Stream, Edge, Lake, and Search, and with comparable platforms such as SentinelOne AI Data'
+  - action: onboard and normalize
+    object: security log sources into common schemas
+    evidence: common schemas (OCSF, Splunk CIM, Elastic ECS, Google UDM)
+  - action: build
+    object: filtering, enrichment and tiering strategies
+    evidence: '- Build reduction, filtering, enrichment, and tiering strategies that send only high value data to premium analytics platforms, keep full fidelity copies in low'
+  - action: quantify
+    object: ingest cost savings business cases
+    evidence: '- Quantify the business cases of baseline ingest, model savings, and present before and after results to technical and financial stakeholders'
+  - action: brief
+    object: client senior leadership on findings
+    evidence: '- Brief client senior leadership (CISO, CIO, CFO) on findings, progress, and recommendations, framed around the customer’s measured business goals (cost'
+  - action: size and harden
+    object: deployments with HA and disaster recovery
+    evidence: '- Size and harden deployments, including worker topology, high availability and disaster recovery, queuing and backpressure, and fleet health monitoring, across'
+  - action: build
+    object: masking, access control and retention governance into data flows
+    evidence: '- Build governance into the data flow with masking and redaction of sensitive data, role-based access control, TLS/PKI, and retention policy'
+  - action: lead
+    object: SIEM and platform migration data workstreams
+    evidence: '- Lead the data workstream of SIEM and platform migrations (for example Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike Falcon Next-Gen SIEM,'
+  - action: deliver
+    object: pipeline health checks and optimization assessments
+    evidence: '- Deliver pipeline health checks and optimization assessments with prioritized, actionable roadmaps'
+  - action: support
+    object: pre-sales scoping and statements of work
+    evidence: '- Support pre-sales by joining scoping calls with Solutions Architects and account teams, estimate level of effort, and contribute to statements of work'
+  - action: provide
+    object: as-built documentation and knowledge transfer to client teams
+    evidence: '- Serve as the technical point of contact on engagements, with clear progress reporting, as-built documentation, runbooks, and knowledge transfer to client'
+  - action: mentor
+    object: other engineers and reusable practice assets
+    evidence: '- Contribute to practice intellectual property, including reusable packs, delivery playbooks, and effort baselines, and mentor other engineers'
+  skills:
+  - name: Cribl
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on production experience with Cribl Stream or a comparable pipeline platform'
+      alternative_group: null
+  - name: Splunk
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Cribl Certified Admin (Edge); Splunk Certified Admin or Architect; Elastic Certified Engineer; SentinelOne AI Data Pipelines; cloud certifications (AWS,'
+      alternative_group: null
+  - name: Elastic
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt3
+  - name: Microsoft Sentinel
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt5
+  - name: Google SecOps
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt7
+  - name: CrowdStrike
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt9
+  - name: SentinelOne
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of at least one SIEM or analytics destination (Splunk, Elastic, Microsoft Sentinel, Google SecOps, CrowdStrike, or SentinelOne), enough to'
+      alternative_group: alt10
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting and data skills: JavaScript, Python, or Bash; regular expressions; REST APIs; JSON, key-value, CSV, and XML formats'
+      alternative_group: alt1
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting and data skills: JavaScript, Python, or Bash; regular expressions; REST APIs; JSON, key-value, CSV, and XML formats'
+      alternative_group: alt3
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting and data skills: JavaScript, Python, or Bash; regular expressions; REST APIs; JSON, key-value, CSV, and XML formats'
+      alternative_group: alt5
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Scripting and data skills: JavaScript, Python, or Bash; regular expressions; REST APIs; JSON, key-value, CSV, and XML formats'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and networking fundamentals (syslog over TCP/UDP/TLS, load balancing, firewalls), plus logging services in at least one cloud (AWS,'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and networking fundamentals (syslog over TCP/UDP/TLS, load balancing, firewalls), plus logging services in at least one cloud (AWS,'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Cribl Certified Admin (Edge); Splunk Certified Admin or Architect; Elastic Certified Engineer; SentinelOne AI Data Pipelines; cloud certifications (AWS,'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and networking fundamentals (syslog over TCP/UDP/TLS, load balancing, firewalls), plus logging services in at least one cloud (AWS,'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Cribl Certified Admin (Edge); Splunk Certified Admin or Architect; Elastic Certified Engineer; SentinelOne AI Data Pipelines; cloud certifications (AWS,'
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and networking fundamentals (syslog over TCP/UDP/TLS, load balancing, firewalls), plus logging services in at least one cloud (AWS,'
+      alternative_group: alt5
+    - context: preferred
+      evidence: '- Cribl Certified Admin (Edge); Splunk Certified Admin or Architect; Elastic Certified Engineer; SentinelOne AI Data Pipelines; cloud certifications (AWS,'
+      alternative_group: alt6
+  - name: OpenTelemetry
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- OpenTelemetry for metrics and traces, and IT observability use cases alongside security'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes and containers; Terraform or Ansible; Git and CI/CD for pipeline configuration as code'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes and containers; Terraform or Ansible; Git and CI/CD for pipeline configuration as code'
+      alternative_group: alt2
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes and containers; Terraform or Ansible; Git and CI/CD for pipeline configuration as code'
+      alternative_group: alt4
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes and containers; Terraform or Ansible; Git and CI/CD for pipeline configuration as code'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes and containers; Terraform or Ansible; Git and CI/CD for pipeline configuration as code'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Kafka, object storage and data lakes (Amazon S3, Azure Blob, Cribl Lake), and Snowflake or Databricks as destinations'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Kafka, object storage and data lakes (Amazon S3, Azure Blob, Cribl Lake), and Snowflake or Databricks as destinations'
+      alternative_group: alt2
+  - name: Azure Blob
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Kafka, object storage and data lakes (Amazon S3, Azure Blob, Cribl Lake), and Snowflake or Databricks as destinations'
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Kafka, object storage and data lakes (Amazon S3, Azure Blob, Cribl Lake), and Snowflake or Databricks as destinations'
+      alternative_group: alt6
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Kafka, object storage and data lakes (Amazon S3, Azure Blob, Cribl Lake), and Snowflake or Databricks as destinations'
+      alternative_group: alt8
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Build governance into the data flow with masking and redaction of sensitive data, role-based access control, TLS/PKI, and retention policy'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Improving data quality, accessibility, and processing efficiency.'
+      alternative_group: null
+  - name: OCSF
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: common schemas (OCSF, Splunk CIM, Elastic ECS, Google UDM)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Security Engineer – Data Pipeline & Observability - Mid-Atlantic region (Remote)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in cybersecurity, IT operations, or data engineering, including 3+ years building and running production telemetry pipelines'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: telemetry pipelines
+    requirement: required
+    evidence: '- 5+ years in cybersecurity, IT operations, or data engineering, including 3+ years building and running production telemetry pipelines'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12602526'
+  url: https://builtin.com/job/senior-security-engineer-data-pipeline-observability-mid-atlantic-region-remote/12602526
+  scraped_date: '2026-12-05'
+  raw_file: 12602526_GuidePoint_Security_Senior_Security_Engineer_Data_Pipeline_Observability_Mid_Atlantic_region_Remote.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T13:31:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7f87b1bc27683dad82cbcd75843d74e7a8f1544dfc85a2d99163523e4d4ccdf1
+  extracted_at: '2026-12-05T13:19:55Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3, alt4'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

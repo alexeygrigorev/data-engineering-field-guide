@@ -1,0 +1,176 @@
+company:
+  name: Viz.ai
+  focus: AI-powered clinical care coordination platform for hospitals
+position:
+  title: Clinical Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will build the data foundation for that evidence. You’ll design automated pipelines that turn raw, messy EHR data into clean, audit-ready research datasets,
+  - Design and maintain version-controlled Python/SQL pipelines that transform raw EHR extracts (FHIR bundles, HL7v2 messages, flat files) into structured,
+  - Drive end-to-end data management for Evidence Generation studies, spanning data ingestion, cleaning, quality control (QC), and data lock.
+  - Strong SQL and Python skills for building automated ETL pipelines, transformations, and programmatic QC checks.
+  family: data_delivery
+  support_activity: null
+  primary_output: audit-ready research datasets built from raw EHR data via automated pipelines
+  consumer: evidence generation studies, clinical and health system stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and maintain version-controlled Python/SQL pipelines that transform raw EHR extracts (FHIR bundles, HL7v2 messages, flat files) into structured,
+  - tag: modeling_and_metrics
+    evidence: Reconcile disparate data models, adapting to site-specific EHR variability, mapping constraints, and schema changes.
+  - tag: quality_and_reliability
+    evidence: Implement programmatic QC workflows to perform automated anomaly detection, field mapping validation, query generation, and audit trail checks, significantly
+  - tag: governance_and_security
+    evidence: Ensure inspection-ready documentation, maintaining strict data provenance and compliance throughout the dataset lifecycle.
+  - tag: ai_ml_data
+    evidence: Apply LLM and NLP techniques to extract structured clinical variables from unstructured sources (clinical notes, pathology and radiology reports, discharge
+  duties:
+  - action: build
+    object: EHR-to-EDC transformation pipelines
+    evidence: Design and maintain version-controlled Python/SQL pipelines that transform raw EHR extracts (FHIR bundles, HL7v2 messages, flat files) into structured,
+  - action: reconcile
+    object: site-specific EHR data models
+    evidence: Reconcile disparate data models, adapting to site-specific EHR variability, mapping constraints, and schema changes.
+  - action: apply
+    object: LLM/NLP extraction of clinical variables
+    evidence: Apply LLM and NLP techniques to extract structured clinical variables from unstructured sources (clinical notes, pathology and radiology reports, discharge
+  - action: own
+    object: end-to-end study data management
+    evidence: Drive end-to-end data management for Evidence Generation studies, spanning data ingestion, cleaning, quality control (QC), and data lock.
+  - action: implement
+    object: programmatic QC workflows
+    evidence: Implement programmatic QC workflows to perform automated anomaly detection, field mapping validation, query generation, and audit trail checks, significantly
+  - action: maintain
+    object: data dictionaries and eCRF specs
+    evidence: Build and maintain data dictionaries, EDC forms, and eCRF specifications that support standardized ingestion and downstream analytics.
+  - action: author
+    object: governance documents
+    evidence: Author and maintain foundational clinical governance documents, including Data Management Plans (DMPs), SOPs, runbooks, and transformation/mapping
+  - action: partner
+    object: site IT and internal teams
+    evidence: Partner with site IT/informatics and internal teams to navigate EHR system constraints and translate complex site data realities into feasible study data
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python skills for building automated ETL pipelines, transformations, and programmatic QC checks.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python skills for building automated ETL pipelines, transformations, and programmatic QC checks.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Working knowledge of version control and reproducible-pipeline practices (e.g., Git) to keep transformation code auditable.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python skills for building automated ETL pipelines, transformations, and programmatic QC checks.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience transforming raw EHR extracts (FHIR, HL7v2, or flat-file exports) into structured, EDC-ready datasets.
+      alternative_group: null
+  - name: HL7v2
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience transforming raw EHR extracts (FHIR, HL7v2, or flat-file exports) into structured, EDC-ready datasets.
+      alternative_group: null
+  - name: ICD-10
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with clinical terminologies and coding systems (e.g., ICD-10, CPT, LOINC, RxNorm) and standard health data structures.
+      alternative_group: alt1
+  - name: LOINC
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with clinical terminologies and coding systems (e.g., ICD-10, CPT, LOINC, RxNorm) and standard health data structures.
+      alternative_group: alt1
+  - name: RxNorm
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with clinical terminologies and coding systems (e.g., ICD-10, CPT, LOINC, RxNorm) and standard health data structures.
+      alternative_group: alt1
+  - name: HIPAA
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with regulated-data requirements [GCP, 21 CFR Part 11, HIPAA].
+      alternative_group: null
+  - name: OMOP CDM
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Familiarity with standardized health and clinical trial data models (e.g., OMOP CDM, CDISC SDTM/ADaM, PCORnet).
+      alternative_group: alt2
+  - name: REDCap
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with major EDC platforms (e.g., REDCap, Castor, Veeva).
+      alternative_group: alt3
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with LLM/NLP tools for extracting structured variables from unstructured clinical text (e.g., progress notes, radiology reports, pathology records).
+      alternative_group: null
+  - name: NLP
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with LLM/NLP tools for extracting structured variables from unstructured clinical text (e.g., progress notes, radiology reports, pathology records).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: clinical research, real-world evidence, or health informatics
+    requirement: required
+    evidence: 5+ years in clinical research, real-world evidence (RWE), or health informatics.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11601778'
+  url: https://builtin.com/job/clinical-data-scientist/11601778
+  scraped_date: '2026-12-05'
+  raw_file: 11601778_Viz_ai_Clinical_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T20:24:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 51d0a6d70423c7fee8628be8717aed8a7a6bc51f66ae1ed240f52efbe901cca9
+  extracted_at: '2026-12-05T12:57:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,111 @@
+company:
+  name: Trexquant Investment
+  focus: Systematic quantitative investment fund
+position:
+  title: C++ Software Engineer - Market Data Infrastructure (USA)
+  role_type: data_engineering
+  role_evidence:
+  - with our expanding global trading operations, we are seeking a C++ Software Engineer to design and build high throughput / low-latency market data
+  - '- Design and build high-performance market data infrastructure in modern C++ for equities, futures and options across global venues.'
+  - '- Build reusable libraries for decoding, normalizing, publishing and consuming market data.'
+  - '- Partner closely with quantitative researchers to understand downstream data requirements.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Low-latency market data infrastructure and reusable data libraries
+  consumer: Quantitative researchers and the trading platform
+  tags:
+  - tag: streaming
+    evidence: '- Design and build high-performance market data infrastructure in modern C++ for equities, futures and options across global venues.'
+  - tag: operational_data_serving
+    evidence: '- Build reusable libraries for decoding, normalizing, publishing and consuming market data.'
+  - tag: quality_and_reliability
+    evidence: '- Troubleshoot production issues and ensure reliable 24/7 market data infrastructure.'
+  - tag: self_service_platform
+    evidence: '- Build reusable libraries for decoding, normalizing, publishing and consuming market data.'
+  duties:
+  - action: build
+    object: market data infrastructure
+    evidence: '- Design and build high-performance market data infrastructure in modern C++ for equities, futures and options across global venues.'
+  - action: develop
+    object: reusable market data libraries
+    evidence: '- Build reusable libraries for decoding, normalizing, publishing and consuming market data.'
+  - action: write
+    object: performant tested code
+    evidence: '- Write efficient, scalable and maintainable code with a strong focus on performance, testing and code quality.'
+  - action: partner with
+    object: quantitative researchers
+    evidence: '- Partner closely with quantitative researchers to understand downstream data requirements.'
+  - action: maintain
+    object: 24/7 market data systems
+    evidence: '- Troubleshoot production issues and ensure reliable 24/7 market data infrastructure.'
+  skills:
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 3+ years of professional C++ (14,17,20) development experience focused on low-latency, high-throughput systems.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design and build high-performance market data infrastructure in modern C++ for equities, futures and options across global venues.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Comfort with scripting in Python for prototyping, testing, and ops automation.'
+      alternative_group: null
+  - name: Protocol Buffers
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with serialization formats (FAST, SBE, Protocol Buffers) and time-series databases or in-memory caches.'
+      alternative_group: null
+  - name: Concurrency
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong grasp of concurrency, lock-free algorithms, memory-model semantics, and compiler optimizations.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: C++
+    requirement: required
+    evidence: '- 3+ years of professional C++ (14,17,20) development experience focused on low-latency, high-throughput systems.'
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- BS/MS/PhD in Computer Science, Electrical Engineering, or related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11913739'
+  url: https://builtin.com/job/c-market-data-engineer-usa/11913739
+  scraped_date: '2026-12-05'
+  raw_file: 11913739_Trexquant_Investment_C_Software_Engineer_Market_Data_Infrastructure_USA.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T14:53:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Stamford, Connecticut, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 525d126c9f24033d04a04b2f5706c7ef2c40b9b1a638c7e98d4253a1f8b6f5b5
+  extracted_at: '2026-12-05T13:02:06Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

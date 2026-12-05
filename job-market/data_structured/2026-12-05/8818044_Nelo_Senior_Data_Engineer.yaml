@@ -1,0 +1,195 @@
+company:
+  name: Nelo
+  focus: Mexican consumer fintech offering credit cards, BNPL, and payments
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable, reliable data pipelines and datasets that power analytics, reporting, and machine learning use cases across the company.
+  - Develop production-grade pipelines that ingest data from transactional systems, third-party providers, and event streams into our data warehouse and feature store.
+  - Build and maintain feature pipelines and feature stores that support model training, validation, and online/offline inference.
+  family: data_delivery
+  support_activity: null
+  primary_output: Core data platform with pipelines, warehouse datasets, and ML feature stores
+  consumer: Analytics, product, engineering, marketing, risk, and ML teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop production-grade pipelines that ingest data from transactional systems, third-party providers, and event streams
+  - tag: warehousing_and_lakehouse
+    evidence: Experience working with cloud data warehouses and query engines such as Athena/Presto, Redshift, BigQuery, or Snowflake
+  - tag: modeling_and_metrics
+    evidence: Advanced SQL skills and deep experience with data modeling for analytics and ML use cases
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, monitoring, alerting, and SLAs to ensure trust in our data products.
+  - tag: ai_ml_data
+    evidence: Build and maintain feature pipelines and feature stores that support model training, validation, and online/offline inference.
+  - tag: self_service_platform
+    evidence: Build tooling, abstractions, and CI/CD pipelines that make it easier and safer to develop, test, and deploy data pipelines.
+  duties:
+  - action: own and evolve
+    object: core data platform
+    evidence: 'Own and evolve the data platform: Design, build, and maintain scalable, reliable data pipelines and datasets'
+  - action: build
+    object: ETL/ELT ingestion pipelines
+    evidence: 'Build and maintain ETL/ELT pipelines: Develop production-grade pipelines that ingest data from transactional systems, third-party providers, and event streams'
+  - action: maintain
+    object: feature pipelines and feature stores
+    evidence: Build and maintain feature pipelines and feature stores that support model training, validation, and online/offline inference.
+  - action: implement
+    object: data quality checks and monitoring
+    evidence: Implement data quality checks, monitoring, alerting, and SLAs to ensure trust in our data products.
+  - action: build
+    object: developer tooling and CI/CD
+    evidence: Build tooling, abstractions, and CI/CD pipelines that make it easier and safer to develop, test, and deploy data pipelines.
+  - action: enable
+    object: self-service analytics
+    evidence: Partner with Data Analytics and stakeholders to ensure data is well-modeled, documented, and accessible for self-service analysis.
+  - action: improve
+    object: platform performance and cost efficiency
+    evidence: Continuously improve performance, cost efficiency, and scalability of our data infrastructure as data volume and use cases expand.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python for building data pipelines and infrastructure.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills and deep experience with data modeling for analytics and ML use cases.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills and deep experience with data modeling for analytics and ML use cases.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building ETL/ELT pipelines using tools or frameworks such as Airflow, AWS Glue, dbt, or similar orchestration systems.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience building ETL/ELT pipelines using tools or frameworks such as Airflow, AWS Glue, dbt, or similar orchestration systems.
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building ETL/ELT pipelines using tools or frameworks such as Airflow, AWS Glue, dbt, or similar orchestration systems.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building ETL/ELT pipelines using tools or frameworks such as Airflow, AWS Glue, dbt, or similar orchestration systems.
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data warehouses and query engines such as Athena/Presto, Redshift, BigQuery, or Snowflake.
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data warehouses and query engines such as Athena/Presto, Redshift, BigQuery, or Snowflake.
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data warehouses and query engines such as Athena/Presto, Redshift, BigQuery, or Snowflake.
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Familiarity with big data or distributed processing frameworks such as Spark (or equivalent).
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience designing and maintaining CI/CD pipelines for data workflows.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with AWS (S3, IAM, Lambda, Glue, EMR, etc.) or similar cloud ecosystems.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with AWS (S3, IAM, Lambda, Glue, EMR, etc.) or similar cloud ecosystems.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data reliability, observability, and best practices for production systems.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement data quality checks, monitoring, alerting, and SLAs to ensure trust in our data products.
+      alternative_group: null
+  - name: feature store
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Exposure to feature stores, ML data pipelines, or close collaboration with ML Engineering teams is a strong plus.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: At least 5 years of experience in data engineering, software engineering, or backend engineering roles with significant ownership of production data systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8818044'
+  url: https://builtin.com/job/senior-data-engineer/8818044
+  scraped_date: '2026-12-05'
+  raw_file: 8818044_Nelo_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:25:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Ciudad de México, MEX
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c9c2f60bf17a5f3e49fc4e41ac3b987847f58673a57e4f1ce678e8c3fc532a4c
+  extracted_at: '2026-12-05T12:19:12Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,163 @@
+company:
+  name: Dow Jones
+  focus: News and business information publisher building data products and analytics
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'This is an individual-contributor leadership role focused on Snowflake infrastructure at the Dow Jones enterprise scale. You''ll own the platform end to end:'
+  - account architecture and administration, security and access control, and the DevOps machinery that makes Snowflake safe and easy to use across dozens of teams
+  - '• Build and maintain the DevOps pipeline for Snowflake: Terraform, CI/CD for schema and object changes, automated testing, and change management.'
+  - • Hunt technical debt in the platform to reduce complexity so downstream teams get more done with less.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise Snowflake data platform with governance, DevOps and reliability
+  consumer: dozens of internal teams and business units building on Snowflake
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '• Own the Snowflake footprint across Dow Jones: accounts, warehouses, roles, databases, and the operating model behind them.'
+  - tag: governance_and_security
+    evidence: • Design and evolve RBAC, column and row-level policies, masking, tagging, and data classification for every business unit.
+  - tag: quality_and_reliability
+    evidence: '• Design for reliability at DJ scale: replication, failover, disaster recovery, incident response, and observability across the platform.'
+  - tag: self_service_platform
+    evidence: account architecture and administration, security and access control, and the DevOps machinery that makes Snowflake safe and easy to use across dozens of teams
+  - tag: ai_ml_data
+    evidence: 'You will own the Snowflake platform''s AI story: efficient, cost-managed access to Cortex and other AI features, optimized patterns for LLM-assisted workflows,'
+  duties:
+  - action: own
+    object: Snowflake platform footprint
+    evidence: '• Own the Snowflake footprint across Dow Jones: accounts, warehouses, roles, databases, and the operating model behind them.'
+  - action: design
+    object: RBAC and data governance policies
+    evidence: • Design and evolve RBAC, column and row-level policies, masking, tagging, and data classification for every business unit.
+  - action: build
+    object: DevOps pipeline for Snowflake
+    evidence: '• Build and maintain the DevOps pipeline for Snowflake: Terraform, CI/CD for schema and object changes, automated testing, and change management.'
+  - action: set
+    object: security and connectivity standards
+    evidence: • Set and enforce standards for security, network policies, private connectivity, SSO, SCIM, and secrets management.
+  - action: optimize
+    object: platform cost and performance
+    evidence: '• Optimize cost and performance: resource monitors, warehouse right-sizing, query analysis, credit budgeting, and FinOps reporting.'
+  - action: design
+    object: reliability and disaster recovery
+    evidence: '• Design for reliability at DJ scale: replication, failover, disaster recovery, incident response, and observability across the platform.'
+  - action: lead
+    object: architecture and design reviews
+    evidence: • Lead architecture and design reviews for major Snowflake initiatives.
+  - action: mentor
+    object: engineers across levels
+    evidence: • Mentor engineers across levels, including senior and staff peers, through design guidance, code review, pairing, and documentation.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '• Own the Snowflake footprint across Dow Jones: accounts, warehouses, roles, databases, and the operating model behind them.'
+      alternative_group: null
+    - context: required
+      evidence: '• Deep, hands-on Snowflake experience running a production account at scale: administration, RBAC, security posture, cost, and performance.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '• Build and maintain the DevOps pipeline for Snowflake: Terraform, CI/CD for schema and object changes, automated testing, and change management.'
+      alternative_group: null
+    - context: required
+      evidence: • Strong Terraform experience (Snowflake provider or equivalent) and CI/CD for data infrastructure.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '• Build and maintain the DevOps pipeline for Snowflake: Terraform, CI/CD for schema and object changes, automated testing, and change management.'
+      alternative_group: null
+    - context: required
+      evidence: • Strong Terraform experience (Snowflake provider or equivalent) and CI/CD for data infrastructure.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong Python for platform tooling, automation, or service work.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: • dbt, Airflow, or comparable orchestration and transformation experience.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: • dbt, Airflow, or comparable orchestration and transformation experience.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Cloud platform depth (AWS especially) and platform operations at scale.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Data governance, metadata, or lineage tooling (Collibra, Atlan, Alation, or similar).
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Data governance, metadata, or lineage tooling (Collibra, Atlan, Alation, or similar).
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '• Design for reliability at DJ scale: replication, failover, disaster recovery, incident response, and observability across the platform.'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: • 7+ years in data engineering, platform engineering, or infrastructure roles, with time spent at large or enterprise-scale companies.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: • Bachelor's degree in Computer Science, Engineering, or equivalent experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11749238'
+  url: https://builtin.com/job/staff-data-engineer/11749238
+  scraped_date: '2026-12-05'
+  raw_file: 11749238_Dow_Jones_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T15:33:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d2d58508668a5bef5cc76a18caa5877cb9470798685ee01e14ff8290a837d9f0
+  extracted_at: '2026-12-05T13:01:40Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

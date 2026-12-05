@@ -1,0 +1,160 @@
+company:
+  name: Genius AI
+  focus: software helping local businesses automate admin and operations
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the architecture of our dbt project, including design patterns, modeling standards, and the best practices to design efficient, effective data models that
+  - Build, refactor, and optimize dbt models that turn raw product and customer data into accurate, scalable datasets, connecting ideas across all of our data
+  - Work with business partners in Marketing, RevOps, Sales, and Finance to scope their data requests, gather requirements, and design and build data solutions
+  family: data_delivery
+  support_activity: null
+  primary_output: dbt models, metrics, and governed datasets for business insight
+  consumer: Marketing, RevOps, Sales, Finance, and product teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Own the architecture of our dbt project, including design patterns, modeling standards, and the best practices to design efficient, effective data models that
+  - tag: quality_and_reliability
+    evidence: 'Use AI to build, not just work: design automated testing, documentation, and data workflows that scale beyond your own capacity and free your judgment for the'
+  - tag: governance_and_security
+    evidence: Drive data privacy, governance, and quality standards that protect the integrity of the data our customers trust us with
+  - tag: ingestion_and_integration
+    evidence: Collaborate with data engineering to shape ingestion and transformation pipelines across Snowflake, dbt, Segment, Matia, Fivetran, and Airflow as we move toward
+  - tag: ai_assisted_coding
+    evidence: You've built AI-assisted workflows for modeling, testing, or documentation rather than only using AI-assisted editors
+  duties:
+  - action: own
+    object: dbt project architecture
+    evidence: Own the architecture of our dbt project, including design patterns, modeling standards, and the best practices to design efficient, effective data models that
+  - action: build
+    object: dbt models from raw product data
+    evidence: Build, refactor, and optimize dbt models that turn raw product and customer data into accurate, scalable datasets, connecting ideas across all of our data
+  - action: design
+    object: business data solutions and metrics
+    evidence: (rETLs, data models, metrics, reporting) to curate data meaningfully
+  - action: review
+    object: design docs from product teams
+    evidence: Partner with PDE (product, design, engineering) teams to support new features and architectural changes by reviewing design docs, creating or updating dbt
+  - action: shape
+    object: ingestion and transformation pipelines
+    evidence: Collaborate with data engineering to shape ingestion and transformation pipelines across Snowflake, dbt, Segment, Matia, Fivetran, and Airflow as we move toward
+  - action: design
+    object: automated testing and documentation
+    evidence: 'Use AI to build, not just work: design automated testing, documentation, and data workflows that scale beyond your own capacity and free your judgment for the'
+  - action: drive
+    object: data privacy and governance standards
+    evidence: Drive data privacy, governance, and quality standards that protect the integrity of the data our customers trust us with
+  skills:
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 5+ years of experience as an analytics engineer, data engineer, or reporting engineer, with 2+ years of hands-on dbt development
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL proficiency, with a track record of writing models that stay fast and readable as data volume grows
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data modeling, ETL/ELT development principles, and data warehousing concepts
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data modeling, ETL/ELT development principles, and data warehousing concepts
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+    - context: responsibility
+      evidence: Collaborate with data engineering to shape ingestion and transformation pipelines across Snowflake, dbt, Segment, Matia, Fivetran, and Airflow as we move toward
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  - name: Matia
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with our stack (Snowflake, dbt, Hex, Segment, Matia, Fivetran, Airflow) preferred
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience as an analytics engineer, data engineer, or reporting engineer, with 2+ years of hands-on dbt development
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: dbt
+    requirement: required
+    evidence: 5+ years of experience as an analytics engineer, data engineer, or reporting engineer, with 2+ years of hands-on dbt development
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11534717'
+  url: https://builtin.com/job/senior-analytics-engineer/11534717
+  scraped_date: '2026-12-05'
+  raw_file: 11534717_Genius_AI_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-06'
+  valid_through: '2026-11-05T22:21:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ab6269a1ec12250d86ddbee693e935797b1823dc1205a942ef3a3b9c6ef71db2
+  extracted_at: '2026-12-05T12:55:57Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

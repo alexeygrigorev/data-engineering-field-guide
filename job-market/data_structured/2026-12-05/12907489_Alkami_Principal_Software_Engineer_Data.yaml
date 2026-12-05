@@ -1,0 +1,214 @@
+company:
+  name: Alkami
+  focus: Digital banking and marketing platform for U.S. banks and credit unions
+position:
+  title: Principal Software Engineer, Data
+  role_type: other
+  role_evidence:
+  - The Principal Software Engineer, Data is the technical owner of Segmint’s application as it evolves into an AI-first marketing platform for banks and credit
+  - unions. This engineer sets the application architecture, contributes substantial production code, and partners closely with Product and Design to turn customer
+  - '- Partner with the data platform team on application access to the unified Alkami data lake and event streams, keeping data concerns in the data layer and'
+  - '- Define service boundaries, domain models, and contracts that support parallel development and allow system components to evolve safely.'
+  family: null
+  support_activity: null
+  primary_output: Application architecture and production code for a marketing platform
+  consumer: Bank and credit union marketers, and agents via APIs
+  tags:
+  - tag: ai_assisted_coding
+    evidence: '- Set and champion an approach to AI-driven software development across research, specification, design, coding, review, testing, release, and operations.'
+  - tag: ai_ml_data
+    evidence: '- Design AI-assisted marketer experiences that suggest audiences, draft content, recommend channels and timing, and explain campaign results in plain language.'
+  - tag: operational_data_serving
+    evidence: '- Make product capabilities available through documented APIs and MCP servers, designing the user interface and agent interface as clients of the same core.'
+  duties:
+  - action: own
+    object: application architecture
+    evidence: '- Own Segmint’s application architecture across the marketer experience, domain services, audience and journey workflows, engagement channels, APIs, and MCP'
+  - action: design
+    object: native engagement layer for messaging channels
+    evidence: '- Design the native engagement layer for SMS, push notifications, email, and programmatic advertising, building in consent, preferences, frequency limits,'
+  - action: integrate
+    object: channel providers and marketing platforms
+    evidence: '- Integrate channel providers while maintaining reliable connections to existing marketing platforms.'
+  - action: define
+    object: service boundaries, domain models and contracts
+    evidence: '- Define service boundaries, domain models, and contracts that support parallel development and allow system components to evolve safely.'
+  - action: expose
+    object: APIs and MCP servers
+    evidence: '- Make product capabilities available through documented APIs and MCP servers, designing the user interface and agent interface as clients of the same core.'
+  - action: partner with
+    object: data platform team on data lake and event stream access
+    evidence: '- Partner with the data platform team on application access to the unified Alkami data lake and event streams, keeping data concerns in the data layer and'
+  - action: champion
+    object: AI-driven development practices
+    evidence: '- Set and champion an approach to AI-driven software development across research, specification, design, coding, review, testing, release, and operations.'
+  - action: build
+    object: tests and evaluation suites for agent changes
+    evidence: '- Build tests, evaluation suites, and automated checks that help agents verify application changes before release.'
+  - action: mentor
+    object: engineers on modern development practices
+    evidence: '- Partner with Segmint engineers and managers to adopt modern development practices through hands-on pairing, reviews, trials, standards, and mentoring.'
+  - action: meet
+    object: security, privacy and reliability requirements
+    evidence: '- Work with InfoSec, SRE, and Compliance to meet bank-grade security, privacy, and reliability requirements, including protection of personally identifiable'
+  skills:
+  - name: React
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Experience with Java or Kotlin, Spring Boot, and event-driven architectures such as Kafka.'
+      alternative_group: alt2
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Experience with Java or Kotlin, Spring Boot, and event-driven architectures such as Kafka.'
+      alternative_group: alt4
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: alt5
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Full-stack expertise with a modern web front end such as React and TypeScript, and backend services in a language such as Java, Kotlin, Go, or Python.'
+      alternative_group: alt6
+  - name: Spring Boot
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Java or Kotlin, Spring Boot, and event-driven architectures such as Kafka.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Java or Kotlin, Spring Boot, and event-driven architectures such as Kafka.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Claude Code, MCP servers, or other agent frameworks, including designing products that agents operate.'
+      alternative_group: null
+  - name: MCP servers
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- Make product capabilities available through documented APIs and MCP servers, designing the user interface and agent interface as clients of the same core.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with Claude Code, MCP servers, or other agent frameworks, including designing products that agents operate.'
+      alternative_group: null
+  - name: AI coding agents
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Daily use of AI coding agents and at least one year of hands-on experience using agents in production work, such as agentic coding workflows, agent tool use,'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP or AWS, Kubernetes, and CI/CD.'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP or AWS, Kubernetes, and CI/CD.'
+      alternative_group: alt4
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP or AWS, Kubernetes, and CI/CD.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GCP or AWS, Kubernetes, and CI/CD.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience designing APIs used by other teams or external customers.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with application architecture, including domain-driven design, service boundaries, API design, state management, and safely evolving'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Software Engineer, Data
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of experience building production software, including principal- or staff-level ownership of a customer-facing application’s architecture.
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: AI coding agents
+    requirement: required
+    evidence: '- Daily use of AI coding agents and at least one year of hands-on experience using agents in production work, such as agentic coding workflows, agent tool use,'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in computer science, engineering, or a related field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12907489'
+  url: https://builtin.com/job/principal-software-engineer-data/12907489
+  scraped_date: '2026-12-05'
+  raw_file: 12907489_Alkami_Principal_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T03:10:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 66dab0a4b6f3189c0149c9646f9dcac238d7ac88b23874d9867606b9f14483a4
+  extracted_at: '2026-12-05T13:23:55Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

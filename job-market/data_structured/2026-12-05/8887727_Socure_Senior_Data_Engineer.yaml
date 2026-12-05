@@ -1,0 +1,182 @@
+company:
+  name: Socure
+  focus: Identity verification and fraud prevention
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and build batch and streaming data pipelines to support automated data ingestion, ML feature engineering and analytics across multiple product domains.
+  - Own end-to-end delivery of complex, ambiguous data initiatives, including architecture, implementation, testing, deployment, monitoring, and documentation.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data platform and pipelines for identity verification products
+  consumer: Data Science, Product, Engineering teams and analytics
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and build batch and streaming data pipelines to support automated data ingestion
+  - tag: streaming
+    evidence: Design and build batch and streaming data pipelines
+  - tag: ai_ml_data
+    evidence: ML feature engineering and analytics across multiple product domains
+  - tag: quality_and_reliability
+    evidence: Automate data operations (validation, quality checks, alerting, backfills, and recovery workflows)
+  - tag: modeling_and_metrics
+    evidence: Strong understanding of data modeling and data warehousing concepts
+  - tag: warehousing_and_lakehouse
+    evidence: Familiarity with modern data platform patterns such as Data Lakehouse
+  - tag: ai_assisted_coding
+    evidence: GenAI-assisted ingestion
+  - tag: self_service_platform
+    evidence: Develop and evolve the data platform to support large-scale data processing
+  duties:
+  - action: build
+    object: batch and streaming data pipelines
+    evidence: Design and build batch and streaming data pipelines to support automated data ingestion, ML feature engineering and analytics
+  - action: own
+    object: end-to-end data initiatives
+    evidence: Own end-to-end delivery of complex, ambiguous data initiatives, including architecture, implementation, testing, deployment, monitoring, and documentation.
+  - action: develop
+    object: the data platform
+    evidence: Develop and evolve the data platform to support large-scale data processing using modern cloud-native technologies.
+  - action: automate
+    object: data operations
+    evidence: Automate data operations (validation, quality checks, alerting, backfills, and recovery workflows)
+  - action: optimize
+    object: data workloads
+    evidence: Optimize cost, performance, and reliability of data workloads.
+  - action: partner
+    object: cross-functional teams
+    evidence: Partner closely with cross-functional teams (Data Science, Product, Engineering) to understand requirements
+  - action: evaluate
+    object: new technologies
+    evidence: Evaluate and adopt new technologies (new processing engines, storage formats, orchestration tools, GenAI-assisted ingestion)
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in general-purpose language (such as Python or Scala)
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in general-purpose language (such as Python or Scala)
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: and SQL for data analytics
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Deep experience with distributed data processing frameworks, such as Apache Spark
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience building data solutions using services on AWS (EMR, Lambda, s3, etc)
+      alternative_group: null
+  - name: EMR
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proven experience building data solutions using services on AWS (EMR, Lambda, s3, etc)
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience building data solutions using services on AWS (EMR, Lambda, s3, etc)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Proven experience building data solutions using services on AWS (EMR, Lambda, s3, etc)
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data modeling and data warehousing concepts, including partitioning, schema design
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: including version control, CI/CD, testing strategies, and code review
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming or near-real-time data processing (Kafka, Kinesis, etc)
+      alternative_group: alt2
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming or near-real-time data processing (Kafka, Kinesis, etc)
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data orchestration tools (Airflow, Step Functions, etc)
+      alternative_group: alt3
+  - name: AWS Step Functions
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data orchestration tools (Airflow, Step Functions, etc)
+      alternative_group: alt3
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with prompt engineering using modern GenAI, Large Language Models (LLM)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of hands-on data engineering experience, building and maintaining production-grade data platforms and pipelines.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8887727'
+  url: https://builtin.com/job/senior-data-engineer/8887727
+  scraped_date: '2026-12-05'
+  raw_file: 8887727_Socure_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-03'
+  valid_through: '2026-09-02T00:13:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5bb36b2cf32bcb1dee50ad373c2b266d89e9416d56624d9c5506e24528a4dcdc
+  extracted_at: '2026-12-05T12:28:14Z'
+  attempts: 2

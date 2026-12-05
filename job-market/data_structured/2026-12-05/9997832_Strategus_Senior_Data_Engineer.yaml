@@ -1,0 +1,201 @@
+company:
+  name: Strategus
+  focus: CTV-first programmatic Connected TV advertising service partner
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - you'll own day-to-day operation of our Snowflake warehouse, the Sigma semantic layer that sits on top of it, and the pipelines that feed both
+  family: data_delivery
+  support_activity: null
+  primary_output: Snowflake warehouse, Sigma semantic layer, and feeding pipelines
+  consumer: AdOps, Sales, Finance, Executive teams and non-technical users
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: 'Snowflake: account admin, role and security configuration, performance and cost management alongside data leadership.'
+  - tag: modeling_and_metrics
+    evidence: 'Sigma semantic layer: build and maintain the governed datasets'
+  - tag: ingestion_and_integration
+    evidence: 'Fivetran (in-house): operate Salesforce, HubSpot, and other ingestion that lives with us.'
+  - tag: governance_and_security
+    evidence: 'Sigma access governance: keep dataset curation tight; approve explore- and build-access changes alongside data leadership.'
+  - tag: quality_and_reliability
+    evidence: Data quality SLAs for AdOps, billing, and Salesforce datasets; detect, prevent, and remediate at the source.
+  - tag: ai_ml_data
+    evidence: 'Working alongside AI tooling: BI-native AI agents (Sigma) and cross-system automation (Convey), with a point of view on where each belongs.'
+  duties:
+  - action: administer
+    object: Snowflake account
+    evidence: 'Snowflake: account admin, role and security configuration, performance and cost management alongside data leadership.'
+  - action: build
+    object: Sigma governed datasets
+    evidence: 'Sigma semantic layer: build and maintain the governed datasets (joins, transpositions, derived metrics)'
+  - action: spec
+    object: dbt models
+    evidence: 'dbt models: spec what''s needed, scope with Datateer (who builds and runs them), review their work'
+  - action: operate
+    object: Fivetran ingestion
+    evidence: 'Fivetran (in-house): operate Salesforce, HubSpot, and other ingestion that lives with us.'
+  - action: build
+    object: reverse-ETL flows
+    evidence: 'Reverse-ETL into Salesforce, HubSpot, NetSuite: especially flows where the decision logic lives in Sigma.'
+  - action: maintain
+    object: data quality SLAs
+    evidence: Data quality SLAs for AdOps, billing, and Salesforce datasets; detect, prevent, and remediate at the source.
+  - action: build
+    object: dashboards
+    evidence: 'Dashboards: internal and customer-facing views, with attention to reliability, performance, and clarity for non-technical users.'
+  - action: govern
+    object: Sigma access
+    evidence: 'Sigma access governance: keep dataset curation tight; approve explore- and build-access changes alongside data leadership.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: you'll own day-to-day operation of our Snowflake warehouse
+      alternative_group: null
+    - context: preferred
+      evidence: 'Cloud data platforms: hands-on, ideally Snowflake (cost / performance, role-based security, workload management).'
+      alternative_group: null
+  - name: Sigma
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: 'Sigma semantic layer: build and maintain the governed datasets'
+      alternative_group: null
+    - context: preferred
+      evidence: 'BI / data visualization: ideally Sigma; governed datasets, internal and customer-facing dashboards'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: 'dbt models: spec what''s needed, scope with Datateer (who builds and runs them), review their work'
+      alternative_group: null
+    - context: required
+      evidence: dbt or dbt-style modeling
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: 'Fivetran (in-house): operate Salesforce, HubSpot, and other ingestion that lives with us.'
+      alternative_group: null
+    - context: required
+      evidence: 'Modern ELT / data engineering tooling: Fivetran or similar'
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Reverse-ETL into Salesforce, HubSpot, NetSuite
+      alternative_group: null
+    - context: required
+      evidence: 'Salesforce + cross-system integration: GTM, revenue, and delivery datasets across Salesforce, ERP / invoicing'
+      alternative_group: null
+  - name: HubSpot
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Fivetran (in-house): operate Salesforce, HubSpot, and other ingestion that lives with us.'
+      alternative_group: null
+  - name: NetSuite
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Reverse-ETL into Salesforce, HubSpot, NetSuite
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Programming: Python, R, Go, or similar for data processing, modeling, and automation.'
+      alternative_group: alt1
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Programming: Python, R, Go, or similar for data processing, modeling, and automation.'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Programming: Python, R, Go, or similar for data processing, modeling, and automation.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Expert SQL and data warehousing: schema design, performance tuning, modeling for analytics workloads.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Modern ELT / data engineering tooling: Fivetran or similar'
+      alternative_group: null
+  - name: Convey
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Convey + Sigma agents: help shape where each tool lives in the stack, and design the Sigma Actions / Convey integration seam.'
+      alternative_group: null
+  - name: Census
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: reverse-ETL (Census, Hightouch, Fivetran Activations).
+      alternative_group: alt2
+  - name: Hightouch
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: reverse-ETL (Census, Hightouch, Fivetran Activations).
+      alternative_group: alt2
+  - name: The Trade Desk
+    group: other
+    mentions:
+    - context: preferred
+      evidence: AdTech / programmatic experience (CTV, open web, DSPs such as The Trade Desk) a strong plus.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 7+ Years experience in a data engineering or BI role, in a senior IC or lead capacity
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ Years experience in a data engineering or BI role, in a senior IC or lead capacity
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: BS or MS (preferred) in CS, Data Science, Statistics, Math, or related quantitative field; or equivalent professional experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9997832'
+  url: https://builtin.com/job/senior-data-engineer/9997832
+  scraped_date: '2026-12-05'
+  raw_file: 9997832_Strategus_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T00:06:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 931936fbdeea9f11f061313a370489abd81d1d90f47074c2fd582b16e6e723c8
+  extracted_at: '2026-12-05T12:26:07Z'
+  attempts: 2

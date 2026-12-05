@@ -1,0 +1,169 @@
+company:
+  name: Cantor Fitzgerald
+  focus: financial services and capital markets firm
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain market, economic, research, news, and internal data pipelines
+  - Design and implement a scalable bronze/silver/gold data architecture to support our AI and quant models.
+  family: data_delivery
+  support_activity: null
+  primary_output: Market and internal data pipelines and model-ready datasets for quant and AI systems
+  consumer: quant models, data scientists, analysts, agent tools and dashboards
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain market, economic, research, news, and internal data pipelines
+  - tag: warehousing_and_lakehouse
+    evidence: Design and implement a scalable bronze/silver/gold data architecture
+  - tag: quality_and_reliability
+    evidence: Establish and monitor data quality gates to ensure data integrity and accuracy.
+  - tag: governance_and_security
+    evidence: Implement data lineage tracking, user entitlements, and permissions management systems.
+  - tag: ai_ml_data
+    evidence: provide model-ready datasets
+  - tag: modeling_and_metrics
+    evidence: Develop and manage instrument, ticker, country, client, source, and theme metadata
+  duties:
+  - action: build
+    object: market and internal data pipelines
+    evidence: Build and maintain market, economic, research, news, and internal data pipelines
+  - action: design
+    object: bronze/silver/gold data architecture
+    evidence: Design and implement a scalable bronze/silver/gold data architecture to support our AI and quant models.
+  - action: monitor
+    object: data quality gates
+    evidence: Establish and monitor data quality gates to ensure data integrity and accuracy.
+  - action: develop
+    object: metadata systems
+    evidence: Develop and manage instrument, ticker, country, client, source, and theme metadata
+  - action: create
+    object: APIs and tables for integration
+    evidence: Create APIs and tables for seamless integration with agent tools, dashboards, and quant models.
+  - action: implement
+    object: lineage and permissions
+    evidence: Implement data lineage tracking, user entitlements, and permissions management systems.
+  - action: optimize
+    object: pipeline performance
+    evidence: Monitor and optimize data pipelines for performance and efficiency, ensuring smooth data flow.
+  - action: collaborate
+    object: model-ready datasets for data scientists
+    evidence: Collaborate with data scientists and analysts to understand their data needs and provide model-ready datasets.
+  - action: ensure
+    object: data security compliance
+    evidence: Ensure data security and privacy compliance, adhering to industry standards and regulations.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: with experience in production-level ETL/ELT processes.
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: with experience in production-level ETL/ELT processes.
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.
+      alternative_group: alt2
+  - name: kdb+
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: having worked with kdb+ or similar systems is an advantage.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Establish and monitor data quality gates to ensure data integrity and accuracy.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Implement data lineage tracking, user entitlements, and permissions management systems.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Create APIs and tables for seamless integration with agent tools, dashboards, and quant models.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 2+ years of relevant work experience in data engineering or a similar role.
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: A bachelor's degree in Computer Science, Engineering, or a related field is preferred.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10753579'
+  url: https://builtin.com/job/data-engineer/10753579
+  scraped_date: '2026-12-05'
+  raw_file: 10753579_Cantor_Fitzgerald_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-19'
+  valid_through: '2026-09-18T12:49:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 56a079257bb1940fa63d6cac82552a0574382f579f9a45bfc496e16e669ac2c7
+  extracted_at: '2026-12-05T12:38:16Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,170 @@
+company:
+  name: Aptive Resources
+  focus: Consulting partner supporting US federal agency missions and service delivery
+position:
+  title: Data Modeler/SQL Database Developer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Modeler will provide hands-on technical support for a large Microsoft SQL relational database used to support research administration, compliance
+  - activities, data collection, reporting, information dissemination, and operational and leadership requests. The position requires someone who can both maintain
+  - '- Implement new database and application specifications and modify existing solutions as requirements evolve.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable production SQL Server database, schemas, queries, and reports for research administration
+  consumer: Research program stakeholders, leadership, and reporting users at VHA ORD
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design, create, modify, and manage SQL tables, schemas, and database structures.'
+  - tag: operational_data_serving
+    evidence: '- Administer and maintain large Microsoft SQL Server relational databases.'
+  - tag: quality_and_reliability
+    evidence: '- Monitor database performance, reliability, integrity, and availability.'
+  - tag: governance_and_security
+    evidence: '- Support database backup, recovery, permissions, access controls, and security.'
+  duties:
+  - action: administer and maintain
+    object: large SQL Server databases
+    evidence: '- Administer and maintain large Microsoft SQL Server relational databases.'
+  - action: design and manage
+    object: tables, schemas, and database structures
+    evidence: '- Design, create, modify, and manage SQL tables, schemas, and database structures.'
+  - action: develop and optimize
+    object: stored procedures, queries, and scripts
+    evidence: '- Develop, execute, maintain, and optimize stored procedures, queries, scripts, and utilities.'
+  - action: develop
+    object: SQL reports for recurring and ad hoc needs
+    evidence: '- Develop and modify SQL reports supporting recurring and ad hoc reporting requirements.'
+  - action: monitor
+    object: automated SQL Server jobs and scheduling
+    evidence: '- Manage and monitor automated SQL Server jobs and scheduling.'
+  - action: monitor
+    object: database performance, reliability, and availability
+    evidence: '- Monitor database performance, reliability, integrity, and availability.'
+  - action: support
+    object: backup, recovery, permissions, and security
+    evidence: '- Support database backup, recovery, permissions, access controls, and security.'
+  - action: troubleshoot
+    object: database, server, application, and data issues
+    evidence: '- Troubleshoot database, server, application, and data-related issues.'
+  - action: coordinate
+    object: web application implementation and integration
+    evidence: '- Coordinate with Web Developers on implementation, integration, testing, and debugging of web-based applications.'
+  - action: maintain
+    object: technical documentation
+    evidence: '- Develop and maintain clear technical documentation.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 4–5 years of SQL database administration and programming experience.'
+      alternative_group: null
+  - name: Microsoft SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Demonstrated knowledge of Microsoft SQL Server database administration and related products.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Administer and maintain large Microsoft SQL Server relational databases.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with database design and technical documentation.'
+      alternative_group: null
+  - name: SSRS
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL Server Reporting Services (SSRS).'
+      alternative_group: null
+  - name: Microsoft Access
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Microsoft Access.'
+      alternative_group: null
+  - name: HTML
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  - name: ColdFusion
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  - name: XML
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  - name: OLAP
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of web development technologies such as HTML, JavaScript, ColdFusion/CFML, Java, XML, and OLAP.'
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: 5
+    scope: specific_skill
+    subject: SQL database administration and programming
+    requirement: required
+    evidence: '- 4–5 years of SQL database administration and programming experience.'
+  - min_years: 3
+    max_years: 5
+    scope: specific_skill
+    subject: complex database operations, queries, and scripts
+    requirement: required
+    evidence: '- 3–5 years of experience developing complex database operations, queries, and scripts.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11507732'
+  url: https://builtin.com/job/data-modeler-sql-database-developer/11507732
+  scraped_date: '2026-12-05'
+  raw_file: 11507732_Aptive_Resources_Data_Modeler_SQL_Database_Developer.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-10-05'
+  valid_through: '2026-11-04T17:42:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2f2027e035728a4a1f7aee8f7904d893d593cc7dd33e4b442aeedbe058409ef0
+  extracted_at: '2026-12-05T12:56:40Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

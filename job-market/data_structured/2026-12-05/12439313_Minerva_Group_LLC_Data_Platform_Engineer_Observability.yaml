@@ -1,0 +1,113 @@
+company:
+  name: Minerva Group, LLC
+  focus: AI agents automating marketing workflows
+position:
+  title: Data Platform Engineer, Observability
+  role_type: data_engineering_support
+  role_evidence:
+  - Data Platform Engineer, Observability
+  - You own pipeline health and actionable alerting across our first-party and third-party data. You cover our dbt pipelines and Dagster workflows, catch failures
+  - This is a mid-level individual contributor seat on the data platform team, reporting to our Head of Data Platform.
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Monitoring, alerting and runbooks for pipeline health
+  consumer: Data platform and data product teams, downstream consumers
+  tags:
+  - tag: quality_and_reliability
+    evidence: You've built production monitoring and actionable alerts, including early warnings, and kept false positives down.
+  duties:
+  - action: define
+    object: health and freshness expectations
+    evidence: Define what healthy means. Freshness, completeness and successful-delivery expectations for our critical dbt and Dagster workflows and their Airflow and SQLMesh
+  - action: build
+    object: alerting framework
+    evidence: Build one alerting framework. Clear severity, ownership, routing, deduplication and escalation, tuned so people trust it and don't mute it.
+  - action: detect
+    object: missing deliveries and stalled runs
+    evidence: Catch problems early. Detect missing deliveries, stalled runs and stale outputs. Add early warnings for growing lag, schema drift and abnormal volumes or
+  - action: trace
+    object: failure impact across dependencies
+    evidence: Trace the impact. Connect health signals across dependencies to find the failing step and what it breaks downstream.
+  - action: maintain
+    object: runbooks and recovery tests
+    evidence: Keep recovery repeatable. Maintain runbooks, and test detection and recovery on purpose.
+  - action: agree
+    object: data-quality thresholds
+    evidence: Build checks into onboarding so every new source arrives monitored. Agree data-quality thresholds with our data product team and measure detection time,
+  skills:
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Define what healthy means. Freshness, completeness and successful-delivery expectations for our critical dbt and Dagster workflows and their Airflow and SQLMesh
+      alternative_group: null
+    - context: preferred
+      evidence: Experience operating data transformation and orchestration systems, and diagnosing problems beyond job status. dbt and Dagster experience is valuable.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Define what healthy means. Freshness, completeness and successful-delivery expectations for our critical dbt and Dagster workflows and their Airflow and SQLMesh
+      alternative_group: null
+    - context: preferred
+      evidence: Experience operating data transformation and orchestration systems, and diagnosing problems beyond job status. dbt and Dagster experience is valuable.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Define what healthy means. Freshness, completeness and successful-delivery expectations for our critical dbt and Dagster workflows and their Airflow and SQLMesh
+      alternative_group: null
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Define what healthy means. Freshness, completeness and successful-delivery expectations for our critical dbt and Dagster workflows and their Airflow and SQLMesh
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Data-quality frameworks.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You've built production monitoring and actionable alerts, including early warnings, and kept false positives down.
+      alternative_group: null
+  seniority:
+    level: mid
+    evidence: This is a mid-level individual contributor seat on the data platform team, reporting to our Head of Data Platform.
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12439313'
+  url: https://builtin.com/job/data-platform-engineer-observability/12439313
+  scraped_date: '2026-12-05'
+  raw_file: 12439313_Minerva_Group_LLC_Data_Platform_Engineer_Observability.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T10:21:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: bb75673be7e4c95ad40283cf72048225887f81bfac07b7e543f56d836d566970
+  extracted_at: '2026-12-05T13:16:45Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

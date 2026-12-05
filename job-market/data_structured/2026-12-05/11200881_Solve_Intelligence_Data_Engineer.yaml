@@ -1,0 +1,152 @@
+company:
+  name: Solve Intelligence
+  focus: AI platform for the intellectual property industry
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We’re hiring a data engineer to build the ingestion and search systems behind Solve Intelligence’s AI products.
+  - You’ll own systems from source acquisition through to serving queries.
+  - Build and operate high-throughput, resumable pipelines for large datasets, with efficient incremental updates, monitoring and recovery from failures.
+  family: data_delivery
+  support_activity: null
+  primary_output: Ingestion, processing and search systems serving large patent and scientific datasets
+  consumer: AI researchers, product engineers and AI product users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and operate high-throughput, resumable pipelines for large datasets, with efficient incremental updates
+  - tag: quality_and_reliability
+    evidence: Handle malformed records and changing schemas, and validate outputs while preserving structure and metadata
+  - tag: operational_data_serving
+    evidence: Build keyword, vector and structured search, and design schemas, indexes and partitioning for fast queries
+  - tag: ai_ml_data
+    evidence: build the ingestion and search systems behind Solve Intelligence’s AI products
+  - tag: warehousing_and_lakehouse
+    evidence: design schemas, indexes and partitioning for fast queries over tens to hundreds of millions of records
+  duties:
+  - action: build
+    object: large-scale ingestion pipelines
+    evidence: Build and operate high-throughput, resumable pipelines for large datasets, with efficient incremental updates, monitoring and recovery from failures.
+  - action: extract
+    object: content from complex documents
+    evidence: Extract useful content from complex documents and other formats. Handle malformed records and changing schemas, and validate outputs while preserving structure and metadata.
+  - action: build
+    object: search and serving systems
+    evidence: Build keyword, vector and structured search, and design schemas, indexes and partitioning for fast queries over tens to hundreds of millions of records.
+  - action: link
+    object: records across sources
+    evidence: Link patents, scientific records and supporting documents, preserve dates and versions, and make results traceable to their original sources.
+  - action: profile
+    object: parsing and query performance
+    evidence: Profile parsing, ingestion, database builds and queries throughout development, testing against representative datasets at realistic scale.
+  - action: diagnose
+    object: performance bottlenecks
+    evidence: Diagnose CPU, memory and storage I/O bottlenecks, and tune jobs and infrastructure for throughput, latency and cost.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with experience designing and operating production databases.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with experience designing and operating production databases.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: null
+  - name: pgvector
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt1
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: null
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt3
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with PostgreSQL/pgvector, OpenSearch (or Elasticsearch), Spark/Delta Lake, AWS, NoSQL databases, or Rust/C++ is useful.
+      alternative_group: alt3
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: A good understanding of schema design, indexing and query optimisation.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11200881'
+  url: https://builtin.com/job/data-engineer/11200881
+  scraped_date: '2026-12-05'
+  raw_file: 11200881_Solve_Intelligence_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-16'
+  valid_through: '2026-10-16T08:47:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a0d5ccae4d33920e76b9762f95723612649f02d3853a0cb8284a246298200731
+  extracted_at: '2026-12-05T12:46:34Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

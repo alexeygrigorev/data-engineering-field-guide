@@ -1,0 +1,123 @@
+company:
+  name: Augmodo
+  focus: Wearable AI and spatial computing for real-time retail shelf insights
+position:
+  title: Software Engineer, Data Intelligence
+  role_type: data_engineering
+  role_evidence:
+  - You will build the pipelines that take raw, complex data from the edge and transform it into high-fidelity insights for our customers.
+  - Design and maintain versioned data pipelines that handle the ingestion and conflation of complex retail data
+  family: data_delivery
+  support_activity: null
+  primary_output: Versioned ingestion and conflation pipelines producing retail shelf insights
+  consumer: brands, retailers, and consumer-facing dashboards
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and maintain versioned data pipelines that handle the ingestion and conflation of complex retail data
+  - tag: quality_and_reliability
+    evidence: Ensure that data outputs surfaced to consumer-facing dashboards meet a high quality bar for accuracy and reliability.
+  - tag: ai_ml_data
+    evidence: strategically integrating LLMs to solve high-complexity data matching and entity resolution
+  - tag: modeling_and_metrics
+    evidence: Manage the lifecycle of data schema and pipeline logic
+  duties:
+  - action: build
+    object: versioned ingestion and conflation pipelines
+    evidence: Design and maintain versioned data pipelines that handle the ingestion and conflation of complex retail data
+  - action: ensure
+    object: dashboard data accuracy and reliability
+    evidence: Ensure that data outputs surfaced to consumer-facing dashboards meet a high quality bar for accuracy and reliability.
+  - action: implement
+    object: rules-based normalization and LLM matching
+    evidence: building robust rules-based normalization and RegEx logic for bounded tasks, while strategically integrating LLMs to solve high-complexity data matching and entity resolution
+  - action: architect
+    object: cost-effective solutions at retail scale
+    evidence: Architect solutions that are mindful of the massive scale of retail environments, ensuring AI integrations are cost-effective and performant.
+  - action: manage
+    object: schema and pipeline lifecycle
+    evidence: Manage the lifecycle of data schema and pipeline logic to allow for rapid iteration without breaking downstream consumer insights.
+  - action: merge
+    object: messy data sources into golden records
+    evidence: You have experience merging disparate, messy data sources into a unified "Golden Record."
+  skills:
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You are comfortable with LLMs and prompt engineering
+      alternative_group: null
+  - name: prompt engineering
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You are comfortable with LLMs and prompt engineering
+      alternative_group: null
+  - name: RegEx
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: building robust rules-based normalization and RegEx logic for bounded tasks
+      alternative_group: null
+  - name: Entity Resolution
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Entity Resolution & Conflation: You have experience merging disparate, messy data sources'
+      alternative_group: null
+  - name: Data Pipelines
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Extensive experience building reliable, staged pipelines for complex ingestion tasks.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: versioning everything—from your code to your data schemas
+      alternative_group: null
+  - name: Computer Vision
+    group: other
+    mentions:
+    - context: mentioned
+      evidence: Experience working with data that has a physical or geographic component (GIS, LIDAR, or Computer Vision metadata).
+      alternative_group: null
+  - name: GIS
+    group: other
+    mentions:
+    - context: mentioned
+      evidence: Experience working with data that has a physical or geographic component (GIS, LIDAR, or Computer Vision metadata).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11260059'
+  url: https://builtin.com/job/software-engineer-data-intelligence/11260059
+  scraped_date: '2026-12-05'
+  raw_file: 11260059_Augmodo_Software_Engineer_Data_Intelligence.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-18'
+  valid_through: '2026-10-18T19:28:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a2466c2f33c09a3671657bb2226b9ef6e86f4681851adc1bd898573247a4e54b
+  extracted_at: '2026-12-05T12:48:43Z'
+  attempts: 1

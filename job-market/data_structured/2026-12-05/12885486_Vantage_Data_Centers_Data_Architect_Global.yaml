@@ -1,0 +1,211 @@
+company:
+  name: Vantage Data Centers
+  focus: Operates hyperscale data centers for cloud providers and enterprises globally
+position:
+  title: Data Architect, Global
+  role_type: data_engineering_support
+  role_evidence:
+  - The Data Architect is a senior individual contributor responsible for shaping and governing Vantage’s enterprise data architecture. The role leads by expertise
+  - business priorities into durable data capabilities. The role guides solution teams, resolves cross-platform data challenges, and advises leaders on data risk,
+  - modernization, governance, and investment decisions without direct people management responsibility.
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Enterprise data architecture standards, models and governance frameworks
+  consumer: Solution teams, platform engineers, business and technology leaders
+  tags:
+  - tag: governance_and_security
+    evidence: '- Define architecture controls for data ownership, stewardship, classification, quality, retention, lineage, and lifecycle management.'
+  - tag: modeling_and_metrics
+    evidence: '- Lead conceptual and logical data modeling and provide oversight for physical models across enterprise platforms and data products.'
+  - tag: ingestion_and_integration
+    evidence: '- Guide architecture for data integration, APIs, event-driven patterns, ETL/ELT pipelines, analytics platforms, data lakes, warehouses, and master data'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Guide architecture for data integration, APIs, event-driven patterns, ETL/ELT pipelines, analytics platforms, data lakes, warehouses, and master data'
+  - tag: quality_and_reliability
+    evidence: '- Define measurable data-quality expectations and support issue resolution at the appropriate system, domain, and process levels.'
+  duties:
+  - action: define
+    object: enterprise data architecture standards and roadmaps
+    evidence: '- Develop and maintain enterprise data architecture principles, standards, reference models, roadmaps, and reusable patterns aligned with business capabilities'
+  - action: define
+    object: target-state data architectures
+    evidence: '- Define target-state architectures spanning operational, analytical, master, metadata, and unstructured data.'
+  - action: assess
+    object: current-state data environments and technical debt
+    evidence: '- Assess current-state data environments, identify structural gaps and technical debt, and recommend prioritized modernization actions.'
+  - action: advise
+    object: senior leaders on architecture trade-offs and risks
+    evidence: '- Advise senior leaders on data architecture trade-offs, risks, dependencies, and investment options.'
+  - action: establish
+    object: metadata, catalog and lineage approaches
+    evidence: '- Establish enterprise approaches for business and technical metadata, data catalogs, glossaries, and lineage to improve discoverability and consistency.'
+  - action: lead
+    object: conceptual and logical data modeling
+    evidence: '- Lead conceptual and logical data modeling and provide oversight for physical models across enterprise platforms and data products.'
+  - action: guide
+    object: integration, ETL/ELT and analytics platform architecture
+    evidence: '- Guide architecture for data integration, APIs, event-driven patterns, ETL/ELT pipelines, analytics platforms, data lakes, warehouses, and master data'
+  - action: review
+    object: solution designs against enterprise standards
+    evidence: '- Review solution designs for scalability, security, resilience, interoperability, performance, and alignment with enterprise standards.'
+  - action: evaluate
+    object: cloud and on-premises data technologies
+    evidence: '- Evaluate cloud and on-premises data technologies through fit-gap analysis, prototyping, risk assessment, and cost-benefit analysis.'
+  - action: coach
+    object: architects, engineers and analysts on standards
+    evidence: '- Coach architects, engineers, analysts, data owners, and delivery teams on standards, patterns, and architecture practices.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and on-premises data ecosystems such as Microsoft Azure, AWS, Google Cloud, SQL, NoSQL, data lakes, and data warehouses.'
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and on-premises data ecosystems such as Microsoft Azure, AWS, Google Cloud, SQL, NoSQL, data lakes, and data warehouses.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of data integration patterns, APIs, ETL/ELT, event-driven architecture, and structured and unstructured data platforms.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of data integration patterns, APIs, ETL/ELT, event-driven architecture, and structured and unstructured data platforms.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of data integration patterns, APIs, ETL/ELT, event-driven architecture, and structured and unstructured data platforms.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling, metadata management, master data management, data quality, lineage, and data governance.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling, metadata management, master data management, data quality, lineage, and data governance.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling, metadata management, master data management, data quality, lineage, and data governance.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling, metadata management, master data management, data quality, lineage, and data governance.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and on-premises data ecosystems such as Microsoft Azure, AWS, Google Cloud, SQL, NoSQL, data lakes, and data warehouses.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and on-premises data ecosystems such as Microsoft Azure, AWS, Google Cloud, SQL, NoSQL, data lakes, and data warehouses.'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and on-premises data ecosystems such as Microsoft Azure, AWS, Google Cloud, SQL, NoSQL, data lakes, and data warehouses.'
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with modern analytics and data platforms such as Microsoft Fabric, Azure Databricks, Snowflake, Power BI, or comparable technologies is preferred.'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with modern analytics and data platforms such as Microsoft Fabric, Azure Databricks, Snowflake, Power BI, or comparable technologies is preferred.'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with modern analytics and data platforms such as Microsoft Fabric, Azure Databricks, Snowflake, Power BI, or comparable technologies is preferred.'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with modern analytics and data platforms such as Microsoft Fabric, Azure Databricks, Snowflake, Power BI, or comparable technologies is preferred.'
+      alternative_group: alt2
+  - name: TOGAF
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with architecture and governance methods such as TOGAF, DAMA-DMBOK, ArchiMate, or equivalent practices is preferred.'
+      alternative_group: alt3
+  - name: DAMA-DMBOK
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with architecture and governance methods such as TOGAF, DAMA-DMBOK, ArchiMate, or equivalent practices is preferred.'
+      alternative_group: alt3
+  - name: ArchiMate
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with architecture and governance methods such as TOGAF, DAMA-DMBOK, ArchiMate, or equivalent practices is preferred.'
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: The Data Architect is a senior individual contributor responsible for shaping and governing Vantage’s enterprise data architecture. The role leads by expertise
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: data architecture
+    requirement: required
+    evidence: '- 8+ years of progressive experience in data architecture, data engineering, data governance, database architecture, or a closely related discipline.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Information Systems, Data Science, Engineering, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12885486'
+  url: https://builtin.com/job/data-architect-global/12885486
+  scraped_date: '2026-12-05'
+  raw_file: 12885486_Vantage_Data_Centers_Data_Architect_Global.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T22:51:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 461608c239535d65cf349d491cad758171b8e3e25f59a239c531c7da789f133a
+  extracted_at: '2026-12-05T13:23:23Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,159 @@
+company:
+  name: Treeswift
+  focus: Physical AI tools (LiDAR, sensors) for utility field workers
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain data pipelines at scale.
+  - You will develop and evolve DAGs that orchestrate complex, multi-step workflows
+  - improve DAG design and execution, resource and cost tuning, reliability and observability
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data pipelines and the Airflow/Kubernetes data platform that runs them
+  consumer: ML team, hardware team, software teams, customers (utilities)
+  tags:
+  - tag: ingestion_and_integration
+    evidence: coordinate with our hardware team on ingestion and formats
+  - tag: operational_data_serving
+    evidence: pipelines that process terabytes of real-world physical data across many file types—imagery, audio, point clouds
+  - tag: quality_and_reliability
+    evidence: reliability and observability
+  - tag: ai_ml_data
+    evidence: work closely with our in-house ML team (feature pipelines and model deployment live in these DAGs)
+  - tag: self_service_platform
+    evidence: Scope is a mix of pipeline development and platform ownership
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: Design, build, and maintain data pipelines at scale.
+  - action: develop
+    object: Airflow DAGs and workflows
+    evidence: You will develop and evolve DAGs that orchestrate complex, multi-step workflows
+  - action: improve
+    object: DAG execution and platform reliability
+    evidence: improve DAG design and execution, resource and cost tuning, reliability and observability
+  - action: contribute
+    object: Airflow and Kubernetes cloud operations
+    evidence: contribute to how we run Airflow and Kubernetes in the cloud
+  - action: support
+    object: ML feature and model deployment pipelines
+    evidence: feature pipelines and model deployment live in these DAGs
+  - action: own
+    object: pipelines end-to-end
+    evidence: 'Ability to own work end-to-end: design, implement, test, and operate pipelines and related tooling.'
+  skills:
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: We run Apache Airflow 3 on Astronomer with pipelines that process terabytes of real-world physical data
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Apache Airflow (especially 3.x) and/or Astronomer.
+      alternative_group: alt1
+  - name: Astronomer
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: We run Apache Airflow 3 on Astronomer
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Apache Airflow (especially 3.x) and/or Astronomer.
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and maintaining production data pipelines (e.g. Airflow, Prefect, Luigi, or similar).
+      alternative_group: alt2
+  - name: Luigi
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and maintaining production data pipelines (e.g. Airflow, Prefect, Luigi, or similar).
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: We use Python for our pipeline environment, machine learning, and developer tooling
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Comfort with Kubernetes and container-based deployments in practice: running workloads on K8s'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: we use AWS and S3; cloud experience is required, but prior AWS experience is not
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Experience with cloud object storage and data-at-scale (we use AWS and S3
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Comfort with Kubernetes and container-based deployments in practice
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: reliability and observability
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: improve DAG design and execution, resource and cost tuning, reliability and observability
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of data engineering or backend engineering experience with a focus on pipelines, orchestration, or platform.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Computer Science, Computer Engineering, Math, or a related field (or equivalent experience).
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9896963'
+  url: https://builtin.com/job/data-platform-engineer/9896963
+  scraped_date: '2026-12-05'
+  raw_file: 9896963_Treeswift_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:12:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ea958760db9ee9345ac8b0465ed4fd924873283e7f8ce18c6b3ebbc6a16c21d5
+  extracted_at: '2026-12-05T12:32:30Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

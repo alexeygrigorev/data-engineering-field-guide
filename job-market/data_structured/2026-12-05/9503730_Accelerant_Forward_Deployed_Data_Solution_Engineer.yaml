@@ -1,0 +1,131 @@
+company:
+  name: Accelerant
+  focus: Data-driven risk exchange connecting specialty insurance underwriters with risk capital providers
+position:
+  title: Forward Deployed Data Solution Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - You will continuously assess whether what is being built conforms to Accelerant's architecture principles, data standards, and integration patterns.
+  - You will work with delivery teams and the Data Office to ensure that data products are described at source, that ownership is clearly assigned
+  - You will design and validate integration patterns between the enterprise systems Accelerant operates
+  family: null
+  support_activity: mixed
+  primary_output: Reviewed designs, integration patterns and production-ready paths for business-built capabilities
+  consumer: delivery and product teams building data-dependent capabilities
+  tags:
+  - tag: governance_and_security
+    evidence: Drive data product quality and governance
+  - tag: client_implementation
+    evidence: You will sit inside delivery teams for the duration of engagements
+  - tag: ai_assisted_coding
+    evidence: with AI-assisted development and agentic tooling becoming part of everyday practice
+  - tag: ingestion_and_integration
+    evidence: Own integration design
+  - tag: modeling_and_metrics
+    evidence: the canonical data models Accelerant depends on are accurate and accessible
+  duties:
+  - action: review
+    object: technical decisions and code in delivery teams
+    evidence: You will attend design and development sessions, review technical decisions as they are being made
+  - action: assess
+    object: business-built capabilities for enterprise readiness
+    evidence: Your job is to assess what has been built, understand what it actually does, identify the gaps between its current state and enterprise readiness
+  - action: design
+    object: enterprise system integration patterns
+    evidence: You will design and validate integration patterns between the enterprise systems Accelerant operates
+  - action: ensure
+    object: data product ownership and documentation
+    evidence: ensure that data products are described at source, that ownership is clearly assigned, and that the canonical data models
+  - action: record
+    object: architectural decision records
+    evidence: that architectural decision records exist and are accessible
+  - action: define
+    object: data contracts and supportability standards
+    evidence: You will ensure these solutions have appropriate data contracts, operational ownership, documentation, and supportability
+  - action: create
+    object: documented patterns where missing
+    evidence: Where documented patterns do not yet exist, you will create them.
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have strong practical knowledge of cloud platforms, particularly Azure, AWS
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have strong practical knowledge of cloud platforms, particularly Azure, AWS
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You are comfortable with API design and integration patterns, including REST, event-driven architectures, and MCP-style tool connectivity
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: You understand data product concepts, lineage, ownership, and what it means to describe data at source
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You will understand the difference between a physical implementation and a logical data model
+      alternative_group: null
+  - name: D365
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with D365, Salesforce, or similar platforms is relevant.
+      alternative_group: alt2
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with D365, Salesforce, or similar platforms is relevant.
+      alternative_group: alt2
+  - name: Confluence
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: Technical decisions made during your engagements are findable on Confluence
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9503730'
+  url: https://builtin.com/job/forward-deployed-data-solution-engineer/9503730
+  scraped_date: '2026-12-05'
+  raw_file: 9503730_Accelerant_Forward_Deployed_Data_Solution_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T00:16:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c9716ad6575a347ca836db8ee8deb787da8c76885f099767f11f3f2a3c12e526
+  extracted_at: '2026-12-05T12:23:51Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

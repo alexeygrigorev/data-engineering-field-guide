@@ -1,0 +1,205 @@
+company:
+  name: UBDS Digital
+  focus: Digital transformation consulting for public and private sector clients
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - solutions. You’ll contribute to the design and build of data pipelines, models and analytics products, learning from experienced colleagues and applying best
+  - '- Design, build and maintain data pipelines, models and products using SQL, Python and modern data engineering tools.'
+  - As a Data Engineer at UBDS, you’ll work as part of multidisciplinary teams alongside clients, designers, analysts and engineers to deliver modern data
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, models and analytics products for client delivery teams
+  consumer: clients, analysts, designers and engineers in delivery teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build and maintain data pipelines, models and products using SQL, Python and modern data engineering tools.'
+  - tag: modeling_and_metrics
+    evidence: '- Work with data warehouses, lakehouse platforms and event-driven patterns, including building semantic models for analytics and visualisation.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Work with data warehouses, lakehouse platforms and event-driven patterns, including building semantic models for analytics and visualisation.'
+  - tag: ai_ml_data
+    evidence: '- Apply analytics, experimentation, AI/ML integration, governance, security and data quality practices as part of delivery teams.'
+  - tag: quality_and_reliability
+    evidence: '- Contribute to solutions built on cloud data and AI platforms (AWS/Azure), following good software engineering, testing and CI/CD practices.'
+  - tag: governance_and_security
+    evidence: '- Understanding of data governance, security and quality concepts, including access control and GDPR considerations.'
+  - tag: client_implementation
+    evidence: '- Work closely with users and stakeholders in Agile, client-driven environments, learning from live services and user feedback.'
+  duties:
+  - action: build
+    object: data pipelines and models
+    evidence: '- Design, build and maintain data pipelines, models and products using SQL, Python and modern data engineering tools.'
+  - action: develop
+    object: semantic models for analytics
+    evidence: '- Work with data warehouses, lakehouse platforms and event-driven patterns, including building semantic models for analytics and visualisation.'
+  - action: work with
+    object: warehouses, lakehouses and event-driven patterns
+    evidence: '- Work with data warehouses, lakehouse platforms and event-driven patterns, including building semantic models for analytics and visualisation.'
+  - action: contribute to
+    object: cloud data and AI platform solutions
+    evidence: '- Contribute to solutions built on cloud data and AI platforms (AWS/Azure), following good software engineering, testing and CI/CD practices.'
+  - action: apply
+    object: governance, security and data quality practices
+    evidence: '- Apply analytics, experimentation, AI/ML integration, governance, security and data quality practices as part of delivery teams.'
+  - action: create
+    object: data visualisations and explanations
+    evidence: '- Create clear data visualisations and explanations that help users understand and act on insights.'
+  - action: collaborate with
+    object: users and stakeholders in Agile teams
+    evidence: '- Work closely with users and stakeholders in Agile, client-driven environments, learning from live services and user feedback.'
+  - action: document
+    object: maintainable, handover-ready solutions
+    evidence: '- Follow relevant industry and government standards and contribute to solutions that are well documented, maintainable and easy to hand over.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Good SQL and Python skills for data modelling, transformation, automation and analysis.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build and maintain data pipelines, models and products using SQL, Python and modern data engineering tools.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Good SQL and Python skills for data modelling, transformation, automation and analysis.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build and maintain data pipelines, models and products using SQL, Python and modern data engineering tools.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data engineering frameworks and tools (e.g. Spark / PySpark, Pandas, orchestration tools).'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with data models in data warehouses, lakehouse environments or analytics tools such as Power BI.'
+      alternative_group: null
+    - context: mentioned
+      evidence: '- Experience communicating insights through data visualisation using tools like Power BI, Tableau or Python charts.'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Experience communicating insights through data visualisation using tools like Power BI, Tableau or Python charts.'
+      alternative_group: null
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data engineering frameworks and tools (e.g. Spark / PySpark, Pandas, orchestration tools).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience working with cloud data platforms on AWS or Azure (e.g. Databricks, Redshift, Microsoft Fabric).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Contribute to solutions built on cloud data and AI platforms (AWS/Azure), following good software engineering, testing and CI/CD practices.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience working with cloud data platforms on AWS or Azure (e.g. Databricks, Redshift, Microsoft Fabric).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Contribute to solutions built on cloud data and AI platforms (AWS/Azure), following good software engineering, testing and CI/CD practices.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Experience working with cloud data platforms on AWS or Azure (e.g. Databricks, Redshift, Microsoft Fabric).'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Experience working with cloud data platforms on AWS or Azure (e.g. Databricks, Redshift, Microsoft Fabric).'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Experience working with cloud data platforms on AWS or Azure (e.g. Databricks, Redshift, Microsoft Fabric).'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Understanding of software engineering fundamentals, including Git, testing, CI/CD and modular design.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Understanding of software engineering fundamentals, including Git, testing, CI/CD and modular design.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Contribute to solutions built on cloud data and AI platforms (AWS/Azure), following good software engineering, testing and CI/CD practices.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience working with data models in data warehouses, lakehouse environments or analytics tools such as Power BI.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of data governance, security and quality concepts, including access control and GDPR considerations.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Understanding of data governance, security and quality concepts, including access control and GDPR considerations.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12284047'
+  url: https://builtin.com/job/data-engineer/12284047
+  scraped_date: '2026-12-05'
+  raw_file: 12284047_UBDS_Digital_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T04:15:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 68c168a7fd2f359915df6dbbb1ee269ec96c084d2074eaf4e759e433deb25de5
+  extracted_at: '2026-12-05T13:12:48Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,173 @@
+company:
+  name: N Human Resources & Management Systems
+  focus: null
+position:
+  title: Forward Deployed Engineer – Enterprise Data & Databricks
+  role_type: data_engineering
+  role_evidence:
+  - '- Build production-grade data pipelines using SQL, Python/PySpark and Databricks.'
+  - solutions on Databricks. You will own delivery from design through production, with real influence over technical direction.
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed lakehouse data models and production pipelines on Databricks
+  consumer: Client's Finance, HR, Risk and Compliance teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design scalable enterprise data models and lakehouse architectures.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design scalable enterprise data models and lakehouse architectures.'
+  - tag: governance_and_security
+    evidence: '- Implement data governance, security and access controls using Unity Catalog.'
+  - tag: quality_and_reliability
+    evidence: '- Set the standards for data quality, data modelling and engineering practice.'
+  - tag: client_implementation
+    evidence: 'Role type: Hands-on, client-facing'
+  duties:
+  - action: design
+    object: enterprise data models and lakehouse architectures
+    evidence: '- Design scalable enterprise data models and lakehouse architectures.'
+  - action: build
+    object: production data pipelines
+    evidence: '- Build production-grade data pipelines using SQL, Python/PySpark and Databricks.'
+  - action: implement
+    object: governance, security and access controls
+    evidence: '- Implement data governance, security and access controls using Unity Catalog.'
+  - action: shape
+    object: business requirements with stakeholders
+    evidence: '- Work closely with business stakeholders to understand, shape and prioritise requirements.'
+  - action: set
+    object: data quality and modelling standards
+    evidence: '- Set the standards for data quality, data modelling and engineering practice.'
+  - action: own
+    object: end-to-end delivery
+    evidence: '- Own delivery end to end in a fast-moving, autonomous environment.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Build production-grade data pipelines using SQL, Python/PySpark and Databricks.'
+      alternative_group: null
+    - context: required
+      evidence: '- Production experience with SQL, Python/PySpark, and dbt and/or Spark Declarative Pipelines.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Build production-grade data pipelines using SQL, Python/PySpark and Databricks.'
+      alternative_group: null
+    - context: required
+      evidence: '- Production experience with SQL, Python/PySpark, and dbt and/or Spark Declarative Pipelines.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Production experience with SQL, Python/PySpark, and dbt and/or Spark Declarative Pipelines.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build production-grade data pipelines using SQL, Python/PySpark and Databricks.'
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on expertise with Databricks, Delta Lake, Unity Catalog and Databricks Workflows.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on expertise with Databricks, Delta Lake, Unity Catalog and Databricks Workflows.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Production experience with SQL, Python/PySpark, and dbt and/or Spark Declarative Pipelines.'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong experience in enterprise data architecture, data engineering and advanced data modelling.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- A solid understanding of data governance, security and access-control design.'
+      alternative_group: null
+  - name: Databricks Workflows
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on expertise with Databricks, Delta Lake, Unity Catalog and Databricks Workflows.'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data governance, security and access controls using Unity Catalog.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Terraform, Databricks Asset Bundles or GitHub Actions.'
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Terraform, Databricks Asset Bundles or GitHub Actions.'
+      alternative_group: alt2
+  - name: SailPoint
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with identity and access tools such as SailPoint or Okta.'
+      alternative_group: alt3
+  - name: Okta
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with identity and access tools such as SailPoint or Okta.'
+      alternative_group: alt3
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- A Bachelor''s or Master''s degree in Computer Science, Engineering, Data Science or a related field.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12292030'
+  url: https://builtin.com/job/forward-deployed-engineer-enterprise-data-databricks/12292030
+  scraped_date: '2026-12-05'
+  raw_file: 12292030_N_Human_Resources_Management_Systems_Forward_Deployed_Engineer_Enterprise_Data_Databricks.yaml
+  role_class: adjacent
+  title_rule: A0-stack-specific
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T17:03:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ef630628d7a72af76f7969c83ed2f2db385449a70e84d8dbcd778b2f0cd4e070
+  extracted_at: '2026-12-05T13:12:30Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

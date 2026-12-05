@@ -1,0 +1,287 @@
+company:
+  name: Navanta
+  focus: Technology and services partner for community financial institutions
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Lead Data Engineer owns the Navanta data backbone — public Call Report data in the early build, and secure ingestion from bank cores into lakehouses as each
+  - platform teams, this role builds the architecturally clean, well-modeled, reconcilable data foundation that makes it possible for the Navanta AI platforms to
+  - · End-to-end ownership of ingestion-through-serving pipelines, with a bias toward reliability and observability
+  family: data_delivery
+  support_activity: null
+  primary_output: Reconcilable lakehouse data foundation and ingestion pipelines feeding AI platforms
+  consumer: AI/ML platforms, security, and platform teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: · Build secure, least-privilege ingestion from bank systems — log-based CDC where permitted, with query-based and batch/SFTP fallbacks, plus an in-bank
+  - tag: modeling_and_metrics
+    evidence: · Own data modeling for the semantic and metric layer (deposits, concentration, uninsured exposure, asset quality, and peer groups)
+  - tag: warehousing_and_lakehouse
+    evidence: '· Design the lakehouse: Apache Iceberg (or similar technology) on object storage, a catalog for table management and per-bank isolation, dbt models, and a query'
+  - tag: quality_and_reliability
+    evidence: · Handle schema drift, data quality, and reconciliation; make ingestion observable and recoverable
+  - tag: governance_and_security
+    evidence: · Document data lineage, transformation logic, and access controls to support audit and exam readiness
+  - tag: ai_ml_data
+    evidence: · Partner with the AI/ML team on the structured-query path and with Security on PII classification at landing, in alignment with regulatory data-handling
+  - tag: streaming
+    evidence: '· CDC & streaming: Debezium (SQL Server CDC, Postgres logical replication), Kafka / Redpanda'
+  duties:
+  - action: design
+    object: lakehouse architecture
+    evidence: '· Design the lakehouse: Apache Iceberg (or similar technology) on object storage, a catalog for table management and per-bank isolation, dbt models, and a query'
+  - action: build
+    object: secure bank-core ingestion
+    evidence: · Build secure, least-privilege ingestion from bank systems — log-based CDC where permitted, with query-based and batch/SFTP fallbacks, plus an in-bank
+  - action: own
+    object: semantic and metric layer modeling
+    evidence: · Own data modeling for the semantic and metric layer (deposits, concentration, uninsured exposure, asset quality, and peer groups)
+  - action: handle
+    object: schema drift and reconciliation
+    evidence: · Handle schema drift, data quality, and reconciliation; make ingestion observable and recoverable
+  - action: partner
+    object: with AI/ML and security teams
+    evidence: · Partner with the AI/ML team on the structured-query path and with Security on PII classification at landing, in alignment with regulatory data-handling
+  - action: document
+    object: lineage and access controls
+    evidence: · Document data lineage, transformation logic, and access controls to support audit and exam readiness
+  - action: define
+    object: data contracts and alerting
+    evidence: · Define and enforce data contracts, quality thresholds, and alerting for pipeline failures
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: · Strong Python and expert SQL; rigorous data modeling for analytics
+      alternative_group: null
+    - context: team_stack
+      evidence: '· Languages: Python, SQL (deep)'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: · Strong Python and expert SQL; rigorous data modeling for analytics
+      alternative_group: null
+    - context: team_stack
+      evidence: '· Languages: Python, SQL (deep)'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '· Design the lakehouse: Apache Iceberg (or similar technology) on object storage, a catalog for table management and per-bank isolation, dbt models, and a query'
+      alternative_group: null
+    - context: required
+      evidence: · Hands-on lakehouse experience (Iceberg/Delta/Hudi or equivalent) and modern transformation tooling
+      alternative_group: alt5
+    - context: team_stack
+      evidence: '· Lakehouse & catalog: Apache Iceberg; Polaris / Nessie / Lakekeeper'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: · Hands-on lakehouse experience (Iceberg/Delta/Hudi or equivalent) and modern transformation tooling
+      alternative_group: alt5
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: · Hands-on lakehouse experience (Iceberg/Delta/Hudi or equivalent) and modern transformation tooling
+      alternative_group: alt5
+  - name: Polaris
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: '· Lakehouse & catalog: Apache Iceberg; Polaris / Nessie / Lakekeeper'
+      alternative_group: alt1
+  - name: Nessie
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: '· Lakehouse & catalog: Apache Iceberg; Polaris / Nessie / Lakekeeper'
+      alternative_group: alt1
+  - name: Lakekeeper
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: '· Lakehouse & catalog: Apache Iceberg; Polaris / Nessie / Lakekeeper'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '· Design the lakehouse: Apache Iceberg (or similar technology) on object storage, a catalog for table management and per-bank isolation, dbt models, and a query'
+      alternative_group: null
+    - context: team_stack
+      evidence: '· Transform & query: dbt; Trino / Presto / DuckDB'
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '· Transform & query: dbt; Trino / Presto / DuckDB'
+      alternative_group: alt2
+  - name: Presto
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '· Transform & query: dbt; Trino / Presto / DuckDB'
+      alternative_group: alt2
+  - name: DuckDB
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '· Transform & query: dbt; Trino / Presto / DuckDB'
+      alternative_group: alt2
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: '· CDC & streaming: Debezium (SQL Server CDC, Postgres logical replication), Kafka / Redpanda'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: · Build secure, least-privilege ingestion from bank systems — log-based CDC where permitted, with query-based and batch/SFTP fallbacks, plus an in-bank
+      alternative_group: null
+    - context: required
+      evidence: · Comfort with CDC mechanics and the realities of pulling from databases you do not control
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '· CDC & streaming: Debezium (SQL Server CDC, Postgres logical replication), Kafka / Redpanda'
+      alternative_group: alt3
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '· CDC & streaming: Debezium (SQL Server CDC, Postgres logical replication), Kafka / Redpanda'
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '· Orchestration: Dagster (or Airflow)'
+      alternative_group: alt6
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '· Orchestration: Dagster (or Airflow)'
+      alternative_group: alt6
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '· Storage: S3 / MinIO'
+      alternative_group: alt4
+  - name: MinIO
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '· Storage: S3 / MinIO'
+      alternative_group: alt4
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: · SQL Server and PostgreSQL data modeling, pgvector (or equivalent)
+      alternative_group: null
+    - context: preferred
+      evidence: · Strong SQL Server familiarity
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: · SQL Server and PostgreSQL data modeling, pgvector (or equivalent)
+      alternative_group: null
+  - name: pgvector
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: · SQL Server and PostgreSQL data modeling, pgvector (or equivalent)
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: · Strong Python and expert SQL; rigorous data modeling for analytics
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: · Define and enforce data contracts, quality thresholds, and alerting for pipeline failures
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: · Document data lineage, transformation logic, and access controls to support audit and exam readiness
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: · End-to-end ownership of ingestion-through-serving pipelines, with a bias toward reliability and observability
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '· Security and compliance mindset: PII handling, least-privilege access, and data governance aligned to regulatory guidance'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 8
+    max_years: 12
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: · 8–12+ years in data engineering with end-to-end ownership of ingestion through serving, and 2+ years in a lead or senior role
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: · 8–12+ years in data engineering with end-to-end ownership of ingestion through serving, and 2+ years in a lead or senior role
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: · Bachelor’s degree in computer science, mathematics, information systems, or a related field, or equivalent hands-on experience
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12494827'
+  url: https://builtin.com/job/lead-data-engineer/12494827
+  scraped_date: '2026-12-05'
+  raw_file: 12494827_Navanta_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T10:35:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 93dc648824a05435f7afb30a6cebb5d85b5b140f2ddc817d94929b7ecb22dc9c
+  extracted_at: '2026-12-05T13:18:39Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

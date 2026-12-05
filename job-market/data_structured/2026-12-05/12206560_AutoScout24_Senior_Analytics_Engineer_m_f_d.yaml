@@ -1,0 +1,159 @@
+company:
+  name: AutoScout24
+  focus: Online car marketplace
+position:
+  title: Senior Analytics Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - Design and evolve scalable analytical models, semantic layers, and reusable data products
+  - Own complex analytics engineering workstreams from problem framing through delivery and adoption
+  family: data_delivery
+  support_activity: null
+  primary_output: Analytical models, semantic layers and reusable data products
+  consumer: Reporting, self-service analytics users and AI-driven decision-making
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design and evolve scalable analytical models, semantic layers, and reusable data products
+  - tag: warehousing_and_lakehouse
+    evidence: Improve the performance, reliability, and cost efficiency of AWS-based analytical workloads
+  - tag: quality_and_reliability
+    evidence: Improve modeling standards, documentation, testing, review practices, and quality gates
+  - tag: governance_and_security
+    evidence: Review analytical solutions for correctness, maintainability, privacy, security, performance, and business fit
+  - tag: ai_ml_data
+    evidence: Contribute to AI-driven capabilities such as text-to-SQL, semantic modeling for AI, automated insights
+  - tag: migration
+    evidence: Guide complex refactoring, migrations, and technical debt reduction
+  duties:
+  - action: own
+    object: analytics engineering workstreams
+    evidence: Own complex analytics engineering workstreams from problem framing through delivery and adoption
+  - action: design
+    object: analytical models and data products
+    evidence: Design and evolve scalable analytical models, semantic layers, and reusable data products
+  - action: set
+    object: technical direction for analytical systems
+    evidence: Set technical direction for team-owned models and analytical systems
+  - action: improve
+    object: modeling standards and quality gates
+    evidence: Improve modeling standards, documentation, testing, review practices, and quality gates
+  - action: standardize
+    object: KPIs and metric logic
+    evidence: Drive consistency in KPIs, metrics, and analytical logic
+  - action: optimize
+    object: AWS analytical workloads
+    evidence: Improve the performance, reliability, and cost efficiency of AWS-based analytical workloads
+  - action: contribute
+    object: AI-driven analytics capabilities
+    evidence: Contribute to AI-driven capabilities such as text-to-SQL, semantic modeling for AI, automated insights
+  - action: guide
+    object: refactoring and migrations
+    evidence: Guide complex refactoring, migrations, and technical debt reduction
+  - action: mentor
+    object: analytics engineers and analysts
+    evidence: Mentor analytics engineers and analysts through reviews, pairing, and technical guidance
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills and strong knowledge of dimensional and semantic modeling
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Practical Python experience for data processing, automation, validation, or troubleshooting
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills and strong knowledge of dimensional and semantic modeling
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with cloud-native analytical platforms, ideally AWS services such as Glue, Athena, S3, or MWAA
+      alternative_group: alt1
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: ideally AWS services such as Glue, Athena, S3, or MWAA
+      alternative_group: alt2
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: ideally AWS services such as Glue, Athena, S3, or MWAA
+      alternative_group: alt2
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: ideally AWS services such as Glue, Athena, S3, or MWAA
+      alternative_group: alt2
+  - name: MWAA
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: ideally AWS services such as Glue, Athena, S3, or MWAA
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, testing, observability, documentation, and operational ownership
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, testing, observability, documentation, and operational ownership
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: As a Senior Analytics Engineer, you will be a senior technical contributor within the Analytics Engineering team
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in Analytics Engineering, Data Engineering, or a related data role
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12206560'
+  url: https://builtin.com/job/senior-analytics-engineer-m-f-d/12206560
+  scraped_date: '2026-12-05'
+  raw_file: 12206560_AutoScout24_Senior_Analytics_Engineer_m_f_d.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T17:25:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Munich, Bavaria, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 13ee0c186159d8e029410a0be33d8501c025fc33c015d916a670dcf91d113cde
+  extracted_at: '2026-12-05T13:09:11Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

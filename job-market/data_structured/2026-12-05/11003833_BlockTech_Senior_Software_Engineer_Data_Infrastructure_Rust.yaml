@@ -1,0 +1,185 @@
+company:
+  name: BlockTech
+  focus: Algorithmic trading and market making in crypto markets
+position:
+  title: Senior Software Engineer | Data Infrastructure | Rust
+  role_type: data_engineering
+  role_evidence:
+  - You will own the pipelines and stores every other team depends on.
+  - Own the ingest path. Collect public and private exchange data and internal trading events with minimal latency impact
+  - Build the storage layer. Develop real-time aggregation and long-term storage across PostgreSQL, ClickHouse, and Iceberg
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A self-hosted streaming and storage data platform ingesting trading data
+  consumer: trading, research, risk and engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Collect public and private exchange data and internal trading events with minimal latency impact
+  - tag: streaming
+    evidence: Design and operate our Kafka and NATS messaging for the throughput and delivery guarantees our critical flows depend on
+  - tag: warehousing_and_lakehouse
+    evidence: Develop real-time aggregation and long-term storage across PostgreSQL, ClickHouse, and Iceberg
+  - tag: quality_and_reliability
+    evidence: Design the detection and repair flows that catch gaps, duplicates, and drift before anyone downstream notices
+  - tag: self_service_platform
+    evidence: Make integrating with the platform straightforward for trading, research, and engineering
+  - tag: operational_data_serving
+    evidence: land it in our trading systems in real time
+  duties:
+  - action: own
+    object: data ingest pipelines
+    evidence: Own the ingest path. Collect public and private exchange data and internal trading events with minimal latency impact
+  - action: design
+    object: streaming messaging layer
+    evidence: Architect the streaming layer. Design and operate our Kafka and NATS messaging
+  - action: build
+    object: storage and aggregation layer
+    evidence: Build the storage layer. Develop real-time aggregation and long-term storage across PostgreSQL, ClickHouse, and Iceberg
+  - action: operate
+    object: self-hosted infrastructure
+    evidence: Own capacity, retention, schema evolution, failure behavior for infrastructure we host ourselves, and metrics and alerting
+  - action: ensure
+    object: data quality detection and repair
+    evidence: Design the detection and repair flows that catch gaps, duplicates, and drift before anyone downstream notices
+  - action: enable
+    object: other teams integrating with the platform
+    evidence: Make integrating with the platform straightforward for trading, research, and engineering, and turn recurring problems into shared libraries
+  - action: set
+    object: technical standards and direction
+    evidence: you'll set the technical standards the rest of the team builds against
+  - action: mentor
+    object: engineers
+    evidence: Mentor engineers, lead by example in code and design reviews
+  skills:
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Rust, or strong C or C++ and the appetite to work primarily in Rust
+      alternative_group: alt1
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Rust, or strong C or C++ and the appetite to work primarily in Rust
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: We work primarily in Rust, with Python and SQL alongside.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: We work primarily in Rust, with Python and SQL alongside.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: NATS
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with at least some of our stack: Kafka, Redpanda, NATS, PostgreSQL, ClickHouse, or Iceberg'
+      alternative_group: alt2
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with systems programming on Linux, compiler engineering, systems security and observability tooling such as Grafana or Prometheus.
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: observability tooling such as Grafana or Prometheus.
+      alternative_group: alt3
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: observability tooling such as Grafana or Prometheus.
+      alternative_group: alt3
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Own capacity, retention, schema evolution, failure behavior for infrastructure we host ourselves, and metrics and alerting.
+      alternative_group: null
+  - name: Distributed Systems
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Solid distributed systems judgment: consistency, backpressure, and failure modes.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer | Data Infrastructure | Rust
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years as a software engineer, including designing and operating production data infrastructure where reliability and correctness matter.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11003833'
+  url: https://builtin.com/job/senior-software-engineer-data-infrastructure-rust/11003833
+  scraped_date: '2026-12-05'
+  raw_file: 11003833_BlockTech_Senior_Software_Engineer_Data_Infrastructure_Rust.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-03'
+  valid_through: '2026-10-03T17:01:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 73c6782744d000550b32c228c9170e7452a7ae6e7596d9dde3a9fa2d4cd56258
+  extracted_at: '2026-12-05T12:45:48Z'
+  attempts: 3
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

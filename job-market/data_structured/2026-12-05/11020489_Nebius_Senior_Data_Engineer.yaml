@@ -1,0 +1,212 @@
+company:
+  name: Nebius
+  focus: Full-stack AI cloud infrastructure platform
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the design, delivery, and operation of complex data pipelines, datasets, and platform components.
+  - We ingest data from internal and external systems, develop reliable transformation pipelines and data models, and make trusted datasets available to business and product teams.
+  family: mixed
+  support_activity: null
+  primary_output: Reliable data pipelines, datasets, and data platform components
+  consumer: Business, analytics, and product teams across the company
+  tags:
+  - tag: ingestion_and_integration
+    evidence: We ingest data from internal and external systems, develop reliable transformation pipelines and data models
+  - tag: modeling_and_metrics
+    evidence: Translate business and analytical requirements into scalable data models, reliable data products, and clear technical plans.
+  - tag: quality_and_reliability
+    evidence: Improve data quality, observability, lineage, and incident response for critical datasets and pipelines.
+  - tag: streaming
+    evidence: Experience with real-time or event-driven data platforms and streaming technologies.
+  - tag: self_service_platform
+    evidence: Establish reusable tools, conventions, and automation that improve engineering productivity and reduce operational risk.
+  - tag: governance_and_security
+    evidence: Experience with data governance, access control, privacy, and compliance requirements such as GDPR or SOC 2.
+  duties:
+  - action: own
+    object: data pipelines and platform components
+    evidence: Own the design, delivery, and operation of complex data pipelines, datasets, and platform components.
+  - action: design
+    object: scalable data models and data products
+    evidence: Translate business and analytical requirements into scalable data models, reliable data products, and clear technical plans.
+  - action: evolve
+    object: data architecture and orchestration patterns
+    evidence: Design and evolve data architecture, storage, processing, and orchestration patterns for large-scale workloads.
+  - action: improve
+    object: data quality, observability, and lineage
+    evidence: Improve data quality, observability, lineage, and incident response for critical datasets and pipelines.
+  - action: resolve
+    object: production performance and correctness issues
+    evidence: Investigate and resolve challenging performance, reliability, and data-correctness issues in production.
+  - action: build
+    object: reusable tooling and automation
+    evidence: Establish reusable tools, conventions, and automation that improve engineering productivity and reduce operational risk.
+  - action: define
+    object: data contracts with stakeholders
+    evidence: Work with product teams and business stakeholders to define data contracts, priorities, and success criteria.
+  - action: mentor
+    object: other engineers
+    evidence: Support and mentor other engineers through reviews, pairing, and knowledge sharing.
+  - action: participate in
+    object: on-call rotation
+    evidence: Participate in the on-call rotation and take ownership of improving the operational health of the systems you support.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, including writing maintainable production code and optimizing non-trivial queries.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, including writing maintainable production code and optimizing non-trivial queries.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with workflow orchestration tools such as Airflow, Prefect, or Dagster.
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with workflow orchestration tools such as Airflow, Prefect, or Dagster.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with workflow orchestration tools such as Airflow, Prefect, or Dagster.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data modeling, including designing maintainable analytical models and data contracts for multiple consumers.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience building or operating cloud-native services with Docker and Kubernetes.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience building or operating cloud-native services with Docker and Kubernetes.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Infrastructure as Code, particularly Terraform.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time or event-driven data platforms and streaming technologies.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience designing for reliability: testing, monitoring, data-quality validation, alerting, debugging, and incident resolution.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience designing for reliability: testing, monitoring, data-quality validation, alerting, debugging, and incident resolution.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Improve data quality, observability, lineage, and incident response for critical datasets and pipelines.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with data governance, access control, privacy, and compliance requirements such as GDPR or SOC 2.
+      alternative_group: null
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with data observability and quality tools or frameworks, such as Great Expectations.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering, backend engineering, or a related role; or equivalent experience delivering and operating production data systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11020489'
+  url: https://builtin.com/job/data-engineer/11020489
+  scraped_date: '2026-12-05'
+  raw_file: 11020489_Nebius_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-09'
+  valid_through: '2026-10-09T13:11:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - ISR
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  - GBR
+  - Prague, Prague, CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 80a4eb988df271c157fc1870a1cf623cc09c31f37b02414256d54ba1f13860f0
+  extracted_at: '2026-12-05T12:43:15Z'
+  attempts: 1

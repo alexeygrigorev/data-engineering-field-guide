@@ -1,0 +1,206 @@
+company:
+  name: The Orthodox Union
+  focus: Jewish community organization with programs, advocacy, and kosher certification services
+position:
+  title: Data Engineer (Analytics Engineering & Applied AI)
+  role_type: data_engineering
+  role_evidence:
+  - This role will build reliable data pipelines and models using Snowflake, dbt, SQL, and Python, while exploring how AI can automate complex processes, solve
+  - '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+  family: data_delivery
+  support_activity: null
+  primary_output: ELT pipelines, dbt models, and AI-powered workflows in Snowflake
+  consumer: departmental stakeholders and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+  - tag: modeling_and_metrics
+    evidence: '- Develop well-structured dbt models, dimensional datasets, incremental transformations, and automated data quality tests.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+  - tag: quality_and_reliability
+    evidence: '- Implement appropriate validation, monitoring, security, and human oversight for data pipelines and AI-powered workflows.'
+  - tag: ai_ml_data
+    evidence: '- Develop AI-ready datasets, consistent business metrics, and semantic models to support reliable analytics and natural-language querying.'
+  - tag: ai_assisted_coding
+    evidence: '- Use AI coding agents to accelerate development, debugging, testing, documentation, and engineering automation.'
+  duties:
+  - action: build
+    object: ELT/ETL pipelines into Snowflake
+    evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+  - action: develop
+    object: dbt models and data quality tests
+    evidence: '- Develop well-structured dbt models, dimensional datasets, incremental transformations, and automated data quality tests.'
+  - action: design
+    object: AI-powered applications and agents
+    evidence: '- Design, build, and integrate AI-powered applications, agents, and workflows using existing LLMs, APIs, and external tools.'
+  - action: develop
+    object: AI-ready datasets and semantic models
+    evidence: '- Develop AI-ready datasets, consistent business metrics, and semantic models to support reliable analytics and natural-language querying.'
+  - action: implement
+    object: validation and monitoring for pipelines and AI workflows
+    evidence: '- Implement appropriate validation, monitoring, security, and human oversight for data pipelines and AI-powered workflows.'
+  - action: use
+    object: AI coding agents for development automation
+    evidence: '- Use AI coding agents to accelerate development, debugging, testing, documentation, and engineering automation.'
+  - action: identify
+    object: AI and automation opportunities
+    evidence: '- Proactively identify opportunities to apply AI and automation to solve difficult problems, improve processes, and create new capabilities across the OU.'
+  - action: collaborate
+    object: with technical teams and stakeholders
+    evidence: '- Collaborate with technical teams and departmental stakeholders to understand challenges, question assumptions, and develop effective solutions.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Production experience with Snowflake and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with cloud data warehouses, preferably Snowflake, and data transformation tools such as dbt.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Develop well-structured dbt models, dimensional datasets, incremental transformations, and automated data quality tests.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with cloud data warehouses, preferably Snowflake, and data transformation tools such as dbt.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Production experience with Snowflake and dbt.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and working proficiency in Python, including data processing and API integrations.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and working proficiency in Python, including data processing and API integrations.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Understanding of dimensional modeling, incremental pipelines, data quality, and Git-based development.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Understanding of dimensional modeling, incremental pipelines, data quality, and Git-based development.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Understanding of dimensional modeling, incremental pipelines, data quality, and Git-based development.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain reliable ELT/ETL pipelines integrating CRM, donation, registration, finance, web, and third-party data into Snowflake.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and working proficiency in Python, including data processing and API integrations.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AI coding tools such as Claude Code, Cursor, GitHub Copilot, or equivalent.'
+      alternative_group: alt1
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AI coding tools such as Claude Code, Cursor, GitHub Copilot, or equivalent.'
+      alternative_group: alt2
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AI coding tools such as Claude Code, Cursor, GitHub Copilot, or equivalent.'
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with pipeline orchestration, CI/CD, or data observability.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with pipeline orchestration, CI/CD, or data observability.'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Snowflake Cortex and AI-powered analytics.'
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AI-agent frameworks, MCP, RAG, embeddings, or vector search.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience in data engineering, analytics engineering, software engineering, or a related technical field.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12761293'
+  url: https://builtin.com/job/data-engineer-analytics-engineering-applied-ai/12761293
+  scraped_date: '2026-12-05'
+  raw_file: 12761293_The_Orthodox_Union_Data_Engineer_Analytics_Engineering_Applied_AI.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T04:11:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c61bdf18ef00899789f5bae863ea2da51c6c9abf115db9d6d4dbee1505d1a6b0
+  extracted_at: '2026-12-05T13:22:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,155 @@
+company:
+  name: Virta Health
+  focus: Virtual care reversing metabolic disease through nutrition and technology
+position:
+  title: Engineering Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - As Engineering Manager for Data Engineering, you will lead and grow the team responsible for the data foundations that support Virta’s business, care delivery,
+  - composed of both Data Engineers (platform) and Analytics Engineers (models). You will be accountable for reliable pipelines, platform tooling, and engineering
+  - Lead and grow both engineering disciplines. Coach data engineers and analytics engineers, set clear expectations, and support their technical and career growth.
+  family: mixed
+  support_activity: null
+  primary_output: Reliable data pipelines, platform tooling, reusable models and Looker experiences
+  consumer: Business, care delivery, engineering, analytics, and AI teams
+  tags:
+  - tag: migration
+    evidence: Complete the data and analytics migration. Lead the remaining BigQuery medallion architecture and Looker Core rollout, including validation, stakeholder
+  - tag: self_service_platform
+    evidence: Expand self-service. Build reusable ingestion and transformation patterns, tooling, documentation, and standards that help engineering and analytics teams
+  - tag: modeling_and_metrics
+    evidence: Own analytics engineering quality. Guide the development of reusable dbt models, shared semantic definitions, and LookML. Partner with domain experts to
+  - tag: ai_ml_data
+    evidence: Advance data capabilities for agents and ML. Build and operate data agents, and provide governed datasets, semantic context, and tools for agents built by other
+  - tag: quality_and_reliability
+    evidence: Improve reliability and governance. Establish clear ownership, testing, freshness expectations, actionable alerts, and incident practices. Partner with Security
+  - tag: governance_and_security
+    evidence: and Infrastructure on access controls, PHI/PII protection, lineage, and cost management.
+  - tag: ai_assisted_coding
+    evidence: Improve how the team works. Apply AI-assisted development and automation where they reduce toil and improve delivery, with validation that protects data
+  duties:
+  - action: lead
+    object: data and analytics engineering teams
+    evidence: Lead and grow both engineering disciplines. Coach data engineers and analytics engineers, set clear expectations, and support their technical and career growth.
+  - action: complete
+    object: BigQuery and Looker migration
+    evidence: Complete the data and analytics migration. Lead the remaining BigQuery medallion architecture and Looker Core rollout, including validation, stakeholder
+  - action: build
+    object: reusable ingestion and transformation patterns
+    evidence: Expand self-service. Build reusable ingestion and transformation patterns, tooling, documentation, and standards that help engineering and analytics teams
+  - action: own
+    object: dbt models and semantic definitions
+    evidence: Own analytics engineering quality. Guide the development of reusable dbt models, shared semantic definitions, and LookML. Partner with domain experts to
+  - action: build
+    object: data agents and governed datasets for ML
+    evidence: Advance data capabilities for agents and ML. Build and operate data agents, and provide governed datasets, semantic context, and tools for agents built by other
+  - action: improve
+    object: reliability testing and incident practices
+    evidence: Improve reliability and governance. Establish clear ownership, testing, freshness expectations, actionable alerts, and incident practices. Partner with Security
+  - action: establish
+    object: access controls, lineage, and PHI/PII protection
+    evidence: and Infrastructure on access controls, PHI/PII protection, lineage, and cost management.
+  - action: apply
+    object: AI-assisted development and automation
+    evidence: Improve how the team works. Apply AI-assisted development and automation where they reduce toil and improve delivery, with validation that protects data
+  - action: own
+    object: stakeholder discovery and roadmap
+    evidence: Own discovery, priorities, and delivery. Build relationships with Engineering, Analytics, Finance, Commercial, and Clinical partners. Translate their needs into
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong technical judgment across data pipelines, cloud warehouses, SQL and data modeling, transformation frameworks, orchestration, and BI or semantic layers.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: stack includes BigQuery, dbt Cloud, and Looker/LookML. You will work directly with stakeholders to understand their needs, set priorities, and measure adoption.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: stack includes BigQuery, dbt Cloud, and Looker/LookML. You will work directly with stakeholders to understand their needs, set priorities, and measure adoption.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: stack includes BigQuery, dbt Cloud, and Looker/LookML. You will work directly with stakeholders to understand their needs, set priorities, and measure adoption.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  - name: Infrastructure as Code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with BigQuery, dbt Cloud, Looker/LookML, GCP, Python, Go, or infrastructure as code.
+      alternative_group: alt1
+  seniority:
+    level: manager
+    evidence: Engineering Manager, Data Engineering
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 3+ years of engineering management experience, including direct leadership of both data engineering and analytics engineering work. Deep expertise in one
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11848778'
+  url: https://builtin.com/job/engineering-manager-data-engineering/11848778
+  scraped_date: '2026-12-05'
+  raw_file: 11848778_Virta_Health_Engineering_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T20:29:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 755fcbb090f5e89a935849ed291e1f18b492edf730807aa2c0d36fcfc4d96733
+  extracted_at: '2026-12-05T13:01:36Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

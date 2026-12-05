@@ -1,0 +1,237 @@
+company:
+  name: DXC Technology
+  focus: Global technology services and insurance software and business process solutions
+position:
+  title: Data Platform & Data Mesh Engineering Lead – AWS
+  role_type: data_engineering
+  role_evidence:
+  - Own the engineering transition of the existing AWS-based data fabric and mesh platform into a production-ready, scalable capability.
+  - Lead the design, development, and operational support of AWS-based data platforms and pipelines.
+  - Develop reusable integration frameworks that simplify connecting legacy and modern insurance administration systems.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable AWS data platform, canonical data models and integration frameworks
+  consumer: Insurance software teams, customer implementations, analytics and AI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop reusable integration frameworks that simplify connecting legacy and modern insurance administration systems.
+  - tag: modeling_and_metrics
+    evidence: Lead the design and evolution of canonical enterprise data models across insurance domains, including claims, billing, policy administration, and underwriting.
+  - tag: warehousing_and_lakehouse
+    evidence: Experience implementing Data Lakes, Data Mesh, Data Fabric, Data Warehouses, or domain-oriented data architectures.
+  - tag: quality_and_reliability
+    evidence: Establish data quality, validation, monitoring, and operational reliability standards.
+  - tag: governance_and_security
+    evidence: Ensure data products have clear ownership, documentation, quality standards, lineage, access controls, and lifecycle management.
+  - tag: migration
+    evidence: Experience modernizing and integrating complex legacy systems.
+  - tag: ai_ml_data
+    evidence: Enable trusted enterprise data capabilities for analytics, machine learning, and generative AI.
+  - tag: ai_assisted_coding
+    evidence: Implement automation, metadata-driven integration, and AI-assisted engineering to reduce integration complexity and delivery time.
+  duties:
+  - action: own
+    object: AWS data fabric and mesh platform
+    evidence: Own the engineering transition of the existing AWS-based data fabric and mesh platform into a production-ready, scalable capability.
+  - action: design
+    object: canonical enterprise data models
+    evidence: Lead the design and evolution of canonical enterprise data models across insurance domains, including claims, billing, policy administration, and underwriting.
+  - action: build
+    object: AWS data pipelines and platforms
+    evidence: Lead the design, development, and operational support of AWS-based data platforms and pipelines.
+  - action: develop
+    object: reusable integration frameworks
+    evidence: Develop reusable integration frameworks that simplify connecting legacy and modern insurance administration systems.
+  - action: establish
+    object: data quality and monitoring standards
+    evidence: Establish data quality, validation, monitoring, and operational reliability standards.
+  - action: manage
+    object: data model versioning and schema evolution
+    evidence: Manage data model versioning, schema evolution, and backward compatibility.
+  - action: enable
+    object: data products for AI and analytics
+    evidence: Enable trusted enterprise data capabilities for analytics, machine learning, and generative AI.
+  - action: lead
+    object: team of data engineers and architects
+    evidence: Build and lead a specialized team of Data Engineers, Architects, and Integration specialists.
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on AWS data engineering and architecture experience.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: Lake Formation
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS data services, including S3, Glue, Lake Formation, Redshift, Athena, EMR, and related technologies.
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Leverage AWS services such as S3, Glue, Lake Formation, Redshift, Athena, EMR, Lambda, and Kinesis.
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Leverage AWS services such as S3, Glue, Lake Formation, Redshift, Athena, EMR, Lambda, and Kinesis.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL, Python, Spark/PySpark, and ETL/ELT frameworks.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL, Python, Spark/PySpark, and ETL/ELT frameworks.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: SQL, Python, Spark/PySpark, and ETL/ELT frameworks.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: SQL, Python, Spark/PySpark, and ETL/ELT frameworks.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: SQL, Python, Spark/PySpark, and ETL/ELT frameworks.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data modeling, Data Mesh, Data Fabric, and data product architecture.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Data governance, quality, metadata, lineage, and lifecycle management.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Data governance, quality, metadata, lineage, and lifecycle management.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Data governance, quality, metadata, lineage, and lifecycle management.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: CI/CD, Infrastructure-as-Code, automation, and DataOps.
+      alternative_group: null
+  - name: Amazon Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with AI/ML, generative AI, Amazon Bedrock, and responsible AI practices.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Data Platform & Data Mesh Engineering Lead – AWS
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of experience in Data Engineering, Data Architecture, or Enterprise Data Platforms.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: AWS data engineering and architecture
+    requirement: required
+    evidence: 5+ years of hands-on AWS data engineering and architecture experience.
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 3+ years leading engineering teams or enterprise technology initiatives.
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: Bachelor's degree in Computer Science, Information Systems, Engineering, or related discipline preferred.
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '10248034'
+  url: https://builtin.com/job/data-engineering-lead/10248034
+  scraped_date: '2026-12-05'
+  raw_file: 10248034_DXC_Technology_Data_Platform_Data_Mesh_Engineering_Lead_AWS.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T21:14:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Plano, Texas, USA
+  - Austin, Texas, USA
+  - Tulsa, Oklahoma, USA
+  - Newark, Delaware, USA
+  - Ashburn, Virginia, USA
+  - Detroit, Michigan, USA
+  - New York, New York, USA
+  - Bellevue, Washington, USA
+  - Nashville, Tennessee, USA
+  - Charleston, South Carolina, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d1f48711a6f58e4372428de0955871c1479fcc2b27bc085cc866b17d5c63044f
+  extracted_at: '2026-12-05T12:30:04Z'
+  attempts: 2

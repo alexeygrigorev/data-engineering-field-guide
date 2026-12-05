@@ -1,0 +1,130 @@
+company:
+  name: N26
+  focus: Mobile digital banking
+position:
+  title: Site Reliability Engineer - Data Platform
+  role_type: data_engineering_support
+  role_evidence:
+  - '- Develop and Implement: Build and maintain platform solutions that improve the reliability, security, and scalability of our Database Platform infrastructure.'
+  - '- Collaborate: Work closely with Product Teams to facilitate seamless database provisioning and ensure operational efficiency.'
+  - '- Observability: Maintain and enhance observability solutions (metrics, logging, tracing) to ensure the platform meets its SLOs and availability targets.'
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Reliable, observable database and data storage platform infrastructure
+  consumer: internal product teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Incident Response: Participate in on-call rotations and troubleshooting efforts to maintain a stable and predictable environment.'
+  - tag: operational_data_serving
+    evidence: '- Operational Excellence: Apply cloud infrastructure, networking, and CI/CD best practices to support our operational data storage solutions.'
+  duties:
+  - action: build and maintain
+    object: database platform infrastructure
+    evidence: '- Develop and Implement: Build and maintain platform solutions that improve the reliability, security, and scalability of our Database Platform infrastructure.'
+  - action: support
+    object: operational data storage solutions
+    evidence: '- Operational Excellence: Apply cloud infrastructure, networking, and CI/CD best practices to support our operational data storage solutions.'
+  - action: facilitate
+    object: database provisioning for product teams
+    evidence: '- Collaborate: Work closely with Product Teams to facilitate seamless database provisioning and ensure operational efficiency.'
+  - action: participate in
+    object: on-call rotations and troubleshooting
+    evidence: '- Incident Response: Participate in on-call rotations and troubleshooting efforts to maintain a stable and predictable environment.'
+  - action: enhance
+    object: observability solutions
+    evidence: '- Observability: Maintain and enhance observability solutions (metrics, logging, tracing) to ensure the platform meets its SLOs and availability targets.'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience in maintaining cloud-based infrastructure, particularly in AWS.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Practical experience with operational data storage solutions (e.g., PostgreSQL, AmazonRDS, S3 or similar).'
+      alternative_group: alt1
+  - name: Amazon RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Practical experience with operational data storage solutions (e.g., PostgreSQL, AmazonRDS, S3 or similar).'
+      alternative_group: alt2
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Practical experience with operational data storage solutions (e.g., PostgreSQL, AmazonRDS, S3 or similar).'
+      alternative_group: alt3
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with container technologies (Docker) and orchestration (Kubernetes/EKS)'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with container technologies (Docker) and orchestration (Kubernetes/EKS)'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency in infrastructure as code (Terraform, CloudFormation, or similar).'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Competence in at least one programming language (Python preferred).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with CI/CD pipelines (GitHub Actions, ArgoCD, Jenkins, or similar).'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with observability tools (DataDog, Prometheus, Grafana, OpenTelemetry).'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12184057'
+  url: https://builtin.com/job/site-reliability-engineer-data-platform/12184057
+  scraped_date: '2026-12-05'
+  raw_file: 12184057_N26_Site_Reliability_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T19:22:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c0b0964d1aa7e274e9c05e6331f5362941e4adb15092d4598655a79cca461e4c
+  extracted_at: '2026-12-05T12:48:44Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

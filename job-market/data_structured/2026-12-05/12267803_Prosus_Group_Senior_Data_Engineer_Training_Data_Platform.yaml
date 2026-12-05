@@ -1,0 +1,151 @@
+company:
+  name: Prosus Group
+  focus: Global technology group of ecommerce, food delivery, fintech and AI companies
+position:
+  title: Senior Data Engineer, Training Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a senior data engineer to build and operate LCM’s training-data platform, covering acquisition, processing, synthetic generation, quality
+  - Develop the shared platform for inspecting sources, configuring processing and publishing training datasets. Operate distributed workflows, monitor reliability
+  - Build synthetic data pipelines supporting pre- and post-training, including instruction examples, preference data and agent trajectories. Implement generation,
+  - 'Build agents that turn catalogue sources into training datasets: propose tasks based on available data and target model capabilities, configure processing and'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Training-data platform and reproducible LLM training datasets
+  consumer: ML scientists, researchers and production AI products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build acquisition and processing pipelines for portfolio data and relevant public and licensed sources, including connectors and content extraction. Turn
+  - tag: self_service_platform
+    evidence: Develop the shared platform for inspecting sources, configuring processing and publishing training datasets. Operate distributed workflows, monitor reliability
+  - tag: quality_and_reliability
+    evidence: Build quality checks for completeness, freshness, duplication, extraction accuracy and coverage. Combine automated checks with sampled review to investigate
+  - tag: ai_ml_data
+    evidence: Build synthetic data pipelines supporting pre- and post-training, including instruction examples, preference data and agent trajectories. Implement generation,
+  - tag: governance_and_security
+    evidence: and cost, and implement access controls and retention requirements.
+  - tag: modeling_and_metrics
+    evidence: Implement dataset versioning and lineage across source snapshots, processing code and dataset configurations, so releases can be reproduced and traced to the
+  duties:
+  - action: build
+    object: acquisition and processing pipelines
+    evidence: Build acquisition and processing pipelines for portfolio data and relevant public and licensed sources, including connectors and content extraction. Turn
+  - action: develop
+    object: shared dataset publishing platform
+    evidence: Develop the shared platform for inspecting sources, configuring processing and publishing training datasets. Operate distributed workflows, monitor reliability
+  - action: operate
+    object: distributed workflows
+    evidence: Develop the shared platform for inspecting sources, configuring processing and publishing training datasets. Operate distributed workflows, monitor reliability
+  - action: implement
+    object: dataset versioning and lineage
+    evidence: Implement dataset versioning and lineage across source snapshots, processing code and dataset configurations, so releases can be reproduced and traced to the
+  - action: build
+    object: data quality checks
+    evidence: Build quality checks for completeness, freshness, duplication, extraction accuracy and coverage. Combine automated checks with sampled review to investigate
+  - action: build
+    object: synthetic data pipelines
+    evidence: Build synthetic data pipelines supporting pre- and post-training, including instruction examples, preference data and agent trajectories. Implement generation,
+  - action: build
+    object: dataset-generation agents
+    evidence: 'Build agents that turn catalogue sources into training datasets: propose tasks based on available data and target model capabilities, configure processing and'
+  - action: maintain
+    object: evaluation datasets
+    evidence: Provide tools for source tagging, sampling and weighting, and maintain evaluation datasets with temporal splits and overlap checks. Work with scientists on
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with experience writing tested, maintainable code.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with experience writing tested, maintainable code.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with distributed processing using Spark, Ray, Beam or a comparable framework.
+      alternative_group: alt1
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with distributed processing using Spark, Ray, Beam or a comparable framework.
+      alternative_group: alt1
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with distributed processing using Spark, Ray, Beam or a comparable framework.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Databricks or EMR.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Databricks or EMR.
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Practical knowledge of data quality, versioning and lineage, and the ability to translate evolving research requirements into reliable implementations.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Practical knowledge of data quality, versioning and lineage, and the ability to translate evolving research requirements into reliable implementations.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We’re looking for a senior data engineer to build and operate LCM’s training-data platform, covering acquisition, processing, synthetic generation, quality
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: At least five years of relevant data engineering experience, including ownership of substantial production pipelines.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12267803'
+  url: https://builtin.com/job/senior-data-engineer-training-data-platform/12267803
+  scraped_date: '2026-12-05'
+  raw_file: 12267803_Prosus_Group_Senior_Data_Engineer_Training_Data_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T17:42:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fa007ddf214ebe1e94d2adef8edd0b086486f9e562b07cd146f692caf31e5a84
+  extracted_at: '2026-12-05T13:11:23Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

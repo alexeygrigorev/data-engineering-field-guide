@@ -1,0 +1,146 @@
+company:
+  name: AppGate
+  focus: cybersecurity fraud detection and response platform
+position:
+  title: Staff / Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the design, build and operation of the data lake and ingestion platform end-to-end, from architecture through production reliability.
+  - Build low-latency batch and streaming pipelines that ingest signals from internal and external sources
+  - Owns the unified data platform and data lake that powers detection and response across 360 Fraud Protection.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Fraud detection data platform and data lake with model-ready pipelines
+  consumer: data science, detection models, product teams, AI capabilities
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build low-latency batch and streaming pipelines that ingest signals from internal and external sources
+  - tag: streaming
+    evidence: Build low-latency batch and streaming pipelines
+  - tag: warehousing_and_lakehouse
+    evidence: Own the design, build and operation of the data lake and ingestion platform end-to-end
+  - tag: quality_and_reliability
+    evidence: Establish data quality, freshness, completeness, lineage and observability
+  - tag: ai_ml_data
+    evidence: Build data pipelines that ground generative AI, including unstructured text and threat intelligence processing
+  - tag: self_service_platform
+    evidence: Make adding a new data source a routine task rather than a project
+  duties:
+  - action: own
+    object: data lake and ingestion platform
+    evidence: Own the design, build and operation of the data lake and ingestion platform end-to-end, from architecture through production reliability.
+  - action: build
+    object: batch and streaming pipelines
+    evidence: Build low-latency batch and streaming pipelines that ingest signals from internal and external sources, normalize them to a common schema
+  - action: establish
+    object: data quality and observability
+    evidence: Establish data quality, freshness, completeness, lineage and observability so the platform is trustworthy enough to automate on top of.
+  - action: build
+    object: generative AI grounding pipelines
+    evidence: Build data pipelines that ground generative AI, including unstructured text and threat intelligence processing, embedding generation, vector storage and retrieval.
+  - action: own
+    object: Kubernetes deployment and CI/CD
+    evidence: Own deployment, CI/CD and operational reliability of the platform on Kubernetes.
+  - action: standardize
+    object: new data source onboarding
+    evidence: Make adding a new data source a routine task rather than a project, so our view of risk keeps widening over time.
+  - action: partner
+    object: data science and product teams
+    evidence: Partner with data science, product and architecture to turn the platform into a shared foundation across 360 Fraud Protection.
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Deep, hands-on expertise with Apache Spark, Apache Flink and modern big-data systems.
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Deep, hands-on expertise with Apache Spark, Apache Flink and modern big-data systems.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong production engineering skills across the full delivery lifecycle, including Kubernetes and CI/CD tooling
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: including Kubernetes and CI/CD tooling
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven command of best practices for building and maintaining data pipelines in both batch and streaming modes.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Establish data quality, freshness, completeness, lineage and observability
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish data quality, freshness, completeness, lineage and observability
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Establish data quality, freshness, completeness, lineage and observability
+      alternative_group: null
+  - name: Vector Databases
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with generative AI and embedding models, including embedding pipelines, vector databases and retrieval.
+      alternative_group: null
+  - name: Embeddings
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: including embedding pipelines, vector databases and retrieval.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Staff / Principal Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9719627'
+  url: https://builtin.com/job/staff-principal-data-engineer/9719627
+  scraped_date: '2026-12-05'
+  raw_file: 9719627_AppGate_Staff_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-02'
+  valid_through: '2026-09-01T00:16:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a885c4cd4673f7a13a95c693ae44199d82e2c887ffc336195efe2e88d9f2ce57
+  extracted_at: '2026-12-05T12:23:53Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - skill name 'Apache Spark' mapped to 'Spark'

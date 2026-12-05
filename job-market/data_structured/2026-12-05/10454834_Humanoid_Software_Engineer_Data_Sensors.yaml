@@ -1,0 +1,91 @@
+company:
+  name: Humanoid
+  focus: Building commercially-scalable humanoid robots for industrial environments
+position:
+  title: Software Engineer - Data & Sensors
+  role_type: data_engineering
+  role_evidence:
+  - own the device software and data pipeline for our UMI data collection devices
+  - build reliable sensor fusion and recording pipelines
+  - The data they produce is used to train our robots, so the quality of what you ship determines the quality of robots we deploy.
+  family: data_delivery
+  support_activity: null
+  primary_output: Sensor recording and validation pipelines producing clean training datasets
+  consumer: AI team training robot policies
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Integrate and synchronise sensor streams - wrist and head cameras, 6-DOF pose trackers, gripper aperture encoders
+  - tag: ai_ml_data
+    evidence: Define and maintain the data contract between UMI devices and the AI team
+  - tag: quality_and_reliability
+    evidence: Build and maintain data validation tooling that detects dropped frames, timing jitter, pose tracking loss
+  - tag: streaming
+    evidence: per-sensor stream management, episode recording, and graceful shutdown
+  duties:
+  - action: develop
+    object: device software for episode lifecycle
+    evidence: 'Develop and maintain device software across the full episode lifecycle: session initialisation, per-sensor stream management, episode recording, and graceful shutdown'
+  - action: integrate
+    object: multi-modal sensor streams
+    evidence: Integrate and synchronise sensor streams - wrist and head cameras, 6-DOF pose trackers, gripper aperture encoders, and optionally force/torque sensors
+  - action: define
+    object: data contract with AI team
+    evidence: 'Define and maintain the data contract between UMI devices and the AI team: stream formats, episode packaging, metadata schemas'
+  - action: build
+    object: data validation tooling
+    evidence: Build and maintain data validation tooling that detects dropped frames, timing jitter, pose tracking loss, image quality degradation, and sensor faults
+  - action: own
+    object: operator-facing device software
+    evidence: 'Own operator-facing device software: status indication, start/stop/cancel episode controls'
+  - action: support
+    object: field data collection sessions
+    evidence: Support field data collection sessions - deploying devices to operators, validating data quality in situ
+  - action: debug
+    object: device hardware integration failures
+    evidence: 'Debug integration failures on device hardware: camera driver issues, bus bandwidth saturation, tracker calibration drift'
+  skills:
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in C++ and/or Python for real-time sensor drivers, inter-process communication, and data recording pipelines
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in C++ and/or Python for real-time sensor drivers, inter-process communication, and data recording pipelines
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10454834'
+  url: https://builtin.com/job/software-engineer-data-sensors/10454834
+  scraped_date: '2026-12-05'
+  raw_file: 10454834_Humanoid_Software_Engineer_Data_Sensors.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-25'
+  valid_through: '2026-09-24T00:07:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 540a9c6751f0ca70e6c7e19cdd7fd507bb519b2e4e0cd1cc9bb35f788c4a9048
+  extracted_at: '2026-12-05T12:32:50Z'
+  attempts: 1

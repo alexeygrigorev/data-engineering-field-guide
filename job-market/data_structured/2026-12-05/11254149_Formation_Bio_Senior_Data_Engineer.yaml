@@ -1,0 +1,180 @@
+company:
+  name: Formation Bio
+  focus: AI-driven pharma company accelerating drug development and clinical trials
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - you will build the trusted data systems that support clinical operations, drug asset evaluation, business development, analytics, and machine learning
+  - own shared data models and production data products
+  - Design and operate production data systems that ingest clinical, operational, and third-party vendor data into reliable, queryable data products
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines, models, and data products for clinical and business use
+  consumer: Clinical operations, analytics, Data Science, applications, and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: work across clinical, operational, and third-party data sources to design and operate reliable ingestion pipelines
+  - tag: modeling_and_metrics
+    evidence: Own shared and canonical data models, data contracts, transformations, orchestration, warehouse models
+  - tag: warehousing_and_lakehouse
+    evidence: deep experience in data modeling and warehouse systems, especially Snowflake
+  - tag: quality_and_reliability
+    evidence: Establish strong data quality, testing, freshness, completeness, lineage, documentation, and observability practices.
+  - tag: governance_and_security
+    evidence: Own data governance practices for sensitive and regulated data, including access controls
+  - tag: ai_ml_data
+    evidence: Partner with Data Science on productionized training datasets, feature pipelines, data interfaces
+  - tag: ai_assisted_coding
+    evidence: Use AI tools, including LLMs and agentic coding systems, to accelerate pipeline development
+  duties:
+  - action: build and operate
+    object: production ingestion pipelines
+    evidence: Design and operate production data systems that ingest clinical, operational, and third-party vendor data into reliable, queryable data products.
+  - action: own
+    object: canonical data models and transformations
+    evidence: Own shared and canonical data models, data contracts, transformations, orchestration, warehouse models, and downstream interfaces.
+  - action: partner on
+    object: application data models and contracts
+    evidence: Partner with Product Engineering on application data models, source-system contracts, APIs, events, and data access patterns.
+  - action: deliver
+    object: training datasets and feature pipelines
+    evidence: Partner with Data Science on productionized training datasets, feature pipelines, data interfaces, and ML use cases.
+  - action: establish
+    object: data quality and observability practices
+    evidence: Establish strong data quality, testing, freshness, completeness, lineage, documentation, and observability practices.
+  - action: own
+    object: governance for regulated data
+    evidence: Own data governance practices for sensitive and regulated data, including access controls, auditability, traceability, and appropriate data handling.
+  - action: participate in
+    object: data platform incident response
+    evidence: Participate in support and incident response for data platform issues, including diagnosis, stakeholder communication, remediation, and prevention of recurrence.
+  - action: mentor
+    object: other engineers
+    evidence: Contribute to architecture and design reviews, mentor other engineers, and improve the engineering practices used across the organization.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with deep experience in data modeling and warehouse systems
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with deep experience in data modeling and warehouse systems
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: deep experience in data modeling and warehouse systems, especially Snowflake.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Dagster as an orchestration systems (or equivalent)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: transformation tooling such as dbt or an equivalent approach.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Docker, GitHub, and Terraform or OpenTofu sufficient to partner effectively with SRE.
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Docker, GitHub, and Terraform or OpenTofu sufficient to partner effectively with SRE.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Docker, GitHub, and Terraform or OpenTofu sufficient to partner effectively with SRE.
+      alternative_group: alt1
+  - name: OpenTofu
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Docker, GitHub, and Terraform or OpenTofu sufficient to partner effectively with SRE.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with deep experience in data modeling and warehouse systems
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data contracts, schema evolution, data quality testing, observability, lineage, and production incident response.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data contracts, schema evolution, data quality testing, observability, lineage, and production incident response.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience with data contracts, schema evolution, data quality testing, observability, lineage, and production incident response.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Own data governance practices for sensitive and regulated data, including access controls
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of relevant data engineering experience building and operating production data systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11254149'
+  url: https://builtin.com/job/senior-data-engineer/11254149
+  scraped_date: '2026-12-05'
+  raw_file: 11254149_Formation_Bio_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-18'
+  valid_through: '2026-10-18T16:09:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Boston, Massachusetts, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: bca849217cfe7296e3e3412d37ac3ffd5fa7d42b667f987d99257a44dab0cd44
+  extracted_at: '2026-12-05T12:50:11Z'
+  attempts: 2

@@ -1,0 +1,188 @@
+company:
+  name: Berkeley Research Group
+  focus: Consulting firm launching a financial services operations and technology practice
+position:
+  title: Sr. Managing Consultant/Managing Consultant Data Engineer- Financial Institution Operations & Technology
+  role_type: data_engineering
+  role_evidence:
+  - You will lead hands-on data engineering workstreams that underpin AI-enabled financial services solutions. Working closely with client teams, you will turn
+  - '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+  - '- Design warehouse and lakehouse data models that support operational reporting, analytics, and AI use cases while preserving business definitions and'
+  - '- Build automated tests, deployment pipelines, monitoring, and recovery procedures that make data products dependable and give client teams clear ownership and'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production-quality data pipelines and AI-ready data assets for financial services client solutions
+  consumer: Client business and technology teams, AI engineers, and client stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design warehouse and lakehouse data models that support operational reporting, analytics, and AI use cases while preserving business definitions and'
+  - tag: streaming
+    evidence: '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks, lineage, access controls, and PII handling with client security, privacy, and risk teams so that sensitive information is used'
+  - tag: governance_and_security
+    evidence: '- Implement data quality checks, lineage, access controls, and PII handling with client security, privacy, and risk teams so that sensitive information is used'
+  - tag: ai_ml_data
+    evidence: '- Prepare retrieval-ready data through document parsing, chunking, metadata enrichment, embedding pipelines, and access-aware indexing in collaboration with AI'
+  - tag: client_implementation
+    evidence: '- Lead data engineering workstreams from discovery through production handover, managing technical dependencies, delivery risks, and implementation decisions'
+  - tag: modeling_and_metrics
+    evidence: '- Design warehouse and lakehouse data models that support operational reporting, analytics, and AI use cases while preserving business definitions and'
+  duties:
+  - action: lead
+    object: data engineering workstreams through production handover
+    evidence: '- Lead data engineering workstreams from discovery through production handover, managing technical dependencies, delivery risks, and implementation decisions'
+  - action: build
+    object: batch and streaming pipelines
+    evidence: '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+  - action: develop
+    object: ingestion for structured and unstructured documents
+    evidence: '- Develop ingestion processes for structured records and unstructured documents, including extraction, metadata capture, exception handling, and traceability to'
+  - action: design
+    object: warehouse and lakehouse data models
+    evidence: '- Design warehouse and lakehouse data models that support operational reporting, analytics, and AI use cases while preserving business definitions and'
+  - action: implement
+    object: data quality, lineage, access controls, and PII handling
+    evidence: '- Implement data quality checks, lineage, access controls, and PII handling with client security, privacy, and risk teams so that sensitive information is used'
+  - action: prepare
+    object: retrieval-ready data with embeddings and indexing
+    evidence: '- Prepare retrieval-ready data through document parsing, chunking, metadata enrichment, embedding pipelines, and access-aware indexing in collaboration with AI'
+  - action: build
+    object: automated tests, deployment pipelines, and monitoring
+    evidence: '- Build automated tests, deployment pipelines, monitoring, and recovery procedures that make data products dependable and give client teams clear ownership and'
+  - action: mentor
+    object: engineers via code and design review
+    evidence: '- Mentor engineers and review code and designs while coordinating with AI, application, change, and risk colleagues to deliver integrated solutions and measure'
+  - action: capture
+    object: domain knowledge in reusable schemas and components
+    evidence: Capture domain knowledge in reusable schemas, pipeline components, and implementation guides, and contribute technical estimates, assumptions, and data
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Python and SQL skills and can design, debug, optimize, and test ingestion and transformation processes across APIs, databases, files, and documents.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build batch and streaming pipelines in Python and SQL to ingest, transform, and reconcile data from operational systems, APIs, files, and'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Python and SQL skills and can design, debug, optimize, and test ingestion and transformation processes across APIs, databases, files, and documents.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: using technologies such as Spark, dbt, or comparable tools.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: using technologies such as Spark, dbt, or comparable tools.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience implementing the Snowflake platform.'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with change data capture, event-driven processing, or distributed data platforms across cloud and hybrid environments.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL skills and can design, debug, optimize, and test ingestion and transformation processes across APIs, databases, files, and documents.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL skills and can design, debug, optimize, and test ingestion and transformation processes across APIs, databases, files, and documents.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Delivered maintainable data services using version control, automated testing, CI/CD, monitoring, and cloud infrastructure, and can diagnose reliability,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Applied data quality, lineage, least-privilege access, and sensitive-data controls in production and can translate business and risk requirements into'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Applied data quality, lineage, least-privilege access, and sensitive-data controls in production and can translate business and risk requirements into'
+      alternative_group: null
+  - name: Vector Search
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Built retrieval data foundations for production AI applications, including vector or hybrid search, document versioning, and evaluation of retrieval quality.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are considering candidates at the Managing Consultant and Senior Managing Consultant levels. The final title and compensation will reflect the selected
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- A minimum of 5 years of prior applicable work experience is required to be considered for the Managing Consultant level. To be considered at the Sr. Managing'
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Consultant level, a minimum of 7 years of experience is required.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11840104'
+  url: https://builtin.com/job/sr-managing-consultant-managing-consultant-data-engineer-financial-services-operations-technology/11840104
+  scraped_date: '2026-12-05'
+  raw_file: 11840104_Berkeley_Research_Group_Sr_Managing_Consultant_Managing_Consultant_Data_Engineer_Financial_Institutio.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T14:42:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c410346bddc49892c55b270711ba4f5e754a055af9ce3c27e16f4f7d11f58b59
+  extracted_at: '2026-12-05T13:01:23Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,255 @@
+company:
+  name: Keyrock
+  focus: digital asset market making and trading
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build streaming and batch pipelines that ingest, normalise, and distribute market, trading, and portfolio data
+  - Build the self-serve tooling (SDKs, patterns, templates, AI agents) so other teams publish, consume, and build on data products without waiting on us.
+  - 'You take ownership end-to-end: design, ship, operate, improve.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform pipelines, self-serve tooling, and governed data products
+  consumer: trading desks, wealth and asset management, product, risk, finance, compliance, research
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build streaming and batch pipelines that ingest, normalise, and distribute market, trading, and portfolio data
+  - tag: streaming
+    evidence: You've designed and operated streaming systems on Kafka, Redpanda, MSK, or Kinesis
+  - tag: warehousing_and_lakehouse
+    evidence: Design the lakehouse and time-series layer around consumer query patterns.
+  - tag: self_service_platform
+    evidence: Build the self-serve tooling (SDKs, patterns, templates, AI agents) so other teams publish, consume, and build on data products without waiting on us.
+  - tag: governance_and_security
+    evidence: 'Build and evolve the Data Governance and Data Quality Framework: stale-feed detection, schema validation, range checks, idempotent writes, lineage, ownership, self-healing.'
+  - tag: quality_and_reliability
+    evidence: Make observability, cost, and performance first-class from day one.
+  - tag: modeling_and_metrics
+    evidence: Strong understanding of data modelling for both streaming and analytical workloads.
+  - tag: ai_ml_data
+    evidence: the AI agents working alongside them, the data and context they need to act fast
+  duties:
+  - action: build
+    object: streaming and batch data pipelines
+    evidence: Build streaming and batch pipelines that ingest, normalise, and distribute market, trading, and portfolio data, resilient to feed and exchange failures.
+  - action: build
+    object: self-serve data tooling
+    evidence: Build the self-serve tooling (SDKs, patterns, templates, AI agents) so other teams publish, consume, and build on data products without waiting on us.
+  - action: own
+    object: data contracts and schema evolution
+    evidence: Own data contracts and schema evolution.
+  - action: design
+    object: lakehouse and time-series layer
+    evidence: Design the lakehouse and time-series layer around consumer query patterns.
+  - action: evolve
+    object: data governance and quality framework
+    evidence: 'Build and evolve the Data Governance and Data Quality Framework: stale-feed detection, schema validation, range checks, idempotent writes, lineage, ownership, self-healing.'
+  - action: build
+    object: derived analytics for desks and wealth management
+    evidence: 'Build the derived analytics the business runs on: cross-exchange spreads, VWAP at depth, order book microstructure for the desks'
+  - action: manage
+    object: infrastructure as code
+    evidence: Treat infrastructure as code (Docker, Terraform, CI/CD) alongside our Central Infrastructure Team.
+  - action: instrument
+    object: observability, cost and performance
+    evidence: Make observability, cost, and performance first-class from day one.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL
+      alternative_group: null
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Rust. Some of our performance-critical services are written in it. Interest is welcome; fluency isn't required.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: You've designed and operated streaming systems on Kafka, Redpanda, MSK, or Kinesis
+      alternative_group: alt1
+    - context: team_stack
+      evidence: our algorithmic trading
+      alternative_group: null
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: You've designed and operated streaming systems on Kafka, Redpanda, MSK, or Kinesis
+      alternative_group: alt1
+  - name: MSK
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: You've designed and operated streaming systems on Kafka, Redpanda, MSK, or Kinesis
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: You've designed and operated streaming systems on Kafka, Redpanda, MSK, or Kinesis
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: You've used a time-series store in production (ClickHouse ideally; TimescaleDB, QuestDB, or similar are fine too)
+      alternative_group: alt2
+  - name: TimescaleDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: You've used a time-series store in production (ClickHouse ideally; TimescaleDB, QuestDB, or similar are fine too)
+      alternative_group: alt2
+  - name: QuestDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: You've used a time-series store in production (ClickHouse ideally; TimescaleDB, QuestDB, or similar are fine too)
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Lakehouse experience with Apache Iceberg or Delta Lake.
+      alternative_group: alt3
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Lakehouse experience with Apache Iceberg or Delta Lake.
+      alternative_group: alt3
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Docker, Terraform, and CI/CD are how you work, not a separate "DevOps" thing.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Docker, Terraform, and CI/CD are how you work, not a separate "DevOps" thing.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Docker, Terraform, and CI/CD are how you work, not a separate "DevOps" thing.
+      alternative_group: null
+  - name: DataHub
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with DataHub or similar metadata/lineage platforms.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Build and evolve the Data Governance and Data Quality Framework: stale-feed detection, schema validation, range checks, idempotent writes, lineage, ownership, self-healing.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: covering contracts, validation, lineage, and ownership
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data modelling for both streaming and analytical workloads.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'You instrument as you build: logs, metrics, and traces are part of the system from day one.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of building production data systems that other people rely on.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9187673'
+  url: https://builtin.com/job/senior-data-engineer/9187673
+  scraped_date: '2026-12-05'
+  raw_file: 9187673_Keyrock_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T00:19:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Zug, Zug, CHE
+  - LUX
+  - SYC
+  - Rome, Latium, ITA
+  - Dubai, Dubai, ARE
+  - Porto, Porto, PRT
+  - Athens, Attiki, GRC
+  - Geneva, Geneva, CHE
+  - Milan, Lombardie, ITA
+  - Lisbon, Lisbon, PRT
+  - Prague, Prague, CZE
+  - Vienna, Vienna, AUT
+  - Zürich, Zürich, CHE
+  - Dublin, Dublin, IRL
+  - Berlin, Berlin, DEU
+  - Abu Dhabi, Abu Dhabi, ARE
+  - Budapest, Budapest, HUN
+  - Brussels, Brussels, BEL
+  - Frankfurt, Hesse, DEU
+  - Antwerp, Flanders, BEL
+  - Sofia, Sofia-grad, BGR
+  - Al Manama, Al Manama, BHR
+  - Zagreb, Grad Zagreb, HRV
+  - Copenhagen, Capital, DNK
+  - Barcelona, Cataluña, ESP
+  - İstanbul, TUR
+  - Amsterdam, North Holland, NLD
+  - Eindhoven, North Brabant, NLD
+  - Rotterdam, South Holland, NLD
+  - Johannesburg, Gauteng, ZAF
+  - Tallinn, Harju Maakond, EST
+  - Cape Town, Western Cape, ZAF
+  - Paris, Île-de-France, FRA
+  - Cracow, Małopolskie, POL
+  - London, England, GBR
+  - Warsaw, Mazowieckie, POL
+  - Madrid, Community of Madrid, ESP
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c66b40381871cc3f3c3e4fdcc245787d3bce8a327207eb4c78e5173b233c2b06
+  extracted_at: '2026-12-05T12:21:08Z'
+  attempts: 2

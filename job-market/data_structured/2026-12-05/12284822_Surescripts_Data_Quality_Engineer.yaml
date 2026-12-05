@@ -1,0 +1,139 @@
+company:
+  name: Surescripts
+  focus: Health information network sharing medication and clinical data nationally
+position:
+  title: Data Quality Engineer
+  role_type: data_engineering
+  role_evidence:
+  - data quality across the platform, using automation and engineering practices rather than manual review.
+  - '- Help architect and build the foundational framework that defines what trusted data means at Surescripts across dimensions of completeness, accuracy,'
+  - '- Develop and maintain data contracts between producing and consuming teams, with tooling that catches violations before they reach downstream systems.'
+  - '- Help design and implement the automated pathway through which a data asset moves from unvalidated to certified, including rule execution, scoring, threshold'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Automated enterprise data quality and certification framework with tooling
+  consumer: Data engineers, analysts, product teams, governance leads
+  tags:
+  - tag: quality_and_reliability
+    evidence: data quality across the platform, using automation and engineering practices rather than manual review.
+  - tag: governance_and_security
+    evidence: '- Integrate governance checks into developer workflows so that quality and compliance are default behaviors, not afterthoughts.'
+  - tag: self_service_platform
+    evidence: '- A platform engineering mindset - focus on systems, frameworks, and reusable patterns, not one-off fixes.'
+  duties:
+  - action: build
+    object: data quality framework
+    evidence: '- Help architect and build the foundational framework that defines what trusted data means at Surescripts across dimensions of completeness, accuracy,'
+  - action: translate
+    object: quality concepts into automatable rules
+    evidence: '- Translate abstract data quality concepts into concrete, measurable, automatable rules that can be applied at scale across the medallion architecture.'
+  - action: develop
+    object: data contracts and violation detection tooling
+    evidence: '- Develop and maintain data contracts between producing and consuming teams, with tooling that catches violations before they reach downstream systems.'
+  - action: integrate
+    object: governance checks into developer workflows
+    evidence: '- Integrate governance checks into developer workflows so that quality and compliance are default behaviors, not afterthoughts.'
+  - action: extend
+    object: metadata platform for catalog, lineage, tagging
+    evidence: '- Contribute to and extend our metadata platform (data catalog, lineage, tagging) to support discoverability, trust scoring, and impact analysis.'
+  - action: implement
+    object: automated certification pathway
+    evidence: '- Help design and implement the automated pathway through which a data asset moves from unvalidated to certified, including rule execution, scoring, threshold'
+  - action: coach
+    object: teams on trust and governance standards
+    evidence: '- Coach teams on trust and governance standards and help them instrument their pipelines.'
+  - action: enforce
+    object: standards in Collibra
+    evidence: '- Partner with the Trust and Enablement leadership to ensure standards are enforced in Collibra and visible to business stakeholders.'
+  skills:
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Prior experience with Collibra data quality, Monte Carlo, Great Expectations, or equivalent.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Experience integrating data trust or quality metadata into a data catalog-Collibra experience is a strong plus.'
+      alternative_group: null
+  - name: Monte Carlo
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Prior experience with Collibra data quality, Monte Carlo, Great Expectations, or equivalent.'
+      alternative_group: alt1
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Prior experience with Collibra data quality, Monte Carlo, Great Expectations, or equivalent.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience working with Big Query or a comparable cloud data warehouse at scale.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience working with Big Query or a comparable cloud data warehouse at scale.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience in data quality, data reliability data observability, or QA/test automation for data, or data engineering with a focus on quality and'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience designing and implementing data validation frameworks, quality rule engines, or observability pipelines, ideally in a cloud-native'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Serve as a subject matter expert on governance best practices for data engineers, analysts, and product teams. Advocate for and implement a "trust by design"'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience in data quality, data reliability data observability, or QA/test automation for data, or data engineering with a focus on quality and'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in computer science, engineering, business administration, or related field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12284822'
+  url: https://builtin.com/job/data-quality-engineer/12284822
+  scraped_date: '2026-12-05'
+  raw_file: 12284822_Surescripts_Data_Quality_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T06:16:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8d5dac9d1e78f17195f6a7af4e43acf7ad9b1ec41ad2b67059bad93b6268d3fb
+  extracted_at: '2026-12-05T13:13:16Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

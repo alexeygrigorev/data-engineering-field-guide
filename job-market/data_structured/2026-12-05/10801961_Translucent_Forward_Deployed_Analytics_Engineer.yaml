@@ -1,0 +1,189 @@
+company:
+  name: Translucent
+  focus: Agentic AI platform for healthcare finance teams
+position:
+  title: Forward Deployed Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build and validate transformations that map customer data into Translucent's unified ontology and semantic layer, using SQL within our managed data pipeline.
+  - Own testing and validation rigor for every transformation you ship — you are the last line of defense on data correctness.
+  - Track record of owning a data pipeline or transformation layer end-to-end, not just contributing to one someone else built.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Customer data transformations mapping raw customer data into a unified ontology and semantic layer
+  consumer: Agentic AI systems, insights and product engineering teams, customers
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build and validate transformations that map customer data into Translucent's unified ontology and semantic layer, using SQL
+  - tag: quality_and_reliability
+    evidence: Own testing and validation rigor for every transformation you ship — you are the last line of defense on data correctness.
+  - tag: client_implementation
+    evidence: Identify the data required to stand up a customer workspace, and review customer source-of-truth financial and clinical data models
+  - tag: ai_ml_data
+    evidence: You will sit at the intersection of our customers' financial and clinical data and the agentic AI systems we are building on top of it.
+  duties:
+  - action: understand
+    object: customer requirements and business logic
+    evidence: Understand customer requirements, current processes, workflows and business logic.
+  - action: review
+    object: customer source-of-truth data models
+    evidence: review customer source-of-truth financial and clinical data models — potentially on-site with customers to capture business logic firsthand.
+  - action: codify
+    object: customer-specific business rules
+    evidence: Reverse-engineer and codify customer-specific business rules, from payer contract logic to chart-of-accounts idiosyncrasies.
+  - action: build
+    object: ontology and semantic layer transformations
+    evidence: Build and validate transformations that map customer data into Translucent's unified ontology and semantic layer, using SQL within our managed data pipeline.
+  - action: own
+    object: transformation testing and validation
+    evidence: Own testing and validation rigor for every transformation you ship — you are the last line of defense on data correctness.
+  - action: build
+    object: backfills and incremental loads
+    evidence: Experience reasoning about and building both historical backfills and incremental loads
+  - action: confirm
+    object: customer data access
+    evidence: Interact directly with customers to confirm data access and validate your understanding of their source systems and business logic.
+  - action: expand
+    object: shared data ontology
+    evidence: Partner with our insights and product engineering teams to understand and expand our data ontology as new customer needs and data sources emerge.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL — this is the primary tool of the role, and we expect real fluency, not familiarity.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Production Python experience — you've shipped and maintained Python in a real pipeline or codebase, not just used it for scripts.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working inside a modern data platform (Databricks, Snowflake, Fabric, BigQuery, or similar) as a hands-on user.
+      alternative_group: alt1
+    - context: preferred
+      evidence: Hands-on experience with GCP BigQuery SQL dialect
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working inside a modern data platform (Databricks, Snowflake, Fabric, BigQuery, or similar) as a hands-on user.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working inside a modern data platform (Databricks, Snowflake, Fabric, BigQuery, or similar) as a hands-on user.
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working inside a modern data platform (Databricks, Snowflake, Fabric, BigQuery, or similar) as a hands-on user.
+      alternative_group: alt1
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt-style transformation tooling (we use SQLMesh) including model contracts and layered/medallion architectures
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Solid data modeling and pipeline instincts: comfortable reasoning about schemas, normalization vs. denormalization'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Comfortable operating in a git-native, PR-driven workflow — version control, code review
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: shipping changes through an established CI/CD pipeline
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Comfort working under strict PHI/data-governance constraints (e.g., synthetic-only test fixtures, no real patient data in code).
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Healthcare interoperability standards experience (HL7, FHIR, X12 837/835).
+      alternative_group: alt2
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Healthcare interoperability standards experience (HL7, FHIR, X12 837/835).
+      alternative_group: alt2
+  - name: X12
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Healthcare interoperability standards experience (HL7, FHIR, X12 837/835).
+      alternative_group: alt2
+  - name: Epic Cogito
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Epic Cogito and Epic Clarity certifications or accreditations
+      alternative_group: null
+  - name: Epic Clarity
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Epic Cogito and Epic Clarity certifications or accreditations
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: 3-5+ years of relevant industry experience.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree (or higher) in a quantitative or business-adjacent discipline — computer science, statistics, mathematics, health informatics, or finance/accounting — or equivalent experience
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10801961'
+  url: https://builtin.com/job/forward-deployed-analytics-engineer/10801961
+  scraped_date: '2026-12-05'
+  raw_file: 10801961_Translucent_Forward_Deployed_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T05:44:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e2e47b1f43d51bd816d45fa9c75bac1d6970897c6dd044013d1a52a3ec813aa9
+  extracted_at: '2026-12-05T12:39:34Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

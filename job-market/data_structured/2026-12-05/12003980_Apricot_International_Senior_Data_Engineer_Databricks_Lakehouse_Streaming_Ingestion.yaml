@@ -1,0 +1,148 @@
+company:
+  name: Apricot International
+  focus: AI agents automating administrative work for specialty medical practices
+position:
+  title: Senior Data Engineer — Databricks Lakehouse & Streaming Ingestion
+  role_type: data_engineering
+  role_evidence:
+  - Our client is looking for a Senior Data Engineer to join their team and help build and maintain the data infrastructure powering their healthcare AI platform.
+  - In this role, you will be responsible for building reliable data ingestion and processing pipelines, working with Databricks, Spark, PySpark, Delta Lake, and
+  - This is a hands-on opportunity for an experienced Data Engineer who can independently own production data pipelines and build reliable data solutions. If your
+  - Own streaming ingestion from Azure Event Hubs into Databricks using Structured Streaming / Auto Loader — checkpoints and offset management, watermarking,
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable ingestion and Delta Lake pipelines feeding a healthcare AI platform
+  consumer: Healthcare teams relying on dashboards and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain resilient ingestion from third-party vendor REST APIs (voice-AI observability and telephony platforms), handling divergent pagination schemes
+  - tag: streaming
+    evidence: Own streaming ingestion from Azure Event Hubs into Databricks using Structured Streaming / Auto Loader — checkpoints and offset management, watermarking,
+  - tag: warehousing_and_lakehouse
+    evidence: 'Develop and maintain Delta Lake pipelines in a medallion architecture (bronze → silver → gold) using Spark SQL and PySpark: idempotent MERGE upserts, Delta Live'
+  - tag: modeling_and_metrics
+    evidence: 'Maintain the semantic/metrics layer with rigor: precise metric definitions (denominators, grain, cohort boundaries), correct handling of non-additive aggregates'
+  - tag: quality_and_reliability
+    evidence: 'Instrument data quality end-to-end: freshness, parity, contract checks, and alerting that catches problems before a dashboard does.'
+  - tag: ai_ml_data
+    evidence: Our client is looking for a Senior Data Engineer to join their team and help build and maintain the data infrastructure powering their healthcare AI platform.
+  duties:
+  - action: build
+    object: third-party REST API ingestion
+    evidence: Build and maintain resilient ingestion from third-party vendor REST APIs (voice-AI observability and telephony platforms), handling divergent pagination schemes
+  - action: own
+    object: streaming ingestion pipelines
+    evidence: Own streaming ingestion from Azure Event Hubs into Databricks using Structured Streaming / Auto Loader — checkpoints and offset management, watermarking,
+  - action: develop
+    object: Delta Lake medallion pipelines
+    evidence: 'Develop and maintain Delta Lake pipelines in a medallion architecture (bronze → silver → gold) using Spark SQL and PySpark: idempotent MERGE upserts, Delta Live'
+  - action: build
+    object: entity resolution over free text
+    evidence: Build entity resolution over dirty free-text — normalizing practice, provider, and payer names via regex, canonical dictionaries, fuzzy matching,
+  - action: maintain
+    object: semantic metrics layer
+    evidence: 'Maintain the semantic/metrics layer with rigor: precise metric definitions (denominators, grain, cohort boundaries), correct handling of non-additive aggregates'
+  - action: instrument
+    object: data quality checks and alerting
+    evidence: 'Instrument data quality end-to-end: freshness, parity, contract checks, and alerting that catches problems before a dashboard does.'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '4+ years in data engineering with substantial production Databricks experience: Spark SQL, PySpark, Delta Lake, medallion architecture, and DLT.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '4+ years in data engineering with substantial production Databricks experience: Spark SQL, PySpark, Delta Lake, medallion architecture, and DLT.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfortable owning pipelines end-to-end without heavy oversight.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfortable owning pipelines end-to-end without heavy oversight.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '4+ years in data engineering with substantial production Databricks experience: Spark SQL, PySpark, Delta Lake, medallion architecture, and DLT.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Azure ecosystem beyond Event Hubs (ADLS, ADF, Key Vault).
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Structured Streaming or equivalent streaming ingestion in production (Event Hubs, Kafka, or Kinesis sources), including checkpoint recovery, watermarking, and
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with a metrics/semantic layer (Holistics AML/AQL, dbt metrics, or LookML) and a working understanding of why non-additive measures can't be computed
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Production integration with third-party REST APIs, including pagination edge cases, rate/row limits, retries, and schema-drift handling.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: In this role, you will be responsible for building reliable data ingestion and processing pipelines, working with Databricks, Spark, PySpark, Delta Lake, and
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '4+ years in data engineering with substantial production Databricks experience: Spark SQL, PySpark, Delta Lake, medallion architecture, and DLT.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12003980'
+  url: https://builtin.com/job/senior-data-engineer/12003980
+  scraped_date: '2026-12-05'
+  raw_file: 12003980_Apricot_International_Senior_Data_Engineer_Databricks_Lakehouse_Streaming_Ingestion.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-01'
+  valid_through: '2026-12-01T17:56:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7735dcaaecd4d354708fa6d24539492c6916953c7d86b38038a79cbd08edf0dc
+  extracted_at: '2026-12-05T13:04:26Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

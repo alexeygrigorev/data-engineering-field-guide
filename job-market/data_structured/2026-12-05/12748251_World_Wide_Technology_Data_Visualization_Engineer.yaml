@@ -1,0 +1,151 @@
+company:
+  name: World Wide Technology
+  focus: Technology consulting delivering AI, cloud and infrastructure solutions to clients
+position:
+  title: Data Visualization Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Data Acquisition & Modeling: Design and develop ingestion pipelines from a variety of data sources into the BI technology layer and create data models to'
+  - As a Data Visualization & Analytics Engineer, you will collaborate with a multi-disciplinary team of solution architects, engineers, consultants, and data
+  - scientists on a wide range of business problems. You will provide input to solution design and be responsible for implementation within the following areas of
+  family: data_delivery
+  support_activity: null
+  primary_output: BI dashboards, data models and ingestion pipelines for customers
+  consumer: customers and internal delivery teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Data Acquisition & Modeling: Design and develop ingestion pipelines from a variety of data sources into the BI technology layer and create data models to'
+  - tag: modeling_and_metrics
+    evidence: '- Data Calculations: Develop calculations/measures within the BI technology layer using native BI languages (e.g. Power BI DAX) to create insightful metrics and'
+  - tag: governance_and_security
+    evidence: '- Experience producing dashboards, facilitating the end-to-end development lifecycle and managing governance/access (RLS, Access Control, Workspace Design,'
+  - tag: client_implementation
+    evidence: dashboard creation. Data Visualization Engineers work directly with customers and internal delivery teams and apply a consultative approach to problem solving
+  - tag: ai_ml_data
+    evidence: '- Familiarity with AI/ML tools or applying AI to improve workflows and decision-making.'
+  duties:
+  - action: build
+    object: ingestion pipelines into BI layer
+    evidence: '- Data Acquisition & Modeling: Design and develop ingestion pipelines from a variety of data sources into the BI technology layer and create data models to'
+  - action: create
+    object: data models for visualizations
+    evidence: '- Data Acquisition & Modeling: Design and develop ingestion pipelines from a variety of data sources into the BI technology layer and create data models to'
+  - action: develop
+    object: BI calculations and measures
+    evidence: '- Data Calculations: Develop calculations/measures within the BI technology layer using native BI languages (e.g. Power BI DAX) to create insightful metrics and'
+  - action: deliver
+    object: charts and tables for business needs
+    evidence: '- Data Visualization: Deliver tangible business value by building charts and tables tailored to our customers'' business needs'
+  - action: consolidate
+    object: dashboards, reports and BI apps
+    evidence: '- Dashboards & Reports: Consolidate visuals into cohesive dashboards, paginated reports and BI apps that incorporate intuitive navigation to maximize business'
+  - action: manage
+    object: dashboard governance and access
+    evidence: '- Experience producing dashboards, facilitating the end-to-end development lifecycle and managing governance/access (RLS, Access Control, Workspace Design,'
+  skills:
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization tools: Power BI, Tableau, Grafana, Looker or Google Data Studio'
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization tools: Power BI, Tableau, Grafana, Looker or Google Data Studio'
+      alternative_group: alt1
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with Grafana for monitoring and visualization'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization tools: Power BI, Tableau, Grafana, Looker or Google Data Studio'
+      alternative_group: alt1
+  - name: Google Data Studio
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization tools: Power BI, Tableau, Grafana, Looker or Google Data Studio'
+      alternative_group: alt1
+  - name: Power BI DAX
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience building and optimizing complex data visualization dashboards leveraging native tool development languages (e.g. PowerBI Dax)'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience working with Star Schema data models in data warehouses'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- SQL knowledge and experience building SQL queries'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with cloud data warehouses: Snowflake, Azure Data Warehouse, etc.'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with cloud data warehouses: Snowflake, Azure Data Warehouse, etc.'
+      alternative_group: alt2
+  - name: AI/ML
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with AI/ML tools or applying AI to improve workflows and decision-making.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of relevant work experience in data analysis and visualization or related field'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- BA or BS required. Advanced degree highly desired.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12748251'
+  url: https://builtin.com/job/data-visualization-engineer/12748251
+  scraped_date: '2026-12-05'
+  raw_file: 12748251_World_Wide_Technology_Data_Visualization_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T19:07:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ef65df4ff6c458a885a51fbf17e7518b220b5e908547c325e63783cbf4bedcce
+  extracted_at: '2026-12-05T13:22:01Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

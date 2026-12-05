@@ -1,0 +1,104 @@
+company:
+  name: January
+  focus: AI-driven consumer credit collections and lifecycle optimization
+position:
+  title: Senior Data Systems Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'As our first Data Systems Engineer, you''ll own the foundation under every decision we make: what data lands, what our reports say, and what we offer to'
+  - You've built and owned a data pipeline end to end.
+  - As we grow our business, it’s critical that our data system scales with it. The data that powers collections now has to power every stage of consumer credit.
+  - Engineers, analysts, ops, and product all depend on what you build. You'll set the standards that let them make good calls on data without you in the room.
+  family: data_delivery
+  support_activity: null
+  primary_output: Foundational data platform and pipelines powering consumer credit decisions
+  consumer: Engineers, analysts, ops, and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You've built and owned a data pipeline end to end.
+  - tag: migration
+    evidence: You can own migrating a legacy system into a durable data pipeline by identifying the highest impact opportunities first, and you know when to build vs. buy.
+  - tag: quality_and_reliability
+    evidence: You treat data quality as a key indicator of pipeline health
+  - tag: ai_ml_data
+    evidence: As we grow our business, it’s critical that our data system scales with it. The data that powers collections now has to power every stage of consumer credit.
+  duties:
+  - action: build
+    object: end-to-end data pipelines
+    evidence: You've built and owned a data pipeline end to end.
+  - action: design
+    object: failure-safe replay and recovery
+    evidence: You design for failure. Safe replayability, recovery that self heals where possible and has a clear runbook when it doesn’t
+  - action: own
+    object: data quality monitoring
+    evidence: You treat data quality as a key indicator of pipeline health
+  - action: migrate
+    object: legacy system into durable pipeline
+    evidence: You can own migrating a legacy system into a durable data pipeline by identifying the highest impact opportunities first, and you know when to build vs. buy.
+  - action: set
+    object: data standards for the org
+    evidence: 'how we treat our data: trusted by default, understood by everyone who touches it, and increasingly able to look after itself.'
+  - action: serve
+    object: downstream data consumers
+    evidence: Engineers, analysts, ops, and product all depend on what you build. You'll set the standards that let them make good calls on data without you in the room.
+  skills:
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: You treat data quality as a key indicator of pipeline health
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: You've built and owned a data pipeline end to end.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: You'll decide what that foundation looks like and how it grows.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Systems Engineer
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years in software engineering, data engineering or data platforms.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11584391'
+  url: https://builtin.com/job/senior-data-systems-engineer/11584391
+  scraped_date: '2026-12-05'
+  raw_file: 11584391_January_Senior_Data_Systems_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T22:37:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4c8a468b1046bca77429c2e6716f1504e0f5675e93f309fd042960c0fa993719
+  extracted_at: '2026-12-05T12:56:34Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

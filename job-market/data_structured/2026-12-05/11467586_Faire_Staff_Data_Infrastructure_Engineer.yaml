@@ -1,0 +1,293 @@
+company:
+  name: Faire
+  focus: Wholesale marketplace platform connecting independent retailers and brands
+position:
+  title: Staff Data Infrastructure Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are hiring a Staff Engineer to own that plumbing. Concretely, this means the path data takes out of our production databases (CockroachDB and MySQL) and into
+  - works, but it grew up over time and it shows. We want someone who can design the next version of it, build the hard parts personally, and bring the rest of the
+  - This is a hands-on role. You'll also be the person other teams come to when they need to know how data should move at Faire.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Next-generation data platform moving production data into analytical stores
+  consumer: Analysts, data scientists, ML and product engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Build the CDC and streaming ingestion layer: CockroachDB changefeeds and MySQL binlogs into Kafka, then into Iceberg tables on S3. You''ll be responsible for the'
+  - tag: streaming
+    evidence: Deep experience with change data capture and streaming ingestion from operational databases through Kafka. You know what goes wrong with ordering, duplicates,
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on experience with lakehouse architectures on an open table format. Iceberg on S3 is what we use, so that's especially valuable. You should be comfortable
+  - tag: quality_and_reliability
+    evidence: Put real ownership and SLAs on the datasets the business runs on, and wire quality checks into the platform with tools like Anomalo and Monte Carlo so we hear
+  - tag: governance_and_security
+    evidence: 'A working understanding of data governance: access control, PII, retention and deletion, lineage, and audit.'
+  - tag: migration
+    evidence: Work with the senior engineers, data scientists, and analysts who depend on this platform, and lead the migration of existing pipelines onto the new one without
+  - tag: self_service_platform
+    evidence: find it and query it without having to think about the plumbing underneath.
+  duties:
+  - action: set
+    object: technical direction and roadmap for data movement
+    evidence: Set the technical direction for how data moves from production systems into our analytical stores, and own the roadmap to get there over the next couple of
+  - action: build
+    object: CDC and streaming ingestion into Iceberg on S3
+    evidence: 'Build the CDC and streaming ingestion layer: CockroachDB changefeeds and MySQL binlogs into Kafka, then into Iceberg tables on S3. You''ll be responsible for the'
+  - action: implement
+    object: data contracts and quality checks
+    evidence: Implement data contracts and quality checks throughout our platform
+  - action: own
+    object: dataset SLAs and platform quality tooling
+    evidence: Put real ownership and SLAs on the datasets the business runs on, and wire quality checks into the platform with tools like Anomalo and Monte Carlo so we hear
+  - action: run
+    object: Airflow and Fivetran
+    evidence: Run Airflow and Fivetran well, and have an opinion about what we should keep buying versus what we should build.
+  - action: own
+    object: platform reliability, SLOs and on-call
+    evidence: 'Own reliability for the platform: SLOs, on-call, incident reviews, and the follow-through so the same thing doesn''t break twice.'
+  - action: lead
+    object: migration of existing pipelines onto the new platform
+    evidence: Work with the senior engineers, data scientists, and analysts who depend on this platform, and lead the migration of existing pipelines onto the new one without
+  - action: mentor
+    object: surrounding engineers
+    evidence: Mentor the engineers around you. We want the team's data engineering practice to be better because you were here.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL, and good instincts for how to model data so analysts and data scientists can actually use it.
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, Kotlin, SQL
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, Kotlin, SQL
+      alternative_group: null
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Python, Kotlin, SQL
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Deep experience with change data capture and streaming ingestion from operational databases through Kafka. You know what goes wrong with ordering, duplicates,
+      alternative_group: null
+    - context: team_stack
+      evidence: Kafka, Fivetran, Airflow
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong Spark skills, and experience running Databricks and Snowflake against shared storage.
+      alternative_group: null
+    - context: team_stack
+      evidence: S3, Apache Iceberg, Snowflake, Databricks, Apache Spark
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience operating Airflow at scale and working with managed ingestion like Fivetran.
+      alternative_group: null
+    - context: team_stack
+      evidence: Kafka, Fivetran, Airflow
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience operating Airflow at scale and working with managed ingestion like Fivetran.
+      alternative_group: null
+    - context: team_stack
+      evidence: Kafka, Fivetran, Airflow
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep experience with change data capture and streaming ingestion from operational databases through Kafka. You know what goes wrong with ordering, duplicates,
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience with lakehouse architectures on an open table format. Iceberg on S3 is what we use, so that's especially valuable. You should be comfortable
+      alternative_group: null
+    - context: team_stack
+      evidence: S3, Apache Iceberg, Snowflake, Databricks, Apache Spark
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience with lakehouse architectures on an open table format. Iceberg on S3 is what we use, so that's especially valuable. You should be comfortable
+      alternative_group: null
+    - context: team_stack
+      evidence: S3, Apache Iceberg, Snowflake, Databricks, Apache Spark
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong Spark skills, and experience running Databricks and Snowflake against shared storage.
+      alternative_group: null
+    - context: team_stack
+      evidence: S3, Apache Iceberg, Snowflake, Databricks, Apache Spark
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong Spark skills, and experience running Databricks and Snowflake against shared storage.
+      alternative_group: null
+    - context: team_stack
+      evidence: S3, Apache Iceberg, Snowflake, Databricks, Apache Spark
+      alternative_group: null
+  - name: CockroachDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: CockroachDB, MySQL, Scylla and DynamoDB
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: CockroachDB, MySQL, Scylla and DynamoDB
+      alternative_group: null
+  - name: Scylla
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: CockroachDB, MySQL, Scylla and DynamoDB
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: CockroachDB, MySQL, Scylla and DynamoDB
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: null
+    - context: team_stack
+      evidence: AWS, Terraform, Kubernetes
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid Python plus at least one of Kotlin, Java, Scala, or Go. Experience shipping infrastructure on AWS with Terraform.
+      alternative_group: null
+    - context: team_stack
+      evidence: AWS, Terraform, Kubernetes
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: AWS, Terraform, Kubernetes
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data quality and observability in practice, including data contracts, SLAs, and tools like Anomalo or Monte Carlo.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data quality and observability in practice, including data contracts, SLAs, and tools like Anomalo or Monte Carlo.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'A working understanding of data governance: access control, PII, retention and deletion, lineage, and audit.'
+      alternative_group: null
+  - name: Anomalo
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with data quality and observability in practice, including data contracts, SLAs, and tools like Anomalo or Monte Carlo.
+      alternative_group: alt2
+  - name: Monte Carlo
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with data quality and observability in practice, including data contracts, SLAs, and tools like Anomalo or Monte Carlo.
+      alternative_group: alt2
+  seniority:
+    level: staff
+    evidence: Staff Data Infrastructure Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11467586'
+  url: https://builtin.com/job/staff-data-infrastructure-engineer/11467586
+  scraped_date: '2026-12-05'
+  raw_file: 11467586_Faire_Staff_Data_Infrastructure_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T17:32:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0f70242e22666a67e5789bb945759094006ef9c1e6bd118c6a5374f7b804b534
+  extracted_at: '2026-12-05T12:54:59Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

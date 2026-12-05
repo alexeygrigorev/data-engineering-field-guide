@@ -1,0 +1,217 @@
+company:
+  name: DataSpring
+  focus: Healthcare provider data foundation and data products
+position:
+  title: Sr. Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - DataSpring runs the largest healthcare data foundation in the U.S. The Sr. Data Engineer builds and owns the pipelines and data models behind our provider data
+  - '- Design, build, and operate production pipelines on Azure Databricks and Azure SQL that ingest, integrate, and publish provider data from internal and'
+  - sources, modeling it with history and lineage, and deciding which source wins when they disagree. You will also own our data modeling standards and the
+  - '- Build data quality checks, reconciliation, monitoring, and alerting so problems surface before customers find them.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production pipelines and data models for provider data
+  consumer: Data Science, product, billing, application teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and operate production pipelines on Azure Databricks and Azure SQL that ingest, integrate, and publish provider data from internal and'
+  - tag: modeling_and_metrics
+    evidence: '- Design the data models those pipelines load, including integration and master-data layers with history (SCD Type 2), source lineage, and field-level'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Hands-on experience with Azure Databricks: Delta Lake, Unity Catalog, medallion architecture, job orchestration (e.g., Databricks Asset Bundles), and'
+  - tag: quality_and_reliability
+    evidence: '- Build data quality checks, reconciliation, monitoring, and alerting so problems surface before customers find them.'
+  - tag: governance_and_security
+    evidence: '- Protect PHI (Protected Health Information), including classification of sensitive columns, and maintain compliance with HIPAA, HITRUST, and SOC 2 audit'
+  - tag: ai_assisted_coding
+    evidence: '- Experience using AI-assisted development tools to build engineering automation.'
+  duties:
+  - action: build and operate
+    object: production ingestion pipelines
+    evidence: '- Design, build, and operate production pipelines on Azure Databricks and Azure SQL that ingest, integrate, and publish provider data from internal and'
+  - action: design
+    object: integration and master-data models with history and lineage
+    evidence: '- Design the data models those pipelines load, including integration and master-data layers with history (SCD Type 2), source lineage, and field-level'
+  - action: write and tune
+    object: SQL, PySpark, and Python production code
+    evidence: '- Write production-grade SQL, PySpark, Python, and DDL, and tune performance and cost on large datasets.'
+  - action: build
+    object: data quality checks, monitoring, and alerting
+    evidence: '- Build data quality checks, reconciliation, monitoring, and alerting so problems surface before customers find them.'
+  - action: own
+    object: data modeling standards and enforcement automation
+    evidence: '- Own the data modeling and naming standards for SQL Server, Azure SQL, and Databricks (Delta Lake, Unity Catalog), and build the automated checks in Azure'
+  - action: review
+    object: data models and pull requests from engineers and vendors
+    evidence: '- Review data models, schema changes, and pull requests from internal engineers and vendor teams, and record modeling decisions so they can be traced later.'
+  - action: maintain
+    object: source-to-target mappings, data dictionaries, and ERDs
+    evidence: '- Maintain source-to-target mappings, data dictionaries, and ERDs, generated from the systems themselves wherever possible so they stay current.'
+  - action: partner with
+    object: product and application teams on data contracts
+    evidence: '- Partner with Data Science, product, billing, and application teams to turn business requirements into data models and clear data contracts.'
+  - action: protect
+    object: PHI and HIPAA compliance requirements
+    evidence: '- Protect PHI (Protected Health Information), including classification of sensitive columns, and maintain compliance with HIPAA, HITRUST, and SOC 2 audit'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong PySpark and Python, with a track record of building and running production pipelines, not only designing them.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong PySpark and Python, with a track record of building and running production pipelines, not only designing them.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong PySpark and Python, with a track record of building and running production pipelines, not only designing them.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure Databricks: Delta Lake, Unity Catalog, medallion architecture, job orchestration (e.g., Databricks Asset Bundles), and'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure Databricks: Delta Lake, Unity Catalog, medallion architecture, job orchestration (e.g., Databricks Asset Bundles), and'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure Databricks: Delta Lake, Unity Catalog, medallion architecture, job orchestration (e.g., Databricks Asset Bundles), and'
+      alternative_group: null
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and operate production pipelines on Azure Databricks and Azure SQL that ingest, integrate, and publish provider data from internal and'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Own the data modeling and naming standards for SQL Server, Azure SQL, and Databricks (Delta Lake, Unity Catalog), and build the automated checks in Azure'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'platform and the ProView suite. You will spend most of your time writing production code on Azure Databricks and Azure SQL: ingesting provider data from many'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep relational and dimensional modeling skills, including history (SCD), entity resolution, and knowing when each approach is the wrong choice.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git-based workflows and CI/CD in Azure DevOps or an equivalent platform, including database deployment automation with gated promotion across environments.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git-based workflows and CI/CD in Azure DevOps or an equivalent platform, including database deployment automation with gated promotion across environments.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: DevOps CI/CD pipelines that enforce them.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data quality testing and pipeline observability.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data quality testing and pipeline observability.'
+      alternative_group: null
+  - name: Ataccama
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data quality platforms (e.g., Ataccama) and data modeling tools (e.g., ER/Studio).'
+      alternative_group: null
+  - name: ER/Studio
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data quality platforms (e.g., Ataccama) and data modeling tools (e.g., ER/Studio).'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Design the data models those pipelines load, including integration and master-data layers with history (SCD Type 2), source lineage, and field-level'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience using AI-assisted development tools to build engineering automation.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Sr. Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years in data engineering, including at least 4 years designing data models that reached production at scale.'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- 8+ years in data engineering, including at least 4 years designing data models that reached production at scale.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12399098'
+  url: https://builtin.com/job/sr-data-engineer/12399098
+  scraped_date: '2026-12-05'
+  raw_file: 12399098_DataSpring_Sr_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-21'
+  valid_through: '2026-12-21T07:40:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 600386a6028f2132e43870049c16287e45149a7fe03b03768266079606a4fb1b
+  extracted_at: '2026-12-05T13:15:13Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

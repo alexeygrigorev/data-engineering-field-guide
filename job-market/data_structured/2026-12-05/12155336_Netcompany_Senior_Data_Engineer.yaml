@@ -1,0 +1,162 @@
+company:
+  name: Netcompany
+  focus: Technology consulting delivering digital solutions for governments and industries across Europe
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build the data foundations for a large-scale migration. You'll design and operate repeatable pipelines that move varied source data into a single platform,
+  - taking ownership of data processing from ingestion to delivery.
+  - '- Build repeatable processes to receive, unpack, validate and ingest data from multiple sources.'
+  - '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Repeatable ingestion and transformation pipelines migrating source data to a single platform
+  consumer: migration team, analysts, platform team
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build repeatable processes to receive, unpack, validate and ingest data from multiple sources.'
+  - tag: quality_and_reliability
+    evidence: '- Implement automated checks that establish completeness and accuracy throughout the migration.'
+  - tag: migration
+    evidence: Build the data foundations for a large-scale migration. You'll design and operate repeatable pipelines that move varied source data into a single platform,
+  - tag: governance_and_security
+    evidence: '- Maintain auditable records of data sources, mappings, transformations and outcomes, and apply agreed controls for secure data handling.'
+  duties:
+  - action: build
+    object: ingestion and validation processes
+    evidence: '- Build repeatable processes to receive, unpack, validate and ingest data from multiple sources.'
+  - action: transform
+    object: source extracts into consistent structures
+    evidence: '- Transform source extracts into consistent structures for migration to a single platform.'
+  - action: develop
+    object: ingestion and transformation code
+    evidence: '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+  - action: implement
+    object: automated completeness and accuracy checks
+    evidence: '- Implement automated checks that establish completeness and accuracy throughout the migration.'
+  - action: monitor
+    object: failed or incomplete data processing
+    evidence: '- Monitor, diagnose and recover failed or incomplete data processing.'
+  - action: maintain
+    object: auditable data source and mapping records
+    evidence: '- Maintain auditable records of data sources, mappings, transformations and outcomes, and apply agreed controls for secure data handling.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong SQL and Python skills for writing and troubleshooting transformations, validation and reconciliation queries.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong SQL and Python skills for writing and troubleshooting transformations, validation and reconciliation queries.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with Spark, PySpark, Databricks or comparable distributed processing technologies.'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Develop maintainable ingestion and transformation code using SQL, Python, PySpark and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience building modular, tested and documented transformations using dbt or an equivalent approach.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building and operating data pipelines on Azure, AWS or Google Cloud.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building and operating data pipelines on Azure, AWS or Google Cloud.'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building and operating data pipelines on Azure, AWS or Google Cloud.'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with Spark, PySpark, Databricks or comparable distributed processing technologies.'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Spark, PySpark, Databricks or comparable distributed processing technologies.'
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Delta Lake, including transactional tables, schema changes and repeatable batch loading.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience using Terraform or equivalent infrastructure as code to provision and maintain consistent cloud environments.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- You bring hands-on experience building and operating data pipelines, with the technical skills to deliver reliable data processing in a structured migration'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12155336'
+  url: https://builtin.com/job/senior-data-engineer/12155336
+  scraped_date: '2026-12-05'
+  raw_file: 12155336_Netcompany_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T03:57:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0122279b6a9922f54431caef15a2373477f3b110a0354ff3df314248952f53e1
+  extracted_at: '2026-12-05T13:07:49Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

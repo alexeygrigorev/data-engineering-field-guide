@@ -1,0 +1,208 @@
+company:
+  name: Flow Traders
+  focus: proprietary trading firm
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Your mission is to build and run the platform at the centre of the firm: the source of truth for our proprietary research data, the foundation every department'
+  - '- Build and maintain platform capabilities. Design and maintain the products our users rely on every day: self-provisioned compute, scheduling, transformations'
+  - '- Enable governance and context for AI. Build and maintain the tools that make good governance possible across the firm, such as our data catalog, lineage,'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: internal data platform product for storage, processing, and governance
+  consumer: quants, analysts, research engineers, and AI agents
+  tags:
+  - tag: self_service_platform
+    evidence: '- Build and maintain platform capabilities. Design and maintain the products our users rely on every day: self-provisioned compute, scheduling, transformations'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Strong data modelling and data warehousing experience, including analytical engines such as BigQuery or ClickHouse.'
+  - tag: streaming
+    evidence: '- Extensive hands-on experience with distributed storage, messaging systems (e.g. Kafka, Pub/Sub), batch and stream processing (e.g. Apache Beam, Spark), and'
+  - tag: governance_and_security
+    evidence: '- Enable governance and context for AI. Build and maintain the tools that make good governance possible across the firm, such as our data catalog, lineage,'
+  - tag: quality_and_reliability
+    evidence: '- Run what you build. Keep the platform reliable on busy days, continuously improve resource usage and cost, investigate and resolve data issues and pipeline'
+  - tag: ai_assisted_coding
+    evidence: '- Co-develop with AI, responsibly. Use coding agents daily to design, write, test and review code, while owning the correctness of everything that ships.'
+  - tag: ai_ml_data
+    evidence: '- Understanding of how AI systems consume data, including retrieval, semantic layers, tools and agent interfaces, and how to provide reliable data context for'
+  - tag: modeling_and_metrics
+    evidence: '- Make the hard design calls. Decide on data modelling, storage formats and processing patterns, weighing performance, cost and maintainability.'
+  duties:
+  - action: design
+    object: firm-wide data architecture
+    evidence: '- Shape our data architecture. Understand the business challenges of traders, researchers and support functions, translate them into technical solutions, and'
+  - action: decide
+    object: data modelling and storage choices
+    evidence: '- Make the hard design calls. Decide on data modelling, storage formats and processing patterns, weighing performance, cost and maintainability.'
+  - action: own
+    object: distributed storage and processing platforms
+    evidence: '- Own performance at scale. Take ownership of the distributed systems, storage and processing platforms that power our data-intensive applications. You will'
+  - action: build
+    object: self-service platform capabilities
+    evidence: '- Build and maintain platform capabilities. Design and maintain the products our users rely on every day: self-provisioned compute, scheduling, transformations'
+  - action: operate
+    object: platform reliability and pipeline incident resolution
+    evidence: '- Run what you build. Keep the platform reliable on busy days, continuously improve resource usage and cost, investigate and resolve data issues and pipeline'
+  - action: build
+    object: governance tools like catalog, lineage and quality rules
+    evidence: '- Enable governance and context for AI. Build and maintain the tools that make good governance possible across the firm, such as our data catalog, lineage,'
+  - action: use
+    object: AI coding agents for daily development
+    evidence: '- Co-develop with AI, responsibly. Use coding agents daily to design, write, test and review code, while owning the correctness of everything that ships.'
+  - action: mentor
+    object: engineers through reviews and pairing
+    evidence: '- Raise the bar around you. Mentor engineers through code reviews, design discussions and pairing, including how to work effectively and critically with AI'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and/or Java, with high standards for testing and code quality.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and/or Java, with high standards for testing and code quality.'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong data modelling and data warehousing experience, including analytical engines such as BigQuery or ClickHouse.'
+      alternative_group: alt2
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong data modelling and data warehousing experience, including analytical engines such as BigQuery or ClickHouse.'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with distributed storage, messaging systems (e.g. Kafka, Pub/Sub), batch and stream processing (e.g. Apache Beam, Spark), and'
+      alternative_group: alt3
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with distributed storage, messaging systems (e.g. Kafka, Pub/Sub), batch and stream processing (e.g. Apache Beam, Spark), and'
+      alternative_group: alt3
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with distributed storage, messaging systems (e.g. Kafka, Pub/Sub), batch and stream processing (e.g. Apache Beam, Spark), and'
+      alternative_group: alt3
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: container orchestration (e.g. Kubernetes).
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with open table formats such as Apache Iceberg or Delta Lake.'
+      alternative_group: alt4
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with open table formats such as Apache Iceberg or Delta Lake.'
+      alternative_group: alt4
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with infrastructure as code tools such as Terraform and Helm.'
+      alternative_group: alt5
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with infrastructure as code tools such as Terraform and Helm.'
+      alternative_group: alt5
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid cloud experience across storage, databases (e.g. AlloyDB) and data processing, preferably with GCP or AWS.'
+      alternative_group: alt6
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid cloud experience across storage, databases (e.g. AlloyDB) and data processing, preferably with GCP or AWS.'
+      alternative_group: alt6
+  - name: AlloyDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Solid cloud experience across storage, databases (e.g. AlloyDB) and data processing, preferably with GCP or AWS.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data modelling and data warehousing experience, including analytical engines such as BigQuery or ClickHouse.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Practical experience with data governance, including data ownership, lineage, access control, metadata management and data quality frameworks.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Practical experience with data governance, including data ownership, lineage, access control, metadata management and data quality frameworks.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Flow Traders is looking for a Senior Data Platform Engineer to join the Data Platform team in our Amsterdam office.
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience building and operating multiple data platforms in production across different domains, with the ability to reflect on past technical'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11986624'
+  url: https://builtin.com/job/data-platform-engineer/11986624
+  scraped_date: '2026-12-05'
+  raw_file: 11986624_Flow_Traders_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T12:34:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9926dac8f1762d550c78736d88e3b45b80610fcf43de17ada15c46390e33eb2e
+  extracted_at: '2026-12-05T13:03:57Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

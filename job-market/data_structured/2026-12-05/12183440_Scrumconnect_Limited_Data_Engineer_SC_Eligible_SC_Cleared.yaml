@@ -1,0 +1,219 @@
+company:
+  name: Scrumconnect Limited
+  focus: UK digital consultancy serving public and private sector clients
+position:
+  title: Data Engineer (SC Eligible/ SC Cleared)
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Data Engineer to join us on a public sector project.You will build and maintain the data pipelines and platforms that power our digital
+  - Design, build and maintain scalable data pipelines (ETL/ELT) to collect, transform and load data from a range of sources.
+  - Develop and manage data storage solutions, including data warehouses and data lakes.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, warehouses and lakes powering digital services
+  consumer: Data architects, analysts, developers and digital service teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build and maintain scalable data pipelines (ETL/ELT) to collect, transform and load data from a range of sources.
+  - tag: warehousing_and_lakehouse
+    evidence: Develop and manage data storage solutions, including data warehouses and data lakes.
+  - tag: quality_and_reliability
+    evidence: Ensure data quality, accuracy and consistency through validation, testing and monitoring.
+  - tag: governance_and_security
+    evidence: Follow data security, privacy and governance standards.
+  duties:
+  - action: build
+    object: ETL/ELT data pipelines
+    evidence: Design, build and maintain scalable data pipelines (ETL/ELT) to collect, transform and load data from a range of sources.
+  - action: manage
+    object: data warehouses and data lakes
+    evidence: Develop and manage data storage solutions, including data warehouses and data lakes.
+  - action: ensure
+    object: data quality via validation, testing, monitoring
+    evidence: Ensure data quality, accuracy and consistency through validation, testing and monitoring.
+  - action: optimise
+    object: data workflows for performance and cost
+    evidence: Optimise data workflows for performance, scalability and cost.
+  - action: follow
+    object: data security and governance standards
+    evidence: Follow data security, privacy and governance standards.
+  - action: document
+    object: pipelines, data models and processes
+    evidence: Document pipelines, data models and processes clearly.
+  - action: resolve
+    object: data issues
+    evidence: Troubleshoot and resolve data issues quickly and effectively.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with relational databases such as PostgreSQL, SQL Server or Oracle.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with relational databases such as PostgreSQL, SQL Server or Oracle.
+      alternative_group: alt1
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with relational databases such as PostgreSQL, SQL Server or Oracle.
+      alternative_group: alt2
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with relational databases such as PostgreSQL, SQL Server or Oracle.
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming experience in Python (or Scala or Java).
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming experience in Python (or Scala or Java).
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming experience in Python (or Scala or Java).
+      alternative_group: alt3
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building ETL/ELT pipelines.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building ETL/ELT pipelines.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms such as AWS or Azure (for example, S3, Glue, Redshift, Azure Data Factory or Synapse).
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms such as AWS or Azure (for example, S3, Glue, Redshift, Azure Data Factory or Synapse).
+      alternative_group: alt2
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: Experience with cloud data platforms such as AWS or Azure (for example, S3, Glue, Redshift, Azure Data Factory or Synapse).
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Experience with cloud data platforms such as AWS or Azure (for example, S3, Glue, Redshift, Azure Data Factory or Synapse).
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: Experience with cloud data platforms such as AWS or Azure (for example, S3, Glue, Redshift, Azure Data Factory or Synapse).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Understanding of data modelling and data warehousing concepts.
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with version control (Git).
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Apache Spark, Databricks or Kafka.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Apache Spark, Databricks or Kafka.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Apache Spark, Databricks or Kafka.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with orchestration tools such as Airflow.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with CI/CD for data pipelines and Infrastructure as Code.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Knowledge of data governance and data quality frameworks.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Knowledge of data governance and data quality frameworks.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12183440'
+  url: https://builtin.com/job/data-engineer-sc-eligible-sc-cleared/12183440
+  scraped_date: '2026-12-05'
+  raw_file: 12183440_Scrumconnect_Limited_Data_Engineer_SC_Eligible_SC_Cleared.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T22:09:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - England, GBR
+  - Exeter District, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ffa920e90e9ecdcd02e397b42fecf08d618d4657e1a4e0af3a79319fa0e017eb
+  extracted_at: '2026-12-05T13:08:18Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

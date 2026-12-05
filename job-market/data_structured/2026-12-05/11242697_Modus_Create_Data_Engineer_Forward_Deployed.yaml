@@ -1,0 +1,235 @@
+company:
+  name: Modus Create
+  focus: Consulting firm delivering cloud data platform and analytics transformation for enterprises
+position:
+  title: Data Engineer — Forward Deployed
+  role_type: data_engineering_support
+  role_evidence:
+  - You'll work directly with clients to accelerate pre-sales opportunities, collaborating with Sellers to turn data challenges into production-grade solutions.
+  - Lead technical pre-sales engagements — Executive Conversations, workshops, POCs — directly alongside Sellers
+  - ability to lead POC engagements end-to-end and present to senior stakeholders
+  family: null
+  support_activity: solutions_and_adoption
+  primary_output: Validated client data architectures, POCs, and reusable solution IP
+  consumer: Enterprise clients, sales teams, and delivery engineers
+  tags:
+  - tag: client_implementation
+    evidence: Lead technical pre-sales engagements — Executive Conversations, workshops, POCs
+  - tag: ai_ml_data
+    evidence: Integrate AI and ML capabilities into data platforms — building feature stores, ML pipelines, model serving infrastructure
+  - tag: migration
+    evidence: helping them migrate to cloud-native data platforms
+  - tag: warehousing_and_lakehouse
+    evidence: Build and optimize data warehousing and lakehouse solutions on Snowflake, Databricks, Redshift
+  - tag: ingestion_and_integration
+    evidence: Design and implement scalable big data pipelines using Spark, Scala, EMR, Glue, and Airflow
+  duties:
+  - action: lead
+    object: pre-sales engagements and POCs
+    evidence: Lead technical pre-sales engagements — Executive Conversations, workshops, POCs
+  - action: architect
+    object: end-to-end data platform solutions
+    evidence: Architect and deliver end-to-end data platform solutions across the modern data stack
+  - action: build
+    object: big data pipelines
+    evidence: Design and implement scalable big data pipelines using Spark, Scala, EMR, Glue, and Airflow
+  - action: build
+    object: warehousing and lakehouse solutions
+    evidence: Build and optimize data warehousing and lakehouse solutions on Snowflake, Databricks, Redshift, and Apache Hadoop ecosystems
+  - action: implement
+    object: dbt transformation frameworks and BI solutions
+    evidence: Implement data transformation frameworks using dbt and deliver BI solutions
+  - action: integrate
+    object: AI and ML capabilities
+    evidence: Integrate AI and ML capabilities into data platforms — building feature stores, ML pipelines, model serving infrastructure
+  - action: create
+    object: reusable architectural IP
+    evidence: Identify repeatable patterns, build reusable architectural IP
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: production Spark in PySpark and/or Scala for batch and streaming
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: strong Python and/or Scala fundamentals
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: strong Python and/or Scala fundamentals
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: strong SQL across analytical databases
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Apache Airflow for orchestration
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: hands-on experience with Snowflake, Databricks, Amazon Redshift, and/or Apache Hadoop
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: hands-on experience with Snowflake, Databricks, Amazon Redshift, and/or Apache Hadoop
+      alternative_group: alt1
+    - context: preferred
+      evidence: Databricks certifications or Snowflake SnowPro credentials
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: hands-on experience with Snowflake, Databricks, Amazon Redshift, and/or Apache Hadoop
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: plus AWS big data services including EMR, Glue, Athena, Lake Formation, and Kinesis
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Kafka or Kinesis for streaming pipelines
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: hands-on dbt (modular pipelines, tests, CI/CD integration)
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience with Kimball, Data Vault, or OBT modeling patterns
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: lakehouse formats (Delta Lake, Iceberg, Hudi)
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: one or more of Power BI, Tableau, Amazon QuickSight, or Looker
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: one or more of Power BI, Tableau, Amazon QuickSight, or Looker
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: one or more of Power BI, Tableau, Amazon QuickSight, or Looker
+      alternative_group: alt1
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: MLOps with MLflow or W&B
+      alternative_group: alt1
+  - name: SageMaker
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: exposure to AWS AI services (SageMaker, Bedrock)
+      alternative_group: alt1
+  - name: Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: exposure to AWS AI services (SageMaker, Bedrock)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: AWS Glue for serverless ETL/ELT
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: hands-on dbt (modular pipelines, tests, CI/CD integration)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: LLM-powered data quality
+      alternative_group: null
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: data governance and cataloging tools (Glue Catalog, Unity Catalog, Collibra)
+      alternative_group: null
+  - name: Apache Hadoop
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Amazon Redshift, and/or Apache Hadoop (HDFS, YARN, Hive)
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11242697'
+  url: https://builtin.com/job/data-engineer-forward-deployed/11242697
+  scraped_date: '2026-12-05'
+  raw_file: 11242697_Modus_Create_Data_Engineer_Forward_Deployed.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-17'
+  valid_through: '2026-10-17T22:48:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - IND
+  - POL
+  - MEX
+  - COL
+  - ROU
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6548a9fe32f4a226e348bea7e61e56157e84b1ce1f435049eb71521d50eb16c2
+  extracted_at: '2026-12-05T12:50:20Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

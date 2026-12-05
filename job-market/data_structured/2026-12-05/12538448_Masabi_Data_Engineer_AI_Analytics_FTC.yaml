@@ -1,0 +1,186 @@
+company:
+  name: Masabi
+  focus: mobile and card-based fare payment platform for public transport
+position:
+  title: Data Engineer, AI & Analytics (FTC)
+  role_type: data_engineering
+  role_evidence:
+  - Build and own our curated data layer, with clearly defined, documented business metrics that power analytics and AI features across Justride
+  - Prepare data for our AI products, including the semantic layer, metric definitions and business context that our AI analytics assistant and other AI-driven
+  - reports. You'll own the data models behind that work end to end, alongside a data engineering team who look after ingestion and the wider platform. We work on
+  family: data_delivery
+  support_activity: null
+  primary_output: curated datasets, business metrics and semantic layer for analytics and AI products
+  consumer: transit agencies, analytics and AI product teams, ML colleagues
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define metrics that work consistently across agencies, so performance can be compared on a like-for-like basis
+  - tag: ai_ml_data
+    evidence: Prepare features and datasets for machine learning colleagues
+  - tag: quality_and_reliability
+    evidence: Build data quality checks, documentation and lineage, so we know what our data means and when something looks off
+  - tag: governance_and_security
+    evidence: Handle data from many agencies securely, with the right separation and permissions
+  - tag: ingestion_and_integration
+    evidence: Support bringing in external data, such as open source transit feeds
+  duties:
+  - action: build
+    object: curated data layer with documented business metrics
+    evidence: Build and own our curated data layer, with clearly defined, documented business metrics that power analytics and AI features across Justride
+  - action: prepare
+    object: semantic layer and context for AI analytics products
+    evidence: Prepare data for our AI products, including the semantic layer, metric definitions and business context that our AI analytics assistant and other AI-driven
+  - action: define
+    object: metrics consistent across agencies
+    evidence: Define metrics that work consistently across agencies, so performance can be compared on a like-for-like basis
+  - action: validate
+    object: AI-generated analytics queries
+    evidence: Help bring AI-powered analytics into production, validating the queries it generates so agencies get accurate answers they can check
+  - action: build
+    object: data quality checks, documentation and lineage
+    evidence: Build data quality checks, documentation and lineage, so we know what our data means and when something looks off
+  - action: prepare
+    object: features and datasets for machine learning colleagues
+    evidence: Prepare features and datasets for machine learning colleagues
+  - action: secure
+    object: multi-agency data with separation and permissions
+    evidence: Handle data from many agencies securely, with the right separation and permissions
+  - action: support
+    object: ingestion of external transit data feeds
+    evidence: Support bringing in external data, such as open source transit feeds
+  - action: design
+    object: dashboards and visualisations
+    evidence: Design clear, focused dashboards and visualisations, and help improve the ones we already have
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modelling skills, with Python for analysis
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modelling skills, with Python for analysis
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with dbt or similar tools, defining clear business metrics that analysts, products and customers rely on
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modelling skills, with Python for analysis
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build data quality checks, documentation and lineage, so we know what our data means and when something looks off
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Build data quality checks, documentation and lineage, so we know what our data means and when something looks off
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS data services such as Iceberg, Athena and Lake Formation, and infrastructure as code (Terraform)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS data services such as Iceberg, Athena and Lake Formation, and infrastructure as code (Terraform)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS data services such as Iceberg, Athena and Lake Formation, and infrastructure as code (Terraform)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Snowflake, Databricks, Spark or similar platforms
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Snowflake, Databricks, Spark or similar platforms
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Snowflake, Databricks, Spark or similar platforms
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with Airflow or similar tools
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Kafka and event data
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: JVM experience (Kotlin or Java)
+      alternative_group: alt3
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Support bringing in external data, such as open source transit feeds
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12538448'
+  url: https://builtin.com/job/data-engineer-ai-analytics-ftc/12538448
+  scraped_date: '2026-12-05'
+  raw_file: 12538448_Masabi_Data_Engineer_AI_Analytics_FTC.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T00:15:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 91f16eb2453cfbc6777346bba7bc7caf4e84e8744b30bd9ecb582cfecd8208d0
+  extracted_at: '2026-12-05T13:21:22Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,286 @@
+company:
+  name: Simple Machines
+  focus: Technology consultancy building data platforms, intelligent systems and bespoke software
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll design and build greenfield data platforms, real-time pipelines, and data products for clients
+  - Design and deliver cloud-native data platforms using Databricks, Snowflake, AWS, and GCP
+  - Build and optimise batch and real-time pipelines
+  - This is a hands-on principal engineering role, not an architecture-only seat and not a support function
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Client data platforms and batch/streaming data pipelines
+  consumer: Client enterprises, scale-ups and government
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Make high-impact architectural decisions across ingestion, storage, processing, and access layers
+  - tag: warehousing_and_lakehouse
+    evidence: Design and deliver cloud-native data platforms using Databricks, Snowflake, AWS, and GCP
+  - tag: streaming
+    evidence: Work with streaming and event-driven tech such as Kafka, Flink, Kinesis, Pub/Sub
+  - tag: modeling_and_metrics
+    evidence: Strong data modelling skills and architectural decision-making ability
+  - tag: quality_and_reliability
+    evidence: Raise the bar on data quality, testing, observability, and operational excellence
+  - tag: governance_and_security
+    evidence: Implement secure, compliant data solutions with security by design
+  - tag: client_implementation
+    evidence: Integrate deeply with client systems to enable scalable, consumer-oriented data access
+  duties:
+  - action: own
+    object: cloud data platform architecture
+    evidence: Own the end-to-end architecture of modern, cloud-native data platforms
+  - action: design
+    object: data ecosystems with mesh and contracts
+    evidence: Design scalable data ecosystems using data mesh, data products, and data contracts
+  - action: build
+    object: cloud-native data platforms
+    evidence: Design and deliver cloud-native data platforms using Databricks, Snowflake, AWS, and GCP
+  - action: build
+    object: batch and real-time pipelines
+    evidence: Build and optimise batch and real-time pipelines
+  - action: orchestrate
+    object: workflows
+    evidence: Orchestrate workflows using Airflow, Dataflow, Glue
+  - action: process
+    object: large datasets
+    evidence: Process and transform large datasets using Spark and Flink
+  - action: optimise
+    object: storage formats and access patterns
+    evidence: Optimise storage formats and access patterns (Parquet, Delta, ORC, Avro)
+  - action: implement
+    object: secure compliant data solutions
+    evidence: Implement secure, compliant data solutions with security by design
+  - action: advise
+    object: clients on solutions
+    evidence: Work directly with clients to understand problems and shape solutions
+  - action: review
+    object: designs and code
+    evidence: Review designs and code, providing clear technical direction and mentorship
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Deep experience with Spark and modern data platforms (Databricks / Snowflake)
+      alternative_group: null
+    - context: responsibility
+      evidence: Process and transform large datasets using Spark and Flink
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Process and transform large datasets using Spark and Flink
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Work with streaming and event-driven tech such as Kafka, Flink, Kinesis, Pub/Sub
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Work with streaming and event-driven tech such as Kafka, Flink, Kinesis, Pub/Sub
+      alternative_group: alt1
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Work with streaming and event-driven tech such as Kafka, Flink, Kinesis, Pub/Sub
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate workflows using Airflow, Dataflow, Glue
+      alternative_group: alt2
+  - name: Dataflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate workflows using Airflow, Dataflow, Glue
+      alternative_group: alt2
+  - name: Glue
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate workflows using Airflow, Dataflow, Glue
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with Spark and modern data platforms (Databricks / Snowflake)
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with Spark and modern data platforms (Databricks / Snowflake)
+      alternative_group: alt3
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work across relational, NoSQL, and analytical stores (Postgres, BigQuery, Snowflake, Cassandra, MongoDB)
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work across relational, NoSQL, and analytical stores (Postgres, BigQuery, Snowflake, Cassandra, MongoDB)
+      alternative_group: null
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work across relational, NoSQL, and analytical stores (Postgres, BigQuery, Snowflake, Cassandra, MongoDB)
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work across relational, NoSQL, and analytical stores (Postgres, BigQuery, Snowflake, Cassandra, MongoDB)
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Optimise storage formats and access patterns (Parquet, Delta, ORC, Avro)
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Optimise storage formats and access patterns (Parquet, Delta, ORC, Avro)
+      alternative_group: alt4
+  - name: Avro
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Optimise storage formats and access patterns (Parquet, Delta, ORC, Avro)
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid grasp of cloud data services (AWS or GCP)
+      alternative_group: alt5
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid grasp of cloud data services (AWS or GCP)
+      alternative_group: alt5
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code experience (Terraform, Pulumi)
+      alternative_group: alt6
+  - name: Pulumi
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code experience (Terraform, Pulumi)
+      alternative_group: alt6
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: CI/CD pipelines using tools like GitHub Actions, ArgoCD
+      alternative_group: null
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: CI/CD pipelines using tools like GitHub Actions, ArgoCD
+      alternative_group: alt7
+  - name: ArgoCD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: CI/CD pipelines using tools like GitHub Actions, ArgoCD
+      alternative_group: alt7
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Data testing and quality frameworks (dbt, Great Expectations, Soda)
+      alternative_group: alt8
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Data testing and quality frameworks (dbt, Great Expectations, Soda)
+      alternative_group: alt8
+  - name: Soda
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Data testing and quality frameworks (dbt, Great Expectations, Soda)
+      alternative_group: alt8
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong data modelling skills and architectural decision-making ability
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Raise the bar on data quality, testing, observability, and operational excellence
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9425794'
+  url: https://builtin.com/job/principal-data-engineer/9425794
+  scraped_date: '2026-12-05'
+  raw_file: 9425794_Simple_Machines_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:22:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9677265aeef121356a57f05852d48920b617270a34e38a5238b7081dd30d2fb8
+  extracted_at: '2026-12-05T12:22:12Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

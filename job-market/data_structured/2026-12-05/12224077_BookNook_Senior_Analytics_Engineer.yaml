@@ -1,0 +1,184 @@
+company:
+  name: BookNook
+  focus: High-impact K-8 tutoring for reading and math
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As BookNook’s Senior Analytics Engineer, you’ll own our data platform and the reporting built on it, delivering the state, district, and partner reporting our
+  - customers depend on. This is a hands-on technical role. You’ll administer our Snowflake environment, write and maintain the Python automations that power our
+  - '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+  - '- Experience: 5+ years in analytics engineering, data engineering, or a similar role, including time as the primary owner of a data platform, ideally at a small'
+  family: data_delivery
+  support_activity: null
+  primary_output: Snowflake data platform, pipelines, and state/district/partner reporting
+  consumer: internal teams, district and state partners, executive leadership, researchers
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+  - tag: modeling_and_metrics
+    evidence: '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+  - tag: ingestion_and_integration
+    evidence: '- Pipelines and Automation: Maintain and extend the automation engines, scheduled tasks, and one-click exports that support our customer-facing teams, including'
+  - tag: governance_and_security
+    evidence: '- Data Privacy and Security: Make sure our company data privacy and PII policies are applied correctly across Snowflake and our other reporting tools and'
+  - tag: quality_and_reliability
+    evidence: especially for large customers, including reporting that helps validate setup and data quality.
+  - tag: ai_ml_data
+    evidence: '- Research and Partnerships Data: Build and maintain the foundations for outcomes research, including our assessment results data and tutor efficacy reporting.'
+  duties:
+  - action: own
+    object: Snowflake environment and pipelines
+    evidence: '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+  - action: maintain
+    object: scheduled Python automations and exports
+    evidence: '- Python and Automation: Experience writing and maintaining Python scripts that run on a schedule to pull, transform, and deliver data, like automated reports,'
+  - action: own
+    object: state data feeds and partner reporting
+    evidence: guidance and the data sharing requirements our partners need to meet to receive funding. Own state data feeds and district and partner reporting from start to
+  - action: build
+    object: BI reports and dashboards
+    evidence: finish, including custom data pulls, saved views, BI report builds, and the documentation that goes with them.
+  - action: enforce
+    object: data privacy and PII policies
+    evidence: '- Data Privacy and Security: Make sure our company data privacy and PII policies are applied correctly across Snowflake and our other reporting tools and'
+  - action: build
+    object: research datasets for outcomes studies
+    evidence: '- Research and Partnerships Data: Build and maintain the foundations for outcomes research, including our assessment results data and tutor efficacy reporting.'
+  - action: provide
+    object: operational data to executives
+    evidence: '- Operational Analytics: Provide executive leadership with the operational data they need and help scale dashboarding across the business. Use what you learn to'
+  - action: enable
+    object: self-service use of reports by teams
+    evidence: non-technical audiences. Help teams across BookNook use our reports and tools on their own, so fewer requests need you.
+  - action: refine
+    object: customer onboarding reporting processes
+    evidence: '- Onboarding and Process Improvement: Partner with engineering and implementations to design and refine processes for customer onboarding and ongoing reporting,'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Snowflake Proficiency: Strong SQL skills and hands-on experience administering and building in Snowflake, including access control, cost management, and'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Snowflake Proficiency: Strong SQL skills and hands-on experience administering and building in Snowflake, including access control, cost management, and'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python and Automation: Experience writing and maintaining Python scripts that run on a schedule to pull, transform, and deliver data, like automated reports,'
+      alternative_group: null
+    - context: responsibility
+      evidence: customers depend on. This is a hands-on technical role. You’ll administer our Snowflake environment, write and maintain the Python automations that power our
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- BI and Reporting: Advanced experience building reports and dashboards in a BI tool such as Tableau, Power BI, Astrato, or similar.'
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- BI and Reporting: Advanced experience building reports and dashboards in a BI tool such as Tableau, Power BI, Astrato, or similar.'
+      alternative_group: alt1
+  - name: Astrato
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- BI and Reporting: Advanced experience building reports and dashboards in a BI tool such as Tableau, Power BI, Astrato, or similar.'
+      alternative_group: alt1
+  - name: SFTP
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data sharing and integration tools, such as SFTP and connectors like Airbyte.'
+      alternative_group: null
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data sharing and integration tools, such as SFTP and connectors like Airbyte.'
+      alternative_group: null
+    - context: responsibility
+      evidence: the tools that deliver data to states and partners, like SFTP and Airbyte. Continually find new places to remove manual data work from people’s plates, using
+      alternative_group: null
+  - name: FERPA
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data Privacy: A working understanding of FERPA and related student privacy obligations, and a clear point of view on protecting data about minors.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: processes, and help enforce them. Partner closely with our IT and security team and our SRE to shape those policies at a company level, not just how they apply
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: especially for large customers, including reporting that helps validate setup and data quality.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Data Platform Ownership: Own BookNook’s Snowflake environment and account, including cost and capacity management, data modeling, and the pipelines that turn'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with real-time or streaming data pipelines.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a senior Individual Contributor (IC) role, and you’ll be the dedicated owner of BookNook’s data function. You’ll report to the VP of Product Strategy
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Experience: 5+ years in analytics engineering, data engineering, or a similar role, including time as the primary owner of a data platform, ideally at a small'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12224077'
+  url: https://builtin.com/job/senior-analytics-engineer/12224077
+  scraped_date: '2026-12-05'
+  raw_file: 12224077_BookNook_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T23:18:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b7215c571ef429ae8c9957e561a245191eebcbb2cf39cd70ce750ef7b2a4ed31
+  extracted_at: '2026-12-05T13:09:42Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

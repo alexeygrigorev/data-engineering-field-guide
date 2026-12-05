@@ -1,0 +1,160 @@
+company:
+  name: MedShr
+  focus: Health technology platform where doctors share clinical case knowledge globally
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - leading the development and architecture of new data services and products around clinical insights
+  - architecting data flows, developing analyses using medical NLP and other relevant technologies
+  - Plan, implement, and maintain a robust data architecture
+  family: data_delivery
+  support_activity: null
+  primary_output: Data architecture, pipelines and analyses powering clinical insight services and reports
+  consumer: product team and users of the clinical insight services
+  tags:
+  - tag: ai_ml_data
+    evidence: developing analyses using medical NLP and other relevant technologies
+  - tag: modeling_and_metrics
+    evidence: Develop, test, and maintain high quality code for data analysis and reporting
+  - tag: warehousing_and_lakehouse
+    evidence: 'Reporting and analysis: BigQuery'
+  - tag: governance_and_security
+    evidence: Understand the privacy and security requirements for different types of data
+  duties:
+  - action: lead
+    object: data architecture for insight services
+    evidence: leading the development and architecture of new data services and products around clinical insights
+  - action: build
+    object: data flows
+    evidence: this role will involve architecting data flows
+  - action: develop
+    object: NLP-based analyses
+    evidence: developing analyses using medical NLP and other relevant technologies
+  - action: implement
+    object: reports and dashboards
+    evidence: helping to implement reports and dashboards using these data
+  - action: maintain
+    object: data analysis and reporting code
+    evidence: Develop, test, and maintain high quality code for data analysis and reporting
+  - action: contribute
+    object: data product design expertise
+    evidence: Contribute expertise to the design and development of our data products
+  - action: ensure
+    object: privacy and security in data design
+    evidence: Understand the privacy and security requirements for different types of data, and ensure we design and build accordingly
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep understanding of SQL.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience programming in at least one of Python, PHP, Typescript or Javascript.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Languages: PHP, Python and Typescript'
+      alternative_group: null
+  - name: PHP
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience programming in at least one of Python, PHP, Typescript or Javascript.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Languages: PHP, Python and Typescript'
+      alternative_group: null
+  - name: Typescript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience programming in at least one of Python, PHP, Typescript or Javascript.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Languages: PHP, Python and Typescript'
+      alternative_group: null
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience programming in at least one of Python, PHP, Typescript or Javascript.
+      alternative_group: alt1
+  - name: NLP
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience working with Natural Language Processing, with up to date knowledge of the NLP software ecosystem.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience in medical NLP
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience using Google Cloud Platform
+      alternative_group: null
+    - context: team_stack
+      evidence: Google Cloud Platform and GKE
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Google Cloud Platform and GKE
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Primary database: MySQL'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Reporting and analysis: BigQuery'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience building and maintaining robust data platforms.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '2653733'
+  url: https://builtin.com/job/lead-data-engineer/2653733
+  scraped_date: '2026-12-05'
+  raw_file: 2653733_MedShr_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:29:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d3d6a490058fa54e544cff21ac0bb358c2c44ad4f4ebdddffdffffe3fdccac99
+  extracted_at: '2026-12-05T12:12:50Z'
+  attempts: 2

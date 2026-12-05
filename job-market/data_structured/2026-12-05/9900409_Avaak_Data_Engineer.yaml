@@ -1,0 +1,154 @@
+company:
+  name: Avaak
+  focus: AI-powered health insurance for small businesses
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain ingestion pipelines for complex, heterogeneous data sources — TPA feeds, carrier data, census files, claims, eligibility, and enrollment records
+  - Design and implement dbt models and transformation logic that produce clean, reliable "source of truth" tables used across underwriting, pricing, and reporting
+  - This is a hands-on individual contributor role.
+  family: data_delivery
+  support_activity: null
+  primary_output: Pipelines, dbt models, and monitoring keeping underwriting data clean and timely
+  consumer: underwriting, pricing, analytics, and data science teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain ingestion pipelines for complex, heterogeneous data sources — TPA feeds, carrier data, census files, claims, eligibility, and enrollment records
+  - tag: modeling_and_metrics
+    evidence: Design and implement dbt models and transformation logic that produce clean, reliable "source of truth" tables
+  - tag: quality_and_reliability
+    evidence: 'Build monitoring and alerting for data inconsistencies: duplicate records, mismatched member IDs, enrollment timing gaps, and carrier reporting lags'
+  - tag: ai_ml_data
+    evidence: Partner closely with the data science team to build and maintain feature pipelines that feed underwriting and pricing models
+  duties:
+  - action: build
+    object: ingestion pipelines for heterogeneous sources
+    evidence: Build and maintain ingestion pipelines for complex, heterogeneous data sources — TPA feeds, carrier data, census files, claims, eligibility, and enrollment records
+  - action: design
+    object: dbt models and transformation logic
+    evidence: Design and implement dbt models and transformation logic that produce clean, reliable "source of truth" tables
+  - action: own
+    object: pipeline orchestration
+    evidence: Own pipeline orchestration using tools like Dagster or Airflow, ensuring reliable scheduling, retries, and alerting
+  - action: monitor
+    object: data quality anomalies
+    evidence: 'Build monitoring and alerting for data inconsistencies: duplicate records, mismatched member IDs, enrollment timing gaps, and carrier reporting lags'
+  - action: document
+    object: data quality limitations
+    evidence: Maintain clear documentation of known data quality limitations so downstream teams know what the data can and cannot reliably support
+  - action: build
+    object: feature pipelines for ML models
+    evidence: Partner closely with the data science team to build and maintain feature pipelines that feed underwriting and pricing models
+  - action: support
+    object: model feedback loop infrastructure
+    evidence: Support feedback loop infrastructure that carries post-quoting learnings back into upstream models
+  - action: coordinate
+    object: upstream data quality fixes
+    evidence: Work with engineering to prioritize data quality fixes and accelerate resolution of upstream issues
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and SQL; comfortable writing production-quality code in both
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and SQL; comfortable writing production-quality code in both
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt or equivalent transformation frameworks
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with pipeline orchestration tools (Dagster, Airflow, Prefect, or similar)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with pipeline orchestration tools (Dagster, Airflow, Prefect, or similar)
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with pipeline orchestration tools (Dagster, Airflow, Prefect, or similar)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with cloud data environments (AWS, GCP, or Azure) and columnar/analytical databases
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with cloud data environments (AWS, GCP, or Azure) and columnar/analytical databases
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with cloud data environments (AWS, GCP, or Azure) and columnar/analytical databases
+      alternative_group: alt1
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Familiarity with MLflow or similar MLOps tooling
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Build monitoring and alerting for data inconsistencies: duplicate records, mismatched member IDs, enrollment timing gaps'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3–5 years in a data engineering or backend engineering role with significant data pipeline ownership
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9900409'
+  url: https://builtin.com/job/data-engineer/9900409
+  scraped_date: '2026-12-05'
+  raw_file: 9900409_Avaak_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T00:16:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2db0a47951d4fb62e8e954b7ae71e93500a070cdf2accfb4d0fc2f6db042a3c5
+  extracted_at: '2026-12-05T12:24:30Z'
+  attempts: 1

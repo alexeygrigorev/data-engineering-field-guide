@@ -1,0 +1,134 @@
+company:
+  name: General Intuition & Medal
+  focus: AI action models and a gaming clip platform
+position:
+  title: Data Security Engineer
+  role_type: other
+  role_evidence:
+  - This role secures the infrastructure bridging GI's AI research and Medal's creator platform. You will harden our cloud environments, protect our data pipelines,
+  - and ensure our deployment systems are safe from supply-chain attacks and other threats.
+  - You run the op-sec program - threat modeling, red-team and tabletop drills, incident response, and external pen-tests.
+  family: null
+  support_activity: null
+  primary_output: Secured cloud infrastructure, data pipelines and supply chain for AI research
+  consumer: AI research and product teams
+  tags:
+  - tag: governance_and_security
+    evidence: You own identity, access, and secrets - privileged-access visibility, key rotation, least-privilege baselines, workload identity, and PKI (cloud-native KMS /
+  duties:
+  - action: harden
+    object: cloud and Kubernetes environments
+    evidence: You harden GCP (AWS equivalents fine), Kubernetes, and containers from the inside out - workload isolation, network segmentation, IAM discipline, and
+  - action: protect
+    object: data pipelines via encryption and logging
+    evidence: You protect the data pipelines - encrypting and isolating the video/metadata ETL, with full logging and observability (Cloud Logging, SIEM, OpenTelemetry,
+  - action: own
+    object: identity, access and secrets management
+    evidence: You own identity, access, and secrets - privileged-access visibility, key rotation, least-privilege baselines, workload identity, and PKI (cloud-native KMS /
+  - action: secure
+    object: software supply chain
+    evidence: You secure the software supply chain - scanned builds and dependencies, artifact provenance, hardened GitHub Actions runners.
+  - action: run
+    object: operational security program
+    evidence: You run the op-sec program - threat modeling, red-team and tabletop drills, incident response, and external pen-tests.
+  - action: maintain
+    object: compliance for creator and training data
+    evidence: You keep us compliant across creator data and AI training data.
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You harden GCP (AWS equivalents fine), Kubernetes, and containers from the inside out - workload isolation, network segmentation, IAM discipline, and
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Cloud: GCP (GKE, Cloud Run, Cloud SQL, GCS, Pub/Sub, BigQuery), Cloudflare + Akamai edge · IaC & CI/CD: Terraform, GitHub Actions · Identity & secrets: Cloud'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: You harden GCP (AWS equivalents fine), Kubernetes, and containers from the inside out - workload isolation, network segmentation, IAM discipline, and
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You harden GCP (AWS equivalents fine), Kubernetes, and containers from the inside out - workload isolation, network segmentation, IAM discipline, and
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: secure-by-default guardrails baked into Terraform, CI/CD, and deployments.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Cloud: GCP (GKE, Cloud Run, Cloud SQL, GCS, Pub/Sub, BigQuery), Cloudflare + Akamai edge · IaC & CI/CD: Terraform, GitHub Actions · Identity & secrets: Cloud'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: secure-by-default guardrails baked into Terraform, CI/CD, and deployments.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Cloud: GCP (GKE, Cloud Run, Cloud SQL, GCS, Pub/Sub, BigQuery), Cloudflare + Akamai edge · IaC & CI/CD: Terraform, GitHub Actions · Identity & secrets: Cloud'
+      alternative_group: null
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'IAM, workload identity, KMS / Secret Manager · Observability: Cloud Logging, SIEM, OpenTelemetry, Honeycomb'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: You protect the data pipelines - encrypting and isolating the video/metadata ETL, with full logging and observability (Cloud Logging, SIEM, OpenTelemetry,
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: You keep us compliant across creator data and AI training data.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud: GCP (GKE, Cloud Run, Cloud SQL, GCS, Pub/Sub, BigQuery), Cloudflare + Akamai edge · IaC & CI/CD: Terraform, GitHub Actions · Identity & secrets: Cloud'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: unknown
+  customer_facing: internal
+meta:
+  job_id: '11416326'
+  url: https://builtin.com/job/data-security-engineer/11416326
+  scraped_date: '2026-12-05'
+  raw_file: 11416326_General_Intuition_Medal_Data_Security_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-29'
+  valid_through: '2026-10-29T12:26:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a870544efe9fdefd48baa8572a539ecd555c38dc663d1415fa7d49bd30ba6ce0
+  extracted_at: '2026-12-05T12:53:53Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

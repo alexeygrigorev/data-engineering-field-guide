@@ -1,0 +1,199 @@
+company:
+  name: Skillable
+  focus: Remote tech company modernizing training and skilling
+position:
+  title: Lead, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - The Lead, Data Engineering, is responsible for turning data architecture vision into reliable, repeatable, and scalable data pipelines and data products as part
+  - of Skillable’s enterprise data platform. Manage a team of at least five employees and be hands-on in technical ownership of the data engineering function. Lead
+  - day-to-day engineering execution while setting strong data engineering practices across ingestion, transformation, testing, deployment, and operational support.
+  - auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data platform pipelines and data products
+  consumer: Business stakeholders and enterprise data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Strong understanding of ingestion/source variability (APIs, CDC-enabled databases, file drops) and the ability to select appropriate ingestion strategies per'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+  - tag: quality_and_reliability
+    evidence: '- Improve pipeline observability and operational reliability by implementing monitoring for freshness/staleness, failure modes, and quality signals, and'
+  - tag: migration
+    evidence: replicas, CDC, snapshot isolation, batching strategies).
+  - tag: ai_assisted_coding
+    evidence: '- Proactively integrate company-approved AI tools into day-to-day responsibilities, identifying opportunities to apply AI to role-specific tasks and workflows.'
+  duties:
+  - action: manage
+    object: data engineering team
+    evidence: '- Manage a team by hiring and onboarding talent, setting clear expectations, conducting formal performance reviews, and coaching accountability.'
+  - action: lead
+    object: data platform roadmap delivery
+    evidence: '- Lead the team to deliver on the enterprise data platform roadmap by translating architecture direction into sequenced execution plans, team backlogs, and'
+  - action: implement
+    object: Medallion architecture pipelines
+    evidence: '- Drive implementation of the Medallion architecture (Bronze → Silver → Gold) with strong enforcement of layer responsibilities, ensuring repeatable and'
+  - action: establish
+    object: DataOps and CI/CD practices
+    evidence: '- Establish DataOps practices aligned with modern software development lifecycle (SDLC): CI/CD for data assets, consistent branching/release patterns, code'
+  - action: improve
+    object: pipeline observability and reliability
+    evidence: '- Improve pipeline observability and operational reliability by implementing monitoring for freshness/staleness, failure modes, and quality signals, and'
+  - action: define
+    object: upstream data access patterns
+    evidence: '- Experience partnering with application and database teams to define efficient, non-disruptive data access patterns for upstream SQL Server systems (read'
+  - action: collaborate
+    object: with business partners on requirements
+    evidence: '- Drive stakeholder partnership and intake stream: collaborate with business partners to clarify requirements, reduce ad-hoc thrash, and shape requests into'
+  - action: integrate
+    object: AI tools into workflows
+    evidence: '- Proactively integrate company-approved AI tools into day-to-day responsibilities, identifying opportunities to apply AI to role-specific tasks and workflows.'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: null
+    - context: required
+      evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: null
+  - name: Boomi
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: alt1
+    - context: required
+      evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+      alternative_group: alt2
+  - name: Rivery
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: alt1
+    - context: required
+      evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: null
+    - context: required
+      evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: null
+    - context: required
+      evidence: '- Experience partnering with application and database teams to define efficient, non-disruptive data access patterns for upstream SQL Server systems (read'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Deep hands-on experience with Databricks (Spark), Boomi/Rivery, and Delta Lake patterns for scalable lakehouse processing.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with ETL/ELT design and implementation, including orchestration/ingestion into transformation workflows across curated layers.'
+      alternative_group: alt3
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with ETL/ELT design and implementation, including orchestration/ingestion into transformation workflows across curated layers.'
+      alternative_group: alt3
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: replicas, CDC, snapshot isolation, batching strategies).
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of ingestion/source variability (APIs, CDC-enabled databases, file drops) and the ability to select appropriate ingestion strategies per'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish DataOps practices aligned with modern software development lifecycle (SDLC): CI/CD for data assets, consistent branching/release patterns, code'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Improve pipeline observability and operational reliability by implementing monitoring for freshness/staleness, failure modes, and quality signals, and'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: auditable pipeline behavior leveraging Boomi, Dbt, Azure Data Bricks, Boomi/Rivery, Delta tables, and Sql Server.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead, Data Engineering
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 10+ years of relevant professional experience in software / data engineering, including building production data pipelines and data platforms.'
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience in lead capacity (formal or informal) including team leadership, task breakdown, reviews, delivery ownership, and cross-functional'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Data Science, Engineering, or relevant professional experience.'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11772185'
+  url: https://builtin.com/job/lead-data-engineering/11772185
+  scraped_date: '2026-12-05'
+  raw_file: 11772185_Skillable_Lead_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T17:11:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 71cbc1becc881262f0c89642736dcb149a7858afcf9d24bea26938558ae55ac9
+  extracted_at: '2026-12-05T13:01:03Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

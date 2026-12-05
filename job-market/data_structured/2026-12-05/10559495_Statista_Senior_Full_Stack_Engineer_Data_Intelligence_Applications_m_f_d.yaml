@@ -1,0 +1,190 @@
+company:
+  name: Statista
+  focus: Business data platform providing data analytics products and services
+position:
+  title: Senior Full-Stack Engineer - Data Intelligence Applications (m/f/d)
+  role_type: other
+  role_evidence:
+  - 'End-to-End Product Ownership: Architect, build, and maintain data intelligence applications from database query contracts down to interactive UI components.'
+  - Build interactive, non-standard visualization interfaces (e.g., hospital performance benchmarking and peer comparison views)
+  family: null
+  support_activity: null
+  primary_output: Customer-facing data intelligence applications and a shared application framework
+  consumer: customers (hospitals) and other engineers using the framework
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: designing materialization/caching strategies over columnar cloud warehouses
+  - tag: ai_ml_data
+    evidence: Implement natural language and LLM-driven application surfaces—including retrieval workflows, tool integration, structured outputs
+  - tag: operational_data_serving
+    evidence: Design robust caching, materialization, pagination, and streaming patterns to serve complex analytics from cloud data warehouses
+  duties:
+  - action: architect and build
+    object: data intelligence applications
+    evidence: Architect, build, and maintain data intelligence applications from database query contracts down to interactive UI components.
+  - action: build
+    object: shared application API layer
+    evidence: Build and own the shared application API layer, composing underlying platform services and published data models into stable contracts.
+  - action: design
+    object: caching and materialization strategies
+    evidence: Design robust caching, materialization, pagination, and streaming patterns to serve complex analytics from cloud data warehouses with low latency and optimized compute cost.
+  - action: build
+    object: interactive visualizations
+    evidence: Build interactive, non-standard visualization interfaces (e.g., hospital performance benchmarking and peer comparison views)
+  - action: implement
+    object: LLM-driven application surfaces
+    evidence: Implement natural language and LLM-driven application surfaces—including retrieval workflows, tool integration, structured outputs, streaming, and evaluation of latency and cost.
+  - action: mentor
+    object: joining engineers
+    evidence: Shape application architecture, set engineering standards, drive testing discipline, and mentor joining engineers.
+  skills:
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: null
+  - name: Next.js
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: null
+  - name: Node.js
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: null
+  - name: Fastify
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: alt1
+  - name: Express
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: alt1
+  - name: NestJS
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Full-Stack TypeScript: Deep production experience across both client (React / Next.js) and server (Node.js using Fastify, Express, or NestJS).'
+      alternative_group: alt1
+  - name: D3.js
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: working with scales, layouts, coordinate systems directly using D3.js alongside Visx, ECharts, or Vega-Lite
+      alternative_group: null
+  - name: Visx
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: working with scales, layouts, coordinate systems directly using D3.js alongside Visx, ECharts, or Vega-Lite
+      alternative_group: alt2
+  - name: ECharts
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: working with scales, layouts, coordinate systems directly using D3.js alongside Visx, ECharts, or Vega-Lite
+      alternative_group: alt2
+  - name: Vega-Lite
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: working with scales, layouts, coordinate systems directly using D3.js alongside Visx, ECharts, or Vega-Lite
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong analytical SQL skills (window functions, CTEs, multi-level aggregations)
+      alternative_group: null
+  - name: TanStack Query
+    group: other
+    mentions:
+    - context: required
+      evidence: client-side caching, request coalescing, streaming, and table virtualization (e.g., TanStack Query, SWR).
+      alternative_group: alt3
+  - name: SWR
+    group: other
+    mentions:
+    - context: required
+      evidence: client-side caching, request coalescing, streaming, and table virtualization (e.g., TanStack Query, SWR).
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with running microservices on AWS, with an emphasis on telemetry, logging, CI/CD, and performance monitoring.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with running microservices on AWS, with an emphasis on telemetry, logging, CI/CD, and performance monitoring.
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Practical experience integrating LLMs into production workflows (retrieval/RAG, tool calls, streaming, and evaluation metrics).
+      alternative_group: null
+  - name: WebGL
+    group: other
+    mentions:
+    - context: required
+      evidence: choosing appropriate render targets (SVG, Canvas, WebGL)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Full-Stack Engineer - Data Intelligence Applications (m/f/d)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years in full-stack software engineering building data-dense web applications, custom interactive visualizations, and customer-facing products
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor's or Master's in Computer Science, Software Engineering, Human-Computer Interaction (HCI), or a related technical field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10559495'
+  url: https://builtin.com/job/senior-full-stack-engineer-data-intelligence-applications-m-f-d/10559495
+  scraped_date: '2026-12-05'
+  raw_file: 10559495_Statista_Senior_Full_Stack_Engineer_Data_Intelligence_Applications_m_f_d.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-06'
+  valid_through: '2026-09-05T17:12:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ed7997a540918130287e0427ea65257e9b21febeef7d41ef803e7c36288b695c
+  extracted_at: '2026-12-05T12:35:16Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

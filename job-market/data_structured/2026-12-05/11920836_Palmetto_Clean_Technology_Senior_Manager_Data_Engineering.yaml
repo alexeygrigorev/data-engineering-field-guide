@@ -1,0 +1,159 @@
+company:
+  name: Palmetto Clean Technology
+  focus: Consumer home energy platform for solar and energy management
+position:
+  title: Senior Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - You will lead the team that makes Palmetto's data usable by product teams, finance, operations, partners, and AI agents. Today much of our data lives in
+  - architecture, review designs, and write code when it helps. You are accountable for the platform's outcomes. Your team owns the technical design and build of
+  - '- Own the data architecture. Set the target architecture for ingestion, modeling, the semantic layer, and governance. Review designs and write code when it'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform providing governed, reliable data to internal teams and AI agents
+  consumer: product teams, finance, operations, partners, and AI agents
+  tags:
+  - tag: self_service_platform
+    evidence: reporting dashboards. Your team builds the platform that lets products and AI tools use that data directly, with the right access controls, audit trails, and
+  - tag: governance_and_security
+    evidence: '- Build governance in. Experience preparing governed data for AI consumers, with answers that trace back to their source.'
+  - tag: ai_ml_data
+    evidence: '- Experience preparing governed data for AI consumers, with answers that trace back to their source.'
+  - tag: ai_assisted_coding
+    evidence: '- Demonstrated agentic engineering beyond prompting: you use coding agents in your own work and have brought agentic practices to a team.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data Architect depth: you have designed enterprise data architecture (warehouse, modeling, lineage, governance) and led architecture reviews.'
+  - tag: quality_and_reliability
+    evidence: '- Own the platform outcomes. Be accountable for reliable pipelines with clear SLAs, one consistent set of metric definitions, and agent-ready data whose answers'
+  duties:
+  - action: lead
+    object: data engineering team
+    evidence: '- Lead and grow the team. Hire, develop, and retain strong data engineers. Set clear expectations, give honest feedback, and build career paths so no system'
+  - action: own
+    object: data architecture
+    evidence: '- Own the data architecture. Set the target architecture for ingestion, modeling, the semantic layer, and governance. Review designs and write code when it'
+  - action: own
+    object: platform reliability and SLAs
+    evidence: '- Own the platform outcomes. Be accountable for reliable pipelines with clear SLAs, one consistent set of metric definitions, and agent-ready data whose answers'
+  - action: direct
+    object: secure serving layer and APIs
+    evidence: '- Direct the access path. Be accountable for the secure serving layer and APIs. Your team designs and builds them, and you set priorities and standards.'
+  - action: set
+    object: team roadmap
+    evidence: '- Set direction and deliver. Set the roadmap in line with company objectives, weigh trade-offs openly, and be clear about what the team is not doing. Deliver'
+  - action: manage
+    object: data platform vendors and costs
+    evidence: '- Manage vendors. Evaluate data platform and tooling vendors, negotiate and sign contracts within your approval limit, and keep warehouse and tooling costs in'
+  - action: partner
+    object: with cross-company stakeholders on data needs
+    evidence: '- Partner across the company. Work with finance, operations, sales, marketing, and product to understand their evolving data needs, and bring concrete'
+  - action: write
+    object: code and design reviews
+    evidence: This is a player-coach role. You will lead a team of data engineers. You set priorities and hold the bar, and you stay close enough to the work to shape
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on depth in a modern warehouse and transformation framework (e.g., Snowflake, BigQuery, dbt) and SQL, with enough fluency in one backend language (e.g.,'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on depth in a modern warehouse and transformation framework (e.g., Snowflake, BigQuery, dbt) and SQL, with enough fluency in one backend language (e.g.,'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on depth in a modern warehouse and transformation framework (e.g., Snowflake, BigQuery, dbt) and SQL, with enough fluency in one backend language (e.g.,'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on depth in a modern warehouse and transformation framework (e.g., Snowflake, BigQuery, dbt) and SQL, with enough fluency in one backend language (e.g.,'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python) to review and contribute.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data Architect depth: you have designed enterprise data architecture (warehouse, modeling, lineage, governance) and led architecture reviews.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data Architect depth: you have designed enterprise data architecture (warehouse, modeling, lineage, governance) and led architecture reviews.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Architect depth: you have designed enterprise data architecture (warehouse, modeling, lineage, governance) and led architecture reviews.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of production APIs, authorization and access control, and PII handling.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own the platform outcomes. Be accountable for reliable pipelines with clear SLAs, one consistent set of metric definitions, and agent-ready data whose answers'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Senior Manager, Data Engineering
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 10+ years in software or data engineering, including 5+ years managing engineers.'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 10+ years in software or data engineering, including 5+ years managing engineers.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11920836'
+  url: https://builtin.com/job/senior-manager-data-engineering/11920836
+  scraped_date: '2026-12-05'
+  raw_file: 11920836_Palmetto_Clean_Technology_Senior_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T18:29:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b6d71f96880cf4e1a22b3bf392aeda847891ef8860dde5cfeccee4513609d099
+  extracted_at: '2026-12-05T13:02:16Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,107 @@
+company:
+  name: LSEG (London Stock Exchange Group)
+  focus: Global financial markets infrastructure and data provider
+position:
+  title: Lead Data Architect - News Engineering
+  role_type: data_engineering
+  role_evidence:
+  - you will lead end‑to‑end data architecture decisions for real‑time news ingestion, enrichment, storage, indexing, and distribution
+  - delivering richly structured and searchable news to customers worldwide in sub‑second time
+  - Develop data standards, schemas, and contracts for news content, metadata, and derived signals
+  family: data_delivery
+  support_activity: null
+  primary_output: Data architecture, schemas, and standards for a real-time news platform
+  consumer: engineering teams and customers of the news platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: lead end‑to‑end data architecture decisions for real‑time news ingestion, enrichment, storage, indexing, and distribution
+  - tag: modeling_and_metrics
+    evidence: Develop data standards, schemas, and contracts for news content, metadata, and derived signals
+  - tag: streaming
+    evidence: Experience with streaming and event‑driven architectures.
+  - tag: governance_and_security
+    evidence: Ensure data architectures support observability and lineage
+  duties:
+  - action: lead
+    object: real-time news data architecture
+    evidence: you will lead end‑to‑end data architecture decisions for real‑time news ingestion, enrichment, storage, indexing, and distribution
+  - action: define
+    object: data schemas and contracts
+    evidence: Develop data standards, schemas, and contracts for news content, metadata, and derived signals to ensure consistency and quality across the platform
+  - action: normalize
+    object: news metadata standards
+    evidence: Partner closely with engineering teams improving signal discoverability through normalizing metadata and implementing industry standards
+  - action: ensure
+    object: observability and lineage in architectures
+    evidence: Ensure data architectures support observability and lineage
+  skills:
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep expertise in data modeling and contract definition.
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Understanding search technologies (e.g., Elasticsearch or similar) and how data modeling impacts query performance.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data governance, lineage, or data quality frameworks.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data governance, lineage, or data quality frameworks.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data governance, lineage, or data quality frameworks.
+      alternative_group: null
+  - name: NewsML-G2
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Knowledge of news data standards such as NewsML‑G2 or similar structured content formats.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Architect — News Engineering
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '9990526'
+  url: https://builtin.com/job/lead-news-architect/9990526
+  scraped_date: '2026-12-05'
+  raw_file: 9990526_LSEG_London_Stock_Exchange_Group_Lead_Data_Architect_News_Engineering.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T09:24:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  - Nottingham, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: efe86f2cd8e7cac7167528fb8691510eaa4ca8af4bd5a02e11556cc95cd8dc1e
+  extracted_at: '2026-12-05T12:25:57Z'
+  attempts: 2

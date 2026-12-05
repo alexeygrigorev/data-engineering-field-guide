@@ -1,0 +1,161 @@
+company:
+  name: Carrum Health
+  focus: Marketplace connecting employers with specialty care providers for value-based care
+position:
+  title: Senior/Staff Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Shape our data architecture: Design and evolve high-scale dbt models and architecture standards that turn raw data into trusted, well-documented data products'
+  - 'Raise the bar on quality: Define what “done” looks like for a data product, building testing, freshness checks, and metadata ownership into how we ship.'
+  - 'Partner across the org: Work closely with Data Engineering, Data Scientists, and business stakeholders to align on use cases and shorten the path from question'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted, well-documented dbt data products and semantic/analytics infrastructure
+  consumer: Business stakeholders, data scientists, data engineering, self-service analytics users
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Shape our data architecture: Design and evolve high-scale dbt models and architecture standards that turn raw data into trusted, well-documented data products'
+  - tag: warehousing_and_lakehouse
+    evidence: 'You''ve worked at scale in the cloud: You have deep experience with cloud data warehousing (AWS Athena, Snowflake, Databricks, etc.) and cost minimization'
+  - tag: quality_and_reliability
+    evidence: 'Raise the bar on quality: Define what “done” looks like for a data product, building testing, freshness checks, and metadata ownership into how we ship.'
+  - tag: governance_and_security
+    evidence: 'Build agent-safe infrastructure: Put guardrails, grain definitions, and metadata in place so AI tools and agents can query our data accurately without bypassing'
+  - tag: self_service_platform
+    evidence: 'Power self-service in Hex: Build natural-language-driven, self-service analytics experiences in Hex that let anyone at Carrum ask questions of our data'
+  - tag: ai_ml_data
+    evidence: 'Build agent-safe infrastructure: Put guardrails, grain definitions, and metadata in place so AI tools and agents can query our data accurately without bypassing'
+  - tag: ai_assisted_coding
+    evidence: 'Build agent-safe infrastructure: Put guardrails, grain definitions, and metadata in place so AI tools and agents can query our data accurately without bypassing'
+  duties:
+  - action: design
+    object: dbt models and architecture standards
+    evidence: 'Shape our data architecture: Design and evolve high-scale dbt models and architecture standards that turn raw data into trusted, well-documented data products'
+  - action: build
+    object: governed infrastructure for AI agents
+    evidence: 'Build agent-safe infrastructure: Put guardrails, grain definitions, and metadata in place so AI tools and agents can query our data accurately without bypassing'
+  - action: build
+    object: self-service analytics in Hex
+    evidence: 'Power self-service in Hex: Build natural-language-driven, self-service analytics experiences in Hex that let anyone at Carrum ask questions of our data'
+  - action: solve
+    object: recurring data friction with reusable frameworks
+    evidence: 'Eliminate friction: Solve recurring pain points—ambiguous metrics, silent pipeline failures, undetected data drift— with reusable frameworks and shared'
+  - action: define
+    object: testing, freshness and metadata standards
+    evidence: 'Raise the bar on quality: Define what “done” looks like for a data product, building testing, freshness checks, and metadata ownership into how we ship.'
+  - action: partner
+    object: with data teams and business stakeholders
+    evidence: 'Partner across the org: Work closely with Data Engineering, Data Scientists, and business stakeholders to align on use cases and shorten the path from question'
+  - action: influence
+    object: roadmap and goal-setting
+    evidence: 'Influence the roadmap: Contribute to roadmap and goal-setting as a decision-maker, communicating tradeoffs clearly to technical and non-technical audiences'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'You''re fluent in SQL and Python: You write SQL that''s performant at scale and structured for readability, and you use Python to build reusable tooling,'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'You''re fluent in SQL and Python: You write SQL that''s performant at scale and structured for readability, and you use Python to build reusable tooling,'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'You''ve mastered dbt: You have advanced experience with dbt, including building team practices around testing, documentation, and modularity.'
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: 'Power self-service in Hex: Build natural-language-driven, self-service analytics experiences in Hex that let anyone at Carrum ask questions of our data'
+      alternative_group: null
+    - context: preferred
+      evidence: 'You care about the semantic layer: You''ve owned BI tools like Hex as a product, thinking about semantic layer health and cross-team data model standards, not'
+      alternative_group: null
+  - name: AWS Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'You''ve worked at scale in the cloud: You have deep experience with cloud data warehousing (AWS Athena, Snowflake, Databricks, etc.) and cost minimization'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'You''ve worked at scale in the cloud: You have deep experience with cloud data warehousing (AWS Athena, Snowflake, Databricks, etc.) and cost minimization'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: strategies. Databricks experience is a huge plus, as is experience leading platform migrations.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'You''ve worked at scale in the cloud: You have deep experience with cloud data warehousing (AWS Athena, Snowflake, Databricks, etc.) and cost minimization'
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Raise the bar on quality: Define what “done” looks like for a data product, building testing, freshness checks, and metadata ownership into how we ship.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Build agent-safe infrastructure: Put guardrails, grain definitions, and metadata in place so AI tools and agents can query our data accurately without bypassing'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Eliminate friction: Solve recurring pain points—ambiguous metrics, silent pipeline failures, undetected data drift— with reusable frameworks and shared'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior/Staff Analytics Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 'You have deep analytics engineering roots: 7+ years in analytics engineering or a closely related data role, with a track record of owning architecture,'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11458616'
+  url: https://builtin.com/job/staff-analytics-engineer/11458616
+  scraped_date: '2026-12-05'
+  raw_file: 11458616_Carrum_Health_Senior_Staff_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T11:21:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d28610645a726b5ce095cc15731d6a21a49ff0ee4c37f39f4d7c442dd9530630
+  extracted_at: '2026-12-05T12:54:45Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,170 @@
+company:
+  name: Zocdoc
+  focus: Healthcare appointment booking marketplace
+position:
+  title: Senior Software Engineer, Data
+  role_type: data_engineering
+  role_evidence:
+  - Zocdoc is hiring a Senior Software Engineer to build the data platform that connects our products with analytics, machine learning, and operational systems.
+  - This role sits on the Data Engineering team at the boundary of backend engineering and data infrastructure. You will build APIs, libraries, schemas, services,
+  - '- Design, build, and operate services and developer tooling that help engineering teams publish and consume trusted data, including contract workflows, APIs,'
+  - and supported workflows that help engineers publish and use data safely.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Internal data platform services and tooling for publishing and consuming data
+  consumer: Internal engineers, analytics, ML, and operational systems
+  tags:
+  - tag: streaming
+    evidence: '- Improve event-driven data paths built on Kafka, Avro, and schema registries, with clear delivery semantics, compatibility rules, and safe schema evolution.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and operate reverse ETL and data activation paths that move curated warehouse or lakehouse data into products and operational systems, with monitoring,'
+  - tag: governance_and_security
+    evidence: '- Build compliance capabilities into the platform, including data classification, deletion and masking workflows, access controls, audit trails, and policy'
+  - tag: self_service_platform
+    evidence: Data Engineering for every integration.
+  - tag: ai_ml_data
+    evidence: Zocdoc is hiring a Senior Software Engineer to build the data platform that connects our products with analytics, machine learning, and operational systems.
+  - tag: ai_assisted_coding
+    evidence: '- Thoughtful about using AI-assisted development tools and rigorous about reviewing, testing, and maintaining the work they help produce.'
+  - tag: quality_and_reliability
+    evidence: '- Write infrastructure as code, operate platform services in AWS, and improve service-level indicators, alerts, dashboards, runbooks, and on-call response.'
+  duties:
+  - action: build
+    object: data publishing developer tooling
+    evidence: '- Design, build, and operate services and developer tooling that help engineering teams publish and consume trusted data, including contract workflows, APIs,'
+  - action: improve
+    object: event-driven data paths
+    evidence: '- Improve event-driven data paths built on Kafka, Avro, and schema registries, with clear delivery semantics, compatibility rules, and safe schema evolution.'
+  - action: create
+    object: data activation pipelines
+    evidence: '- Create reliable ways to move curated data from the warehouse or lakehouse into products and operational systems, with monitoring, lineage, and clear'
+  - action: build
+    object: compliance capabilities
+    evidence: '- Build compliance capabilities into the platform, including data classification, deletion and masking workflows, access controls, audit trails, and policy'
+  - action: operate
+    object: platform services in AWS
+    evidence: '- Write infrastructure as code, operate platform services in AWS, and improve service-level indicators, alerts, dashboards, runbooks, and on-call response.'
+  - action: document
+    object: supported workflows for internal users
+    evidence: '- Partner with internal users, document supported workflows, review designs and code, and help teammates build systems that other teams can adopt.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: alt1
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: alt1
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, practical experience with SQL, and experience with at least one statically typed language such as C#, Java, Kotlin, or'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Improve event-driven data paths built on Kafka, Avro, and schema registries, with clear delivery semantics, compatibility rules, and safe schema evolution.'
+      alternative_group: null
+  - name: Avro
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Improve event-driven data paths built on Kafka, Avro, and schema registries, with clear delivery semantics, compatibility rules, and safe schema evolution.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: familiarity with warehouse or lakehouse platforms such as Snowflake, Databricks, or Iceberg.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: familiarity with warehouse or lakehouse platforms such as Snowflake, Databricks, or Iceberg.
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: familiarity with warehouse or lakehouse platforms such as Snowflake, Databricks, or Iceberg.
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Write infrastructure as code, operate platform services in AWS, and improve service-level indicators, alerts, dashboards, runbooks, and on-call response.'
+      alternative_group: null
+  - name: REST APIs
+    group: other
+    mentions:
+    - context: required
+      evidence: '- A record of building APIs, SDKs, shared libraries, data contract systems, or event publishing frameworks used outside your team, with a solid understanding of'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of professional software engineering experience, including meaningful work on backend, platform, developer infrastructure, or data-intensive systems.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11422784'
+  url: https://builtin.com/job/senior-software-engineer-data/11422784
+  scraped_date: '2026-12-05'
+  raw_file: 11422784_Zocdoc_Senior_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-29'
+  valid_through: '2026-10-29T17:14:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 12d1db4e4e31037b715e455b1a3d2d2697b6acecf9e15fb9e4e21ba682fd2d8b
+  extracted_at: '2026-12-05T12:53:57Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,138 @@
+company:
+  name: Cedar
+  focus: Healthcare financial technology improving patient billing and engagement
+position:
+  title: Group Lead Product Manager (Patient Data Platform)
+  role_type: other
+  role_evidence:
+  - Cedar is looking for a Group Lead Product Manager to lead our Patient Data Platform team. Cedar's next generation of products, including agentic workflows,
+  - '- End-to-end ownership: Own the Patient Data Platform from strategy through execution. Help identify gaps in Cedar''s data capabilities, define solutions, and'
+  - '- Roadmapping & Prioritization: Own the multi-quarter roadmap for the Patient Data Platform, sequencing foundational investments (integration patterns,'
+  family: null
+  support_activity: null
+  primary_output: Roadmap, requirements and governance standards for a patient data platform
+  consumer: Downstream product teams, engineering and AI agent workflows
+  tags:
+  - tag: governance_and_security
+    evidence: made available to product consumers and agentic workflows. Drive data governance standards including data quality tracking, lineage, and contract definitions
+  - tag: ingestion_and_integration
+    evidence: Cedar's clients and EHR partners to drive integration standards that support multi-product, multi-provider scale.
+  - tag: modeling_and_metrics
+    evidence: '- Product definition: Define and evolve Cedar''s normalized data across providers in terms of how clinical and financial entities are represented, linked, and'
+  duties:
+  - action: own
+    object: patient data platform strategy and delivery
+    evidence: '- End-to-end ownership: Own the Patient Data Platform from strategy through execution. Help identify gaps in Cedar''s data capabilities, define solutions, and'
+  - action: define
+    object: normalized clinical and financial data model
+    evidence: '- Product definition: Define and evolve Cedar''s normalized data across providers in terms of how clinical and financial entities are represented, linked, and'
+  - action: drive
+    object: integration standards with clients and EHR partners
+    evidence: Cedar's clients and EHR partners to drive integration standards that support multi-product, multi-provider scale.
+  - action: establish
+    object: data quality frameworks and SLAs
+    evidence: '- Data governance and quality: Establish data quality frameworks that ensure reliable, accurate data SLAs for go-lives.'
+  - action: own
+    object: multi-quarter platform roadmap
+    evidence: '- Roadmapping & Prioritization: Own the multi-quarter roadmap for the Patient Data Platform, sequencing foundational investments (integration patterns,'
+  - action: co-own
+    object: data and architecture decisions
+    evidence: '- Partnership with technical leadership: Co-own data and architecture decisions with Cedar''s senior technical leaders, including data architects, engineering'
+  - action: track
+    object: platform health and adoption metrics
+    evidence: '- Metrics and impact measurement: Define and track platform health and adoption metrics, including SLAs for data accuracy and freshness, integration onboarding'
+  skills:
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: 'financial data: data feeds, real-time integrations, HL7 messages from EHR systems like Epic, athena, and Cerner, and will apply that knowledge to shape how'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with event-driven architectures (Kafka, gRPC) and how data flows through ETL/ELT pipelines'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with event-driven architectures (Kafka, gRPC) and how data flows through ETL/ELT pipelines'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with event-driven architectures (Kafka, gRPC) and how data flows through ETL/ELT pipelines'
+      alternative_group: null
+  - name: gRPC
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with event-driven architectures (Kafka, gRPC) and how data flows through ETL/ELT pipelines'
+      alternative_group: null
+  - name: Epic
+    group: other
+    mentions:
+    - context: required
+      evidence: major EHR ecosystems (Epic, Cerner).
+      alternative_group: null
+  - name: Cerner
+    group: other
+    mentions:
+    - context: required
+      evidence: major EHR ecosystems (Epic, Cerner).
+      alternative_group: null
+  - name: athena
+    group: other
+    mentions:
+    - context: mentioned
+      evidence: '- Strong knowledge of data exchanges and integration patterns for major EHR players (e.g., Epic, athena, Cerner)'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Cedar is looking for a Group Lead Product Manager to lead our Patient Data Platform team. Cedar's next generation of products, including agentic workflows,
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience in product management, co-founder, or related technical role'
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 3 years of experience building and shipping technical products that manage data pipelines, data models, or integration platforms'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree or equivalent practical experience'
+  management: unknown
+  customer_facing: customer_facing
+meta:
+  job_id: '11429956'
+  url: https://builtin.com/job/group-lead-product-manager-patient-data-platform/11429956
+  scraped_date: '2026-12-05'
+  raw_file: 11429956_Cedar_Group_Lead_Product_Manager_Patient_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-09-29'
+  valid_through: '2026-10-29T22:33:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 59e81ce5d7cce26dd9e8a2290789754439cc72493feda1375e19244c42b34ada
+  extracted_at: '2026-12-05T12:55:13Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

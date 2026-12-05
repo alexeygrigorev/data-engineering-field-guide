@@ -1,0 +1,211 @@
+company:
+  name: Assured
+  focus: Software for insurance claims processing and fraud detection
+position:
+  title: Data Architect, BI Analytics Platform
+  role_type: data_engineering
+  role_evidence:
+  - our BI analytics platform.
+  - This is a hands-on architecture role for someone with exceptional engineering discipline. You will set the standards for schema design, lineage, security, PII
+  - 'Design the architecture (ex: Medallion - raw Bronze, conformed Silver, business-ready Gold) and set the modeling standards, naming conventions, and patterns'
+  - Architect ingestion, transformation, and orchestration patterns that are idempotent, recoverable, and cost-aware, including backfills, late-arriving data, and
+  family: data_delivery
+  support_activity: null
+  primary_output: A trustworthy BI analytics platform with models, lineage and governance
+  consumer: Analysts, BI developers and business leaders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Design the architecture (ex: Medallion - raw Bronze, conformed Silver, business-ready Gold) and set the modeling standards, naming conventions, and patterns'
+  - tag: warehousing_and_lakehouse
+    evidence: ❄️ Know Snowflake and the Medallion pattern inside out.
+  - tag: governance_and_security
+    evidence: 'Classify sensitive data and build the controls that protect it without slowing analysts down: tagging, masking, row access policies, least-privilege RBAC, and'
+  - tag: ingestion_and_integration
+    evidence: Architect ingestion, transformation, and orchestration patterns that are idempotent, recoverable, and cost-aware, including backfills, late-arriving data, and
+  - tag: quality_and_reliability
+    evidence: Define SLAs, SLOs, and freshness targets for every data product, and design the monitoring and alerting that catch a breach before consumers do.
+  - tag: ai_ml_data
+    evidence: vulnerable to orchestrating large-scale ML-driven decision-making on billions of dollars of claims payments, life at Assured is dynamic, collaborative, and
+  duties:
+  - action: design
+    object: BI analytics platform architecture
+    evidence: our BI analytics platform.
+  - action: define
+    object: modeling standards and patterns
+    evidence: 'Design the architecture (ex: Medallion - raw Bronze, conformed Silver, business-ready Gold) and set the modeling standards, naming conventions, and patterns'
+  - action: establish
+    object: column-level lineage and catalog
+    evidence: Establish end-to-end, column-level lineage from source system to dashboard, backed by a maintained catalog and business glossary, so any metric can be explained
+  - action: build
+    object: PII protection controls
+    evidence: 'Classify sensitive data and build the controls that protect it without slowing analysts down: tagging, masking, row access policies, least-privilege RBAC, and'
+  - action: define
+    object: data SLAs, SLOs and freshness targets
+    evidence: Define SLAs, SLOs, and freshness targets for every data product, and design the monitoring and alerting that catch a breach before consumers do.
+  - action: architect
+    object: ingestion and orchestration patterns
+    evidence: Architect ingestion, transformation, and orchestration patterns that are idempotent, recoverable, and cost-aware, including backfills, late-arriving data, and
+  - action: own
+    object: schema design review and change management
+    evidence: Own schema design review, versioning, and change management so the platform can grow while downstream reports keep working.
+  - action: enforce
+    object: data quality contracts and CI/CD standards
+    evidence: Require version control, code review, CI/CD, automated tests, and infrastructure as code for every change, and enforce data quality contracts at each layer
+  - action: mentor
+    object: data and analytics engineers
+    evidence: Mentor data engineers and analytics engineers through design review, written guidance, and hands-on collaboration on the problems they own.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You bring 8+ years in data engineering, architecture, or warehousing, including 3+ years as the accountable architect, with expert SQL and working fluency in
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You've run Snowflake (or equivalent) in production at scale, including RBAC, masking and row access policies, object tagging, resource monitors, and cost
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: management. Experience with dbt, Terraform, and an orchestrator like Airflow or Dagster is a plus.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: management. Experience with dbt, Terraform, and an orchestrator like Airflow or Dagster is a plus.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: management. Experience with dbt, Terraform, and an orchestrator like Airflow or Dagster is a plus.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: management. Experience with dbt, Terraform, and an orchestrator like Airflow or Dagster is a plus.
+      alternative_group: alt1
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You're expert in dimensional (Kimball) and normalized modeling, ideally Data Vault too, and know when each one fits.
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: You're expert in dimensional (Kimball) and normalized modeling, ideally Data Vault too, and know when each one fits.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: You've handled classification, minimization, masking or tokenization, retention, and deletion in line with regulations such as CCPA, GDPR, or SOC 2.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You've defined and met data SLAs, with the monitoring, alerting, and incident response to back them. Experience with catalog tools such as Atlan, Alation,
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Git workflows, code review, CI/CD, automated testing, and environment promotion are second nature. You favor automation over manual process and written
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Git workflows, code review, CI/CD, automated testing, and environment promotion are second nature. You favor automation over manual process and written
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish end-to-end, column-level lineage from source system to dashboard, backed by a maintained catalog and business glossary, so any metric can be explained
+      alternative_group: null
+  - name: Atlan
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You've defined and met data SLAs, with the monitoring, alerting, and incident response to back them. Experience with catalog tools such as Atlan, Alation,
+      alternative_group: alt2
+  - name: Alation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You've defined and met data SLAs, with the monitoring, alerting, and incident response to back them. Experience with catalog tools such as Atlan, Alation,
+      alternative_group: alt2
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You've defined and met data SLAs, with the monitoring, alerting, and incident response to back them. Experience with catalog tools such as Atlan, Alation,
+      alternative_group: alt2
+  - name: DataHub
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You've defined and met data SLAs, with the monitoring, alerting, and incident response to back them. Experience with catalog tools such as Atlan, Alation,
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: You bring 8+ years in data engineering, architecture, or warehousing, including 3+ years as the accountable architect, with expert SQL and working fluency in
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data architecture
+    requirement: required
+    evidence: You bring 8+ years in data engineering, architecture, or warehousing, including 3+ years as the accountable architect, with expert SQL and working fluency in
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11995259'
+  url: https://builtin.com/job/data-architect-bi-analytics-platform/11995259
+  scraped_date: '2026-12-05'
+  raw_file: 11995259_Assured_Data_Architect_BI_Analytics_Platform.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T20:12:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ed0d492283846892af5ebe9f18b4f8c13b3fbc6938cd0b9ba0815effef7b6282
+  extracted_at: '2026-12-05T13:09:41Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

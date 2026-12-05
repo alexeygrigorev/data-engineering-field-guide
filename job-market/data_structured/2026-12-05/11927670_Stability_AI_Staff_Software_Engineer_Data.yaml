@@ -1,0 +1,351 @@
+company:
+  name: Stability AI
+  focus: Generative AI models for image, audio, video and 3D
+position:
+  title: Staff Software Engineer, Data
+  role_type: data_engineering
+  role_evidence:
+  - 'You''ll own our company data platform end to end: the AWS data lake, the transformation layer, the integrations between our business systems, and the'
+  - that were never wired together. You'll be the engineer who connects them and keeps them reliable.
+  - You'll also be the data engineer for our research teams across audio, video, image and 3D, building the pipelines that turn raw media into training-ready
+  - '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+  family: mixed
+  support_activity: null
+  primary_output: Company data platform and training-ready multimodal datasets
+  consumer: Finance, leadership, product teams, AI agents, and research teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and operate integrations between billing, CRM, ERP, identity and telemetry systems so revenue, usage, cost and customer identity reconcile automatically'
+  - tag: modeling_and_metrics
+    evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+  - tag: quality_and_reliability
+    evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+  - tag: governance_and_security
+    evidence: '- Enforce PII tiering (open vs. restricted schemas) through access grants, working with Security and Legal'
+  - tag: ai_ml_data
+    evidence: '- Build the generation, filtering, deduplication and captioning pipelines that turn raw or synthetic media into training-ready shards, and run them at scale on'
+  - tag: operational_data_serving
+    evidence: and product events, and the Postgres serving layer for dashboards and AI agents
+  duties:
+  - action: own
+    object: end-to-end company data platform
+    evidence: 'You''ll own our company data platform end to end: the AWS data lake, the transformation layer, the integrations between our business systems, and the'
+  - action: build
+    object: business system integrations
+    evidence: '- Build and operate integrations between billing, CRM, ERP, identity and telemetry systems so revenue, usage, cost and customer identity reconcile automatically'
+  - action: design
+    object: warehouse dimensional models and contracts
+    evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+  - action: enforce
+    object: PII tiering and access grants
+    evidence: '- Enforce PII tiering (open vs. restricted schemas) through access grants, working with Security and Legal'
+  - action: process
+    object: large-scale telemetry and log data
+    evidence: '- Process data at scale: billions of telemetry rows, terabyte log streams, Iceberg tables, partitioning and cost control'
+  - action: own
+    object: orchestration and infrastructure
+    evidence: '- Own orchestration and infrastructure: orchestration on EKS, Helm, Terraform, CI/CD, monitoring and alerting, and join the business-hours on-call rotation for'
+  - action: deliver
+    object: operational reporting for Finance
+    evidence: '- Deliver operational reporting for Finance and leadership: revenue by business line, credits and prepaid liability, and cloud cost by department'
+  - action: support
+    object: research training dataset sourcing and versioning
+    evidence: '- Support the research teams across every modality: source, license-check, ingest and version large training datasets for audio, video, image and 3D'
+  - action: build
+    object: media filtering and captioning pipelines
+    evidence: '- Build the generation, filtering, deduplication and captioning pipelines that turn raw or synthetic media into training-ready shards, and run them at scale on'
+  - action: maintain
+    object: lineage, quality metrics and dataset docs
+    evidence: '- Keep lineage, quality metrics and dataset documentation current so any researcher can reproduce a training set'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with strong software engineering habits: tests, code review and CI'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with strong software engineering habits: tests, code review and CI'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt1
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt1
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: Glue
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: required
+      evidence: '- AWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release'
+      alternative_group: null
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: Step Functions
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: EventBridge
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Warehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- An orchestrator in production (dbt, Airflow or Argo) and distributed processing (Spark or equivalent)'
+      alternative_group: alt3
+  - name: Argo
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- An orchestrator in production (dbt, Airflow or Argo) and distributed processing (Spark or equivalent)'
+      alternative_group: alt3
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- An orchestrator in production (dbt, Airflow or Argo) and distributed processing (Spark or equivalent)'
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: required
+      evidence: '- AWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: required
+      evidence: '- AWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release'
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: required
+      evidence: '- AWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: required
+      evidence: '- AWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own orchestration and infrastructure: orchestration on EKS, Helm, Terraform, CI/CD, monitoring and alerting, and join the business-hours on-call rotation for'
+      alternative_group: null
+    - context: required
+      evidence: '- Expert SQL and Python, with strong software engineering habits: tests, code review and CI'
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: QuickSight
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+  - name: Stripe
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: Auth0
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: HubSpot
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry'
+      alternative_group: null
+  - name: SLURM
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: HubSpot, Customer.io, PostHog, OpenTelemetry and SLURM — or similar. We care about the judgement more than the logo.
+      alternative_group: null
+    - context: preferred
+      evidence: '- Production experience preparing large multimodal training datasets and running batch workloads on HPC or cloud schedulers (SLURM, Kubernetes or similar)'
+      alternative_group: alt5
+  - name: EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Own orchestration and infrastructure: orchestration on EKS, Helm, Terraform, CI/CD, monitoring and alerting, and join the business-hours on-call rotation for'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years building and running production data platforms, including ownership of the architecture'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11927670'
+  url: https://builtin.com/job/staff-software-engineer-data/11927670
+  scraped_date: '2026-12-05'
+  raw_file: 11927670_Stability_AI_Staff_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T01:02:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ae2580f2da86872606901ba7d81d8258606f5d93a5f8f05a2a04262eb54a6168
+  extracted_at: '2026-12-05T13:03:42Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

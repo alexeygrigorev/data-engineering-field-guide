@@ -1,0 +1,160 @@
+company:
+  name: Bupa
+  focus: Health insurance and healthcare provider
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Support the design, build and maintenance of core Azure and Snowflake data platform components.
+  - you’ll help build and operate the cloud infrastructure that powers analytics, reporting and data science across Bupa
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable Azure and Snowflake data platform infrastructure and automation
+  consumer: Data teams, analysts, data scientists across Bupa
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Support the design, build and maintenance of core Azure and Snowflake data platform components.
+  - tag: quality_and_reliability
+    evidence: Contribute to platform monitoring, including logging, metrics and alerting through observability tooling.
+  - tag: self_service_platform
+    evidence: Collaborate with engineers, architects and data teams to provision secure and performant environments.
+  duties:
+  - action: build and maintain
+    object: Azure and Snowflake platform components
+    evidence: Support the design, build and maintenance of core Azure and Snowflake data platform components.
+  - action: develop
+    object: Infrastructure-as-Code with Terraform
+    evidence: Develop and maintain Infrastructure‑as‑Code using Terraform, enabling repeatable and automated deployments.
+  - action: build and run
+    object: CI/CD pipelines
+    evidence: Build and run CI/CD pipelines using Azure DevOps and/or GitHub Actions.
+  - action: contribute to
+    object: platform monitoring and observability
+    evidence: Contribute to platform monitoring, including logging, metrics and alerting through observability tooling.
+  - action: troubleshoot
+    object: platform issues
+    evidence: Troubleshoot platform issues and escalate where appropriate.
+  - action: provision
+    object: secure environments for data teams
+    evidence: Collaborate with engineers, architects and data teams to provision secure and performant environments.
+  - action: write
+    object: documentation and runbooks
+    evidence: Contribute to documentation, runbooks and operational procedures.
+  - action: improve
+    object: automation, performance and reliability
+    evidence: Support continuous improvement by identifying enhancements to automation, performance and reliability.
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands‑on experience with key Azure data services (e.g., Data Factory, Data Lake, Power BI/Fabric).
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with Snowflake or other relational cloud data platforms.
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Mandatory: Strong Terraform experience with a relevant HashiCorp Terraform certification'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building CI/CD pipelines using Azure DevOps or GitHub Actions.
+      alternative_group: alt1
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building CI/CD pipelines using Azure DevOps or GitHub Actions.
+      alternative_group: alt1
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building CI/CD pipelines using Azure DevOps or GitHub Actions.
+      alternative_group: alt1
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Scripting skills (PowerShell, Bash, or Python) for automation tasks.
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Scripting skills (PowerShell, Bash, or Python) for automation tasks.
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Scripting skills (PowerShell, Bash, or Python) for automation tasks.
+      alternative_group: alt1
+  - name: Azure Monitor
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Working knowledge of monitoring tools such as Azure Monitor, Log Analytics, or Application Insights.
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands‑on experience with key Azure data services (e.g., Data Factory, Data Lake, Power BI/Fabric).
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Hands‑on experience with key Azure data services (e.g., Data Factory, Data Lake, Power BI/Fabric).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: ~3+ years’ experience in platform, cloud, or data platform engineering.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9617062'
+  url: https://builtin.com/job/data-platform-engineer/9617062
+  scraped_date: '2026-12-05'
+  raw_file: 9617062_Bupa_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T10:25:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Staines, England, GBR
+  - Salford, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5583c26dee23f1c8aa9ac82a0fe819fbe6d87bea3eee2b970b027315eb818be8
+  extracted_at: '2026-12-05T12:23:37Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

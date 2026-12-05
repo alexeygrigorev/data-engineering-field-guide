@@ -1,0 +1,225 @@
+company:
+  name: Marks and Spencer
+  focus: Retail company building digital products for millions of customers
+position:
+  title: Staff Software Engineer - Customer Data Platform
+  role_type: other
+  role_evidence:
+  - Build and maintain high-quality, reliable software in the cloud, embracing a 'you build it, you run it' mindset.
+  - Write, review, and release well-tested, maintainable code that ensures confidence in shipping high-quality software.
+  - Lead delivery of complex features and backlog items within your team, from design to production, ensuring smooth rollout and minimal operational disruption.
+  family: null
+  support_activity: null
+  primary_output: Production software features for the customer data platform
+  consumer: Product teams and customers
+  tags:
+  - tag: quality_and_reliability
+    evidence: Actively participate in on-call support, contributing to operational stability, observability, and performance.
+  - tag: governance_and_security
+    evidence: Champion secure coding, reliability, and sustainable engineering practices within your team.
+  duties:
+  - action: build
+    object: cloud software features
+    evidence: Build and maintain high-quality, reliable software in the cloud, embracing a 'you build it, you run it' mindset.
+  - action: lead
+    object: complex feature delivery
+    evidence: Lead delivery of complex features and backlog items within your team, from design to production
+  - action: review
+    object: pull requests and code standards
+    evidence: Improve code quality and consistency by setting standards through PR reviews and best practices.
+  - action: support
+    object: on-call operations and incidents
+    evidence: Actively participate in on-call support, contributing to operational stability, observability, and performance.
+  - action: mentor
+    object: other engineers
+    evidence: Coach and support other engineers through pairing, reviews, and mentoring, helping raise the team’s overall capability.
+  - action: improve
+    object: CI/CD and tooling
+    evidence: You introduce improvements to tooling, CI/CD, or workflows that increase team productivity.
+  skills:
+  - name: React
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Front-end: React, Next.js, TypeScript'
+      alternative_group: null
+  - name: Next.js
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Front-end: React, Next.js, TypeScript'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Front-end: React, Next.js, TypeScript'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Back-end: Java, Node.js, GraphQL, REST APIs'
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Back-end: Java, Node.js, GraphQL, REST APIs'
+      alternative_group: null
+  - name: GraphQL
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Back-end: Java, Node.js, GraphQL, REST APIs'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Back-end: Java, Node.js, GraphQL, REST APIs'
+      alternative_group: null
+  - name: Azure Kubernetes Service
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & Infrastructure: Azure Kubernetes Service (AKS), mParticle, Salesforce Marketing Cloud, Salesforce Data360'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & Infrastructure: Azure Kubernetes Service (AKS), mParticle, Salesforce Marketing Cloud, Salesforce Data360'
+      alternative_group: null
+  - name: mParticle
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & Infrastructure: Azure Kubernetes Service (AKS), mParticle, Salesforce Marketing Cloud, Salesforce Data360'
+      alternative_group: null
+  - name: Salesforce Marketing Cloud
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & Infrastructure: Azure Kubernetes Service (AKS), mParticle, Salesforce Marketing Cloud, Salesforce Data360'
+      alternative_group: null
+  - name: Salesforce Data360
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & Infrastructure: Azure Kubernetes Service (AKS), mParticle, Salesforce Marketing Cloud, Salesforce Data360'
+      alternative_group: null
+  - name: Dynatrace
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Observability & Monitoring: Dynatrace, PagerDuty'
+      alternative_group: null
+  - name: PagerDuty
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Observability & Monitoring: Dynatrace, PagerDuty'
+      alternative_group: null
+  - name: JUnit
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Quality & Testing: JUnit, Jest, Playwright'
+      alternative_group: null
+  - name: Jest
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Quality & Testing: JUnit, Jest, Playwright'
+      alternative_group: null
+  - name: Playwright
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Quality & Testing: JUnit, Jest, Playwright'
+      alternative_group: null
+  - name: Snyk
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: 'Security & Scanning: Snyk, Semgrep, SonarCloud'
+      alternative_group: null
+  - name: Semgrep
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: 'Security & Scanning: Snyk, Semgrep, SonarCloud'
+      alternative_group: null
+  - name: SonarCloud
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: 'Security & Scanning: Snyk, Semgrep, SonarCloud'
+      alternative_group: null
+  - name: Optimizely
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Experimentation & Analytics: Optimizely, Adobe, Tealium'
+      alternative_group: null
+  - name: Adobe
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Experimentation & Analytics: Optimizely, Adobe, Tealium'
+      alternative_group: null
+  - name: Tealium
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Experimentation & Analytics: Optimizely, Adobe, Tealium'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: You introduce improvements to tooling, CI/CD, or workflows that increase team productivity.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: You use observability and metrics to validate behavior, debug issues, and improve system health.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer - Customer Data Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11202333'
+  url: https://builtin.com/job/staff-software-engineer-customer-data-platform/11202333
+  scraped_date: '2026-12-05'
+  raw_file: 11202333_Marks_and_Spencer_Staff_Software_Engineer_Customer_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T01:07:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ed152173df7041b2a3db420c8d1dd55fb8d2c4eb6c3bc3d34b3808dd948dd93c
+  extracted_at: '2026-12-05T12:47:57Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

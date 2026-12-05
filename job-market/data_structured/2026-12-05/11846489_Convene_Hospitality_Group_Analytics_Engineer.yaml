@@ -1,0 +1,187 @@
+company:
+  name: Convene Hospitality Group
+  focus: Hospitality venues and gathering destinations
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Analytics engineers own the full path from ingestion to visualization, including governance and observability. You’ll bring data in from source systems, model
+  - '- Own ingestion for your domains. Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures.'
+  - '- Model the business. Build dbt models that move data through bronze, silver, and gold, and shape gold around how CHG runs so people outside the data team can'
+  - '- Own the semantic layer. Set metrics, dimensions, and relationships so a number means the same thing in a dashboard, a search, or an agent’s answer. Tune'
+  family: data_delivery
+  support_activity: null
+  primary_output: Modeled, governed data products and semantic layer feeding dashboards and analytics
+  consumer: Business teams, venue operations, finance, and analytics consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own ingestion for your domains. Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures.'
+  - tag: modeling_and_metrics
+    evidence: '- Model the business. Build dbt models that move data through bronze, silver, and gold, and shape gold around how CHG runs so people outside the data team can'
+  - tag: warehousing_and_lakehouse
+    evidence: company. You’ll build on Snowflake, dbt, and Fivetran, using Snowflake-native capabilities like semantic views and Cortex to power ThoughtSpot and beyond.
+  - tag: quality_and_reliability
+    evidence: '- Keep it fast and fresh. Monitor freshness, data quality, and pipeline health so problems surface to you before they reach a dashboard or an agent’s answer.'
+  - tag: governance_and_security
+    evidence: '- Apply governance day to day. Tag sensitive data at ingestion, apply access controls such as tag-based masking and row access policies, and follow the'
+  - tag: self_service_platform
+    evidence: '- Power self-service in ThoughtSpot. Build the models and Liveboards that let teams explore data on their own, and turn the questions people actually ask into'
+  - tag: ai_ml_data
+    evidence: synonyms and descriptions so a model picks the right measure, trace wrong answers to the root cause, and help us decide where each definition lives.
+  - tag: ai_assisted_coding
+    evidence: '- Work AI-native. Lead with specs, then hand agents end-to-end tasks, from exploring source data to building models, tests, and documentation. Let agents run'
+  duties:
+  - action: maintain
+    object: Fivetran ingestion connectors
+    evidence: '- Own ingestion for your domains. Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures.'
+  - action: build
+    object: dbt bronze/silver/gold models
+    evidence: '- Model the business. Build dbt models that move data through bronze, silver, and gold, and shape gold around how CHG runs so people outside the data team can'
+  - action: own
+    object: semantic layer and metric definitions
+    evidence: '- Own the semantic layer. Set metrics, dimensions, and relationships so a number means the same thing in a dashboard, a search, or an agent’s answer. Tune'
+  - action: build
+    object: ThoughtSpot self-service models and Liveboards
+    evidence: '- Power self-service in ThoughtSpot. Build the models and Liveboards that let teams explore data on their own, and turn the questions people actually ask into'
+  - action: maintain
+    object: golden question regression suite for conversational analytics
+    evidence: '- Own the quality of conversational analytics. Test answers the way you’d test code. Build and maintain a golden question set of real business questions paired'
+  - action: apply
+    object: data governance controls and access policies
+    evidence: '- Apply governance day to day. Tag sensitive data at ingestion, apply access controls such as tag-based masking and row access policies, and follow the'
+  - action: monitor
+    object: pipeline freshness, quality, and performance
+    evidence: '- Keep it fast and fresh. Monitor freshness, data quality, and pipeline health so problems surface to you before they reach a dashboard or an agent’s answer.'
+  - action: delegate
+    object: tasks to AI agents with review guardrails
+    evidence: '- Work AI-native. Lead with specs, then hand agents end-to-end tasks, from exploring source data to building models, tests, and documentation. Let agents run'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You write strong SQL and have built and maintained dbt models in production.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You write strong SQL and have built and maintained dbt models in production.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Model the business. Build dbt models that move data through bronze, silver, and gold, and shape gold around how CHG runs so people outside the data team can'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You’ve worked in a cloud data warehouse, ideally Snowflake.'
+      alternative_group: null
+    - context: team_stack
+      evidence: company. You’ll build on Snowflake, dbt, and Fivetran, using Snowflake-native capabilities like semantic views and Cortex to power ThoughtSpot and beyond.
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- You’ve worked with ELT ingestion tools like Fivetran and can troubleshoot source-data issues such as schema changes, late-arriving data, and API limits.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own ingestion for your domains. Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- You’ve worked with ELT ingestion tools like Fivetran and can troubleshoot source-data issues such as schema changes, late-arriving data, and API limits.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You understand data modeling: dimensional models, medallion layering, and clear reasoning about grain, slowly changing dimensions, and event lifecycles.'
+      alternative_group: null
+  - name: ThoughtSpot
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Power self-service in ThoughtSpot. Build the models and Liveboards that let teams explore data on their own, and turn the questions people actually ask into'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Keep it fast and fresh. Monitor freshness, data quality, and pipeline health so problems surface to you before they reach a dashboard or an agent’s answer.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Apply governance day to day. Tag sensitive data at ingestion, apply access controls such as tag-based masking and row access policies, and follow the'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You understand data modeling: dimensional models, medallion layering, and clear reasoning about grain, slowly changing dimensions, and event lifecycles.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- You’ve worked with ELT ingestion tools like Fivetran and can troubleshoot source-data issues such as schema changes, late-arriving data, and API limits.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- You have 3+ years in analytics engineering, data engineering, or BI development, building data products people rely on.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11846489'
+  url: https://builtin.com/job/analytics-engineer/11846489
+  scraped_date: '2026-12-05'
+  raw_file: 11846489_Convene_Hospitality_Group_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T18:47:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Maine, USA
+  - Maryland, USA
+  - Georgia, USA
+  - Delaware, USA
+  - Virginia, USA
+  - New Jersey, USA
+  - Connecticut, USA
+  - Rhode Island, USA
+  - Massachusetts, USA
+  - New York, New York, USA
+  - New Hampshire, USA
+  - North Carolina, USA
+  - South Carolina, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 473c38915be3c640704cbe18365e517223fc2061ddb68d3975ef2595713da535
+  extracted_at: '2026-12-05T13:01:19Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

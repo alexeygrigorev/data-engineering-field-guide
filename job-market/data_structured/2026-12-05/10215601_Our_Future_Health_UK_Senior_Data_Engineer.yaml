@@ -1,0 +1,186 @@
+company:
+  name: Our Future Health UK
+  focus: UK's largest health research programme collecting data from 5 million volunteers
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Designing and building scalable data pipelines that ingest healthcare data from multiple providers into trusted research environments and data platforms.
+  - Developing and maintaining data transformation logic in Python to create high-quality, curated and research-ready datasets.
+  family: data_delivery
+  support_activity: null
+  primary_output: Research-ready healthcare datasets and pipelines
+  consumer: scientists and researchers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Designing and building scalable data pipelines that ingest healthcare data from multiple providers
+  - tag: modeling_and_metrics
+    evidence: Transforming and harmonising healthcare data into common data models such as OMOP and FHIR
+  - tag: quality_and_reliability
+    evidence: Processing large-scale healthcare datasets and implementing robust data quality, validation and governance controls
+  - tag: warehousing_and_lakehouse
+    evidence: Leveraging cloud and big data technologies, including Azure, Databricks, Spark and Data Lakes
+  duties:
+  - action: build
+    object: healthcare data ingestion pipelines
+    evidence: Designing and building scalable data pipelines that ingest healthcare data from multiple providers into trusted research environments and data platforms.
+  - action: develop
+    object: data transformation logic
+    evidence: Developing and maintaining data transformation logic in Python to create high-quality, curated and research-ready datasets.
+  - action: harmonise
+    object: data into OMOP and FHIR models
+    evidence: Transforming and harmonising healthcare data into common data models such as OMOP and FHIR to support research and analytical use cases.
+  - action: implement
+    object: data quality and governance controls
+    evidence: Processing large-scale healthcare datasets and implementing robust data quality, validation and governance controls.
+  - action: create
+    object: reusable data products
+    evidence: Creating reusable, scalable and maintainable data products that enable efficient consumption by multiple stakeholders.
+  - action: document
+    object: pipelines and architecture
+    evidence: Producing clear and comprehensive technical documentation covering data pipelines, transformation logic, architecture and operational processes.
+  - action: review
+    object: shared codebases
+    evidence: Contributing to complex, shared codebases while following engineering best practices including code reviews, testing and clean coding standards.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Developing and maintaining data transformation logic in Python
+      alternative_group: null
+    - context: required
+      evidence: Proficiency in Python and software engineering best practices.
+      alternative_group: null
+  - name: OMOP
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Knowledge of healthcare data standards and common data models, including OMOP and/or FHIR.
+      alternative_group: null
+  - name: FHIR
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Knowledge of healthcare data standards and common data models, including OMOP and/or FHIR.
+      alternative_group: null
+  - name: SNOMED CT
+    group: other
+    mentions:
+    - context: required
+      evidence: Understanding of healthcare terminologies and ontologies, including SNOMED CT, ICD-10 and Read Codes.
+      alternative_group: null
+  - name: ICD-10
+    group: other
+    mentions:
+    - context: required
+      evidence: Understanding of healthcare terminologies and ontologies, including SNOMED CT, ICD-10 and Read Codes.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Leveraging cloud and big data technologies, including Azure, Databricks, Spark and Data Lakes
+      alternative_group: null
+    - context: required
+      evidence: Experience working with cloud platforms, ideally Microsoft Azure.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience using technologies such as Spark, Databricks and data lake architectures.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience using technologies such as Spark, Databricks and data lake architectures.
+      alternative_group: null
+  - name: Apache Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Knowledge of data storage and transformation formats such as Apache Parquet and Delta Lake.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Knowledge of data storage and transformation formats such as Apache Parquet and Delta Lake.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerisation and orchestration technologies, including Docker and Kubernetes.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerisation and orchestration technologies, including Docker and Kubernetes.
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience using Git/GitHub and working within collaborative development environments.
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Good command-line and Unix/Linux skills.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: implementing robust data quality, validation and governance controls
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: implementing robust data quality, validation and governance controls
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience designing, building and maintaining scalable, reliable data pipelines that process large volumes of data from multiple sources.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10215601'
+  url: https://builtin.com/job/senior-data-engineer/10215601
+  scraped_date: '2026-12-05'
+  raw_file: 10215601_Our_Future_Health_UK_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-11'
+  valid_through: '2026-09-10T00:04:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4c4e818c23033224542d2feb02b0bc2e09875ebe10032cf079d0f72ae75fff44
+  extracted_at: '2026-12-05T12:29:31Z'
+  attempts: 1

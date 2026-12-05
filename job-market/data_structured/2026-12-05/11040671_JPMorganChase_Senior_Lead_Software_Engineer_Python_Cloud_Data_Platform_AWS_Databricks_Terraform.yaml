@@ -1,0 +1,124 @@
+company:
+  name: JPMorganChase
+  focus: Global financial services firm providing banking, advice and products to corporations and institutions
+position:
+  title: Senior Lead Software Engineer - Python (Cloud Data Platform — AWS/Databricks/Terraform)
+  role_type: other
+  role_evidence:
+  - Drives team adoption of enterprise-authorized AI-assisted engineering practices within the work environment to improve code quality, delivery speed, and operational outcomes
+  - Designs CI/CD pipelines with measurable outcomes (lead time, deployment frequency, change failure rate), using automation to remove manual steps
+  - Selects and standardizes the right tools across planning, code, build, test, security scanning, release, and operations
+  family: null
+  support_activity: null
+  primary_output: Engineering practices, AI-assisted development workflows, and standardized SDLC tooling
+  consumer: engineering team and the firm's business objectives
+  tags:
+  - tag: ai_assisted_coding
+    evidence: Drives team adoption of enterprise-authorized AI-assisted engineering practices within the work environment
+  duties:
+  - action: drive adoption of
+    object: AI-assisted engineering practices
+    evidence: Drives team adoption of enterprise-authorized AI-assisted engineering practices within the work environment to improve code quality, delivery speed, and operational outcomes
+  - action: establish
+    object: AI usage guardrails for the SDLC
+    evidence: Establishes clear “where AI helps / where it must not” guardrails for the SDLC (design, coding, testing, deployment, operations)
+  - action: implement
+    object: AI-assisted review workflow
+    evidence: Implements a repeatable AI-assisted review workflow (PR checklist, quality gates, and approval criteria)
+  - action: design
+    object: CI/CD pipelines
+    evidence: Designs CI/CD pipelines with measurable outcomes (lead time, deployment frequency, change failure rate)
+  - action: standardize
+    object: SDLC toolchain
+    evidence: Selects and standardizes the right tools across planning, code, build, test, security scanning, release, and operations
+  - action: develop
+    object: secure production code
+    evidence: Develops secure and high-quality production code, and reviews and debugs code written by others
+  - action: automate remediation of
+    object: recurring operational issues
+    evidence: Identifies opportunities to eliminate or automate remediation of recurring issues to improve overall operational stability of software applications and systems
+  - action: lead
+    object: vendor and architecture evaluation sessions
+    evidence: Leads evaluation sessions with external vendors, startups, and internal teams to drive outcomes-oriented probing of architectural designs
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Formal training or certification on software engineering concepts and advanced applied experience Python
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Advanced Apache Spark experience (PySpark/Spark SQL), including performance tuning (partitioning, shuffle optimization, caching)
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Deep lakehouse and data platform expertise (e.g., Delta Lake concepts, schema evolution, data quality frameworks, lineage/metadata
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: building reusable “golden path” templates/pattern libraries (Terraform modules, Databricks job templates, pipeline scaffolds)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: building reusable “golden path” templates/pattern libraries (Terraform modules, Databricks job templates, pipeline scaffolds)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Designs CI/CD pipelines with measurable outcomes (lead time, deployment frequency, change failure rate)
+      alternative_group: null
+  - name: AI-assisted development tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Demonstrated experience leading effective use of approved AI-assisted software development tools
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: observability (logs/metrics/traces), SLOs/SLAs, and incident management/RCA in regulated environments
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: As a Lead Software Engineer at JPMorgan Chase within the Credit Data Pond team
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11040671'
+  url: https://builtin.com/job/sr-lead-software-engineer-python/11040671
+  scraped_date: '2026-12-05'
+  raw_file: 11040671_JPMorganChase_Senior_Lead_Software_Engineer_Python_Cloud_Data_Platform_AWS_Databricks_Terraform.yaml
+  role_class: adjacent
+  title_rule: A0-stack-specific
+  date_posted: '2026-09-28'
+  valid_through: '2026-10-28T16:59:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cf61c35350a805625aa8ed3980874b06397ab7055908c9fac4bb08baab467585
+  extracted_at: '2026-12-05T12:44:06Z'
+  attempts: 3

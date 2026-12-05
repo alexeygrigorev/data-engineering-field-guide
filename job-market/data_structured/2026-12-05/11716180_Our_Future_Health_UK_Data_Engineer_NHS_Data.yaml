@@ -1,0 +1,181 @@
+company:
+  name: Our Future Health UK
+  focus: health research charity building a large-scale population health dataset
+position:
+  title: Data Engineer (NHS Data)
+  role_type: data_engineering
+  role_evidence:
+  - and building the secure, high-quality data pipelines that power research used by scientists and healthcare innovators around the world.
+  - '- Building and maintaining data pipelines across our Azure-based platform.'
+  - '- Developing data transformation and ETL processes using Python and PySpark.'
+  - '- Working with healthcare and NHS datasets to curate trusted, research-ready data assets.'
+  family: data_delivery
+  support_activity: null
+  primary_output: secure, research-ready health data pipelines and curated data assets
+  consumer: researchers, scientists and healthcare innovators
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Proven experience building production-grade data pipelines and ETL processes.'
+  - tag: modeling_and_metrics
+    evidence: '- SQL and data modelling experience.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with Databricks.'
+  - tag: quality_and_reliability
+    evidence: solutions. While technical excellence is important, success in this role is defined by your ability to build pipelines that are reliable, compliant, and secure
+  - tag: governance_and_security
+    evidence: Many Data Engineering roles focus primarily on building pipelines. This role is different. Here, the greatest challenge is ensuring that every pipeline is
+  - tag: ai_ml_data
+    evidence: We're creating a data platform that enables cutting-edge health research at unprecedented scale. As a Data Engineer, you'll play a critical role in designing
+  duties:
+  - action: build and maintain
+    object: data pipelines on Azure platform
+    evidence: '- Building and maintaining data pipelines across our Azure-based platform.'
+  - action: develop
+    object: transformations and ETL processes
+    evidence: '- Developing data transformation and ETL processes using Python and PySpark.'
+  - action: curate
+    object: research-ready NHS and healthcare data assets
+    evidence: '- Working with healthcare and NHS datasets to curate trusted, research-ready data assets.'
+  - action: translate
+    object: specs and architecture designs into implementations
+    evidence: '- Translating technical specifications, architecture designs, and Jira tickets into secure, scalable implementations.'
+  - action: review
+    object: code via pull requests
+    evidence: '- Reviewing and approving code through pull requests, ensuring consistency, quality, security, and adherence to engineering standards.'
+  - action: produce
+    object: documentation and source-to-target mappings
+    evidence: '- Producing documentation, source-to-target mappings, and supporting technical standards across the platform.'
+  - action: contribute to
+    object: data engineering and governance best practices
+    evidence: '- Contributing to best practices in data engineering, security, governance, and cloud architecture.'
+  - action: improve
+    object: designs by challenging assumptions
+    evidence: '- Identifying risks, challenging assumptions, and asking the right questions to improve designs before implementation.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Excellent Python skills with experience developing scalable data solutions.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL and data modelling experience.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Developing data transformation and ETL processes using Python and PySpark.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience working with PySpark or distributed data processing frameworks.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Developing data transformation and ETL processes using Python and PySpark.'
+      alternative_group: null
+    - context: required
+      evidence: '- Proven experience building production-grade data pipelines and ETL processes.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Building and maintaining data pipelines across our Azure-based platform.'
+      alternative_group: null
+    - context: required
+      evidence: '- Understanding of cloud-based data platforms, ideally Azure.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Databricks.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Kubernetes.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience using Dagster or other workflow orchestration platforms.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience using GitHub and modern software engineering practices.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- SQL and data modelling experience.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Understanding of metadata management and data governance frameworks.'
+      alternative_group: null
+  - name: SNOMED CT
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of healthcare coding systems and standards such as SNOMED CT, ICD, or READ codes.'
+      alternative_group: alt1
+  - name: ICD
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of healthcare coding systems and standards such as SNOMED CT, ICD, or READ codes.'
+      alternative_group: alt1
+  - name: READ codes
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of healthcare coding systems and standards such as SNOMED CT, ICD, or READ codes.'
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11716180'
+  url: https://builtin.com/job/data-engineer/11716180
+  scraped_date: '2026-12-05'
+  raw_file: 11716180_Our_Future_Health_UK_Data_Engineer_NHS_Data.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T10:07:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 01c85c7de2e8b5ba74b6c01100a1b6915d4bc232ef0531845fafdf2234649996
+  extracted_at: '2026-12-05T12:58:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

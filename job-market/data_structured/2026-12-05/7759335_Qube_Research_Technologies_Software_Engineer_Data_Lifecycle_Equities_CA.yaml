@@ -1,0 +1,106 @@
+company:
+  name: Qube Research & Technologies
+  focus: Global quantitative and systematic investment manager across liquid asset classes
+position:
+  title: Software Engineer - Data & Lifecycle (Equities/CA)
+  role_type: data_engineering
+  role_evidence:
+  - design and implementation of scalable, high-performance solutions for trade and position lifecycle automations
+  - Ensure the availability and quality of reference data for diverse asset types
+  - generate reports for Front office use across different teams
+  family: data_delivery
+  support_activity: null
+  primary_output: Trade/position lifecycle automations and equity reference data services
+  consumer: Trading, research and front office teams, brokers and fund administrators
+  tags:
+  - tag: ingestion_and_integration
+    evidence: maintain reference data, handle internal and external reporting
+  - tag: quality_and_reliability
+    evidence: Validate systems and procedures related to reference data and corporate actions
+  - tag: operational_data_serving
+    evidence: generate reports for Front office use across different teams
+  - tag: governance_and_security
+    evidence: alignment with brokers and fund administrators
+  duties:
+  - action: build
+    object: corporate actions lifecycle automations
+    evidence: design and implementation of scalable, high-performance solutions for trade and position lifecycle automations for corporate actions
+  - action: maintain
+    object: reference data
+    evidence: Ensure the availability and quality of reference data for diverse asset types
+  - action: validate
+    object: reference data and corporate actions systems
+    evidence: Validate systems and procedures related to reference data and corporate actions
+  - action: generate
+    object: front office reports
+    evidence: generate reports for Front office use across different teams
+  - action: align
+    object: checks with brokers and fund administrators
+    evidence: ensuring robust trade/position checks and alignment with brokers and fund administrators
+  - action: collaborate
+    object: with business stakeholders
+    evidence: Partner closely with a variety of stakeholders and maintain alignment with business needs
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced Python programming, design, and architecture.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Familiarity with SQL and relational databases.
+      alternative_group: null
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with C# is a plus
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of testing as part of continuous delivery and integration pipelines.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure the availability and quality of reference data for diverse asset types
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '7759335'
+  url: https://builtin.com/job/software-engineer-data-lifecycle-equities-ca/7759335
+  scraped_date: '2026-12-05'
+  raw_file: 7759335_Qube_Research_Technologies_Software_Engineer_Data_Lifecycle_Equities_CA.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-02'
+  valid_through: '2026-09-01T00:11:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 104e6807cec1f608223745ee7c7279b00299972e50015152fc6add12f10b1945
+  extracted_at: '2026-12-05T12:16:52Z'
+  attempts: 2

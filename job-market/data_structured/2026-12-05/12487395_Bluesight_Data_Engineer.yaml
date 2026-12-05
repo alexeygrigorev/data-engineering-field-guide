@@ -1,0 +1,145 @@
+company:
+  name: Bluesight
+  focus: healthcare IT for hospital pharmacy and medication management
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Bluesight is looking for a Data Engineer to help us redefine and grow our suite of data pipelines in support of the company's mission of powering hospital and
+  - Data at Bluesight is a team sport. The pipelines you build will carry data from hospital systems, third-party sources, and our own applications into products
+  - '- Build data transforms and pipeline tasks, with guidance and support from more senior engineers'
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines and transforms feeding pharmacy products
+  consumer: pharmacy directors and compliance teams using products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Data at Bluesight is a team sport. The pipelines you build will carry data from hospital systems, third-party sources, and our own applications into products
+  - tag: modeling_and_metrics
+    evidence: '- Take part in discussions about data modeling, quality, and governance, where good questions count as a contribution'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks and monitoring, and learn to tell useful alerts from a noisy ones'
+  - tag: governance_and_security
+    evidence: '- Exercise care in handling PHI and PII, guided by our engineering principles and the policies set by DevOps and Security'
+  duties:
+  - action: build
+    object: data transforms and pipeline tasks
+    evidence: '- Build data transforms and pipeline tasks, with guidance and support from more senior engineers'
+  - action: apply
+    object: ETL/ELT patterns
+    evidence: '- Learn and apply our ETL/ELT patterns, then help improve them as you identify where they can be better'
+  - action: write
+    object: exploration and validation queries
+    evidence: '- Write and refine queries to explore, validate, and explain the data you work with'
+  - action: implement
+    object: data quality checks and monitoring
+    evidence: '- Implement data quality checks and monitoring, and learn to tell useful alerts from a noisy ones'
+  - action: debug
+    object: pipeline and data issues
+    evidence: '- Debug pipeline and data issues, and explain afterward what went wrong and why'
+  - action: document
+    object: what you build
+    evidence: '- Document what you build, both for fellow data engineers on your team, and for the teams supporting customers'
+  - action: handle
+    object: PHI and PII
+    evidence: '- Exercise care in handling PHI and PII, guided by our engineering principles and the policies set by DevOps and Security'
+  - action: grow toward owning
+    object: a data domain
+    evidence: '- Grow toward owning a data domain, and toward being the person teammates come to about it'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Working skills in SQL-style or distributed (MapReduce, Spark, etc) querying, comfortable with different data types, joins and aggregations'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working skills in SQL-style or distributed (MapReduce, Spark, etc) querying, comfortable with different data types, joins and aggregations'
+      alternative_group: alt1
+  - name: MapReduce
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working skills in SQL-style or distributed (MapReduce, Spark, etc) querying, comfortable with different data types, joins and aggregations'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Understanding of ETL concepts and how data moves and transforms between systems'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Learn and apply our ETL/ELT patterns, then help improve them as you identify where they can be better'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality checks and monitoring, and learn to tell useful alerts from a noisy ones'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control and automated testing'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Knowledge of, or curiosity about, tradeoffs in data modeling, storage, and other aspects of data engineering'
+      alternative_group: null
+  - name: FHIR
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of or interest in healthcare data (e.g. EHR, FHIR, automated dispensing systems, purchasing reports)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with version control and automated testing'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- A bachelor''s degree or equivalent work experience in a quantitative or data-intensive field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12487395'
+  url: https://builtin.com/job/data-engineer/12487395
+  scraped_date: '2026-12-05'
+  raw_file: 12487395_Bluesight_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T00:41:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7a9c9a434b72f095e1e2142853f08bc4aa6591eb806075be4348eb472a51e20c
+  extracted_at: '2026-12-05T13:17:51Z'
+  attempts: 1
+  normalization_notes:
+  - seniority junior not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

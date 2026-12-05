@@ -1,0 +1,178 @@
+company:
+  name: Global
+  focus: UK media company with large and diverse data sets
+position:
+  title: Data Warehousing Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Warehouse Engineer at Global, you will be part of the Data team, responsible for supporting and evolving the data warehouses that underpin reporting
+  - '- Support, monitor and maintain our existing SQL Server based data warehouses, including SSIS ETL packages, SSAS cubes and tabular models.'
+  - '- Translate existing SSIS and SSAS logic into dbt models and Snowflake SQL, validating that outputs reconcile with the legacy systems.'
+  - '- Learn and adopt modern engineering practices – version control, automated testing, CI/CD and orchestration – with support from the wider team.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable and migrated data warehouses with consistent metrics
+  consumer: Analytics, BI and business stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Support, monitor and maintain our existing SQL Server based data warehouses, including SSIS ETL packages, SSAS cubes and tabular models.'
+  - tag: migration
+    evidence: '- Contribute to planning the transition of legacy warehouses to our modern platform (Snowflake, dbt, Airflow), helping to prioritise what is migrated, rebuilt'
+  - tag: modeling_and_metrics
+    evidence: '- Ensure definitions, KPIs and business logic stay consistent as data moves between platforms.'
+  - tag: quality_and_reliability
+    evidence: '- Build checks to ensure the freshness, completeness and accuracy of datasets across both legacy and modern platforms.'
+  - tag: ingestion_and_integration
+    evidence: '- Support, monitor and maintain our existing SQL Server based data warehouses, including SSIS ETL packages, SSAS cubes and tabular models.'
+  duties:
+  - action: support
+    object: legacy SQL Server data warehouses
+    evidence: '- Support, monitor and maintain our existing SQL Server based data warehouses, including SSIS ETL packages, SSAS cubes and tabular models.'
+  - action: resolve
+    object: data issues and failed loads
+    evidence: '- Investigate and resolve data issues, failed loads and performance problems, owning the fix through to root cause.'
+  - action: deliver
+    object: pipeline and model enhancements
+    evidence: '- Deliver enhancements and changes to existing pipelines and models as business requirements evolve, applying business logic carefully and consistently.'
+  - action: document
+    object: legacy data estate
+    evidence: '- Document the existing estate – sources, transformations, business rules and dependencies – so that it is well understood and ready for migration.'
+  - action: plan
+    object: warehouse migration
+    evidence: '- Contribute to planning the transition of legacy warehouses to our modern platform (Snowflake, dbt, Airflow), helping to prioritise what is migrated, rebuilt'
+  - action: translate
+    object: SSIS and SSAS logic to dbt and Snowflake
+    evidence: '- Translate existing SSIS and SSAS logic into dbt models and Snowflake SQL, validating that outputs reconcile with the legacy systems.'
+  - action: build
+    object: data quality checks
+    evidence: '- Build checks to ensure the freshness, completeness and accuracy of datasets across both legacy and modern platforms.'
+  - action: ensure
+    object: KPI and business logic consistency
+    evidence: '- Ensure definitions, KPIs and business logic stay consistent as data moves between platforms.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL: ability to write and tune complex T-SQL, with a willingness to apply those skills on cloud data platforms (e.g. Snowflake)'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL: ability to write and tune complex T-SQL, with a willingness to apply those skills on cloud data platforms (e.g. Snowflake)'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Microsoft SQL Server stack: Strong hands-on experience with SQL Server, SSIS and SSAS (multidimensional and/or tabular); SSRS or Power BI experience a plus'
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Microsoft SQL Server stack: Strong hands-on experience with SQL Server, SSIS and SSAS (multidimensional and/or tabular); SSRS or Power BI experience a plus'
+      alternative_group: null
+  - name: SSAS
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Microsoft SQL Server stack: Strong hands-on experience with SQL Server, SSIS and SSAS (multidimensional and/or tabular); SSRS or Power BI experience a plus'
+      alternative_group: null
+  - name: SSRS
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Microsoft SQL Server stack: Strong hands-on experience with SQL Server, SSIS and SSAS (multidimensional and/or tabular); SSRS or Power BI experience a plus'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Microsoft SQL Server stack: Strong hands-on experience with SQL Server, SSIS and SSAS (multidimensional and/or tabular); SSRS or Power BI experience a plus'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Modelling: Solid understanding of dimensional modelling (e.g. Kimball) and the ability to maintain and extend existing warehouse models'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Modern stack (desirable): Exposure to, or a genuine appetite to learn, Snowflake, dbt and Airflow – we will support you in building these skills'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Modern stack (desirable): Exposure to, or a genuine appetite to learn, Snowflake, dbt and Airflow – we will support you in building these skills'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Modern stack (desirable): Exposure to, or a genuine appetite to learn, Snowflake, dbt and Airflow – we will support you in building these skills'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- DataOps: Familiarity with git and CI/CD; experience of introducing these practices to legacy environments a bonus'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- DataOps: Familiarity with git and CI/CD; experience of introducing these practices to legacy environments a bonus'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud: Some familiarity with cloud services (ideally AWS), or a willingness to learn'
+      alternative_group: null
+  - name: Jira
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Agile ways of working: Understanding of Agile methodologies and experience of using Jira'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12571859'
+  url: https://builtin.com/job/data-warehousing-engineer/12571859
+  scraped_date: '2026-12-05'
+  raw_file: 12571859_Global_Data_Warehousing_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T18:51:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cd6811906987d095e970558ac920e033e9b8356bbea2158011b8fffb6f0dbdfe
+  extracted_at: '2026-12-05T13:18:49Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,160 @@
+company:
+  name: Cogent Security
+  focus: Applied AI lab building AI agents for cybersecurity
+position:
+  title: Software Engineer - Data Platform (Staff+)
+  role_type: data_engineering
+  role_evidence:
+  - design and implement the foundational pillars of Cogent’s data platform and integration pipeline
+  - Your role will involve building data connectors, running data pipelines, and extracting insights and context from our customer’s enterprise environments.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform and ingestion pipelines feeding an enterprise knowledge base for GenAI
+  consumer: Applied AI / GenAI teams and enterprise security teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: reliably ingest and normalize enterprise data sources across many corporate and IT systems
+  - tag: warehousing_and_lakehouse
+    evidence: architect indexing, storage and query strategies for data in Cogent’s data lake
+  - tag: ai_ml_data
+    evidence: Design highly performant data pipelines and indexing strategies that enable Applied AI use cases like semantic search and retrieval augmented generation
+  - tag: streaming
+    evidence: building batch processing and streaming systems with tools like Apache Kafka/Flink
+  - tag: quality_and_reliability
+    evidence: Expert in database fundamentals, SQL, data reliability practices and distributed computing
+  - tag: client_implementation
+    evidence: scale from 1 integration to thousands of integrations
+  duties:
+  - action: build
+    object: data connectors
+    evidence: Your role will involve building data connectors, running data pipelines, and extracting insights and context from our customer’s enterprise environments.
+  - action: design
+    object: ingestion pipelines for enterprise sources
+    evidence: Build the new standard for ingesting and extracting enterprise data
+  - action: build
+    object: backend ETL systems for large data volumes
+    evidence: building robust and secure backend systems that handle large volumes of data, ETLs
+  - action: design
+    object: pipelines and indexing for semantic search and RAG
+    evidence: Design highly performant data pipelines and indexing strategies that enable Applied AI use cases like semantic search and retrieval augmented generation
+  - action: correlate
+    object: enterprise data taxonomies and deduplication
+    evidence: Work with Applied AI teams to taxonomize, correlate and deduplicate data across various enterprise sources
+  - action: architect
+    object: data lake storage and query strategies
+    evidence: architect indexing, storage and query strategies for data in Cogent’s data lake
+  - action: make
+    object: build vs buy decisions for platform tooling
+    evidence: You’ll be front and center of making build vs buy decisions for various tools and services needed by the data platform
+  - action: implement
+    object: scalable integration design patterns
+    evidence: Implement generalizable design patterns and system components that allow us to scale from 1 integration to thousands of integrations
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert in database fundamentals, SQL, data reliability practices and distributed computing
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience in ETL orchestration and workflow management tools (such as Temporal, Airflow)
+      alternative_group: alt1
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience in ETL orchestration and workflow management tools (such as Temporal, Airflow)
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: building batch processing and streaming systems with tools like Apache Kafka/Flink
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: building batch processing and streaming systems with tools like Apache Kafka/Flink
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience in ETL orchestration and workflow management tools
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: standard orchestration & deployment technologies like Kubernetes, Terraform, Docker, Databricks, etc in multiple clouds
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: standard orchestration & deployment technologies like Kubernetes, Terraform, Docker, Databricks, etc in multiple clouds
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: standard orchestration & deployment technologies like Kubernetes, Terraform, Docker, Databricks, etc in multiple clouds
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: standard orchestration & deployment technologies like Kubernetes, Terraform, Docker, Databricks, etc in multiple clouds
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Expert in database fundamentals, SQL, data reliability practices and distributed computing
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Software Engineer - Data Platform (Staff+)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional experience as a hands-on engineer and technical leader leading multiple projects
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10508334'
+  url: https://builtin.com/job/software-engineer-data-platform-staff/10508334
+  scraped_date: '2026-12-05'
+  raw_file: 10508334_Cogent_Security_Software_Engineer_Data_Platform_Staff.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-03'
+  valid_through: '2026-09-02T16:58:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ed010341fd9f658adfd9c1ad220bb9b120d3bc1a9045875b0cc96c643ceb8e1d
+  extracted_at: '2026-12-05T12:34:13Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

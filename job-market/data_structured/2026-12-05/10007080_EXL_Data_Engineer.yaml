@@ -1,0 +1,174 @@
+company:
+  name: EXL
+  focus: Consulting and analytics services for insurance and other industries
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Architect and implement end‑to‑end data solutions using Microsoft Fabric components including Data Factory, Lakehouse, Warehouse, Real‑Time Analytics, and OneLake.
+  - Develop and manage ingestion pipelines using Fabric Data Factory, enabling batch, real‑time streaming, and API‑based data integrations.
+  - Design scalable data models, integration patterns, and storage strategies to support insurance datasets such as policy, claims, billing, actuarial, and customer information.
+  family: data_delivery
+  support_activity: null
+  primary_output: End-to-end insurance data solutions and pipelines on Microsoft Fabric
+  consumer: Business, analytics, governance, and BI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and manage ingestion pipelines using Fabric Data Factory, enabling batch, real‑time streaming, and API‑based data integrations.
+  - tag: warehousing_and_lakehouse
+    evidence: Build Lakehouse‑centered architectures to support advanced analytics, reporting, and machine learning workloads.
+  - tag: modeling_and_metrics
+    evidence: Expertise in data modeling (dimensional, canonical, semantic models).
+  - tag: streaming
+    evidence: enabling batch, real‑time streaming, and API‑based data integrations
+  - tag: governance_and_security
+    evidence: Implement governance and compliance capabilities within Fabric, including cataloging, sensitivity labeling, and granular access control.
+  - tag: ai_ml_data
+    evidence: Build Lakehouse‑centered architectures to support advanced analytics, reporting, and machine learning workloads.
+  - tag: quality_and_reliability
+    evidence: Optimize data pipelines for performance, reliability, and cost efficiency across Azure and Fabric environments.
+  - tag: client_implementation
+    evidence: Needs to work from client location in Newark, NJ
+  duties:
+  - action: architect
+    object: end-to-end data solutions on Microsoft Fabric
+    evidence: Architect and implement end‑to‑end data solutions using Microsoft Fabric components including Data Factory, Lakehouse, Warehouse, Real‑Time Analytics, and OneLake.
+  - action: design
+    object: data models and storage strategies for insurance datasets
+    evidence: Design scalable data models, integration patterns, and storage strategies to support insurance datasets such as policy, claims, billing, actuarial, and customer information.
+  - action: build
+    object: ingestion pipelines
+    evidence: Develop and manage ingestion pipelines using Fabric Data Factory, enabling batch, real‑time streaming, and API‑based data integrations.
+  - action: optimize
+    object: pipeline performance, reliability, and cost
+    evidence: Optimize data pipelines for performance, reliability, and cost efficiency across Azure and Fabric environments.
+  - action: implement
+    object: governance and compliance capabilities in Fabric
+    evidence: Implement governance and compliance capabilities within Fabric, including cataloging, sensitivity labeling, and granular access control.
+  - action: support
+    object: insurance regulatory compliance requirements
+    evidence: Support regulatory requirements for insurance data, ensuring compliance with NAIC guidelines, state-level regulations, and data privacy laws.
+  - action: establish
+    object: data security models
+    evidence: Establish strong data security models, including RBAC, encryption, data masking, and secure access patterns.
+  - action: provide
+    object: technical direction to engineers and analysts
+    evidence: Provide technical direction and architectural guidance to data engineers, analysts, and BI developers across projects.
+  - action: lead
+    object: design reviews
+    evidence: Lead design reviews and enforce architectural consistency across data initiatives and engineering teams.
+  - action: monitor
+    object: Fabric platform health
+    evidence: Monitor Fabric platform health and proactively manage risks, ensuring high availability and operational resilience.
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong hands on experience with Microsoft Fabric and related Azure services.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong hands on experience with Microsoft Fabric and related Azure services.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency with SQL, Python, and modern data engineering frameworks.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency with SQL, Python, and modern data engineering frameworks.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise in data modeling (dimensional, canonical, semantic models).
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong knowledge of data governance, metadata management, and data quality practices.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong knowledge of data governance, metadata management, and data quality practices.
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with Microsoft Purview, Power BI, Databricks, or Azure Synapse.
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with Microsoft Purview, Power BI, Databricks, or Azure Synapse.
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Microsoft Purview, Power BI, Databricks, or Azure Synapse.
+      alternative_group: alt1
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Microsoft Purview, Power BI, Databricks, or Azure Synapse.
+      alternative_group: alt1
+  - name: Azure Data Engineer certification
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Certifications such as Azure Data Engineer
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in data architecture, data engineering, or analytics platform design.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10007080'
+  url: https://builtin.com/job/fabric-analytics-engineer/10007080
+  scraped_date: '2026-12-05'
+  raw_file: 10007080_EXL_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T00:13:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 83810149577b77fb66703ecb64b65da3dc7a71a7418a94ed50874777a746cf49
+  extracted_at: '2026-12-05T12:26:23Z'
+  attempts: 1

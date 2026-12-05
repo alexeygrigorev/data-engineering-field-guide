@@ -1,0 +1,183 @@
+company:
+  name: Bedrock Robotics
+  focus: Retrofitting heavy construction equipment for autonomous operation
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'You’ll own the data platform the rest of Bedrock builds on: the systems that move, store, and serve data'
+  - You’ll design the foundations that autonomy, ML, simulation, and operations teams use to work with data at fleet scale
+  - Build the self-serve tooling and abstractions that let other engineers ship data workflows without going through you
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A reusable, reliable fleet-scale data platform serving internal engineering teams
+  consumer: Autonomy, ML, simulation, and operations teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build systems that get high-volume sensor and log data off machines in the field reliably
+  - tag: warehousing_and_lakehouse
+    evidence: Design and own the architecture of our data platform, from edge ingestion through lakehouse storage, compute, and serving
+  - tag: operational_data_serving
+    evidence: Build and run low-latency, high-throughput data services that internal teams depend on
+  - tag: quality_and_reliability
+    evidence: Set platform standards for reliability, SLOs, observability, and incident response
+  - tag: self_service_platform
+    evidence: Build the self-serve tooling and abstractions that let other engineers ship data workflows without going through you
+  - tag: governance_and_security
+    evidence: Own data governance, access control, and lineage at the platform level
+  - tag: streaming
+    evidence: Streaming or near-real-time ingestion (Kafka, Kinesis, Flink, or similar)
+  - tag: ai_ml_data
+    evidence: You’ll design the foundations that autonomy, ML, simulation, and operations teams use to work with data
+  duties:
+  - action: own
+    object: data platform architecture
+    evidence: Design and own the architecture of our data platform, from edge ingestion through lakehouse storage, compute, and serving
+  - action: build
+    object: edge ingestion systems
+    evidence: Build systems that get high-volume sensor and log data off machines in the field reliably, including over limited or intermittent connectivity
+  - action: run
+    object: low-latency data services
+    evidence: Build and run low-latency, high-throughput data services that internal teams depend on
+  - action: set
+    object: reliability standards
+    evidence: Set platform standards for reliability, SLOs, observability, and incident response
+  - action: optimize
+    object: performance and cost
+    evidence: Keep performance and cost in check as data volume and compute usage grow
+  - action: build
+    object: self-serve tooling
+    evidence: Build the self-serve tooling and abstractions that let other engineers ship data workflows without going through you
+  - action: own
+    object: governance and lineage
+    evidence: Own data governance, access control, and lineage at the platform level
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: you write production code (Python, Go, Rust, Scala, or similar)
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: you write production code (Python, Go, Rust, Scala, or similar)
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: you write production code (Python, Go, Rust, Scala, or similar)
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: you write production code (Python, Go, Rust, Scala, or similar)
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: data lakes or lakehouses, Spark or similar distributed engines
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: mentioned
+      evidence: not just SQL and configs
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience running infrastructure in the cloud with modern tooling (Kubernetes, infra-as-code, CI/CD)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience running infrastructure in the cloud with modern tooling (Kubernetes, infra-as-code, CI/CD)
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Databricks
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Streaming or near-real-time ingestion (Kafka, Kinesis, Flink, or similar)
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Streaming or near-real-time ingestion (Kafka, Kinesis, Flink, or similar)
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Orchestration tools like Airflow or Prefect
+      alternative_group: alt3
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Orchestration tools like Airflow or Prefect
+      alternative_group: alt3
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Set platform standards for reliability, SLOs, observability, and incident response
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Own data governance, access control, and lineage at the platform level
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years building data infrastructure or distributed systems in production
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9785836'
+  url: https://builtin.com/job/data-engineer/9785836
+  scraped_date: '2026-12-05'
+  raw_file: 9785836_Bedrock_Robotics_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-08'
+  valid_through: '2026-09-07T00:16:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6d2c05617a1f17a5f6811c5ba0b055428bb116656a064fb10295e12f891b4b9a
+  extracted_at: '2026-12-05T12:24:05Z'
+  attempts: 1

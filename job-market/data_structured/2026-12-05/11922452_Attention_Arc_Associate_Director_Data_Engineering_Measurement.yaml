@@ -1,0 +1,261 @@
+company:
+  name: Attention Arc
+  focus: Media agency combining media buying craft with measurement technology
+position:
+  title: Associate Director, Data Engineering, Measurement
+  role_type: data_engineering
+  role_evidence:
+  - This is a senior technical leadership role for someone who thinks beyond individual pipelines or platforms. You'll help define the architecture, standards, and
+  - Guide the development and maintenance of data pipelines and integrations that support media measurement, attribution, conversion tracking, and performance
+  - Oversee the design and development of scalable, well-documented data models supporting attribution, reporting, analytics, and business intelligence.
+  - Help define and guide the long-term architecture, technical direction, and evolution of Attention Arc's data engineering and measurement infrastructure.
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Measurement data platform: pipelines, models, and attribution infrastructure for the agency'
+  consumer: Analytics, Data Science, Media, Product teams and agency leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Oversee the collection, transformation, and organization of measurement data from advertising platforms, analytics tools, customer systems, and other relevant
+  - tag: modeling_and_metrics
+    evidence: Oversee the design and development of scalable, well-documented data models supporting attribution, reporting, analytics, and business intelligence.
+  - tag: warehousing_and_lakehouse
+    evidence: Oversee the design and integration of modern data platforms, including cloud data warehouses, data lakes, ingestion tools, and transformation frameworks.
+  - tag: quality_and_reliability
+    evidence: Guide the implementation of automated data quality checks, monitoring, alerting, and observability practices.
+  - tag: governance_and_security
+    evidence: Establish and maintain technical standards for data modeling, schema design, pipeline development, access controls, and platform governance.
+  - tag: ai_ml_data
+    evidence: Experience supporting data science, advanced analytics, or machine learning workflows.
+  - tag: ai_assisted_coding
+    evidence: Explore how automation and AI-assisted capabilities can strengthen data engineering workflows and platform monitoring.
+  duties:
+  - action: define
+    object: data platform architecture and technical direction
+    evidence: Help define and guide the long-term architecture, technical direction, and evolution of Attention Arc's data engineering and measurement infrastructure.
+  - action: oversee
+    object: cloud data warehouse and lake platform design
+    evidence: Oversee the design and integration of modern data platforms, including cloud data warehouses, data lakes, ingestion tools, and transformation frameworks.
+  - action: guide
+    object: measurement and attribution data pipelines
+    evidence: Guide the development and maintenance of data pipelines and integrations that support media measurement, attribution, conversion tracking, and performance
+  - action: oversee
+    object: measurement data collection and transformation
+    evidence: Oversee the collection, transformation, and organization of measurement data from advertising platforms, analytics tools, customer systems, and other relevant
+  - action: support
+    object: conversion APIs and server-side integrations
+    evidence: Support the design and implementation of conversion APIs (CAPI), server-side data integrations, and other measurement connectivity solutions.
+  - action: oversee
+    object: scalable data models for reporting and BI
+    evidence: Oversee the design and development of scalable, well-documented data models supporting attribution, reporting, analytics, and business intelligence.
+  - action: establish
+    object: data quality standards and automated checks
+    evidence: Establish standards for data quality, validation, reconciliation, and consistency across platforms and datasets.
+  - action: guide
+    object: ingestion, transformation and orchestration processes
+    evidence: Guide the development and optimization of data ingestion, transformation, and orchestration processes across the agency's data ecosystem.
+  - action: oversee
+    object: API, event stream and database integrations
+    evidence: Oversee integrations involving APIs, event streams, operational databases, advertising platforms, and external data providers.
+  - action: mentor
+    object: data engineers and technical team members
+    evidence: Provide technical guidance, coaching, and mentorship to data engineers and other technical team members.
+  - action: translate
+    object: business goals into technical roadmaps
+    evidence: Translate business objectives and measurement priorities into technical recommendations, platform enhancements, and engineering roadmaps.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced proficiency in SQL, including complex transformations, query optimization, data modeling, and performance tuning across large datasets.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong experience with Python or comparable programming languages used in data engineering and pipeline development.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep expertise with cloud data warehouses such as Snowflake, BigQuery, Amazon Redshift, or Azure Synapse.
+      alternative_group: alt1
+    - context: preferred
+      evidence: Hands-on experience with Snowflake and AWS-based data infrastructure.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep expertise with cloud data warehouses such as Snowflake, BigQuery, Amazon Redshift, or Azure Synapse.
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep expertise with cloud data warehouses such as Snowflake, BigQuery, Amazon Redshift, or Azure Synapse.
+      alternative_group: alt3
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep expertise with cloud data warehouses such as Snowflake, BigQuery, Amazon Redshift, or Azure Synapse.
+      alternative_group: alt4
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience working with data lakes or lakehouse architectures, including technologies such as Amazon S3, Azure Data Lake Storage, Delta Lake, or Apache Iceberg.
+      alternative_group: alt1
+  - name: Azure Data Lake Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience working with data lakes or lakehouse architectures, including technologies such as Amazon S3, Azure Data Lake Storage, Delta Lake, or Apache Iceberg.
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience working with data lakes or lakehouse architectures, including technologies such as Amazon S3, Azure Data Lake Storage, Delta Lake, or Apache Iceberg.
+      alternative_group: alt3
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience working with data lakes or lakehouse architectures, including technologies such as Amazon S3, Azure Data Lake Storage, Delta Lake, or Apache Iceberg.
+      alternative_group: alt4
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience using transformation frameworks such as dbt or equivalent technologies.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with orchestration and ingestion tools such as Apache Airflow, Dagster, Fivetran, Stitch, or custom-built data pipelines.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with orchestration and ingestion tools such as Apache Airflow, Dagster, Fivetran, Stitch, or custom-built data pipelines.
+      alternative_group: alt2
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with orchestration and ingestion tools such as Apache Airflow, Dagster, Fivetran, Stitch, or custom-built data pipelines.
+      alternative_group: alt3
+  - name: Stitch
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with orchestration and ingestion tools such as Apache Airflow, Dagster, Fivetran, Stitch, or custom-built data pipelines.
+      alternative_group: alt4
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience integrating data from APIs, event streams, operational databases, and external platforms.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Demonstrated ability to design scalable data models and establish standards for schema design, documentation, and data governance.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data quality frameworks, monitoring, observability, alerting, and production incident management.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with data quality frameworks, monitoring, observability, alerting, and production incident management.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong understanding of data security, privacy, access controls, and compliance requirements.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working within cloud ecosystems, with AWS preferred and Azure or Google Cloud also relevant.
+      alternative_group: alt1
+    - context: preferred
+      evidence: Hands-on experience with Snowflake and AWS-based data infrastructure.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working within cloud ecosystems, with AWS preferred and Azure or Google Cloud also relevant.
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working within cloud ecosystems, with AWS preferred and Azure or Google Cloud also relevant.
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with CI/CD pipelines, infrastructure as code, containerization, and automated testing.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data catalogs, lineage tools, metadata management, and governance frameworks.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a senior technical leadership role for someone who thinks beyond individual pipelines or platforms. You'll help define the architecture, standards, and
+  experience:
+  - min_years: 8
+    max_years: 12
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8–12+ years of professional experience in data engineering, data platform architecture, or a closely related technical discipline, including experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Data Engineering, Software Engineering, Information Systems, or a related field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11922452'
+  url: https://builtin.com/job/associate-director-data-engineering-measurement/11922452
+  scraped_date: '2026-12-05'
+  raw_file: 11922452_Attention_Arc_Associate_Director_Data_Engineering_Measurement.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T19:21:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Irvington, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0a23b02d6efaa953456527b11773a2cf9c5095836d1352a3abba86ceb9d1b97c
+  extracted_at: '2026-12-05T13:02:20Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

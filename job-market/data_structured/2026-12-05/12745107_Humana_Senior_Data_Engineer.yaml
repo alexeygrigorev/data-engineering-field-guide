@@ -1,0 +1,185 @@
+company:
+  name: Humana
+  focus: US healthcare insurance and health services company
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer designs, builds, and maintains scalable data solutions that transform structured and unstructured data into actionable insights.
+  - The Senior Data Engineer will design, build, maintain, and optimize scalable data pipelines and data‑driven solutions. This role focuses on developing systems
+  - Design, develop, and maintain scalable data pipelines and workflows using Azure Databricks
+  - Design and build ETL/ELT pipelines integrating data from multiple internal and external source systems
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data pipelines and data solutions for analytics
+  consumer: analytics and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and build ETL/ELT pipelines integrating data from multiple internal and external source systems
+  - tag: warehousing_and_lakehouse
+    evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+  - tag: modeling_and_metrics
+    evidence: '- Strong understanding of relational database principles, data modeling, database management, and data warehousing.'
+  - tag: quality_and_reliability
+    evidence: Monitor, troubleshoot, and resolve complex data processing issues, applying root cause analysis and preventative fixes
+  - tag: ai_ml_data
+    evidence: standards. The Senior Data Engineer also leverages big data, artificial intelligence, and machine learning technologies to deliver innovative data and software
+  duties:
+  - action: build
+    object: data pipelines in Azure Databricks
+    evidence: Design, develop, and maintain scalable data pipelines and workflows using Azure Databricks
+  - action: maintain
+    object: SAS programs and SSIS packages
+    evidence: Develop and maintain SAS programs and SSIS packages for intermediate and downstream data processing
+  - action: optimize
+    object: complex SQL queries
+    evidence: Write, optimize, and maintain complex SQL queries to support data transformation and analytical use cases
+  - action: build
+    object: ETL/ELT pipelines from multiple sources
+    evidence: Design and build ETL/ELT pipelines integrating data from multiple internal and external source systems
+  - action: support
+    object: big data tools and frameworks
+    evidence: Select, implement, and support Big Data tools and frameworks for data processing and integration
+  - action: troubleshoot
+    object: data processing issues
+    evidence: Monitor, troubleshoot, and resolve complex data processing issues, applying root cause analysis and preventative fixes
+  - action: optimize
+    object: pipeline performance and cost
+    evidence: Optimize data pipelines for performance, scalability, reliability, and cost efficiency
+  - action: recommend
+    object: infrastructure improvements
+    evidence: Recommend and support infrastructure improvements to meet evolving data volume and processing demands
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+    - context: responsibility
+      evidence: Write, optimize, and maintain complex SQL queries to support data transformation and analytical use cases
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, develop, and maintain scalable data pipelines and workflows using Azure Databricks
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in the following technologies: SQL, Databricks, Python, Apache Spark, Git,Azure Services (Synapse, Azure ADLS Gen 2)'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design and build ETL/ELT pipelines integrating data from multiple internal and external source systems
+      alternative_group: null
+    - context: required
+      evidence: '- Experience optimizing large-scale data pipelines and ETL workflows.'
+      alternative_group: null
+  - name: SAS
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain SAS programs and SSIS packages for intermediate and downstream data processing
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain SAS programs and SSIS packages for intermediate and downstream data processing
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with Snowflake.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of relational database principles, data modeling, database management, and data warehousing.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: for collecting, storing, processing, and analyzing large volumes of data while ensuring high standards of data quality, reliability, and performance. The
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of overall experience in data engineering or related roles'
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: batch data pipelines
+    requirement: required
+    evidence: '- 8+ years of experience designing and building production grade batch data pipelines for data ingestion and transformation'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in a science, engineering, or computing related discipline or equivalent practical experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12745107'
+  url: https://builtin.com/job/senior-data-engineer/12745107
+  scraped_date: '2026-12-05'
+  raw_file: 12745107_Humana_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T17:31:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f9570fd4f3bf9d8d6206702744cd9c169325a8832112e68fe7b5d5343e1e465d
+  extracted_at: '2026-12-05T13:21:33Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

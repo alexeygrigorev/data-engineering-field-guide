@@ -1,0 +1,241 @@
+company:
+  name: Molina Healthcare Inc.
+  focus: Medicare/Medicaid health insurance plan provider
+position:
+  title: Senior Engineer, Big Data - Medical Cost Grouper - Remote
+  role_type: data_engineering
+  role_evidence:
+  - as a Forward Deployed Engineer, responsible for collecting, storing, processing, and analyzing large health care payor datasets supporting Medicare/Medicaid
+  - operations. Designs and builds data solutions on Azure Databricks, Azure Data Factory, and Azure Synapse with emphasis on performance, scalability, and
+  - • Operates as senior Forward Deployed Engineer, taking end-to-end ownership of data solutions that solve health care payor business challenges.
+  family: data_delivery
+  support_activity: null
+  primary_output: end-to-end data solutions and pipelines for healthcare payor analytics
+  consumer: business stakeholders, data science, BI and application teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Implements batch and real-time data pipelines through ETL, streaming, and APIs connecting diverse health care data sources.
+  - tag: warehousing_and_lakehouse
+    evidence: operations. Designs and builds data solutions on Azure Databricks, Azure Data Factory, and Azure Synapse with emphasis on performance, scalability, and
+  - tag: modeling_and_metrics
+    evidence: • Builds data models for analytics supporting claims processing, quality metrics (HEDIS, Stars), and population health.
+  - tag: streaming
+    evidence: • Experience with streaming technologies (Kafka, Azure Event Hubs, Spark Streaming).
+  - tag: ai_ml_data
+    evidence: high-reliability. Embraces AI-first mindset leveraging machine learning and advanced analytics to derive insights that improve member outcomes. Collaborates
+  - tag: ai_assisted_coding
+    evidence: • Leverages AI-first development practices including GitHub Copilot and Azure Machine Learning for predictive analytics.
+  - tag: governance_and_security
+    evidence: • Understanding of HIPAA data privacy and health care data governance requirements.
+  duties:
+  - action: design and build
+    object: enterprise Azure data solutions
+    evidence: • Designs and builds enterprise data solutions on Microsoft Azure (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake) for health care
+  - action: translate
+    object: business requirements into architecture
+    evidence: • Converts business requirements into technical architecture, design and implementation supporting Medicare/Medicaid operations.
+  - action: build
+    object: analytics data models
+    evidence: • Builds data models for analytics supporting claims processing, quality metrics (HEDIS, Stars), and population health.
+  - action: implement
+    object: batch and real-time pipelines
+    evidence: • Implements batch and real-time data pipelines through ETL, streaming, and APIs connecting diverse health care data sources.
+  - action: code and test
+    object: data solutions
+    evidence: • Codes, tests, and documents data solutions using Python, PySpark, Scala, and SQL with automated quality assurance testing.
+  - action: integrate
+    object: low-code platforms
+    evidence: • Integrates data solutions with low-code platforms (Pega, Salesforce) for enterprise-wide analytics capabilities.
+  - action: troubleshoot
+    object: technical issues with support teams
+    evidence: • Facilitates technical issue troubleshooting with infrastructure, Azure support, and vendor teams.
+  - action: train
+    object: big data team members
+    evidence: • Provides training and support to big data team members on Azure data technologies and Forward Deployed Engineer principles.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Proficiency in Python, PySpark, Scala, and SQL with experience in quality assurance automation.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: • Proficiency in Python, PySpark, Scala, and SQL with experience in quality assurance automation.
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Proficiency in Python, PySpark, Scala, and SQL with experience in quality assurance automation.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Proficiency in Python, PySpark, Scala, and SQL with experience in quality assurance automation.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft Azure data services (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage).
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft Azure data services (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage).
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft Azure data services (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage).
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft Azure data services (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage).
+      alternative_group: null
+  - name: Azure Data Lake Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft Azure data services (Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage).
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience with AI-assisted development (GitHub Copilot) and Azure Machine Learning.
+      alternative_group: null
+  - name: Azure Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience with AI-assisted development (GitHub Copilot) and Azure Machine Learning.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: • Experience with streaming technologies (Kafka, Azure Event Hubs, Spark Streaming).
+      alternative_group: alt1
+  - name: Azure Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: • Experience with streaming technologies (Kafka, Azure Event Hubs, Spark Streaming).
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: • Experience with streaming technologies (Kafka, Azure Event Hubs, Spark Streaming).
+      alternative_group: alt1
+  - name: Pega
+    group: other
+    mentions:
+    - context: required
+      evidence: • Experience integrating data solutions with low-code platforms (Pega, Salesforce).
+      alternative_group: alt2
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: required
+      evidence: • Experience integrating data solutions with low-code platforms (Pega, Salesforce).
+      alternative_group: alt2
+  - name: Cosmos DB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience building solutions with NoSQL databases (Cosmos DB, HBase).
+      alternative_group: alt3
+  - name: HBase
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience building solutions with NoSQL databases (Cosmos DB, HBase).
+      alternative_group: alt3
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Experience with Agile methodologies and Azure DevOps CI/CD pipelines.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Experience with Agile methodologies and Azure DevOps CI/CD pipelines.
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: • Experience with Microsoft O365, Power BI, and Azure DevOps.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Implements batch and real-time data pipelines through ETL, streaming, and APIs connecting diverse health care data sources.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Critical-thinking and problem-solving skills with data quality focus.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: • Understanding of HIPAA data privacy and health care data governance requirements.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Provides senior level engineering support for information technology (IT) big data architecture activities on Microsoft Azure cloud infrastructure. Representing
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: • At least 5 years of data management experience on cloud data platforms, or equivalent combination of relevant education and experience.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: • Bachelor's degree in IT, computer science, statistics, business, health care, engineering, etc.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12861383'
+  url: https://builtin.com/job/senior-engineer-big-data-medical-cost-grouper-remote/12861383
+  scraped_date: '2026-12-05'
+  raw_file: 12861383_Molina_Healthcare_Inc_Senior_Engineer_Big_Data_Medical_Cost_Grouper_Remote.yaml
+  role_class: core
+  title_rule: C4-etl-bigdata
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T18:40:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: bc20d1987341e75986110a9686a2dec7afa332bea6b7eb0ad8bb3b70be76d10c
+  extracted_at: '2026-12-05T13:22:45Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

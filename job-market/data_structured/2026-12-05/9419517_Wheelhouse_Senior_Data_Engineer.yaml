@@ -1,0 +1,199 @@
+company:
+  name: Wheelhouse
+  focus: Revenue management platform for short and mid-length rental operators
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Architect, optimize, and supervise the daily ingestion pipelines that process calendar data for 14+ million listings.
+  - Design and build robust ETL processes to integrate new, complex data sources into our ecosystem.
+  - Collaborate with application engineers to make diverse versions and aggregations of our data easily accessible to the core application.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable daily ingestion pipelines and multi-terabyte calendar dataset
+  consumer: Core application and revenue management pricing algorithms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and build robust ETL processes to integrate new, complex data sources into our ecosystem.
+  - tag: quality_and_reliability
+    evidence: Build comprehensive monitoring, alerting, and observability tooling to catch data bottlenecks before they impact the business.
+  - tag: modeling_and_metrics
+    evidence: Strong ability to design data models that balance fast ingestion with efficient application querying.
+  - tag: operational_data_serving
+    evidence: seamlessly deliver this data to our core application
+  duties:
+  - action: architect and optimize
+    object: daily ingestion pipelines for listing calendar data
+    evidence: Architect, optimize, and supervise the daily ingestion pipelines that process calendar data for 14+ million listings.
+  - action: tune and scale
+    object: PostgreSQL and Aurora databases
+    evidence: Tune and scale our AWS RDS PostgreSQL and Aurora databases to handle extreme high-throughput read/write operations and multi-TB storage.
+  - action: optimize
+    object: background job orchestration
+    evidence: Optimize background job orchestration to ensure timely and efficient data processing.
+  - action: design and build
+    object: ETL processes for new data sources
+    evidence: Design and build robust ETL processes to integrate new, complex data sources into our ecosystem.
+  - action: collaborate
+    object: data access for the core application
+    evidence: Collaborate with application engineers to make diverse versions and aggregations of our data easily accessible to the core application.
+  - action: apply
+    object: AWS infrastructure, CI/CD and infrastructure-as-code
+    evidence: Apply DevOps best practices to maintain and improve our AWS infrastructure, CI/CD pipelines, and infrastructure-as-code.
+  - action: build
+    object: monitoring, alerting and observability tooling
+    evidence: Build comprehensive monitoring, alerting, and observability tooling to catch data bottlenecks before they impact the business.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: optimize complex queries, and manage large-scale indexing
+      alternative_group: null
+  - name: Ruby
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Ruby and Ruby on Rails (or a strong willingness to learn, backed by expert-level experience in a similar language like Python)
+      alternative_group: alt1
+  - name: Ruby on Rails
+    group: other
+    mentions:
+    - context: required
+      evidence: Proficiency in Ruby and Ruby on Rails (or a strong willingness to learn, backed by expert-level experience in a similar language like Python)
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: expert-level experience in a similar language like Python
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of relational databases, specifically PostgreSQL and AWS Aurora
+      alternative_group: null
+  - name: Amazon Aurora
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of relational databases, specifically PostgreSQL and AWS Aurora
+      alternative_group: null
+  - name: Amazon RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Tune and scale our AWS RDS PostgreSQL and Aurora databases
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: backed by AWS RDS Postgres and Aurora as well as Athena
+      alternative_group: null
+  - name: Resque
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with background processing frameworks at scale (Resque, Sidekiq, Celery, or similar)
+      alternative_group: alt1
+  - name: Sidekiq
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with background processing frameworks at scale (Resque, Sidekiq, Celery, or similar)
+      alternative_group: alt1
+  - name: Celery
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with background processing frameworks at scale (Resque, Sidekiq, Celery, or similar)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design and build robust ETL processes to integrate new, complex data sources into our ecosystem.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong ability to design data models that balance fast ingestion with efficient application querying.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS cloud services, infrastructure provisioning (Terraform/CloudFormation), and CI/CD pipelines.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: infrastructure provisioning (Terraform/CloudFormation)
+      alternative_group: alt1
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: infrastructure provisioning (Terraform/CloudFormation)
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS cloud services, infrastructure provisioning (Terraform/CloudFormation), and CI/CD pipelines.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build comprehensive monitoring, alerting, and observability tooling to catch data bottlenecks before they impact the business.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of Data Engineering or Backend Engineering experience, specifically dealing with massive, high-velocity datasets (multi-TB scale)
+  - min_years: 10
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years overall engineering experience at technology companies
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9419517'
+  url: https://builtin.com/job/data-engineer/9419517
+  scraped_date: '2026-12-05'
+  raw_file: 9419517_Wheelhouse_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:20:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ee3d3fae934bf0c5ce1760d266089aed713c114e6ccfe3b7dfc831f5327ac660
+  extracted_at: '2026-12-05T12:22:17Z'
+  attempts: 1

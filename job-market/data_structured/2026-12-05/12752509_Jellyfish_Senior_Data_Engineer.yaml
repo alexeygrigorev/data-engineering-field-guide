@@ -1,0 +1,184 @@
+company:
+  name: Jellyfish
+  focus: Engineering intelligence platform for AI-integrated software development
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - use. We are looking for a Data Engineer to help mature our Databricks-based data platform, establish strong data modeling patterns, and build the systems that
+  - move data from raw ingestion to trusted production datasets.
+  - Databricks Platform Development - You’ll build and maintain data pipelines and datasets in Databricks and Delta Lake, improving reliability, performance, and
+  - Pipeline Engineering - You’ll build and improve batch and incremental pipelines using technologies like Databricks, Airflow, Spark, and cloud object storage.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reliable lakehouse pipelines and canonical datasets on Databricks
+  consumer: Application and analytics teams using curated platform datasets
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You’ll work across ingestion, transformation, storage, governance, and serving. If you enjoy turning messy data pipelines into durable platform architecture and
+  - tag: modeling_and_metrics
+    evidence: Data Modeling - You’ll design durable canonical models for core Jellyfish entities and relationships. You’ll work with application and analytics teams to ensure
+  - tag: warehousing_and_lakehouse
+    evidence: Medallion Architecture - You’ll help establish clear Bronze, Silver, and Gold layer responsibilities, including standards for schema evolution, transformation
+  - tag: quality_and_reliability
+    evidence: You’ll focus on idempotency, scalability, observability, and recoverability.
+  - tag: governance_and_security
+    evidence: Data Governance and Quality - You’ll work with our catalog and governance tooling to establish lineage, ownership, schema standards, quality checks, and
+  - tag: operational_data_serving
+    evidence: Serving and Egress - You’ll help create reliable patterns for moving curated data from Databricks into systems like ClickHouse and other future serving
+  duties:
+  - action: build
+    object: data pipelines and datasets in Databricks
+    evidence: Databricks Platform Development - You’ll build and maintain data pipelines and datasets in Databricks and Delta Lake, improving reliability, performance, and
+  - action: establish
+    object: medallion layer standards
+    evidence: Medallion Architecture - You’ll help establish clear Bronze, Silver, and Gold layer responsibilities, including standards for schema evolution, transformation
+  - action: design
+    object: canonical entity models
+    evidence: Data Modeling - You’ll design durable canonical models for core Jellyfish entities and relationships. You’ll work with application and analytics teams to ensure
+  - action: improve
+    object: batch and incremental pipelines
+    evidence: Pipeline Engineering - You’ll build and improve batch and incremental pipelines using technologies like Databricks, Airflow, Spark, and cloud object storage.
+  - action: establish
+    object: lineage, quality checks and governance
+    evidence: Data Governance and Quality - You’ll work with our catalog and governance tooling to establish lineage, ownership, schema standards, quality checks, and
+  - action: create
+    object: data egress patterns to serving systems
+    evidence: Serving and Egress - You’ll help create reliable patterns for moving curated data from Databricks into systems like ClickHouse and other future serving
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Databricks Platform Development - You’ll build and maintain data pipelines and datasets in Databricks and Delta Lake, improving reliability, performance, and
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Databricks Platform Development - You’ll build and maintain data pipelines and datasets in Databricks and Delta Lake, improving reliability, performance, and
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: You’ve worked with Airflow or another production workflow orchestration platform.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Pipeline Engineering - You’ll build and improve batch and incremental pipelines using technologies like Databricks, Airflow, Spark, and cloud object storage.
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Serving and Egress - You’ll help create reliable patterns for moving curated data from Databricks into systems like ClickHouse and other future serving
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You’ve moved analytical data into serving systems like ClickHouse, Snowflake, BigQuery, or similar platforms.
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You’ve moved analytical data into serving systems like ClickHouse, Snowflake, BigQuery, or similar platforms.
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You’ve implemented CDC pipelines from PostgreSQL, RDS, or Aurora.
+      alternative_group: alt2
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: You’ve implemented CDC pipelines from PostgreSQL, RDS, or Aurora.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong Data Modeling Skills - You can reason about canonical entities, relationships, grain, dimensional modeling, and the boundary between platform models and
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Data Governance and Quality - You’ll work with our catalog and governance tooling to establish lineage, ownership, schema standards, quality checks, and
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Data Governance and Quality - You’ll work with our catalog and governance tooling to establish lineage, ownership, schema standards, quality checks, and
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Data Governance and Quality - You’ll work with our catalog and governance tooling to establish lineage, ownership, schema standards, quality checks, and
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: You’ll focus on idempotency, scalability, observability, and recoverability.
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You’ve worked with Databricks Unity Catalog, OpenMetadata, or another governance and lineage platform.
+      alternative_group: alt3
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: You’ve worked with Databricks Unity Catalog, OpenMetadata, or another governance and lineage platform.
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Cloud Fluency - You understand how object storage, compute, networking, IAM, and managed data services fit together in a modern cloud data architecture.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12752509'
+  url: https://builtin.com/job/senior-data-engineer/12752509
+  scraped_date: '2026-12-05'
+  raw_file: 12752509_Jellyfish_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T22:01:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e4f93d17dc167cb14fe94331f2b95656c934d8d9ef0a9a0c09cd569cb75b59b8
+  extracted_at: '2026-12-05T13:21:50Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

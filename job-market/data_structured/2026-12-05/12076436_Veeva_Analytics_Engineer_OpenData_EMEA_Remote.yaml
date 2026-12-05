@@ -1,0 +1,154 @@
+company:
+  name: Veeva
+  focus: Cloud software for life sciences companies
+position:
+  title: Analytics Engineer - OpenData EMEA (Remote)
+  role_type: data_engineering
+  role_evidence:
+  - The analyst engineer role will create maintenance jobs to transform, clean and validate data from a variety of sources. The data is handed over to our data
+  - '- Integrate extracted data into our OpenData platform'
+  - The role has a significant impact on customer success, as it is ensuring the freshness, availability and quality of data for our customers. In addition to data
+  family: data_delivery
+  support_activity: null
+  primary_output: Cleaned, validated reference data feeds and analytical reports
+  consumer: OpenData data platform and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Configure and maintain robust, scalable crawlers'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality and observability'
+  - tag: modeling_and_metrics
+    evidence: '- Experience modeling, transforming and cleaning of raw data'
+  - tag: ai_ml_data
+    evidence: The analyst engineer role will create maintenance jobs to transform, clean and validate data from a variety of sources. The data is handed over to our data
+  duties:
+  - action: build
+    object: crawler maintenance jobs
+    evidence: The analyst engineer role will create maintenance jobs to transform, clean and validate data from a variety of sources. The data is handed over to our data
+  - action: configure
+    object: scalable crawlers
+    evidence: '- Configure and maintain robust, scalable crawlers'
+  - action: integrate
+    object: extracted data into OpenData platform
+    evidence: '- Integrate extracted data into our OpenData platform'
+  - action: implement
+    object: data quality and observability
+    evidence: '- Implement data quality and observability'
+  - action: build
+    object: regular and ad-hoc reports
+    evidence: '- Build reports, ad-hoc and regularly'
+  - action: model
+    object: raw data transformations and cleaning
+    evidence: '- Experience modeling, transforming and cleaning of raw data'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 4+ years of experience as a data analyst using SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 4+ years of experience as an analytic engineer using Python'
+      alternative_group: null
+    - context: responsibility
+      evidence: platform for processing using Python.
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of good practices, like version control and code reviews'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data structures (data frames) and data models'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality and observability'
+      alternative_group: null
+  - name: Mozenda
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with crawling tools like Mozenda or Zyte'
+      alternative_group: alt1
+  - name: Zyte
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with crawling tools like Mozenda or Zyte'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Redshift'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Dbt, Polars'
+      alternative_group: alt2
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Dbt, Polars'
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- 4+ years of experience as a data analyst using SQL'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: '- 4+ years of experience as an analytic engineer using Python'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12076436'
+  url: https://builtin.com/job/analytics-engineer-opendata-emea-remote/12076436
+  scraped_date: '2026-12-05'
+  raw_file: 12076436_Veeva_Analytics_Engineer_OpenData_EMEA_Remote.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-04'
+  valid_through: '2026-12-04T17:40:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ccfbdaa25d6742113a3bdb44081b37a0991c818f276bc487f24ae5e15c9a8e21
+  extracted_at: '2026-12-05T13:05:42Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

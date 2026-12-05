@@ -1,0 +1,138 @@
+company:
+  name: First Street Foundation
+  focus: Climate risk financial modeling for properties and asset classes
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - assist in the ingestion of climate risk and ancillary data from First Street modelers and data partners, develop data pipelines
+  - Develop and implement processes for processing large volumes of hazard prediction data
+  - ensure that databases and pipelines coordinate and synchronize with APIs, and web services
+  family: data_delivery
+  support_activity: null
+  primary_output: Climate risk data pipelines and validated geospatial datasets with quality checks
+  consumer: Climate modelers, data partners, customers, risk assessment consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: assist in the ingestion of climate risk and ancillary data from First Street modelers and data partners
+  - tag: quality_and_reliability
+    evidence: Design and implement quality assurance checks on the climate risk data and derived statistics
+  - tag: warehousing_and_lakehouse
+    evidence: query geospatial databases
+  - tag: ai_ml_data
+    evidence: Provide technical support in the processing, analysis, and interpretation of geospatial observations and modeling data
+  duties:
+  - action: ingest
+    object: climate risk and partner data
+    evidence: assist in the ingestion of climate risk and ancillary data from First Street modelers and data partners
+  - action: build
+    object: hazard prediction data processing pipelines
+    evidence: Develop and implement processes for processing large volumes of hazard prediction data to improve risk assessment quality and accuracy.
+  - action: query
+    object: geospatial databases
+    evidence: develop data pipelines, query geospatial databases, calculate applicable statistics
+  - action: implement
+    object: QA/QC processes
+    evidence: implement Quality Assurance and Quality Control processes
+  - action: analyze
+    object: raster and vector data at scale
+    evidence: Analyze raster and vector data at scale to improve model accuracy, identify quality control issues
+  - action: validate
+    object: hazard model predictions via statistics
+    evidence: Perform statistical analysis to validate hazard model predictions and assess model uncertainties.
+  - action: synchronize
+    object: databases and pipelines with APIs and web services
+    evidence: ensure that databases and pipelines coordinate and synchronize with APIs, and web services
+  - action: support
+    object: customer issue resolution
+    evidence: Assist in resolution of customer support issues through quality control checks and explanation of the models and risk statistics
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Additional languages like Python also required.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency with SQL queries to efficiently and reproducibly analyze complex datasets preferred.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with the design and use of databases, such as PostgreSQL
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: experience in DBT and Spark'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: experience in DBT and Spark'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Proficiency with source control platforms such as Git
+      alternative_group: null
+  - name: GDAL
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: using technologies such as GDAL, PostgreSQL, Python, Spark
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design and implement quality assurance checks on the climate risk data and derived statistics
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's Degree in Data or Climate Science, or a related field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8981345'
+  url: https://builtin.com/job/senior-data-engineer/8981345
+  scraped_date: '2026-12-05'
+  raw_file: 8981345_First_Street_Foundation_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:14:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4eed3350f8516afc7a466ed1a4fdd06bf797f439641c45a1017809b4a6ef2621
+  extracted_at: '2026-12-05T12:19:39Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

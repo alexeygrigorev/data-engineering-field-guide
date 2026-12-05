@@ -1,0 +1,166 @@
+company:
+  name: Ocado Group
+  focus: Online grocery automation technology and fulfilment platforms
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Engineer within our Data Engineering Modelling and Transformation team, you will be directly responsible for building and maintaining the foundational
+  - Responsible for building and maintaining the core data warehouse that powers analytics, reporting, machine learning, and partner data products.
+  - Design, develop, and maintain scalable, reliable ELT/ETL pipelines across enterprise data solutions.
+  family: data_delivery
+  support_activity: null
+  primary_output: Core data warehouse and business-ready datasets with ELT/ETL pipelines
+  consumer: Analysts, data scientists, product teams, partners, enterprise consumers
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Responsible for building and maintaining the core data warehouse that powers analytics, reporting, machine learning, and partner data products.
+  - tag: ingestion_and_integration
+    evidence: Design, develop, and maintain scalable, reliable ELT/ETL pipelines across enterprise data solutions.
+  - tag: modeling_and_metrics
+    evidence: Build and optimise dimensional and analytical data models to meet complex business reporting and analytics needs.
+  - tag: quality_and_reliability
+    evidence: Implement automated data quality checks, pipeline monitoring, and testing frameworks to ensure data reliability.
+  - tag: ai_ml_data
+    evidence: data warehouse that powers analytics, reporting, machine learning, and partner data products across Ocado Technology. In this role, you will transform raw
+  duties:
+  - action: build
+    object: core data warehouse
+    evidence: Responsible for building and maintaining the core data warehouse that powers analytics, reporting, machine learning, and partner data products.
+  - action: develop
+    object: ELT/ETL pipelines
+    evidence: Design, develop, and maintain scalable, reliable ELT/ETL pipelines across enterprise data solutions.
+  - action: build
+    object: dimensional and analytical data models
+    evidence: Build and optimise dimensional and analytical data models to meet complex business reporting and analytics needs.
+  - action: develop
+    object: reusable transformation logic
+    evidence: Develop and maintain reusable data transformation logic using modern software engineering best practices.
+  - action: implement
+    object: data quality checks and testing frameworks
+    evidence: Implement automated data quality checks, pipeline monitoring, and testing frameworks to ensure data reliability.
+  - action: optimise
+    object: pipeline performance
+    evidence: Monitor, troubleshoot, and optimise pipeline performance to continuously improve efficiency and operational resilience.
+  - action: participate in
+    object: code reviews and engineering standards
+    evidence: Participate in code reviews and actively contribute to continuous improvements in team engineering standards.
+  - action: produce
+    object: documentation and knowledge sharing
+    evidence: Produce clear documentation and foster knowledge sharing across the data engineering craft.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and a solid understanding of programming fundamentals in Python, SQL, or standard query languages.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and a solid understanding of programming fundamentals in Python, SQL, or standard query languages.
+      alternative_group: null
+    - context: preferred
+      evidence: Practical experience writing Python for data engineering workloads.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proven experience developing ELT/ETL pipelines and working with data transformation frameworks such as dbt.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven experience developing ELT/ETL pipelines and working with data transformation frameworks such as dbt.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven experience developing ELT/ETL pipelines and working with data transformation frameworks such as dbt.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Hands-on experience using Git and CI/CD workflows.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Hands-on experience using Git and CI/CD workflows.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Practical understanding of dimensional data modelling principles.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working with modern cloud data warehouses, ideally Google BigQuery.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience using tools in our tech stack such as Airflow, Terraform, or Grafana.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience using tools in our tech stack such as Airflow, Terraform, or Grafana.
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience using tools in our tech stack such as Airflow, Terraform, or Grafana.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement automated data quality checks, pipeline monitoring, and testing frameworks to ensure data reliability.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Degree in Computer Science, Data Science, Software Engineering, Mathematics, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11743621'
+  url: https://builtin.com/job/data-engineer/11743621
+  scraped_date: '2026-12-05'
+  raw_file: 11743621_Ocado_Group_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:19:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Welwyn Hatfield, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e468b739338e457a2a2e2ba75dcc73481a78a00950d3210c53c5360e99f8f9c1
+  extracted_at: '2026-12-05T13:00:20Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

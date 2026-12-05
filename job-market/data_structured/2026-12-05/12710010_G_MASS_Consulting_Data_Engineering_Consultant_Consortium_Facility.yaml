@@ -1,0 +1,163 @@
+company:
+  name: G MASS Consulting
+  focus: Consulting firm deploying data engineering specialists to clients
+position:
+  title: Data Engineering Consultant - Consortium & Facility
+  role_type: data_engineering
+  role_evidence:
+  - 'The consultant will deliver a dedicated, high-priority project: designing and building an automated, scalable and well-controlled data process that underpins'
+  - '- Architect and build the end-to-end solution, taking ownership from design through to delivery as a hands-on engineer'
+  - '- Develop data pipelines and transformation logic using T-SQL and Python within Fabric'
+  family: data_delivery
+  support_activity: null
+  primary_output: Automated fee, commission and bordereaux data process for a Lloyd's syndicate
+  consumer: Finance, Operations, Underwriting and follow markets
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Extract data from on-premise SQL Server databases and data warehouses and land it in Microsoft Fabric (Azure, OneLake)'
+  - tag: modeling_and_metrics
+    evidence: '- Develop a semantic layer over the data to support Power BI reporting and data exports'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Extract data from on-premise SQL Server databases and data warehouses and land it in Microsoft Fabric (Azure, OneLake)'
+  - tag: quality_and_reliability
+    evidence: '- Design and implement auditable controls around all automated processes, giving clear visibility of what each process is doing'
+  - tag: client_implementation
+    evidence: has engaged G MASS to provide specialist data engineering capability to support it.
+  duties:
+  - action: build
+    object: end-to-end data solution
+    evidence: '- Architect and build the end-to-end solution, taking ownership from design through to delivery as a hands-on engineer'
+  - action: extract
+    object: on-premise SQL Server data into Fabric
+    evidence: '- Extract data from on-premise SQL Server databases and data warehouses and land it in Microsoft Fabric (Azure, OneLake)'
+  - action: develop
+    object: pipelines and transformation logic
+    evidence: '- Develop data pipelines and transformation logic using T-SQL and Python within Fabric'
+  - action: maintain
+    object: mapping tables and reference data
+    evidence: '- Design and maintain the mapping tables and reference data required for calculations'
+  - action: automate
+    object: fee and commission calculations
+    evidence: '- Enhance and automate the collection and processing of consortia fees and coverholder commissions'
+  - action: build
+    object: bordereaux data feeds
+    evidence: '- Build an efficient and scalable capability to provide data and bordereaux to follow markets, with controls embedded throughout'
+  - action: develop
+    object: semantic layer for Power BI
+    evidence: '- Develop a semantic layer over the data to support Power BI reporting and data exports'
+  - action: design
+    object: auditable process controls
+    evidence: '- Design and implement auditable controls around all automated processes, giving clear visibility of what each process is doing'
+  - action: automate
+    object: scheduled tasks
+    evidence: '- Use PowerShell to manage and automate scheduled tasks'
+  - action: produce
+    object: technical and process documentation
+    evidence: '- Produce clear technical and process documentation to support audit, ongoing support and handover'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Excellent Transact-SQL (T-SQL)'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python for data engineering, including data flows and notebooks within Fabric'
+      alternative_group: null
+  - name: Microsoft SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of Microsoft SQL Server database systems and ETL tooling, including SSIS'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of Microsoft SQL Server database systems and ETL tooling, including SSIS'
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of Microsoft SQL Server database systems and ETL tooling, including SSIS'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure cloud data solutions, ideally Microsoft Fabric and OneLake'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure cloud data solutions, ideally Microsoft Fabric and OneLake'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop data pipelines and transformation logic using T-SQL and Python within Fabric'
+      alternative_group: null
+  - name: OneLake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure cloud data solutions, ideally Microsoft Fabric and OneLake'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Power BI, including building and maintaining semantic models and online reports'
+      alternative_group: null
+  - name: PowerShell
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- PowerShell for task automation and scheduling'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Use PowerShell to manage and automate scheduled tasks'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Develop data pipelines and transformation logic using T-SQL and Python within Fabric'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12710010'
+  url: https://builtin.com/job/data-engineering-consultant-consortium-facility/12710010
+  scraped_date: '2026-12-05'
+  raw_file: 12710010_G_MASS_Consulting_Data_Engineering_Consultant_Consortium_Facility.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T21:11:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b67879e83de4a664f3669208df755b2b658de0507bfe1fddaca807979b11c066
+  extracted_at: '2026-12-05T13:21:04Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

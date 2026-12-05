@@ -1,0 +1,152 @@
+company:
+  name: Carwow
+  focus: Online marketplace for buying, selling and leasing cars
+position:
+  title: Senior BI Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - transforming raw data into trusted, well modelled datasets and deliver impactful reporting that drives decision making across the business. This role combines
+  - Design, build, and maintain scalable data models using dbt on Google Cloud Platform (BigQuery)
+  - Clean, well-documented, and trusted data models used across the company
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted, well-modelled dbt datasets and Looker reporting for business decisions
+  consumer: Business stakeholders and the analytics team
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define and maintain core business metrics and data definitions in partnership with stakeholders and the wider analytics team
+  - tag: warehousing_and_lakehouse
+    evidence: Design, build, and maintain scalable data models using dbt on Google Cloud Platform (BigQuery)
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, testing, and documentation within dbt
+  - tag: ai_assisted_coding
+    evidence: Familiarity with AI coding assistants and a habit of integrating them into day-to-day analytics workflows
+  duties:
+  - action: build
+    object: dbt data models on BigQuery
+    evidence: Design, build, and maintain scalable data models using dbt on Google Cloud Platform (BigQuery)
+  - action: create
+    object: Looker dashboards and explores
+    evidence: Create and maintain dashboards and explores in Looker, enabling self-serve analytics
+  - action: translate
+    object: business requirements into models and metrics
+    evidence: Translate business requirements into clear data models, metrics, and visualisations
+  - action: define
+    object: core business metrics and definitions
+    evidence: Define and maintain core business metrics and data definitions in partnership with stakeholders and the wider analytics team
+  - action: implement
+    object: data quality checks and dbt tests
+    evidence: Implement data quality checks, testing, and documentation within dbt
+  - action: optimise
+    object: BigQuery query performance and cost
+    evidence: Optimise query performance and manage cost efficiency in BigQuery
+  - action: mentor
+    object: junior analysts
+    evidence: Mentor junior analysts and promote best practices in analytics engineering across the wider analytics team
+  - action: own
+    object: transformation and semantic layers
+    evidence: The transformation layer (dbt) and semantic layer (Looker)
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills (expert level, performance tuning experience preferred)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proven experience with dbt (modelling, testing, documentation)
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid understanding of data modelling concepts (star schema, dimensional modelling)
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience building dashboards in Looker (LookML is a strong plus)
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with modern cloud data platforms and distributed data warehouses (e.g. BigQuery, Snowflake)
+      alternative_group: alt1
+    - context: preferred
+      evidence: Hands-on experience with Google Cloud Platform, especially BigQuery
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with modern cloud data platforms and distributed data warehouses (e.g. BigQuery, Snowflake)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Google Cloud Platform, especially BigQuery
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration tools (e.g. Airflow)
+      alternative_group: null
+  - name: Hightouch
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Exposure to reverse ETL tools (e.g. Hightouch)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Knowledge of data governance and data quality frameworks
+      alternative_group: null
+  - name: AI coding assistants
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Familiarity with AI coding assistants and a habit of integrating them into day-to-day analytics workflows
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior BI Analytics Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11790594'
+  url: https://builtin.com/job/senior-bi-analytics-engineer/11790594
+  scraped_date: '2026-12-05'
+  raw_file: 11790594_Carwow_Senior_BI_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T01:31:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8e44a71fd74e59fb812e6c59353304aef5a96ff69266df2930b1c1e0780c2427
+  extracted_at: '2026-12-05T13:00:06Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

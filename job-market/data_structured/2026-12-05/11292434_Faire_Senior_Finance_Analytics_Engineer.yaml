@@ -1,0 +1,194 @@
+company:
+  name: Faire
+  focus: Technology wholesale marketplace connecting independent retailers with brands
+position:
+  title: Senior Finance Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - building and maintaining the systems, pipelines, and data models that let us understand financial performance
+  - Scope, design, build, and maintain complex ETL/ELT pipelines that aggregate and synthesize key business performance metrics and financial reporting
+  family: data_delivery
+  support_activity: null
+  primary_output: Financial data pipelines and data models for reporting and metrics
+  consumer: Accounting, Finance teams, and internal business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: manage and improve data integrations (e.g., Fivetran connectors, S3 pipelines, and other ingestion patterns)
+  - tag: modeling_and_metrics
+    evidence: Expert in SQL, with a focus on data modeling, large-scale data processing
+  - tag: warehousing_and_lakehouse
+    evidence: data warehousing (e.g., Snowflake, BigQuery, Redshift, S3)
+  - tag: quality_and_reliability
+    evidence: Implement and maintain monitoring, alerting, and testing for data workflows
+  - tag: ai_ml_data
+    evidence: unlock automation that amplifies the impact of a variety of functions
+  - tag: ai_assisted_coding
+    evidence: identifying and implementing Gen-AI–enabled productivity solutions to modernize processes
+  duties:
+  - action: build
+    object: ETL/ELT pipelines for financial metrics
+    evidence: Scope, design, build, and maintain complex ETL/ELT pipelines that aggregate and synthesize key business performance metrics and financial reporting
+  - action: maintain
+    object: data models
+    evidence: using engineering best practices to keep data models efficient, accurate, and scalable
+  - action: partner
+    object: Accounting and Finance requirements
+    evidence: Act as a trusted analytical and technical partner to the Accounting and Finance teams — gathering requirements
+  - action: manage
+    object: data integrations
+    evidence: Collaborate closely with Engineering and Data Infrastructure to manage and improve data integrations
+  - action: implement
+    object: monitoring and testing for workflows
+    evidence: Implement and maintain monitoring, alerting, and testing for data workflows to ensure high data quality and reliability
+  - action: champion
+    object: CI/CD practices
+    evidence: champion CI/CD and other engineering best practices within the team's pipelines
+  - action: lead
+    object: data strategy and roadmap
+    evidence: Lead initiatives to drive data strategy, roadmap planning, and prioritization
+  - action: automate
+    object: Finance workflows with Gen-AI
+    evidence: identifying and implementing Gen-AI–enabled productivity solutions to modernize processes
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert in SQL, with a focus on data modeling, large-scale data processing
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working proficiency in Python (or a similar language) for pipeline development, automation, and tooling
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: experience with analytics workflow tools (e.g., Airflow, Docker, dbt)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience with analytics workflow tools (e.g., Airflow, Docker, dbt)
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: experience with analytics workflow tools (e.g., Airflow, Docker, dbt)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: data warehousing (e.g., Snowflake, BigQuery, Redshift, S3)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: data warehousing (e.g., Snowflake, BigQuery, Redshift, S3)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: data warehousing (e.g., Snowflake, BigQuery, Redshift, S3)
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: data warehousing (e.g., Snowflake, BigQuery, Redshift, S3)
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: data visualization tools (e.g., Mode, Tableau, Looker)
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: data visualization tools (e.g., Mode, Tableau, Looker)
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven ability to design and maintain production-grade ETL/ELT workflows
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven ability to design and maintain production-grade ETL/ELT workflows
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: manage and improve data integrations (e.g., Fivetran connectors, S3 pipelines, and other ingestion patterns)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Comfortable working with CI/CD practices and version control (Git) for production data pipelines
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: version control (Git) for production data pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expert in SQL, with a focus on data modeling, large-scale data processing
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Finance Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of work experience in Analytics Engineering, Business Intelligence, Data Analytics, or a comparable function
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: BA/BS degree, ideally in computer science, math, or another quantitative field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11292434'
+  url: https://builtin.com/job/senior-business-intelligence-analyst/11292434
+  scraped_date: '2026-12-05'
+  raw_file: 11292434_Faire_Senior_Finance_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-21'
+  valid_through: '2026-10-21T23:28:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1b9604c6fed5aaaf5713cfc78e078faa0ddd926e2dcc9a9538db61f7a8cb12aa
+  extracted_at: '2026-12-05T12:49:30Z'
+  attempts: 1

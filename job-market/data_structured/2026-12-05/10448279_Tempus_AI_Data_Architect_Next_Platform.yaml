@@ -1,0 +1,242 @@
+company:
+  name: Tempus AI
+  focus: AI-powered precision medicine platform connecting clinical and genomic data for physicians
+position:
+  title: Data Architect, Next Platform
+  role_type: data_engineering
+  role_evidence:
+  - Lead the design and management of an enterprise data model
+  - Architect data solutions designed to scale across federated networks of hospitals
+  - Design data access patterns and metadata layers specifically optimized for AI agents
+  - Author and maintain entity-relationship diagrams (ERDs), data dictionaries, and API specifications
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data model and agent-ready data architecture for multi-modal healthcare data
+  consumer: AI agents, engineering and clinical teams, hospital networks
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Expert-level knowledge of 3NF, Dimensional (Star Schema), and Data Vault 2.0 modeling techniques
+  - tag: ai_ml_data
+    evidence: Design data access patterns and metadata layers specifically optimized for AI agents
+  - tag: governance_and_security
+    evidence: Implement automated solutions to monitor data quality and lineage
+  - tag: quality_and_reliability
+    evidence: monitor data quality and lineage with strict traceability back to source systems
+  duties:
+  - action: lead design of
+    object: enterprise multi-modal data model
+    evidence: Lead the design and management of an enterprise data model that integrates complex domains including clinical EHR records
+  - action: architect
+    object: scalable multi-tenant data solutions
+    evidence: Architect data solutions designed to scale across federated networks of hospitals
+  - action: design
+    object: AI-agent data access and metadata layers
+    evidence: Design data access patterns and metadata layers specifically optimized for AI agents
+  - action: maintain
+    object: ERDs, data dictionaries and API specs
+    evidence: Author and maintain entity-relationship diagrams (ERDs), data dictionaries, and API specifications
+  - action: implement
+    object: data quality and lineage monitoring
+    evidence: Implement automated solutions to monitor data quality and lineage with strict traceability
+  - action: educate
+    object: teams on modeling and governance standards
+    evidence: Educate engineering and clinical teams on data modeling standards, governance, and best practices
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Exceptional SQL skills for complex analytical environments
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proficiency in Python for data profiling and debugging
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expert-level knowledge of 3NF, Dimensional (Star Schema), and Data Vault 2.0 modeling techniques
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expert-level knowledge of 3NF, Dimensional (Star Schema), and Data Vault 2.0 modeling techniques
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expert-level knowledge of 3NF, Dimensional (Star Schema), and Data Vault 2.0 modeling techniques
+      alternative_group: null
+  - name: Master Data Management
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: experience implementing Master Data Management (MDM) solutions
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep familiarity with HL7, FHIR, and Epic/Cerner data structures
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep familiarity with HL7, FHIR, and Epic/Cerner data structures
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: API specifications across multiple technologies (Relational, NoSQL, Vector Databases)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement automated solutions to monitor data quality and lineage
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: monitor data quality and lineage with strict traceability back to source systems
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Educate engineering and clinical teams on data modeling standards, governance, and best practices
+      alternative_group: null
+  - name: Erwin
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficiency with modeling tools such as Erwin, Vertabelo, or Lucidchart
+      alternative_group: alt1
+  - name: Vertabelo
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficiency with modeling tools such as Erwin, Vertabelo, or Lucidchart
+      alternative_group: alt1
+  - name: Lucidchart
+    group: other
+    mentions:
+    - context: required
+      evidence: Proficiency with modeling tools such as Erwin, Vertabelo, or Lucidchart
+      alternative_group: alt1
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: multiple technologies (Relational, NoSQL, Vector Databases)
+      alternative_group: null
+  - name: Pinecone
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Vector databases (e.g., Pinecone, Weaviate, or pgvector)
+      alternative_group: alt2
+  - name: Weaviate
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Vector databases (e.g., Pinecone, Weaviate, or pgvector)
+      alternative_group: alt2
+  - name: pgvector
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Vector databases (e.g., Pinecone, Weaviate, or pgvector)
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with GCP (BigQuery, Vertex AI) or AWS healthcare-native services
+      alternative_group: null
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with GCP (BigQuery, Vertex AI) or AWS healthcare-native services
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with GCP (BigQuery, Vertex AI) or AWS healthcare-native services
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with GCP (BigQuery, Vertex AI) or AWS healthcare-native services
+      alternative_group: null
+  - name: OMOP
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Direct experience working with EHR, OMOP, DICOM, genomic data models
+      alternative_group: null
+  - name: DICOM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Direct experience working with EHR, OMOP, DICOM, genomic data models
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: to support RAG and agentic memory
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: data architecture or enterprise modeling
+    requirement: required
+    evidence: 7+ years in data architecture or enterprise modeling, with significant experience in the healthcare or life sciences domain
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s Degree in Computer Science, Health Informatics, or a related field
+  management: unknown
+  customer_facing: unknown
+meta:
+  job_id: '10448279'
+  url: https://builtin.com/job/data-architect-next-platform/10448279
+  scraped_date: '2026-12-05'
+  raw_file: 10448279_Tempus_AI_Data_Architect_Next_Platform.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-10-14'
+  valid_through: '2026-11-13T20:08:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - Boston, Massachusetts, USA
+  - New York, New York, USA
+  - Redwood City, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 75573b255fa8ff187c235f00ec595aa4cfef5d4b33ff8e9f262c5df59228d1f9
+  extracted_at: '2026-12-05T12:32:48Z'
+  attempts: 1

@@ -1,0 +1,176 @@
+company:
+  name: Spotify
+  focus: Audio streaming platform serving listeners and creators worldwide
+position:
+  title: Backend Engineer - Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - '- Build and Evolve Core Services: Design, build and operate the backend services and APIs behind our data catalog, lineage and publishing systems, and evolve'
+  - '- Build Data Pipelines: Develop and run the batch and streaming pipelines that keep our metadata current, processing platform events and audit logs to capture'
+  - These systems sit on the critical path of the platform. Data teams use them every day to publish and find data, and other platform teams build on them for
+  - our team builds. We're the source of truth for what data exists at Spotify, where it lives, who owns it, and how it flows from one pipeline to the next.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Backend services and pipelines for data catalog, lineage and metadata
+  consumer: Internal data teams and platform teams building on the metadata
+  tags:
+  - tag: governance_and_security
+    evidence: scale, capturing lineage across batch and streaming workloads, managing schemas as they evolve, and guaranteeing that consumers only read complete data. We
+  - tag: self_service_platform
+    evidence: These systems sit on the critical path of the platform. Data teams use them every day to publish and find data, and other platform teams build on them for
+  - tag: streaming
+    evidence: '- Build Data Pipelines: Develop and run the batch and streaming pipelines that keep our metadata current, processing platform events and audit logs to capture'
+  - tag: quality_and_reliability
+    evidence: them as the platform adopts new storage technologies and new kinds of data. Hold them to a high bar for correctness, performance and reliability.
+  - tag: ai_assisted_coding
+    evidence: '- Keep the Platform Healthy: Take part in on-call for critical services, build in observability and quality checks by default, and use automation, including AI'
+  - tag: warehousing_and_lakehouse
+    evidence: build on open standards like OpenLineage and Apache Iceberg, and define the internal standards for naming, storage and metadata that the rest of Spotify builds
+  duties:
+  - action: build and operate
+    object: catalog, lineage and publishing services and APIs
+    evidence: '- Build and Evolve Core Services: Design, build and operate the backend services and APIs behind our data catalog, lineage and publishing systems, and evolve'
+  - action: develop
+    object: batch and streaming metadata pipelines
+    evidence: '- Build Data Pipelines: Develop and run the batch and streaming pipelines that keep our metadata current, processing platform events and audit logs to capture'
+  - action: define
+    object: internal standards for naming, storage and metadata
+    evidence: build on open standards like OpenLineage and Apache Iceberg, and define the internal standards for naming, storage and metadata that the rest of Spotify builds
+  - action: capture
+    object: lineage across batch and streaming workloads
+    evidence: scale, capturing lineage across batch and streaming workloads, managing schemas as they evolve, and guaranteeing that consumers only read complete data. We
+  - action: manage
+    object: schema evolution and data completeness guarantees
+    evidence: 'This is a backend role focused on data management, working on the problems at the core of any large data platform: running a data catalog that stays accurate at'
+  - action: own
+    object: technical designs through delivery and production
+    evidence: '- Own Projects End to End: Turn what the teams using our platform need into technical designs, drive them through delivery and rollout, and own the results once'
+  - action: participate in
+    object: on-call and observability for critical services
+    evidence: '- Keep the Platform Healthy: Take part in on-call for critical services, build in observability and quality checks by default, and use automation, including AI'
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have solid experience building and running backend services and APIs in production with Java, and you care about API design, versioning and backward'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You''re comfortable with SQL and have worked with data pipelines or a cloud data warehouse such as BigQuery, Snowflake or Databricks. Hands-on experience with'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- You''re comfortable with SQL and have worked with data pipelines or a cloud data warehouse such as BigQuery, Snowflake or Databricks. Hands-on experience with'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- You''re comfortable with SQL and have worked with data pipelines or a cloud data warehouse such as BigQuery, Snowflake or Databricks. Hands-on experience with'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- You''re comfortable with SQL and have worked with data pipelines or a cloud data warehouse such as BigQuery, Snowflake or Databricks. Hands-on experience with'
+      alternative_group: alt1
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: batch or streaming frameworks like Beam, Flink or Spark is a plus.
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: batch or streaming frameworks like Beam, Flink or Spark is a plus.
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: batch or streaming frameworks like Beam, Flink or Spark is a plus.
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: build on open standards like OpenLineage and Apache Iceberg, and define the internal standards for naming, storage and metadata that the rest of Spotify builds
+      alternative_group: null
+  - name: OpenLineage
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: build on open standards like OpenLineage and Apache Iceberg, and define the internal standards for naming, storage and metadata that the rest of Spotify builds
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- You have a working understanding of data engineering concepts such as orchestration, metadata management, data quality, governance and lineage.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- You have a working understanding of data engineering concepts such as orchestration, metadata management, data quality, governance and lineage.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- You have a working understanding of data engineering concepts such as orchestration, metadata management, data quality, governance and lineage.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Keep the Platform Healthy: Take part in on-call for critical services, build in observability and quality checks by default, and use automation, including AI'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- You own the quality of what you ship, including code written with AI assistance, and you care about operating it well after launch.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11402070'
+  url: https://builtin.com/job/backend-engineer-ii-data-platform/11402070
+  scraped_date: '2026-12-05'
+  raw_file: 11402070_Spotify_Backend_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-28'
+  valid_through: '2026-10-28T18:31:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Stockholm, Stockholms län, SWE
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cd0fa7cc3c332ea525e534e3f4e8eaf984e6e9c2670457899104c4cad3b201af
+  extracted_at: '2026-12-05T12:46:57Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,156 @@
+company:
+  name: Viam
+  focus: Robotics software platform for physical AI development and operations
+position:
+  title: Lead Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - Own the architecture of the data pipeline end to end, from device to cloud, including storage, querying, and the APIs that power the rest of the platform
+  - The Data/ML team owns the infrastructure that takes data from robotics deployments
+  - hands-on engineering manager to lead our Data/ML team
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipeline and ML infrastructure moving robotics data to the cloud
+  consumer: Viam platform teams and robotics applications using the data and models
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Drive the reliability and performance of high-volume data ingestion
+  - tag: ai_ml_data
+    evidence: organizing the large data ingestion into training datasets, labeling pipelines and VLA episode capture
+  - tag: warehousing_and_lakehouse
+    evidence: Our data layer spans MongoDB Atlas, ClickHouse, GCS, and Azure Blob Storage
+  - tag: quality_and_reliability
+    evidence: Drive the reliability and performance of high-volume data ingestion, ML training, and inference infrastructure
+  - tag: streaming
+    evidence: Worked on distributed systems, data-intensive systems, streaming pipelines, platform infrastructure, or ML infrastructure
+  duties:
+  - action: lead
+    object: team of 3+ engineers
+    evidence: 'Lead and develop a team of 3+ engineers: set direction, run planning, ship reliably'
+  - action: write
+    object: features across the stack
+    evidence: Write code and ship features alongside your team across the full stack, from backend infrastructure through UI
+  - action: own
+    object: data pipeline architecture
+    evidence: Own the architecture of the data pipeline end to end, from device to cloud, including storage, querying, and the APIs
+  - action: drive
+    object: ingestion and ML infrastructure reliability
+    evidence: Drive the reliability and performance of high-volume data ingestion, ML training, and inference infrastructure
+  - action: organize
+    object: training datasets and labeling pipelines
+    evidence: organizing the large data ingestion into training datasets, labeling pipelines and VLA episode capture, model training, inference
+  - action: own
+    object: cross-team initiatives
+    evidence: Own cross-team initiatives through to resolution, working closely with Computer Vision, Fleet Management, Mobile, and Solutions Engineering
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: The team works in Go and Python with a Svelte frontend
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: The team works in Go and Python with a Svelte frontend
+      alternative_group: null
+  - name: Svelte
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: The team works in Go and Python with a Svelte frontend
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: running multi-region Go services on GKE
+      alternative_group: null
+  - name: TensorFlow
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: we support a range of frameworks and runtimes, including TensorFlow, TFLite, ONNX, and OpenVINO
+      alternative_group: null
+  - name: TFLite
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: we support a range of frameworks and runtimes, including TensorFlow, TFLite, ONNX, and OpenVINO
+      alternative_group: null
+  - name: ONNX
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: we support a range of frameworks and runtimes, including TensorFlow, TFLite, ONNX, and OpenVINO
+      alternative_group: null
+  - name: OpenVINO
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: we support a range of frameworks and runtimes, including TensorFlow, TFLite, ONNX, and OpenVINO
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Our data layer spans MongoDB Atlas, ClickHouse, GCS, and Azure Blob Storage
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Our data layer spans MongoDB Atlas, ClickHouse, GCS, and Azure Blob Storage
+      alternative_group: null
+  - name: GCS
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: Our data layer spans MongoDB Atlas, ClickHouse, GCS, and Azure Blob Storage
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our data layer spans MongoDB Atlas, ClickHouse, GCS, and Azure Blob Storage
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: mentioned
+      evidence: Developers write in Python, Go, or TypeScript
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Software Engineer, Data Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '9550723'
+  url: https://builtin.com/job/lead-software-engineer-data-platform/9550723
+  scraped_date: '2026-12-05'
+  raw_file: 9550723_Viam_Lead_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:11:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b0a0c7aaaf9718400f52332089cd616a1e0b0237bd2406d88f28a0b90b03c711
+  extracted_at: '2026-12-05T12:31:57Z'
+  attempts: 2

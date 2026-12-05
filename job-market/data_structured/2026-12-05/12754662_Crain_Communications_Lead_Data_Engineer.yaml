@@ -1,0 +1,173 @@
+company:
+  name: Crain Communications
+  focus: Business news and media publishing company
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - platform improvements, recommend priorities, and do the hands-on engineering to deliver them.
+  - '- Design, build, and operate ingestion and transformation pipelines across subscription and billing, email, CRM, web and app activity, content, advertising,'
+  - As a hands-on senior individual contributor, you'll improve the existing platform while delivering new capabilities, including data for AI products. You'll need
+  - '- Experience designing, building, operating, and improving production data systems, including cloud warehouses and pipelines, using established code review,'
+  family: mixed
+  support_activity: null
+  primary_output: Data pipelines, shared semantic models, and governed data interfaces for analytics and AI
+  consumer: Analysts, marketing, advertising, product, and AI application teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and operate ingestion and transformation pipelines across subscription and billing, email, CRM, web and app activity, content, advertising,'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and own the shared data models and semantic layer. Work with analysts and business owners to define what each record represents, which identifiers'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Improve warehouse performance and cost. Diagnose expensive queries, overlapping jobs, and unnecessary processing. Simplify or retire workloads after checking'
+  - tag: quality_and_reliability
+    evidence: '- Own reliability and production engineering practices for the data systems you and operate. Set freshness and quality expectations, reconcile critical outputs,'
+  - tag: governance_and_security
+    evidence: '- Implement least-privilege access and approved consent, personal-data, retention, and deletion rules. Partner with Engineering and security on credentials,'
+  - tag: ai_ml_data
+    evidence: '- Practical experience integrating data with LLM-powered analytics or products, including semantic context, controlled query or retrieval access, source'
+  - tag: ai_assisted_coding
+    evidence: '- Practical experience using AI coding tools, with the ability to independently review and test their output and protect sensitive data.'
+  duties:
+  - action: build
+    object: ingestion and transformation pipelines
+    evidence: '- Design, build, and operate ingestion and transformation pipelines across subscription and billing, email, CRM, web and app activity, content, advertising,'
+  - action: own
+    object: shared data models and semantic layer
+    evidence: '- Develop and own the shared data models and semantic layer. Work with analysts and business owners to define what each record represents, which identifiers'
+  - action: own
+    object: reliability and production engineering practices
+    evidence: '- Own reliability and production engineering practices for the data systems you and operate. Set freshness and quality expectations, reconcile critical outputs,'
+  - action: improve
+    object: warehouse performance and cost
+    evidence: '- Improve warehouse performance and cost. Diagnose expensive queries, overlapping jobs, and unnecessary processing. Simplify or retire workloads after checking'
+  - action: partner
+    object: on web and mobile measurement contracts
+    evidence: '- Partner with application engineers and analysts on web and mobile measurement. Define event and identity contracts, join behavior with authoritative business'
+  - action: build
+    object: customer models and marketing feeds
+    evidence: '- Build customer and company models, enrichment pipelines, and feeds for customer data and marketing platforms. Implement agreed matching, source precedence,'
+  - action: design
+    object: governed data interfaces for analytics and AI
+    evidence: '- Design and maintain governed data interfaces for analytics and AI applications. Define tool contracts, semantic context, access controls, and query limits'
+  - action: implement
+    object: access, consent, and retention rules
+    evidence: '- Implement least-privilege access and approved consent, personal-data, retention, and deletion rules. Partner with Engineering and security on credentials,'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python, with experience writing maintainable, tested code and diagnosing production problems.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python, with experience writing maintainable, tested code and diagnosing production problems.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data modeling and production transformation experience with dbt or a comparable SQL transformation framework, including dimensional models, incremental'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Deep production experience with dbt and Amazon Redshift.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data modeling and production transformation experience with dbt or a comparable SQL transformation framework, including dimensional models, incremental'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Practical AWS experience with storage, ingestion, orchestration, permissions, and infrastructure as code. Experience operating Redshift or a comparable cloud'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Deep production experience with dbt and Amazon Redshift.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical AWS experience with storage, ingestion, orchestration, permissions, and infrastructure as code. Experience operating Redshift or a comparable cloud'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Lambda, Step Functions, Redshift), dbt Cloud, Amazon Bedrock (Knowledge Bases, Agents, Guardrails), and OpenSearch Serverless for vector'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: AWS (S3, Lambda, Step Functions, Redshift), dbt Cloud, Amazon Bedrock (Knowledge Bases, Agents, Guardrails), and OpenSearch Serverless for vector'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: search. CI/CD uses GitHub Actions, with Terraform and AWS CDK for infrastructure as code.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience designing, building, operating, and improving production data systems, including cloud warehouses and pipelines, using established code review,'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: and build monitoring and alerts based on business impact. Maintain code review, automated tests, isolated environments, and repeatable deployments with safe
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: processing, historical changes, and automated quality checks.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain governed data interfaces for analytics and AI applications. Define tool contracts, semantic context, access controls, and query limits'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12754662'
+  url: https://builtin.com/job/lead-data-engineer/12754662
+  scraped_date: '2026-12-05'
+  raw_file: 12754662_Crain_Communications_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T23:40:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Detroit, Michigan, USA
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c894d5bd30379f74f6f68b4f96bbaec8f57c05c8cb7bd7c88070a35d7f1b6460
+  extracted_at: '2026-12-05T13:21:53Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

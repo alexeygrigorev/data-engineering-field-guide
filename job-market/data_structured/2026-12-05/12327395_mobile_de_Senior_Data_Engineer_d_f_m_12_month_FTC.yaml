@@ -1,0 +1,226 @@
+company:
+  name: mobile.de
+  focus: online vehicle marketplace and car sales platform
+position:
+  title: Senior Data Engineer (d/f/m) - 12 month FTC
+  role_type: data_engineering
+  role_evidence:
+  - Goudata acts as an enabler for these domains. As a Senior Data Engineer, you will own the data foundations they rely on, set technical direction for the team,
+  - '- Own pipelines end to end: Design, implement, schedule, and monitor ETL/ELT pipelines for the data lake and data warehouse, following software engineering best'
+  - '- Lead the handover: Plan and execute the transition of data pipelines, models, and platform knowledge from the acquired company, including documentation,'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, models and analytics foundations for the Carwow integration
+  consumer: analysts, business stakeholders, commercial and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Strong experience building data integration pipelines, including orchestration with Airflow and transformation with dbt.'
+  - tag: modeling_and_metrics
+    evidence: '- Model data well: Build and maintain well-tested, well-documented data models with dbt to support analysts and business stakeholders.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Own pipelines end to end: Design, implement, schedule, and monitor ETL/ELT pipelines for the data lake and data warehouse, following software engineering best'
+  - tag: quality_and_reliability
+    evidence: '- Raise data quality: Define data quality standards and governance practices, identify issues early, drive resolution, and put preventive controls in place.'
+  - tag: governance_and_security
+    evidence: '- Experience with data governance and data quality frameworks.'
+  - tag: self_service_platform
+    evidence: '- Enable self-serve analytics: Build Looker explores and dashboards that business users can use independently, and train stakeholders to use them.'
+  - tag: migration
+    evidence: '- Lead the handover: Plan and execute the transition of data pipelines, models, and platform knowledge from the acquired company, including documentation,'
+  - tag: ai_assisted_coding
+    evidence: '- A habit of integrating AI coding assistants into your day-to-day engineering workflow.'
+  duties:
+  - action: own
+    object: ETL/ELT pipelines end to end
+    evidence: '- Own pipelines end to end: Design, implement, schedule, and monitor ETL/ELT pipelines for the data lake and data warehouse, following software engineering best'
+  - action: lead
+    object: data stack handover from acquired company
+    evidence: '- Lead the handover: Plan and execute the transition of data pipelines, models, and platform knowledge from the acquired company, including documentation,'
+  - action: build
+    object: dbt data models
+    evidence: '- Model data well: Build and maintain well-tested, well-documented data models with dbt to support analysts and business stakeholders.'
+  - action: define
+    object: data quality and governance standards
+    evidence: '- Raise data quality: Define data quality standards and governance practices, identify issues early, drive resolution, and put preventive controls in place.'
+  - action: optimise
+    object: BigQuery performance and cost
+    evidence: '- Optimise the platform: Manage performance and cost in BigQuery and across the data platform.'
+  - action: implement
+    object: core business metrics in dbt and Looker
+    evidence: '- Support metric definitions: Work with analysts and stakeholders to implement core business metrics in dbt and Looker, with tests and documentation, so'
+  - action: enable
+    object: self-serve Looker analytics
+    evidence: '- Enable self-serve analytics: Build Looker explores and dashboards that business users can use independently, and train stakeholders to use them.'
+  - action: pilot
+    object: AI tools and LLM-assisted workflows
+    evidence: '- Lead on AI adoption: Evaluate and pilot AI tools and LLM-assisted workflows, and shape how the team uses them in data engineering.'
+  - action: mentor
+    object: engineers in the team
+    evidence: '- Mentor: Support and grow engineers in the team, and promote best practices across the wider data community.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL, including performance tuning, and experience with relational databases and modern data warehouses.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong experience building data integration pipelines, including orchestration with Airflow and transformation with dbt.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Our platform runs on Google Cloud Platform, dbt, and Looker, the same stack Carwow uses. This makes the integration more straightforward and lets you build on
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modelling concepts, including star schema and dimensional modelling.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Strong experience building data integration pipelines, including orchestration with Airflow and transformation with dbt.'
+      alternative_group: null
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with at least some of the following: Airbyte, Kafka, Spark, or BigQuery.'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with at least some of the following: Airbyte, Kafka, Spark, or BigQuery.'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with at least some of the following: Airbyte, Kafka, Spark, or BigQuery.'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with at least some of the following: Airbyte, Kafka, Spark, or BigQuery.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Optimise the platform: Manage performance and cost in BigQuery and across the data platform.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Own pipelines end to end: Design, implement, schedule, and monitor ETL/ELT pipelines for the data lake and data warehouse, following software engineering best'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Own pipelines end to end: Design, implement, schedule, and monitor ETL/ELT pipelines for the data lake and data warehouse, following software engineering best'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our platform runs on Google Cloud Platform, dbt, and Looker, the same stack Carwow uses. This makes the integration more straightforward and lets you build on
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience with big data technologies in cloud environments, ideally Google Cloud Platform or AWS.'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with big data technologies in cloud environments, ideally Google Cloud Platform or AWS.'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Docker and CI/CD practices.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Docker and CI/CD practices.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data governance and data quality frameworks.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data governance and data quality frameworks.'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Our platform runs on Google Cloud Platform, dbt, and Looker, the same stack Carwow uses. This makes the integration more straightforward and lets you build on
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with BI tools such as Looker or Tableau, and with translating data into insights for decision-making. LookML experience is a strong plus.'
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with BI tools such as Looker or Tableau, and with translating data into insights for decision-making. LookML experience is a strong plus.'
+      alternative_group: alt3
+  - name: LookML
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with BI tools such as Looker or Tableau, and with translating data into insights for decision-making. LookML experience is a strong plus.'
+      alternative_group: null
+  - name: Hightouch
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with reverse ETL tools (e.g., Hightouch).'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (d/f/m) - 12 month FTC
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- A degree in data engineering, data science, (business) computer science, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12327395'
+  url: https://builtin.com/job/senior-data-engineer-d-f-m-12-month-ftc/12327395
+  scraped_date: '2026-12-05'
+  raw_file: 12327395_mobile_de_Senior_Data_Engineer_d_f_m_12_month_FTC.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T01:13:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 16bf6cac48a238e45cd503825f3042675f30cf8895c052f4ef7fb0bf33c2008b
+  extracted_at: '2026-12-05T13:13:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

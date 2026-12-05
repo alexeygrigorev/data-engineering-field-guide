@@ -1,0 +1,206 @@
+company:
+  name: Solirius Consulting
+  focus: Technology consultancy delivering digital transformation for public and private sector clients
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will be responsible for designing, developing, and maintaining data pipelines and systems that enable data analysis and machine learning.
+  - Develop Data Engineering solutions for our clients/projects
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, models and storage systems for client projects
+  consumer: Data scientists, analysts and client stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and maintain data ingestion and processing systems using various tools and technologies, such as SQL, NoSQL, ETL, Luigi, Airflow, Argo, etc.
+  - tag: modeling_and_metrics
+    evidence: Design and build data models, schemas to support business requirements
+  - tag: ai_ml_data
+    evidence: Preparing data for predictive and prescriptive modelling
+  - tag: quality_and_reliability
+    evidence: Data acquisition and development of data sets and improving data quality
+  - tag: client_implementation
+    evidence: Working collaboratively with the client and cross-functional teams to identify and address data-related issues and opportunities.
+  duties:
+  - action: develop
+    object: client data engineering solutions
+    evidence: Develop Data Engineering solutions for our clients/projects
+  - action: design
+    object: data models and schemas
+    evidence: Design and build data models, schemas to support business requirements
+  - action: build
+    object: ingestion and processing systems
+    evidence: Develop and maintain data ingestion and processing systems using various tools and technologies, such as SQL, NoSQL, ETL, Luigi, Airflow, Argo, etc.
+  - action: implement
+    object: data storage solutions
+    evidence: Implement data storage solutions using different types of databases, such as relational, non-relational, or cloud-based.
+  - action: improve
+    object: data quality
+    evidence: Data acquisition and development of data sets and improving data quality
+  - action: prepare
+    object: data for modelling
+    evidence: Preparing data for predictive and prescriptive modelling
+  - action: resolve
+    object: client data issues
+    evidence: Working collaboratively with the client and cross-functional teams to identify and address data-related issues and opportunities.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL and relational databases (e.g. MS SQL/Azure SQL, PostgreSQL)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: SQL and relational databases (e.g. MS SQL/Azure SQL, PostgreSQL)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: alt1
+  - name: Flask
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django, Docker
+      alternative_group: alt2
+  - name: Tornado
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django, Docker
+      alternative_group: alt2
+  - name: Django
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django, Docker
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django, Docker
+      alternative_group: null
+  - name: Luigi
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt3
+    - context: mentioned
+      evidence: such as SQL, NoSQL, ETL, Luigi, Airflow, Argo, etc.
+      alternative_group: null
+  - name: Argo
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt3
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka, etc.
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka, etc.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka, etc.
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt4
+  - name: Qlik
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt4
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Data acquisition and development of data sets and improving data quality
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '7355445'
+  url: https://builtin.com/job/data-engineer/7355445
+  scraped_date: '2026-12-05'
+  raw_file: 7355445_Solirius_Consulting_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:14:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 96417e37eb4b7e8e9cbed52917be73aff557760a6a8bf44dfa25fa2a6e0bf945
+  extracted_at: '2026-12-05T12:16:00Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

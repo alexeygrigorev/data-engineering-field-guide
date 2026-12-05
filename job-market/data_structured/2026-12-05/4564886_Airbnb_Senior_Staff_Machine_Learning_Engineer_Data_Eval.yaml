@@ -1,0 +1,121 @@
+company:
+  name: Airbnb
+  focus: Online marketplace connecting hosts and guests for stays and experiences
+position:
+  title: Senior Staff Machine Learning Engineer, Data & Eval
+  role_type: data_engineering
+  role_evidence:
+  - Develop and productionize pipelines for dataset creation, model monitoring, evaluation-at-scale, and continuous testing (pre-deploy and post-deploy).
+  - 'Design the data flywheel: instrumentation, feedback collection, data quality checks, labeling strategy, dataset versioning, and governance to support continuous improvement.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Evaluation frameworks and data flywheel pipelines for GenAI systems
+  consumer: ML, product, and operations teams improving assistive agents
+  tags:
+  - tag: ai_ml_data
+    evidence: Develop and productionize pipelines for dataset creation, model monitoring, evaluation-at-scale, and continuous testing
+  - tag: quality_and_reliability
+    evidence: Build and scale evaluation frameworks (golden sets, synthetic data, automated regressions, rubric-based grading
+  - tag: governance_and_security
+    evidence: dataset versioning, and governance to support continuous improvement
+  duties:
+  - action: define
+    object: GenAI evaluation strategy and metrics
+    evidence: Define evaluation strategy and success metrics for GenAI systems, aligning offline evaluation with online business and customer experience outcomes.
+  - action: build
+    object: evaluation frameworks
+    evidence: Build and scale evaluation frameworks (golden sets, synthetic data, automated regressions, rubric-based grading, LLM-as-judge where appropriate)
+  - action: design
+    object: data flywheel
+    evidence: 'Design the data flywheel: instrumentation, feedback collection, data quality checks, labeling strategy, dataset versioning, and governance'
+  - action: lead
+    object: cross-functional quality initiatives
+    evidence: Lead cross-functional quality initiatives across product, ops, and engineering
+  - action: productionize
+    object: dataset and evaluation pipelines
+    evidence: Develop and productionize pipelines for dataset creation, model monitoring, evaluation-at-scale, and continuous testing (pre-deploy and post-deploy).
+  - action: drive
+    object: evaluation and data infrastructure architecture
+    evidence: Drive technical decisions and architecture for evaluation and data infrastructure, balancing speed, rigor, cost, and safety.
+  skills:
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: including 2+ years of experience with GenAI/LLM systems in production
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: The team develops and enhances AI models, ML services, and tools including LLM fine-tuning and optimization, RAG/Search, LLM evaluation
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building data pipelines and quality systems (labeling workflows, dataset curation, versioning, monitoring, and governance).
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: pipelines for dataset creation, model monitoring, evaluation-at-scale
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Solid ML fundamentals and best practices (model selection, training/serving, monitoring, reliability
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: In this Senior Staff Machine Learning Engineering role
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years building, testing, and shipping ML/AI systems end-to-end
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: GenAI/LLM systems
+    requirement: required
+    evidence: including 2+ years of experience with GenAI/LLM systems in production
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 5+ years leading large, ambiguous technical initiatives as a senior IC
+  education:
+    degree: doctorate
+    requirement: required
+    experience_accepted_instead: true
+    evidence: PhD in Computer Science, Mathematics, Statistics, or related technical field (or equivalent practical experience)
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '4564886'
+  url: https://builtin.com/job/senior-staff-machine-learning-scientist/4564886
+  scraped_date: '2026-12-05'
+  raw_file: 4564886_Airbnb_Senior_Staff_Machine_Learning_Engineer_Data_Eval.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-08'
+  valid_through: '2026-09-07T00:11:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 844f9a4a4a051d13ea1ec7c737bf28891882eb43ead6d686da898678561eaa5f
+  extracted_at: '2026-12-05T12:13:51Z'
+  attempts: 1

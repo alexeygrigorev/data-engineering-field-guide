@@ -1,0 +1,154 @@
+company:
+  name: Onebridge
+  focus: global AI and data analytics consulting firm
+position:
+  title: Sr. Data Engineer - Databricks
+  role_type: data_engineering
+  role_evidence:
+  - Design, develop, and maintain robust and scalable data pipelines using Apache Spark and cloud-native data services.
+  - responsible for designing, building, and maintaining scalable data solutions that enable analytics, reporting, and data-driven decision-making
+  - Build, optimize, and support ETL and ELT workflows to enable analytics, reporting, and downstream applications.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data pipelines and datasets enabling analytics and reporting
+  consumer: analytics, engineering, and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, optimize, and support ETL and ELT workflows to enable analytics, reporting, and downstream applications.
+  - tag: warehousing_and_lakehouse
+    evidence: Implement and manage data solutions using Databricks, Delta Lake, and Unity Catalog.
+  - tag: modeling_and_metrics
+    evidence: Solid understanding of data pipeline design, ETL and ELT patterns, and data modeling concepts.
+  - tag: quality_and_reliability
+    evidence: Ensure data quality, reliability, and performance across large-scale and complex datasets.
+  - tag: governance_and_security
+    evidence: Apply data engineering best practices related to scalability, security, monitoring, and maintainability.
+  duties:
+  - action: build
+    object: scalable data pipelines
+    evidence: Design, develop, and maintain robust and scalable data pipelines using Apache Spark and cloud-native data services.
+  - action: optimize
+    object: ETL and ELT workflows
+    evidence: Build, optimize, and support ETL and ELT workflows to enable analytics, reporting, and downstream applications.
+  - action: implement
+    object: Databricks and Delta Lake solutions
+    evidence: Implement and manage data solutions using Databricks, Delta Lake, and Unity Catalog.
+  - action: ensure
+    object: data quality and reliability
+    evidence: Ensure data quality, reliability, and performance across large-scale and complex datasets.
+  - action: gather
+    object: data requirements
+    evidence: Collaborate with cross-functional teams to gather data requirements and translate them into effective technical solutions.
+  - action: apply
+    object: engineering best practices
+    evidence: Apply data engineering best practices related to scalability, security, monitoring, and maintainability.
+  - action: improve
+    object: data architecture and pipeline performance
+    evidence: Support the continuous improvement of data architecture, pipeline performance, and operational stability in a cloud environment.
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with Databricks and Apache Spark.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with Databricks and Apache Spark.
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, develop, and maintain robust and scalable data pipelines using Apache Spark and cloud-native data services.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience working with Delta Lake and Unity Catalog for data management and governance.
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience working with Delta Lake and Unity Catalog for data management and governance.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Solid understanding of data pipeline design, ETL and ELT patterns, and data modeling concepts.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Solid understanding of data pipeline design, ETL and ELT patterns, and data modeling concepts.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid understanding of data pipeline design, ETL and ELT patterns, and data modeling concepts.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data platforms such as Azure, AWS, or GCP.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data platforms such as Azure, AWS, or GCP.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud data platforms such as Azure, AWS, or GCP.
+      alternative_group: alt1
+  seniority:
+    level: senior
+    evidence: Sr. Data Engineer – Databricks
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in data engineering or a related technical role.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9350741'
+  url: https://builtin.com/job/sr-data-engineer-databricks/9350741
+  scraped_date: '2026-12-05'
+  raw_file: 9350741_Onebridge_Sr_Data_Engineer_Databricks.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:09:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a8363697bdb895515bb9632ac8ec5d99d6fc075517da6f8d2cb973f3580cb684
+  extracted_at: '2026-12-05T12:21:31Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - skill name 'Apache Spark' mapped to 'Spark'
+  - duplicate skill entry 'Spark' merged

@@ -1,0 +1,159 @@
+company:
+  name: Point72
+  focus: Global alternative investment asset management firm
+position:
+  title: Data Security Engineer
+  role_type: other
+  role_evidence:
+  - You will shape how the firm identifies, protects, and governs sensitive data across workplace and cloud environments. You will have hands-on ownership of the
+  - '- Design and operate enterprise data loss prevention controls across endpoints, email, collaboration platforms, and cloud storage'
+  - '- Administer data access governance controls that identify overexposed, stale, and sensitive data and support least-privilege remediation'
+  - '- Operate incident workflows for alert triage, user notification, security escalation, and evidence retention'
+  family: null
+  support_activity: null
+  primary_output: Enterprise data protection controls and policies securing sensitive data
+  consumer: The firm's security and compliance organization
+  tags:
+  - tag: governance_and_security
+    evidence: '- Administer data access governance controls that identify overexposed, stale, and sensitive data and support least-privilege remediation'
+  duties:
+  - action: design and operate
+    object: data loss prevention controls
+    evidence: '- Design and operate enterprise data loss prevention controls across endpoints, email, collaboration platforms, and cloud storage'
+  - action: deploy
+    object: data protection policies
+    evidence: '- Deploy data protection policies across email, file storage, collaboration platforms, and endpoint devices'
+  - action: build and maintain
+    object: classification taxonomy and labels
+    evidence: '- Build and maintain the classification taxonomy, sensitivity labels, auto-labeling rules, sensitive information types, and trainable classifiers that improve'
+  - action: administer
+    object: data access governance controls
+    evidence: '- Administer data access governance controls that identify overexposed, stale, and sensitive data and support least-privilege remediation'
+  - action: operate
+    object: incident workflows
+    evidence: '- Operate incident workflows for alert triage, user notification, security escalation, and evidence retention'
+  - action: automate
+    object: policy deployment and remediation
+    evidence: '- Automate policy deployment, reporting, and remediation through scripting and APIs'
+  - action: maintain
+    object: data protection standards and documentation
+    evidence: '- Maintain data protection standards, policy documentation, and change control for classification and data loss prevention changes'
+  skills:
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience deploying and operating data protection platforms, such as Microsoft Purview, including sensitivity labels, auto-labeling, policies,'
+      alternative_group: null
+  - name: Zscaler
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience enforcing data loss prevention through secure web gateways and cloud access security brokers, such as Zscaler, Palo Alto Networks, or Netskope'
+      alternative_group: alt1
+  - name: Palo Alto Networks
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience enforcing data loss prevention through secure web gateways and cloud access security brokers, such as Zscaler, Palo Alto Networks, or Netskope'
+      alternative_group: alt2
+  - name: Netskope
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience enforcing data loss prevention through secure web gateways and cloud access security brokers, such as Zscaler, Palo Alto Networks, or Netskope'
+      alternative_group: alt3
+  - name: Box
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience securing cloud collaboration and storage platforms, such as Box, SharePoint Online, and OneDrive, with native access policies and external sharing'
+      alternative_group: alt1
+  - name: SharePoint Online
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of productivity suite administration, such as Microsoft 365, across Exchange Online, SharePoint Online, OneDrive, and Teams'
+      alternative_group: null
+  - name: OneDrive
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of productivity suite administration, such as Microsoft 365, across Exchange Online, SharePoint Online, OneDrive, and Teams'
+      alternative_group: null
+  - name: Microsoft 365
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of productivity suite administration, such as Microsoft 365, across Exchange Online, SharePoint Online, OneDrive, and Teams'
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting ability in PowerShell or Python, including experience with platform and vendor APIs, such as Microsoft Graph'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting ability in PowerShell or Python, including experience with platform and vendor APIs, such as Microsoft Graph'
+      alternative_group: alt2
+  - name: Microsoft Graph
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Scripting ability in PowerShell or Python, including experience with platform and vendor APIs, such as Microsoft Graph'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: through verified completion and cross-team collaboration
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in security engineering, including 3+ years focused on data protection or data loss prevention'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data protection or data loss prevention
+    requirement: required
+    evidence: '- 5+ years in security engineering, including 3+ years focused on data protection or data loss prevention'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12407355'
+  url: https://builtin.com/job/data-security-engineer/12407355
+  scraped_date: '2026-12-05'
+  raw_file: 12407355_Point72_Data_Security_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-22'
+  valid_through: '2026-12-22T17:50:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0176a3f82321c4d84aeadc31e1a7513e3b04ca0b1064d8d1bf4926f44a255148
+  extracted_at: '2026-12-05T13:15:30Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,132 @@
+company:
+  name: Healthfirst, Inc
+  focus: Not-for-profit health insurance provider
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer is responsible for data acquisition strategies and integration, scripting and tools, data migrations, conversions, purging, and back-ups. The
+  - '- Finds trends in datasets and develops workflows and algorithms to make raw data useful to the enterprise'
+  - '- Develops, constructs, tests and maintains architectures'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data acquisition pipelines and data management architectures for enterprise data
+  consumer: product, financial control, analysts, business users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Designs and implements standardized data management procedures around data staging, data ingestion, data preparation, data provisioning, and data destruction'
+  - tag: quality_and_reliability
+    evidence: '- Identifies ways to improve data reliability, efficiency, and quality'
+  - tag: ai_ml_data
+    evidence: '- Prepares data for predictive and prescriptive modeling and finds hidden patterns using data'
+  - tag: migration
+    evidence: The Data Engineer is responsible for data acquisition strategies and integration, scripting and tools, data migrations, conversions, purging, and back-ups. The
+  duties:
+  - action: design
+    object: data management procedures
+    evidence: '- Designs and implements standardized data management procedures around data staging, data ingestion, data preparation, data provisioning, and data destruction'
+  - action: develop
+    object: workflows and algorithms
+    evidence: '- Finds trends in datasets and develops workflows and algorithms to make raw data useful to the enterprise'
+  - action: maintain
+    object: data architectures
+    evidence: '- Develops, constructs, tests and maintains architectures'
+  - action: ensure
+    object: quality of technical solutions
+    evidence: '- Ensures quality of technical solutions as data moves across Healthfirst environments'
+  - action: prepare
+    object: data for predictive and prescriptive modeling
+    evidence: '- Prepares data for predictive and prescriptive modeling and finds hidden patterns using data'
+  - action: create
+    object: data monitoring capabilities
+    evidence: '- Creates data monitoring capabilities for each business process and works with data consumers on updates'
+  - action: maintain
+    object: data integrity and security
+    evidence: '- Helps maintain the integrity and security of the company data'
+  - action: improve
+    object: data reliability, efficiency, and quality
+    evidence: '- Identifies ways to improve data reliability, efficiency, and quality'
+  skills:
+  - name: Alteryx
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Work experience with Alteryx'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Work experience in data programing languages such as Java or Python'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Work experience in data programing languages such as Java or Python'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with relational, graph and noSQL databases; expertise in SQL'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Hands on work with Amazon Web Services, including creating Redshift data structures, accessing them with Spectrum and storing data in S3'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands on work with Amazon Web Services, including creating Redshift data structures, accessing them with Spectrum and storing data in S3'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Hands on work with Amazon Web Services, including creating Redshift data structures, accessing them with Spectrum and storing data in S3'
+      alternative_group: null
+  - name: noSQL databases
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with relational, graph and noSQL databases; expertise in SQL'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s Degree in computer engineering or related field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11914990'
+  url: https://builtin.com/job/data-engineer/11914990
+  scraped_date: '2026-12-05'
+  raw_file: 11914990_Healthfirst_Inc_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T15:27:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Florida, USA
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e9ce727812f0d2a0395b0531cfdf675bfe1cdfd076fdea753dd55202d5161f87
+  extracted_at: '2026-12-05T13:02:07Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

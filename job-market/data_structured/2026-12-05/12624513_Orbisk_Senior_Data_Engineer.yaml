@@ -1,0 +1,185 @@
+company:
+  name: Orbisk
+  focus: AI-powered food waste monitoring for professional kitchens
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You’ll fully own our data infrastructure. You won't just be maintaining pipelines; you'll be architecting the foundation of an AI-native product. We process a
+  - '- Own the pipeline from end to end. You are the ultimate owner of Orbisk’s data infrastructure. If it involves how data is ingested, stored, processed, or'
+  - '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+  - '- Collaborate across technical boundaries. Work side-by-side with our AI specialists, Software Engineers, and Data Analysts. You provide the structural'
+  family: data_delivery
+  support_activity: null
+  primary_output: Owned data infrastructure and ELT pipelines feeding warehouses, AI training feeds and dashboards
+  consumer: AI specialists, software engineers, data analysts, customers and partners
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own the pipeline from end to end. You are the ultimate owner of Orbisk’s data infrastructure. If it involves how data is ingested, stored, processed, or'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+  - tag: streaming
+    evidence: '- Experience with Apache Beam and near real-time streaming architectures.'
+  - tag: ai_ml_data
+    evidence: 'Our data ecosystem involves multiple moving parts: edge devices pushing data, AI models requiring continuous, clean training feeds, and customer-facing'
+  - tag: governance_and_security
+    evidence: and optimize internal processes. Support building APIs and MCP servers that give customers, partners and internal tools access to our data, with proper access
+  - tag: ai_assisted_coding
+    evidence: '- You are AI-native. You don’t just build for AI; you build with it. You naturally leverage AI tools to write boilerplate, debug faster, and automate the grunt'
+  - tag: quality_and_reliability
+    evidence: '- Design and scale on GCP. Manage our data storage, processing, and orchestration on Google Cloud Platform, ensuring absolute reliability, security, and'
+  duties:
+  - action: own
+    object: data infrastructure end to end
+    evidence: '- Own the pipeline from end to end. You are the ultimate owner of Orbisk’s data infrastructure. If it involves how data is ingested, stored, processed, or'
+  - action: build
+    object: product and internal data warehouses
+    evidence: '- Architect for an AI-native future. You’ll own both product and internal data warehouses, upgrading the infrastructure so the team can securely build AI tools'
+  - action: support
+    object: data access APIs and MCP servers
+    evidence: and optimize internal processes. Support building APIs and MCP servers that give customers, partners and internal tools access to our data, with proper access
+  - action: manage
+    object: GCP storage, processing and orchestration
+    evidence: '- Design and scale on GCP. Manage our data storage, processing, and orchestration on Google Cloud Platform, ensuring absolute reliability, security, and'
+  - action: build
+    object: ELT transformations in BigQuery
+    evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+  - action: supply
+    object: data foundations for AI models and insights
+    evidence: '- Collaborate across technical boundaries. Work side-by-side with our AI specialists, Software Engineers, and Data Analysts. You provide the structural'
+  - action: automate
+    object: infrastructure as code
+    evidence: '- Automate everything. Use Terraform and containerization to ensure our infrastructure as code is clean, reproducible, and robust.'
+  - action: evaluate
+    object: new data tools and architectures
+    evidence: '- Bring the outside in. Keep Orbisk at the cutting edge of data innovation. We want you to tell us what tools, architectures, and AI integrations we should be'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+      alternative_group: null
+    - context: required
+      evidence: '- Deep, hands-on expertise with Python, SQL, and Google Cloud Platform (GCP).'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+      alternative_group: null
+    - context: required
+      evidence: '- Deep, hands-on expertise with Python, SQL, and Google Cloud Platform (GCP).'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Design and scale on GCP. Manage our data storage, processing, and orchestration on Google Cloud Platform, ensuring absolute reliability, security, and'
+      alternative_group: null
+    - context: required
+      evidence: '- Deep, hands-on expertise with Python, SQL, and Google Cloud Platform (GCP).'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong experience with API management, ELT processes, data warehousing, and specifically BigQuery.'
+      alternative_group: null
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Drive our ELT and warehousing strategy. Transform a torrent of raw data into clean, structured insights in BigQuery using Python, SQL, and Dataform.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Automate everything. Use Terraform and containerization to ensure our infrastructure as code is clean, reproducible, and robust.'
+      alternative_group: null
+    - context: required
+      evidence: '- You write clean, scalable infrastructure as code using Terraform, and you know your way around containerization (Docker/Kubernetes).'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You write clean, scalable infrastructure as code using Terraform, and you know your way around containerization (Docker/Kubernetes).'
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You write clean, scalable infrastructure as code using Terraform, and you know your way around containerization (Docker/Kubernetes).'
+      alternative_group: alt1
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Beam and near real-time streaming architectures.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with API management, ELT processes, data warehousing, and specifically BigQuery.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong experience with API management, ELT processes, data warehousing, and specifically BigQuery.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience with API management, ELT processes, data warehousing, and specifically BigQuery.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of relevant experience in data engineering, computer science, or a similar field. You’ve successfully built robust data foundations from scratch'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12624513'
+  url: https://builtin.com/job/senior-data-engineer/12624513
+  scraped_date: '2026-12-05'
+  raw_file: 12624513_Orbisk_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T04:40:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9fe02514d83be2590bf89c3a71ae163642356161bc268d3c00dd134fa2c3d28d
+  extracted_at: '2026-12-05T13:20:21Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Beam' mapped to 'Beam'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

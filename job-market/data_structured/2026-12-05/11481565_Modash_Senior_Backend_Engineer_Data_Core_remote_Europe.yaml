@@ -1,0 +1,161 @@
+company:
+  name: Modash
+  focus: Influencer marketing platform helping brands find and manage creators
+position:
+  title: Senior Backend Engineer - Data Core (remote, Europe)
+  role_type: data_engineering
+  role_evidence:
+  - Data Core isn't an internal support team. It owns the collection infrastructure that the entire Modash product (and every downstream data team) depends on.
+  - We need a senior engineer who can design resilient services, make thoughtful tradeoffs between coverage, freshness, reliability, and cost, and take
+  - You’ll build and evolve the systems that collect and maintain 400M+ creator profiles across Instagram, TikTok, and YouTube, keeping billions of data points
+  - 4. Own production, not just the code.
+  family: data_delivery
+  support_activity: null
+  primary_output: Large-scale creator data collection and maintenance systems supplying fresh profile data
+  consumer: Modash product teams, downstream data teams, and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You’ll design services that handle third-party API instability, rate limits, provider outages, platform changes, and partial failures without turning every
+  - tag: quality_and_reliability
+    evidence: '- Friday. An observability review reveals a slow coverage regression that existing alerts missed. You improve the data-quality checks so the team catches the'
+  - tag: operational_data_serving
+    evidence: fresh enough for search, analytics, APIs, and customer-facing products.
+  - tag: ai_assisted_coding
+    evidence: '- Slack, GitHub, Linear, Notion, and Cursor'
+  duties:
+  - action: build
+    object: creator profile collection systems
+    evidence: You’ll build and evolve the systems that collect and maintain 400M+ creator profiles across Instagram, TikTok, and YouTube, keeping billions of data points
+  - action: design
+    object: resilient services for unstable third-party APIs
+    evidence: You’ll design services that handle third-party API instability, rate limits, provider outages, platform changes, and partial failures without turning every
+  - action: improve
+    object: collection coverage, freshness, and cost efficiency
+    evidence: At this scale, every request, proxy call, retry, storage decision, and compute cycle matters. You’ll improve coverage and freshness while keeping the system
+  - action: own
+    object: production operation, monitoring, and safeguards
+    evidence: You’ll shape the problem, design the architecture, write and review the code, ship it, observe it, and improve it. You’ll build the monitoring and operational
+  - action: redesign
+    object: creator collection subscription system
+    evidence: '- Tuesday. Deep-focus time. You redesign part of the subscription system that decides which creators to collect, when, and how often, balancing customer value'
+  - action: improve
+    object: data-quality checks and coverage monitoring
+    evidence: '- Friday. An observability review reveals a slow coverage regression that existing alerts missed. You improve the data-quality checks so the team catches the'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- AWS, with Pulumi for infrastructure as code'
+      alternative_group: null
+  - name: Pulumi
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- AWS, with Pulumi for infrastructure as code'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- TypeScript and Node.js as the primary languages'
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- TypeScript and Node.js as the primary languages'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Aurora Limitless/Postgres for subscription and collection state'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- S3 for raw data-lake storage'
+      alternative_group: null
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: '- CloudWatch for observability and alerting'
+      alternative_group: null
+  - name: ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- ECS, SQS, Athena, and other AWS services'
+      alternative_group: null
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- ECS, SQS, Athena, and other AWS services'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- ECS, SQS, Athena, and other AWS services'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Bonus points if you’ve worked with social-media APIs, data-quality frameworks, large-scale collection systems, or freshness and coverage monitoring. Curiosity
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Bonus points if you’ve worked with social-media APIs, data-quality frameworks, large-scale collection systems, or freshness and coverage monitoring. Curiosity
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: '- Slack, GitHub, Linear, Notion, and Cursor'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Hey, I'm Andrei. I’m hiring a Senior Backend Engineer to join the Data Core team at Modash.
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11481565'
+  url: https://builtin.com/job/senior-backend-engineer-data-core-remote-europe/11481565
+  scraped_date: '2026-12-05'
+  raw_file: 11481565_Modash_Senior_Backend_Engineer_Data_Core_remote_Europe.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-02'
+  valid_through: '2026-11-01T14:58:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Bucharest, Bucharest, ROU
+  - Tallinn, Harju maakond, EST
+  - Prague, Prague, CZE
+  - Cracow, Małopolskie, POL
+  - Vilniaus miesto, Vilniaus apskritis, LTU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 09defb1b3f1a8cf1d6ca3e590f90e9681951723f4b88c125600d78eb1ccc57ea
+  extracted_at: '2026-12-05T12:55:21Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

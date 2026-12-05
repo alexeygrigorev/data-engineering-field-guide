@@ -1,0 +1,125 @@
+company:
+  name: Oddball
+  focus: Software engineering services for the federal government
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Set the technical approach for migrating data and pipelines onto the lakehouse'
+  - '- Design reusable migration pipelines using Azure Data Factory and Azure Databricks'
+  - '- Data engineering leadership on large migration or modernization programs'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated legacy warehouse data and pipelines on an Azure Databricks lakehouse
+  consumer: VA product, QA, and platform teams
+  tags:
+  - tag: migration
+    evidence: '- Set the technical approach for migrating data and pipelines onto the lakehouse'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Understanding of lakehouse and medallion architecture, including Delta'
+  - tag: quality_and_reliability
+    evidence: '- Define how source and target data are reconciled to confirm accuracy'
+  duties:
+  - action: define
+    object: migration technical approach
+    evidence: '- Set the technical approach for migrating data and pipelines onto the lakehouse'
+  - action: design
+    object: reusable migration pipelines
+    evidence: '- Design reusable migration pipelines using Azure Data Factory and Azure Databricks'
+  - action: guide
+    object: migration teams on patterns and quality gates
+    evidence: '- Guide migration teams on patterns, reconciliation, and quality gates'
+  - action: define
+    object: source-target reconciliation
+    evidence: '- Define how source and target data are reconciled to confirm accuracy'
+  - action: resolve
+    object: pipeline and performance problems
+    evidence: '- Resolve the hardest pipeline and performance problems'
+  - action: mentor
+    object: data engineers
+    evidence: '- Mentor data engineers and review their work'
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Design reusable migration pipelines using Azure Data Factory and Azure Databricks'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep experience with Databricks or Spark and Azure Data Factory'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep experience with Databricks or Spark and Azure Data Factory'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Deep experience with Databricks or Spark and Azure Data Factory'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Understanding of lakehouse and medallion architecture, including Delta'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience moving legacy ETL and data warehouse workloads to the cloud'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s Degree'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12114805'
+  url: https://builtin.com/job/lead-data-engineer/12114805
+  scraped_date: '2026-12-05'
+  raw_file: 12114805_Oddball_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T00:53:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a856efa9de1570f2f3a9008e9c206e0990d31d762ab1a203084a9b99f4bd9b70
+  extracted_at: '2026-12-05T13:06:40Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

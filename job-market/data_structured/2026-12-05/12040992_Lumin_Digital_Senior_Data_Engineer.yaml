@@ -1,0 +1,187 @@
+company:
+  name: Lumin Digital
+  focus: Cloud-native digital banking solutions for credit unions and banks
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer is responsible for designing, building, and optimizing the foundational data infrastructure and tools that support Lumin Digital’s data
+  - Design, develop, and maintain scalable, reliable, and cost-effective data platform architecture and foundational capabilities, with a primary focus on
+  - Build and optimize data pipelines, integrations, and reusable tools that streamline data processing, improve developer productivity, and accelerate delivery
+  - develop integrations, improve performance, and implement reusable tools and capabilities that enhance developer productivity. This role also contributes to
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable Databricks data platform with pipelines and reusable tooling
+  consumer: Engineering and analytics teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Databricks.
+  - tag: ingestion_and_integration
+    evidence: Build and optimize data pipelines, integrations, and reusable tools that streamline data processing, improve developer productivity, and accelerate delivery
+  - tag: quality_and_reliability
+    evidence: Monitor and optimize data platform performance, reliability, and resource utilization, identifying opportunities to improve efficiency and reduce operational
+  - tag: governance_and_security
+    evidence: Collaborate with security and engineering teams to ensure data platform solutions align with established security standards, data governance practices, and
+  - tag: self_service_platform
+    evidence: Ability to design and implement platform integrations, automation, and foundational tools that simplify development and accelerate delivery for other
+  duties:
+  - action: design and maintain
+    object: Databricks data platform architecture
+    evidence: Design, develop, and maintain scalable, reliable, and cost-effective data platform architecture and foundational capabilities, with a primary focus on
+  - action: build and optimize
+    object: data pipelines and reusable tools
+    evidence: Build and optimize data pipelines, integrations, and reusable tools that streamline data processing, improve developer productivity, and accelerate delivery
+  - action: monitor and optimize
+    object: platform performance and cost
+    evidence: Monitor and optimize data platform performance, reliability, and resource utilization, identifying opportunities to improve efficiency and reduce operational
+  - action: align
+    object: platform solutions with security and governance standards
+    evidence: Collaborate with security and engineering teams to ensure data platform solutions align with established security standards, data governance practices, and
+  - action: contribute to
+    object: technical planning and architectural decisions
+    evidence: Partner with cross-functional stakeholders to identify shared platform needs, prioritize foundational improvements, and contribute to technical planning and
+  - action: develop
+    object: platform integrations and automation for other teams
+    evidence: Ability to design and implement platform integrations, automation, and foundational tools that simplify development and accelerate delivery for other
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on Databricks experience designing, developing, administering, and maintaining scalable cloud-based data platforms.
+      alternative_group: null
+    - context: responsibility
+      evidence: Databricks.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing and maintaining solutions using Scala, Python, SQL, Apache Spark, or similar data engineering technologies.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing and maintaining solutions using Scala, Python, SQL, Apache Spark, or similar data engineering technologies.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing and maintaining solutions using Scala, Python, SQL, Apache Spark, or similar data engineering technologies.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience developing and maintaining solutions using Scala, Python, SQL, Apache Spark, or similar data engineering technologies.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud infrastructure and services, preferably AWS, with experience in Azure or Google Cloud also valued.
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working with cloud infrastructure and services, preferably AWS, with experience in Azure or Google Cloud also valued.
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working with cloud infrastructure and services, preferably AWS, with experience in Azure or Google Cloud also valued.
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Understanding of Apache Spark, Delta Lake, and data processing and storage optimization techniques.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with streaming data platforms and event-driven architectures, such as Apache Kafka or Confluent, is preferred.
+      alternative_group: alt3
+  - name: Confluent
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with streaming data platforms and event-driven architectures, such as Apache Kafka or Confluent, is preferred.
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience implementing automated infrastructure provisioning, configuration management, and deployment processes using infrastructure-as-code and CI/CD
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Understanding of infrastructure-as-code, CI/CD, and automated deployment practices.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Knowledge of data governance, security best practices, access controls, and platform reliability principles.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Knowledge of Databricks platform capabilities, including workspace administration, compute configuration, workflows, access management, monitoring, and cost
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in software engineering, data engineering, or related technical disciplines.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Databricks
+    requirement: required
+    evidence: 5+ years of hands-on Databricks experience designing, developing, administering, and maintaining scalable cloud-based data platforms.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12040992'
+  url: https://builtin.com/job/senior-data-engineer/12040992
+  scraped_date: '2026-12-05'
+  raw_file: 12040992_Lumin_Digital_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T20:22:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 56b3f0ec0c2b60ad62d831da6b535dd34870539f262b00b70f835559a232b716
+  extracted_at: '2026-12-05T13:07:43Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

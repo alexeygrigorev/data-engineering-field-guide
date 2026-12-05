@@ -1,0 +1,172 @@
+company:
+  name: Crown Agents Bank
+  focus: Cross-border FX and payments banking for emerging and frontier markets
+position:
+  title: Integration & Data Platform Engineer, Senior Analyst
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain integration solutions and cloud-native components across CAB's technology estate
+  - the team's Operational Data Store (built on Debezium, Java, Spring Boot and Aurora Serverless v2)
+  - Develop integrations with third-party systems and internal platforms using AWS services
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Integration solutions and an operational data store connecting bank systems and third parties
+  consumer: internal systems, technology and operations stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop integrations with third-party systems and internal platforms using AWS services
+  - tag: operational_data_serving
+    evidence: the team's Operational Data Store (built on Debezium, Java, Spring Boot and Aurora Serverless v2)
+  - tag: quality_and_reliability
+    evidence: Support observability and data quality monitoring using Dynatrace, investigating and helping resolve issues
+  - tag: ai_assisted_coding
+    evidence: Use AI coding assistants and LLM-assisted development practices as a routine part of day-to-day delivery
+  duties:
+  - action: build
+    object: integration solutions and cloud-native components
+    evidence: Build and maintain integration solutions and cloud-native components across CAB's technology estate
+  - action: develop
+    object: third-party and internal platform integrations
+    evidence: Develop integrations with third-party systems and internal platforms using AWS services such as ECS Fargate, SQS, MSK, S3, IAM, etc.
+  - action: write
+    object: production code and tests
+    evidence: Write production-quality code and tests, owning delivery of assigned features and integration components from design handover through to release.
+  - action: maintain
+    object: infrastructure as code and CI/CD pipelines
+    evidence: Build and maintain infrastructure as code using Terraform, and CI/CD pipelines using Git and GitHub Actions
+  - action: support
+    object: observability and data quality monitoring
+    evidence: Support observability and data quality monitoring using Dynatrace, investigating and helping resolve issues as they arise.
+  - action: use
+    object: AI coding assistants in delivery
+    evidence: Use AI coding assistants and LLM-assisted development practices as a routine part of day-to-day delivery
+  - action: translate
+    object: stakeholder requirements into software
+    evidence: Work with stakeholders across Technology and Operations to understand requirements and translate them into working software
+  - action: participate
+    object: code and design reviews
+    evidence: Take part in code reviews and design reviews, giving and receiving feedback that raises the quality of the team's work.
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands on experience with Java and Spring Boot
+      alternative_group: null
+  - name: Spring Boot
+    group: other
+    mentions:
+    - context: required
+      evidence: Hands on experience with Java and Spring Boot
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: exposure to change data capture tools such as Debezium, and to Postgres or Aurora Serverless v2, is an advantage
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: exposure to change data capture tools such as Debezium
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: and to Postgres or Aurora Serverless v2, is an advantage where these are used on a given project
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building services on AWS, with exposure to services such as ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Some experience with Terraform for infrastructure as code
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: with Git/GitHub Actions, or an equivalent, for CI/CD
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: with Git/GitHub Actions, or an equivalent, for CI/CD
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Exposure to observability tooling such as Dynatrace
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: exposure to services such as ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: exposure to services such as ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Exposure to Oracle is a minor additional plus given CAB's core banking system runs on Oracle
+      alternative_group: null
+  - name: AI coding assistants
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Interest in, or early experience using, AI coding assistants and LLM-assisted development as part of the software development lifecycle
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Integration & Data Platform Engineer, Senior Analyst
+  experience:
+  - min_years: 2
+    max_years: 3
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 2-3 years' experience delivering features and integrations hands-on within an established cloud or software engineering environment
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Engineering or a related STEM discipline, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11310396'
+  url: https://builtin.com/job/integration-data-platform-engineer-senior-analyst/11310396
+  scraped_date: '2026-12-05'
+  raw_file: 11310396_Crown_Agents_Bank_Integration_Data_Platform_Engineer_Senior_Analyst.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-22'
+  valid_through: '2026-10-22T16:31:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f753d1976997db01008f11de5f33d3413cc9b2e785f4d7d29c4078c812189b45
+  extracted_at: '2026-12-05T12:50:14Z'
+  attempts: 1

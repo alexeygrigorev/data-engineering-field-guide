@@ -1,0 +1,234 @@
+company:
+  name: Modash
+  focus: creator discovery and influencer marketing tools for brands
+position:
+  title: Senior Software Engineer - Data Search (remote, Europe)
+  role_type: data_engineering
+  role_evidence:
+  - We need a senior engineer who can work across the full retrieval system. About half the work is data pipelines and indexing, and half is retrieval, ranking and
+  - 2. Turn multimodal data into searchable intelligence.
+  - 4. Own the system end to end.
+  - '- Tuesday. Deep-focus time. You build a pipeline to generate multimodal embeddings across a large batch of creator content and test how the new representation'
+  family: data_delivery
+  support_activity: null
+  primary_output: large-scale search data pipelines and indexing powering customer creator search
+  consumer: customers using the creator search product; internal product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: We need a senior engineer who can work across the full retrieval system. About half the work is data pipelines and indexing, and half is retrieval, ranking and
+  - tag: warehousing_and_lakehouse
+    evidence: '- Built large-scale data pipelines. You''ve built or run batch pipelines over large datasets (for example Spark, Parquet, Iceberg or a data lake), and you know'
+  - tag: ai_ml_data
+    evidence: You’ll build systems that generate and use embeddings from images, video, text, and audio at massive scale, then make those signals useful in a real
+  - tag: ai_assisted_coding
+    evidence: '- Work with coding agents every day. You hand off big pieces of work to AI, check what comes back, and can explain every decision in the result. When a'
+  - tag: quality_and_reliability
+    evidence: '- Friday. You review production metrics, investigate a relevance regression, and share what you learned with the team. The fix may be in the model, the data,'
+  - tag: operational_data_serving
+    evidence: customer-facing search experience.
+  duties:
+  - action: build
+    object: large-scale batch data pipelines
+    evidence: '- Tuesday. Deep-focus time. You build a pipeline to generate multimodal embeddings across a large batch of creator content and test how the new representation'
+  - action: generate
+    object: multimodal embeddings at scale
+    evidence: You’ll build systems that generate and use embeddings from images, video, text, and audio at massive scale, then make those signals useful in a real
+  - action: improve
+    object: search retrieval and ranking quality
+    evidence: You’ll improve how customers discover creators across 400M+ profiles and billions of media files. That includes retrieval, filtering, ranking, relevance, speed,
+  - action: own
+    object: search system end to end
+    evidence: You’ll help shape the problem, gather requirements, design the architecture, write the code, release it, measure the outcome, and improve it. Senior engineers
+  - action: evaluate
+    object: models and technologies for production readiness
+    evidence: You’ll evaluate models and technologies pragmatically, understand tradeoffs around cost, latency, and quality, and move promising approaches from experiment to
+  - action: define
+    object: in-house datapoints with data-quality requirements
+    evidence: '- Wednesday. You work with Data Insights on a new in-house datapoint. Together, you agree on its definition, coverage, and data-quality requirements, then'
+  - action: investigate
+    object: production relevance regressions
+    evidence: '- Friday. You review production metrics, investigate a relevance regression, and share what you learned with the team. The fix may be in the model, the data,'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Python, TypeScript, and Node.js'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Python, TypeScript, and Node.js'
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Python, TypeScript, and Node.js'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Built large-scale data pipelines. You''ve built or run batch pipelines over large datasets (for example Spark, Parquet, Iceberg or a data lake), and you know'
+      alternative_group: alt1
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Built large-scale data pipelines. You''ve built or run batch pipelines over large datasets (for example Spark, Parquet, Iceberg or a data lake), and you know'
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- Apache Iceberg'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Airflow'
+      alternative_group: null
+  - name: Milvus
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Milvus Vector DB through Zilliz'
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Elasticsearch'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- AWS and GCP, with Pulumi for infrastructure as code'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- AWS and GCP, with Pulumi for infrastructure as code'
+      alternative_group: null
+  - name: Pulumi
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- AWS and GCP, with Pulumi for infrastructure as code'
+      alternative_group: null
+  - name: SageMaker
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: Aurora
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- SageMaker, DynamoDB, S3, Glue, Kinesis, Lambda, ECS, and Aurora'
+      alternative_group: null
+  - name: LLM batch APIs
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: '- LLM batch APIs'
+      alternative_group: null
+  - name: Vector search
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Built embedding-based search in production. You''ve worked hands-on with embeddings and vector or semantic search, and you understand how retrieval quality,'
+      alternative_group: null
+  - name: AI coding agents
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Work with coding agents every day. You hand off big pieces of work to AI, check what comes back, and can explain every decision in the result. When a'
+      alternative_group: null
+  - name: Cursor
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: '- Slack, GitHub, Linear, Notion, and Cursor'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Hey, I'm Adrian. I’m hiring a Senior Software Engineer to join the Data Search team at Modash.
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11481600'
+  url: https://builtin.com/job/senior-software-engineer-data-search-remote-europe/11481600
+  scraped_date: '2026-12-05'
+  raw_file: 11481600_Modash_Senior_Software_Engineer_Data_Search_remote_Europe.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-02'
+  valid_through: '2026-11-01T14:59:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Amsterdam, North Holland, NLD
+  - Warsaw, Masovian, POL
+  - Tallinn, Harju maakond, EST
+  - Paris, Île-de-France, FRA
+  - Prague, Prague, CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e8884d9622d1409d1a58a24d77172766e75fec37dba74fbccb7296c8f77b024c
+  extracted_at: '2026-12-05T12:57:59Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,155 @@
+company:
+  name: Airbnb
+  focus: Online marketplace connecting hosts offering stays and experiences with guests
+position:
+  title: Staff Software Engineer, Data Authoring
+  role_type: data_engineering
+  role_evidence:
+  - As a Staff Software Engineer focused on Minerva, you will own and drive high-impact workstreams end to end. You'll take ambiguous problem spaces, such as making
+  - '- Build and extend Minerva''s core services, including our query rewriting service.'
+  - '- The end-to-end data-authoring framework that cuts through pipeline boilerplate and accelerates iteration, pipeline testing, and validation.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Semantic layer and metrics platform services for internal data producers and consumers
+  consumer: Internal data producers and consumers, experimentation, BI and finance teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Minerva, Airbnb''s semantic layer & metrics platform, ensuring one definition of truth across the company.'
+  - tag: self_service_platform
+    evidence: Airbnb's Data Authoring Platform exists to turn raw data into decision-grade insight, fast, reliable, and at scale. We provide a single, paved path for 4,000+
+  - tag: quality_and_reliability
+    evidence: '- Tooling for reliability, governance, and cost-efficiency, including automated testing, anomaly detection, and right-sized materialization.'
+  - tag: operational_data_serving
+    evidence: '- Build and extend Minerva''s core services, including our query rewriting service.'
+  duties:
+  - action: build
+    object: semantic layer core services
+    evidence: '- Build and extend Minerva''s core services, including our query rewriting service.'
+  - action: extend
+    object: data authoring framework
+    evidence: '- The end-to-end data-authoring framework that cuts through pipeline boilerplate and accelerates iteration, pipeline testing, and validation.'
+  - action: own
+    object: design, testing and on-call for built systems
+    evidence: '- Own design, implementation, testing, and on-call for the systems you build.'
+  - action: scope
+    object: ambiguous cross-team problems
+    evidence: '- Take on loosely defined problems, partner with users and teams to scope them, and propose and deliver solutions.'
+  - action: track
+    object: semantic layer and database engine techniques
+    evidence: '- Track semantic layer techniques and database engine capabilities to inform priorities.'
+  - action: partner
+    object: with internal teams to improve data usability
+    evidence: '- Partner with teams across the company to make data easier to query and use.'
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep proficiency in at least one modern general-purpose language (e.g., Java, Kotlin, Scala, Go, Python, TypeScript).'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with metrics, semantic layer, BI, or analytics platforms (e.g., dbt, Tableau, Superset).'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with metrics, semantic layer, BI, or analytics platforms (e.g., dbt, Tableau, Superset).'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with metrics, semantic layer, BI, or analytics platforms (e.g., dbt, Tableau, Superset).'
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Tooling for reliability, governance, and cost-efficiency, including automated testing, anomaly detection, and right-sized materialization.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Tooling for reliability, governance, and cost-efficiency, including automated testing, anomaly detection, and right-sized materialization.'
+      alternative_group: null
+  - name: REST APIs
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Strong command of OOP, API design, and distributed systems patterns.'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data Authoring
+  experience:
+  - min_years: 9
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 9+ years of hands-on software engineering, with the majority of your time spent building and deploying production applications and services (rather than'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11600815'
+  url: https://builtin.com/job/staff-software-engineer-data-authoring/11600815
+  scraped_date: '2026-12-05'
+  raw_file: 11600815_Airbnb_Staff_Software_Engineer_Data_Authoring.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T22:11:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 96c4878fb68b4b36299e837fc8edfafec8ddb23b31d336039471bc24fe4adfb4
+  extracted_at: '2026-12-05T12:59:50Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,211 @@
+company:
+  name: Vaniam Group
+  focus: Healthcare and scientific communications agencies for oncology and hematology
+position:
+  title: Data Engineer, Enterprise Data, Analytics and Innovation
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and operate reliable ETL and ELT pipelines in Python and SQ
+  - own and evolve the foundation of our data infrastructure
+  - Lead the integration of third-party datasets, client-provided sources, and new product-generated data into Vaniam Core
+  family: data_delivery
+  support_activity: null
+  primary_output: Lakehouse pipelines, curated datasets, and data integrations serving analytics and products
+  consumer: internal stakeholders, product and innovation teams, data science, clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Maintain ingestion from transactional MySQL systems into Vaniam Core to keep production data flows seamless
+  - tag: warehousing_and_lakehouse
+    evidence: Manage ingestion into Bronze, standardization and quality in Silver, and curated serving in Gold layers
+  - tag: quality_and_reliability
+    evidence: Implement observability, data quality checks, and lineage tracking to ensure trust in all downstream datasets
+  - tag: modeling_and_metrics
+    evidence: Develop schemas, tables, and views optimized for analytics, APIs, and product use cases
+  - tag: governance_and_security
+    evidence: Apply and enforce best practices for security, privacy, compliance, and access control
+  - tag: ai_ml_data
+    evidence: Work closely with Data Science and AI colleagues to ensure engineered pipelines meet modeling and deployment requirements
+  - tag: ai_assisted_coding
+    evidence: Leverage approved AI tools to streamline routine tasks, research, content creation, analysis, and workflow management
+  duties:
+  - action: build
+    object: ETL and ELT pipelines
+    evidence: Design, build, and operate reliable ETL and ELT pipelines in Python and SQ
+  - action: manage
+    object: Medallion layer ingestion and curation
+    evidence: Manage ingestion into Bronze, standardization and quality in Silver, and curated serving in Gold layers
+  - action: maintain
+    object: MySQL ingestion flows
+    evidence: Maintain ingestion from transactional MySQL systems into Vaniam Core to keep production data flows seamless
+  - action: implement
+    object: observability, data quality, and lineage
+    evidence: Implement observability, data quality checks, and lineage tracking to ensure trust in all downstream datasets
+  - action: develop
+    object: schemas, tables, and views
+    evidence: Develop schemas, tables, and views optimized for analytics, APIs, and product use cases
+  - action: enforce
+    object: security and access controls
+    evidence: Apply and enforce best practices for security, privacy, compliance, and access control
+  - action: lead
+    object: integration of new data sources
+    evidence: Lead the integration of third-party datasets, client-provided sources, and new product-generated data into Vaniam Core
+  - action: prototype
+    object: analytics and predictive tools
+    evidence: Collaborate with the innovation team to prototype and productionize analytics, predictive features, and decision-support tools
+  - action: monitor
+    object: job, storage, and cluster performance
+    evidence: Monitor job execution, storage, and cluster performance, ensuring cost efficiency and uptime
+  - action: troubleshoot
+    object: data issues and bottlenecks
+    evidence: Troubleshoot and resolve data issues, proactively addressing bottlenecks
+  - action: conduct
+    object: code reviews and CI/CD practices
+    evidence: Conduct code reviews, enforce standards, and contribute to CI/CD practices for data pipelines
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL for data engineering
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL for data engineering
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of professional experience in data engineering, ETL, or related roles
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and operate reliable ETL and ELT pipelines in Python and SQ
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Spark or PySpark
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration (Airflow, dbt, or similar)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Workflow orchestration (Airflow, dbt, or similar)
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Containers (Docker) and Git-based version control
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Containers (Docker) and Git-based version control
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Maintain ingestion from transactional MySQL systems into Vaniam Core to keep production data flows seamless
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks and the Microsoft Azure ecosystem
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks and the Microsoft Azure ecosystem
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Expertise with Delta Lake formats, metadata management, and data catalogs
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: contribute to CI/CD practices for data pipelines
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement observability, data quality checks, and lineage tracking
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Implement observability, data quality checks, and lineage tracking
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Testing and observability frameworks
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Practical understanding of Medallion architectures and layered data design
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional experience in data engineering, ETL, or related roles
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11076792'
+  url: https://builtin.com/job/data-engineer-enterprise-data-analytics-and-innovation/11076792
+  scraped_date: '2026-12-05'
+  raw_file: 11076792_Vaniam_Group_Data_Engineer_Enterprise_Data_Analytics_and_Innovation.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-09'
+  valid_through: '2026-10-09T15:15:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 963bb32ee7923daaaaec880eceddbc86c461a25b89dd7a41d05a64cd656ac28b
+  extracted_at: '2026-12-05T12:44:14Z'
+  attempts: 1

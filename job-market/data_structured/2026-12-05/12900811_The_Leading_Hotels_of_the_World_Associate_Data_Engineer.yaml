@@ -1,0 +1,185 @@
+company:
+  name: The Leading Hotels of the World
+  focus: Membership collection of independent luxury hotels worldwide
+position:
+  title: Associate Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Associate Data Engineer will support the development and maintenance of the data infrastructure and pipelines that turn enterprise data into reliable, reusable
+  - Working alongside senior engineers and cross-functional business and technology teams, this role will build and maintain data pipelines, contribute to data
+  - '- Build, maintain, and optimize data pipelines for ingestion, transformation, and delivery.'
+  - '- Develop and maintain data models to support reporting and analytics use cases.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and data products supporting reporting and analytics
+  consumer: Business and technology teams; analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build, maintain, and optimize data pipelines for ingestion, transformation, and delivery.'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain data models to support reporting and analytics use cases.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Solid understanding of ETL/ELT processes, data modeling, and data warehousing concepts.'
+  - tag: quality_and_reliability
+    evidence: '- Implement and support data quality checks and validation processes.'
+  - tag: governance_and_security
+    evidence: '- Apply established data governance standards within data engineering workflows.'
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: '- Build, maintain, and optimize data pipelines for ingestion, transformation, and delivery.'
+  - action: develop
+    object: data models
+    evidence: '- Develop and maintain data models to support reporting and analytics use cases.'
+  - action: onboard
+    object: new data sources
+    evidence: '- Support the onboarding of new data sources.'
+  - action: write
+    object: SQL queries
+    evidence: '- Write efficient, scalable SQL queries and contribute to performance optimization.'
+  - action: monitor
+    object: pipeline reliability
+    evidence: '- Monitor and troubleshoot data pipelines to support reliability, performance, and accuracy.'
+  - action: implement
+    object: data quality checks
+    evidence: '- Implement and support data quality checks and validation processes.'
+  - action: document
+    object: data architecture and workflows
+    evidence: '- Document data architecture, pipelines, and workflows with a focus on clarity and maintainability.'
+  - action: collaborate
+    object: cross-functional data delivery
+    evidence: '- Work cross-functionally with business and technology teams to deliver timely, high-quality data.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL and working knowledge of Python or a similar language.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL and working knowledge of Python or a similar language.'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of ETL/ELT processes, data modeling, and data warehousing concepts.'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of ETL/ELT processes, data modeling, and data warehousing concepts.'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of ETL/ELT processes, data modeling, and data warehousing concepts.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one modern data platform or tool (e.g., Snowflake, BigQuery, Redshift, dbt, Airflow).'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one modern data platform or tool (e.g., Snowflake, BigQuery, Redshift, dbt, Airflow).'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one modern data platform or tool (e.g., Snowflake, BigQuery, Redshift, dbt, Airflow).'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one modern data platform or tool (e.g., Snowflake, BigQuery, Redshift, dbt, Airflow).'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with at least one modern data platform or tool (e.g., Snowflake, BigQuery, Redshift, dbt, Airflow).'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with or exposure to the AWS technology stack, including AWS Glue, Amazon S3, Amazon Redshift, and Amazon Aurora MySQL.'
+      alternative_group: null
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with or exposure to the AWS technology stack, including AWS Glue, Amazon S3, Amazon Redshift, and Amazon Aurora MySQL.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with or exposure to the AWS technology stack, including AWS Glue, Amazon S3, Amazon Redshift, and Amazon Aurora MySQL.'
+      alternative_group: null
+  - name: Amazon Aurora MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with or exposure to the AWS technology stack, including AWS Glue, Amazon S3, Amazon Redshift, and Amazon Aurora MySQL.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with or exposure to Spark.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 4
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Bachelor’s degree (BS) in Computer Science, Engineering, or related field and 2–4 years of experience in data engineering, analytics engineering, or a related'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree (BS) in Computer Science, Engineering, or related field and 2–4 years of experience in data engineering, analytics engineering, or a related'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12900811'
+  url: https://builtin.com/job/associate-data-engineer/12900811
+  scraped_date: '2026-12-05'
+  raw_file: 12900811_The_Leading_Hotels_of_the_World_Associate_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T01:21:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3898be2109789074a2bd913e79c2b99756745b814421a91fd384a0e2a418212b
+  extracted_at: '2026-12-05T13:23:51Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - seniority junior not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

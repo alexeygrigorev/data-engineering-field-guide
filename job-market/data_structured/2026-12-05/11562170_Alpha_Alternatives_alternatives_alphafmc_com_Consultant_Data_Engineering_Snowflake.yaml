@@ -1,0 +1,200 @@
+company:
+  name: Alpha Alternatives (alternatives.alphafmc.com)
+  focus: Financial services consulting firm serving asset management, insurance and alternatives industries
+position:
+  title: Consultant - Data Engineering (Snowflake)
+  role_type: data_engineering
+  role_evidence:
+  - Design, implement, and maintain data pipelines, data integration solutions, and data architecture. Additionally, expertise in Snowflake is required to ensure
+  - '- Proven experience (1-3+ years) as a Data Engineer, with recent hands-on experience in Snowflake, and experience in DBT.'
+  - to solve their unique business challenge. You’ll be playing a proactive supporting role in driving our programs forward and engaging directly with client
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Data pipelines and Snowflake-based integration solutions for insurance clients
+  consumer: Insurance industry clients and client stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+  - tag: warehousing_and_lakehouse
+    evidence: efficient and scalable data storage, processing, and analytics.
+  - tag: modeling_and_metrics
+    evidence: '- Good understanding of data engineering principles, data modeling, ETL processes, and data warehousing concepts.'
+  - tag: quality_and_reliability
+    evidence: '- Familiarity with data quality, data governance, and data lifecycle management practices.'
+  - tag: governance_and_security
+    evidence: '- Recent hands on exposure to Snowflake, including data ingestion, storage, performance optimization, and security.'
+  - tag: client_implementation
+    evidence: At least 1-3 years years of proven consulting experience at a recognized consulting firm or through an ‘in-house’ consulting / business analyst role at a
+  duties:
+  - action: build and maintain
+    object: data pipelines and integration solutions
+    evidence: Design, implement, and maintain data pipelines, data integration solutions, and data architecture. Additionally, expertise in Snowflake is required to ensure
+  - action: optimize
+    object: Snowflake storage, processing and analytics
+    evidence: efficient and scalable data storage, processing, and analytics.
+  - action: implement
+    object: data replication and transformation workflows
+    evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+  - action: apply
+    object: data modeling and ETL best practices
+    evidence: '- Good understanding of data engineering principles, data modeling, ETL processes, and data warehousing concepts.'
+  - action: analyze
+    object: client data and business challenges
+    evidence: insurance companies. Over the course of each project, you will collect and analyze data, prepare and test hypotheses, and present recommendations to the client
+  - action: present
+    object: recommendations to clients
+    evidence: insurance companies. Over the course of each project, you will collect and analyze data, prepare and test hypotheses, and present recommendations to the client
+  - action: resolve
+    object: data engineering issues
+    evidence: '- Strong problem-solving and troubleshooting abilities, with the ability to diagnose and resolve data engineering issues.'
+  - action: engage
+    object: client stakeholders
+    evidence: stakeholders to solve their business challenges.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proven experience (1-3+ years) as a Data Engineer, with recent hands-on experience in Snowflake, and experience in DBT.'
+      alternative_group: null
+    - context: responsibility
+      evidence: efficient and scalable data storage, processing, and analytics.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proven experience (1-3+ years) as a Data Engineer, with recent hands-on experience in Snowflake, and experience in DBT.'
+      alternative_group: null
+  - name: DBTLabs
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+      alternative_group: alt1
+  - name: Astronomer
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+      alternative_group: alt1
+  - name: Qlik Replicate
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+      alternative_group: null
+  - name: Qlik Compose
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Qlik Replicate, Compose, and Github, DBTLabs & Astronomer for data integration, replication, and transformation.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Solid programming skills in SQL and scripting languages (e.g., Python, PowerShell) for data manipulation and automation.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Solid programming skills in SQL and scripting languages (e.g., Python, PowerShell) for data manipulation and automation.'
+      alternative_group: alt2
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Solid programming skills in SQL and scripting languages (e.g., Python, PowerShell) for data manipulation and automation.'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud platforms, such as AWS or Azure, and working with cloud-based data solutions and services.'
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud platforms, such as AWS or Azure, and working with cloud-based data solutions and services.'
+      alternative_group: alt3
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Good understanding of data engineering principles, data modeling, ETL processes, and data warehousing concepts.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Good understanding of data engineering principles, data modeling, ETL processes, and data warehousing concepts.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data quality, data governance, and data lifecycle management practices.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data quality, data governance, and data lifecycle management practices.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 1
+    max_years: 3
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Proven experience (1-3+ years) as a Data Engineer, with recent hands-on experience in Snowflake, and experience in DBT.'
+  - min_years: 1
+    max_years: 3
+    scope: other
+    subject: null
+    requirement: required
+    evidence: At least 1-3 years years of proven consulting experience at a recognized consulting firm or through an ‘in-house’ consulting / business analyst role at a
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor’s degree in Risk Management, Business Management, Business Analytics, Economics, Engineering, or related disciplines.
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11562170'
+  url: https://builtin.com/job/consultant-data-engineering/11562170
+  scraped_date: '2026-12-05'
+  raw_file: 11562170_Alpha_Alternatives_alternatives_alphafmc_com_Consultant_Data_Engineering_Snowflake.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-07'
+  valid_through: '2026-11-06T22:20:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dfdf97b7ea2d25b378cac2366a3137e2800cf37447b5d8436ef1e7cbcdda7be6
+  extracted_at: '2026-12-05T12:56:16Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

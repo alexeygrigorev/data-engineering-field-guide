@@ -1,0 +1,207 @@
+company:
+  name: AllTrails
+  focus: Outdoor recreation app connecting people to trails and adventures
+position:
+  title: Manager, Data Engineering and Applied Data Science
+  role_type: data_engineering
+  role_evidence:
+  - This role leads a small, centralized engineering function of AllTrails that cross-functionally supports the entire business cross-functionally across separate
+  - 'This manager will be both a technical leader and a hands-on practitioner: someone who can roll up their sleeves on pipeline architecture and code reviews while'
+  - Architect, build, and maintain complex data pipelines for both batch and streaming workloads, moving data reliably to and from our data warehouse and
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data infrastructure, pipelines and MLOps capabilities serving the business
+  consumer: product, analytics, finance and marketing teams; member-facing products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Architect, build, and maintain complex data pipelines for both batch and streaming workloads, moving data reliably to and from our data warehouse and
+  - tag: warehousing_and_lakehouse
+    evidence: Extensive proficiency in transforming and governing high-volume datasets in industry-standard columnar SQL-based warehouses such as BigQuery (preferred) or
+  - tag: streaming
+    evidence: Architect, build, and maintain complex data pipelines for both batch and streaming workloads, moving data reliably to and from our data warehouse and
+  - tag: quality_and_reliability
+    evidence: Drive data governance, reliability, quality, cost-efficiency, privacy, compliance, and data access best practices across our data platform
+  - tag: governance_and_security
+    evidence: Drive data governance, reliability, quality, cost-efficiency, privacy, compliance, and data access best practices across our data platform
+  - tag: ai_ml_data
+    evidence: Own and mature the team's MLOps practice including architecture for model deployment, versioning, monitoring, drift detection, evaluation, retraining, and
+  - tag: modeling_and_metrics
+    evidence: Solid understanding of best data modeling techniques (e.g. dimensional modeling, star schema, data normalization)
+  - tag: self_service_platform
+    evidence: Champion the creation of tools to improve data and model cataloging, discoverability, documentation, and self-service to enhance overall democratization of data
+  duties:
+  - action: lead
+    object: team of data engineers and data scientists
+    evidence: Lead and support a small team of talented data engineers and applied data scientists, fostering their professional growth and ensuring high performance through
+  - action: own
+    object: data platform governance and reliability
+    evidence: Drive data governance, reliability, quality, cost-efficiency, privacy, compliance, and data access best practices across our data platform
+  - action: oversee
+    object: orchestration, transformation and production pipelines
+    evidence: Oversee the systems and processes that keep data flowing reliably across the organization, including orchestration, transformation, alerting, and production
+  - action: own
+    object: MLOps practice and model lifecycle
+    evidence: Own and mature the team's MLOps practice including architecture for model deployment, versioning, monitoring, drift detection, evaluation, retraining, and
+  - action: build
+    object: cataloging and self-service data tools
+    evidence: Champion the creation of tools to improve data and model cataloging, discoverability, documentation, and self-service to enhance overall democratization of data
+  - action: maintain
+    object: batch and streaming data pipelines
+    evidence: Architect, build, and maintain complex data pipelines for both batch and streaming workloads, moving data reliably to and from our data warehouse and
+  - action: troubleshoot
+    object: data issues and system failures
+    evidence: Troubleshoot complex data issues, performance bottlenecks, and system failures, providing timely and effective resolutions
+  - action: evaluate
+    object: new data technologies and platforms
+    evidence: Research, evaluate, and recommend new data technologies, tools, and platforms to enhance our data capabilities and improve efficiency
+  skills:
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Demonstrated, hands-on experience designing, building, and operating complex data pipelines, both batch and streaming, using tools such as Apache Airflow,
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Demonstrated, hands-on experience designing, building, and operating complex data pipelines, both batch and streaming, using tools such as Apache Airflow,
+      alternative_group: alt1
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Demonstrated, hands-on experience designing, building, and operating complex data pipelines, both batch and streaming, using tools such as Apache Airflow,
+      alternative_group: alt1
+  - name: Google Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Demonstrated, hands-on experience designing, building, and operating complex data pipelines, both batch and streaming, using tools such as Apache Airflow,
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Multiple years of experience governing data infrastructure in Google Cloud Platform
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Extensive proficiency in transforming and governing high-volume datasets in industry-standard columnar SQL-based warehouses such as BigQuery (preferred) or
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Extensive proficiency in transforming and governing high-volume datasets in industry-standard columnar SQL-based warehouses such as BigQuery (preferred) or
+      alternative_group: alt2
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Snowflake, preferably with experience in ELT tools like Dataform or dbt
+      alternative_group: alt3
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Snowflake, preferably with experience in ELT tools like Dataform or dbt
+      alternative_group: alt3
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proven expertise in leading the design, development, and maintenance of complex data pipelines using SQL and Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proven expertise in leading the design, development, and maintenance of complex data pipelines using SQL and Python
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid understanding of best data modeling techniques (e.g. dimensional modeling, star schema, data normalization)
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in containerization and orchestration technologies (e.g., Docker, Kubernetes).
+      alternative_group: alt4
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in containerization and orchestration technologies (e.g., Docker, Kubernetes).
+      alternative_group: alt4
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Direct experience leading the software development lifecycle (SDLC) and continuous integration/continuous deployment (CI/CD) practices as they apply to both
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working in a multi-cloud environment (GCP + AWS)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Skilled at managing infrastructure as code (e.g. Terraform)
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Lead and support a small team of talented data engineers and applied data scientists, fostering their professional growth and ensuring high performance through
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering or ML engineering, with at least 3+ years in managing high-performing data engineering, machine learning, and
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering or ML engineering, with at least 3+ years in managing high-performing data engineering, machine learning, and
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12254843'
+  url: https://builtin.com/job/data-science-engineering-manager/12254843
+  scraped_date: '2026-12-05'
+  raw_file: 12254843_AllTrails_Manager_Data_Engineering_and_Applied_Data_Science.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-14'
+  valid_through: '2026-12-14T02:37:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a04b9e7996b3e92684c6af9773381cfa21a86ff2ba79f1186c5998cfba26cdc2
+  extracted_at: '2026-12-05T13:12:13Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Airflow' mapped to 'Airflow'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

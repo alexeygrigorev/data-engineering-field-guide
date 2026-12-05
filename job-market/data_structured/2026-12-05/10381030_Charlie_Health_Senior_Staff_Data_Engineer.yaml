@@ -1,0 +1,192 @@
+company:
+  name: Charlie Health
+  focus: virtual behavioral health treatment for young people
+position:
+  title: Senior/Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build, release, and maintain high-quality ELT & streaming pipelines with a strong emphasis on correctness, observability, and performance
+  - Own meaningful areas of our data warehouse, Snowflake, designing well-modeled, performant schemas
+  - you'll be a key technical contributor and mentor across the team. You will build and own significant parts of our data infrastructure
+  family: data_delivery
+  support_activity: null
+  primary_output: null
+  consumer: null
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, release, and maintain high-quality ELT & streaming pipelines
+  - tag: streaming
+    evidence: We design and operate ETL pipelines, Kafka Topics, data warehouses, transformations
+  - tag: warehousing_and_lakehouse
+    evidence: Own meaningful areas of our data warehouse, Snowflake, designing well-modeled, performant schemas
+  - tag: modeling_and_metrics
+    evidence: Orchestrate complex data workflows using Dagster/Airflow and DBT
+  - tag: quality_and_reliability
+    evidence: Participate in our on-call rotation to ensure data availability and pipeline health
+  - tag: governance_and_security
+    evidence: collaborating with stakeholders to ensure data is accessible, governed, and actionable
+  - tag: ai_ml_data
+    evidence: Support analytics delivery through Hex and AI Agents
+  - tag: ai_assisted_coding
+    evidence: Experience leveraging AI tools for development
+  duties:
+  - action: build
+    object: ELT and streaming pipelines
+    evidence: Build, release, and maintain high-quality ELT & streaming pipelines with a strong emphasis on correctness, observability, and performance
+  - action: orchestrate
+    object: data workflows in Dagster/Airflow and dbt
+    evidence: Orchestrate complex data workflows using Dagster/Airflow and DBT, ensuring reliable and well-monitored execution and quality assessments
+  - action: own
+    object: Snowflake warehouse schemas and documentation
+    evidence: Own meaningful areas of our data warehouse, Snowflake, designing well-modeled, performant schemas, and maintaining clear documentation of data definitions and lineage
+  - action: resolve
+    object: critical data issues and bottlenecks
+    evidence: Resolve critical data issues independently and proactively identify and address bottlenecks before they impact downstream consumers
+  - action: contribute
+    object: architectural decisions and technical designs
+    evidence: Contribute to architectural decisions and technical design discussions, bringing well-reasoned, data-driven recommendations to the team
+  - action: support
+    object: analytics delivery via Hex and AI Agents
+    evidence: Support analytics delivery through Hex and AI Agents, collaborating with stakeholders to ensure data is accessible, governed, and actionable
+  - action: join
+    object: data on-call rotation
+    evidence: Participate in our on-call rotation to ensure data availability and pipeline health
+  - action: author
+    object: team documentation and learnings
+    evidence: Help the team level up by authoring documentation, sharing learnings, and contributing to a culture of craft and continuous improvement
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in analytical use cases of SQL, including CTEs, window functions, aggregation patterns
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python, including experience with common data engineering libraries
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build, release, and maintain high-quality ELT & streaming pipelines
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: We design and operate ETL pipelines, Kafka Topics, data warehouses, transformations, agentic skills
+      alternative_group: null
+    - context: preferred
+      evidence: Previous Experience with Kafka Streams
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate complex data workflows using Dagster/Airflow and DBT
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate complex data workflows using Dagster/Airflow and DBT
+      alternative_group: alt1
+    - context: preferred
+      evidence: Previous Experience in Airflow & Migrations
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Orchestrate complex data workflows using Dagster/Airflow and DBT
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Own meaningful areas of our data warehouse, Snowflake
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Support analytics delivery through Hex and AI Agents
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: ensuring reliable and well-monitored execution and quality assessments
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: with a strong emphasis on correctness, observability, and performance
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: maintaining clear documentation of data definitions and lineage
+      alternative_group: null
+  - name: ai_and_ml
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Support analytics delivery through Hex and AI Agents
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: We design and operate ETL pipelines, Kafka Topics, data warehouses, transformations
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior/Staff Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in Data, with at least 4 years in a Data Engineering role. 7+ years of experience in Data minimum for Staff level
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: with at least 4 years in a Data Engineering role
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Mathematics, or a related technical discipline, or equivalent practical experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10381030'
+  url: https://builtin.com/job/staff-data-engineer/10381030
+  scraped_date: '2026-12-05'
+  raw_file: 10381030_Charlie_Health_Senior_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-19'
+  valid_through: '2026-09-18T00:03:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0971d0c750b05198fc5c508b505b507d54a6ca9397b4c1311ce41cf71f8b3a3c
+  extracted_at: '2026-12-05T12:32:05Z'
+  attempts: 1

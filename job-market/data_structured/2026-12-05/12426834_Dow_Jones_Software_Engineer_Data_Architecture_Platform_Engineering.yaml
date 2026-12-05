@@ -1,0 +1,244 @@
+company:
+  name: Dow Jones
+  focus: news, business information, and data products including Dow Jones Energy offerings
+position:
+  title: Software Engineer - Data Architecture & Platform Engineering
+  role_type: data_engineering
+  role_evidence:
+  - '- Build and maintain ELT pipelines in dbt and Snowflake, orchestrated with Airflow'
+  - technical stakeholders. You will work on a modern data platform built on Snowflake, dbt, Airflow, and Python. You'll own small-to-medium features end-to-end,
+  - '- Design data models that integrate multiple sources and hold up under downstream use'
+  family: data_delivery
+  support_activity: null
+  primary_output: ELT pipelines and data models powering Dow Jones Energy products
+  consumer: analytics, product, engineering teams, and the Energy business
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Write tested SQL and Python for ingestion, transformation, validation, and delivery'
+  - tag: modeling_and_metrics
+    evidence: '- Design data models that integrate multiple sources and hold up under downstream use'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain ELT pipelines in dbt and Snowflake, orchestrated with Airflow'
+  - tag: quality_and_reliability
+    evidence: '- Monitor pipeline health - investigate issues, propose fixes, and escalate when stuck'
+  - tag: ai_assisted_coding
+    evidence: 'pitch in when the team experiments with LLM-assisted approaches to data engineering: query generation, data profiling, documentation, and pipeline debugging.'
+  duties:
+  - action: build
+    object: ELT pipelines
+    evidence: '- Build and maintain ELT pipelines in dbt and Snowflake, orchestrated with Airflow'
+  - action: write
+    object: SQL and Python for data processing
+    evidence: '- Write tested SQL and Python for ingestion, transformation, validation, and delivery'
+  - action: design
+    object: multi-source data models
+    evidence: '- Design data models that integrate multiple sources and hold up under downstream use'
+  - action: contribute
+    object: CI/CD, testing, observability, and data-quality checks
+    evidence: '- Contribute to CI/CD, testing frameworks, observability, and data-quality checks'
+  - action: monitor
+    object: pipeline health
+    evidence: '- Monitor pipeline health - investigate issues, propose fixes, and escalate when stuck'
+  - action: participate
+    object: code review, design, on-call, production support
+    evidence: '- Take part in code review, technical design, on-call rotation, and production support'
+  - action: translate
+    object: stakeholder requirements into data solutions
+    evidence: '- Translate requirements from analysts, product managers, and stakeholders into working data solutions'
+  - action: experiment
+    object: LLM-assisted data engineering approaches
+    evidence: 'pitch in when the team experiments with LLM-assisted approaches to data engineering: query generation, data profiling, documentation, and pipeline debugging.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, ideally within a cloud warehouse (Snowflake preferred; BigQuery or Redshift acceptable)'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Write tested SQL and Python for ingestion, transformation, validation, and delivery'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Working knowledge and experience with using Python for data processing, automation, or scripting'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Write tested SQL and Python for ingestion, transformation, validation, and delivery'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Exposure to modern data tooling: Airflow, dbt, or comparable orchestration and transformation frameworks'
+      alternative_group: null
+    - context: team_stack
+      evidence: technical stakeholders. You will work on a modern data platform built on Snowflake, dbt, Airflow, and Python. You'll own small-to-medium features end-to-end,
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Exposure to modern data tooling: Airflow, dbt, or comparable orchestration and transformation frameworks'
+      alternative_group: null
+    - context: team_stack
+      evidence: technical stakeholders. You will work on a modern data platform built on Snowflake, dbt, Airflow, and Python. You'll own small-to-medium features end-to-end,
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, ideally within a cloud warehouse (Snowflake preferred; BigQuery or Redshift acceptable)'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: technical stakeholders. You will work on a modern data platform built on Snowflake, dbt, Airflow, and Python. You'll own small-to-medium features end-to-end,
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, ideally within a cloud warehouse (Snowflake preferred; BigQuery or Redshift acceptable)'
+      alternative_group: alt3
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, ideally within a cloud warehouse (Snowflake preferred; BigQuery or Redshift acceptable)'
+      alternative_group: alt5
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain ELT pipelines in dbt and Snowflake, orchestrated with Airflow'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Git and a mainstream CI/CD workflow'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Git and a mainstream CI/CD workflow'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Contribute to CI/CD, testing frameworks, observability, and data-quality checks'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Tableau or another mainstream BI tool'
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- PowerShell or similar scripting'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Data governance, lineage, privacy, or access-control experience'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Data governance, lineage, privacy, or access-control experience'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud platform experience (AWS, GCP, or Azure); Terraform or another infrastructure-as-code tool; APIs'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud platform experience (AWS, GCP, or Azure); Terraform or another infrastructure-as-code tool; APIs'
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud platform experience (AWS, GCP, or Azure); Terraform or another infrastructure-as-code tool; APIs'
+      alternative_group: alt6
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud platform experience (AWS, GCP, or Azure); Terraform or another infrastructure-as-code tool; APIs'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Cloud platform experience (AWS, GCP, or Azure); Terraform or another infrastructure-as-code tool; APIs'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Postgres or another traditional RDBMS'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Contribute to CI/CD, testing frameworks, observability, and data-quality checks'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Contribute to CI/CD, testing frameworks, observability, and data-quality checks'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 1
+    max_years: 2
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 1-2 years’ relevant experience in data engineering, software engineering, or database development'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Degree in Computer Science or related discipline -OR- equivalent work experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12426834'
+  url: https://builtin.com/job/software-engineer-data-architecture-platform-engineering/12426834
+  scraped_date: '2026-12-05'
+  raw_file: 12426834_Dow_Jones_Software_Engineer_Data_Architecture_Platform_Engineering.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T00:17:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0885d25f34cb78ed8b30b6671b822b4b94fdb5f648995113464ab28c2596a982
+  extracted_at: '2026-12-05T13:16:30Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

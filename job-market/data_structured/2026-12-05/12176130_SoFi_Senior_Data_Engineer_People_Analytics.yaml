@@ -1,0 +1,184 @@
+company:
+  name: SoFi
+  focus: Next-generation financial services company and national bank
+position:
+  title: Senior Data Engineer- People Analytics
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a talented and detail-oriented Sr Data Engineer to tackle data challenges. You will design, build, and maintain critical data pipelines and
+  - '- Develop and maintain robust data pipelines and datasets.'
+  - '- Design and build production dbt models in Snowflake that integrate Workday and other People systems into well-modeled, documented datasets, including slowly'
+  - changing dimensions for People history.
+  family: data_delivery
+  support_activity: null
+  primary_output: Production People analytics pipelines, dbt models and datasets
+  consumer: People Team, people analysts, data scientists, business leaders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and operate Airflow DAGs that ingest People systems data and orchestrate dbt runs, keeping loads reliable and re-runnable.'
+  - tag: modeling_and_metrics
+    evidence: '- Design and build production dbt models in Snowflake that integrate Workday and other People systems into well-modeled, documented datasets, including slowly'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and build production dbt models in Snowflake that integrate Workday and other People systems into well-modeled, documented datasets, including slowly'
+  - tag: quality_and_reliability
+    evidence: '- Own data quality and observability: dbt tests, freshness checks, row-count validation, and monitoring so issues are caught before stakeholders see them.'
+  - tag: governance_and_security
+    evidence: '- Implement and maintain row-level security and access controls for People data, partnering with governance and security teams.'
+  - tag: ai_ml_data
+    evidence: '- Build and maintain semantic models and AI agents, held to the same modeling, access, and quality standards as our pipelines.'
+  duties:
+  - action: build
+    object: dbt models in Snowflake
+    evidence: '- Design and build production dbt models in Snowflake that integrate Workday and other People systems into well-modeled, documented datasets, including slowly'
+  - action: operate
+    object: Airflow ingestion DAGs
+    evidence: '- Build and operate Airflow DAGs that ingest People systems data and orchestrate dbt runs, keeping loads reliable and re-runnable.'
+  - action: own
+    object: data quality and observability
+    evidence: '- Own data quality and observability: dbt tests, freshness checks, row-count validation, and monitoring so issues are caught before stakeholders see them.'
+  - action: implement
+    object: row-level security and access controls
+    evidence: '- Implement and maintain row-level security and access controls for People data, partnering with governance and security teams.'
+  - action: build
+    object: semantic models and AI agents
+    evidence: '- Build and maintain semantic models and AI agents, held to the same modeling, access, and quality standards as our pipelines.'
+  - action: develop
+    object: data pipelines and datasets
+    evidence: '- Develop and maintain robust data pipelines and datasets.'
+  - action: enforce
+    object: data governance policies
+    evidence: '- Enforce data governance policies and practices to maintain data integrity, security, and compliance with relevant regulations.'
+  - action: mentor
+    object: other engineers
+    evidence: '- Mentor other engineers through code review, modeling standards, and technical guidance.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in data engineering tech stack: Python / SQL / dbt / Airflow / Gitlab .'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in data engineering tech stack: Python / SQL / dbt / Airflow / Gitlab .'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build production dbt models in Snowflake that integrate Workday and other People systems into well-modeled, documented datasets, including slowly'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and operate Airflow DAGs that ingest People systems data and orchestrate dbt runs, keeping loads reliable and re-runnable.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency in data engineering tech stack: Python / SQL / dbt / Airflow / Gitlab .'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency in relational and cloud database platforms such as Snowflake, Redshift, or GCP'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency in relational and cloud database platforms such as Snowflake, Redshift, or GCP'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency in relational and cloud database platforms such as Snowflake, Redshift, or GCP'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure high standards in ETL/ELT operations, data quality, and pipeline reliability.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure high standards in ETL/ELT operations, data quality, and pipeline reliability.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Thorough knowledge of data modeling, database design, data architecture principles, data operations, and CI/CD.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Thorough knowledge of data modeling, database design, data architecture principles, data operations, and CI/CD.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own data quality and observability: dbt tests, freshness checks, row-count validation, and monitoring so issues are caught before stakeholders see them.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Enforce data governance policies and practices to maintain data integrity, security, and compliance with relevant regulations.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own data quality and observability: dbt tests, freshness checks, row-count validation, and monitoring so issues are caught before stakeholders see them.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer- People Analytics
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in data engineering and analytics technical strategy.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- A bachelor''s degree in Computer Science, Data Science, Engineering, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12176130'
+  url: https://builtin.com/job/senior-data-engineer-people-analytics/12176130
+  scraped_date: '2026-12-05'
+  raw_file: 12176130_SoFi_Senior_Data_Engineer_People_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T03:04:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 15d999e201a2a3e199127e1fcc2f426b7fe0e2f3b6dfbf3ebac3451511182454
+  extracted_at: '2026-12-05T13:08:03Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

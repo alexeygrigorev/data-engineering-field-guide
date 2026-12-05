@@ -1,0 +1,160 @@
+company:
+  name: Harvey
+  focus: AI platform for legal and professional services
+position:
+  title: Senior Analytics Engineer, Product
+  role_type: data_engineering
+  role_evidence:
+  - Design and build scalable data models and pipelines using dbt to transform raw data into clean, reliable assets that power company-wide analytics and decision-making.
+  - Own the product event tracking strategy, including event naming conventions, property schemas, identity resolution, sessionization, versioning, deprecation, and documentation standards.
+  family: data_delivery
+  support_activity: null
+  primary_output: Product event data models, pipelines, and semantic layer for analytics
+  consumer: Product, GTM, Finance, and executive stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define and implement a robust semantic layer (e.g. LookML/Omni/Other) that standardizes key business metrics, dimensions, and data products
+  - tag: ingestion_and_integration
+    evidence: Partner with Product Managers, Engineers, and Data teams to design tracking plans for new product surfaces
+  - tag: quality_and_reliability
+    evidence: champion best practices in testing and documentation
+  - tag: governance_and_security
+    evidence: You’ll define the structure, taxonomy, governance, and modeling patterns for product event data
+  duties:
+  - action: build
+    object: dbt data models and pipelines
+    evidence: Design and build scalable data models and pipelines using dbt to transform raw data into clean, reliable assets
+  - action: implement
+    object: semantic layer
+    evidence: Define and implement a robust semantic layer (e.g. LookML/Omni/Other) that standardizes key business metrics, dimensions, and data products
+  - action: design
+    object: event tracking plans
+    evidence: Partner with Product Managers, Engineers, and Data teams to design tracking plans for new product surfaces
+  - action: own
+    object: product event tracking strategy
+    evidence: Own the product event tracking strategy, including event naming conventions, property schemas, identity resolution, sessionization, versioning, deprecation, and documentation standards
+  - action: establish
+    object: data modeling standards
+    evidence: Establish and champion data modeling standards and best practices, guiding the organization in how to model data
+  - action: deliver
+    object: dashboards and analytical tools
+    evidence: Partner cross-functionally with Product, GTM, Finance, and the Exec Team to deliver intuitive, consistent dashboards and analytical tools
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, dbt, Python, Snowflake.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, dbt, Python, Snowflake.
+      alternative_group: null
+    - context: responsibility
+      evidence: Design and build scalable data models and pipelines using dbt
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, dbt, Python, Snowflake.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, dbt, Python, Snowflake.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience managing data warehouse (preferably Snowflake)
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with modern BI tools like (Looker/Omni, or similar).
+      alternative_group: alt1
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with modern BI tools like (Looker/Omni, or similar).
+      alternative_group: alt1
+  - name: GitHub
+    group: other
+    mentions:
+    - context: required
+      evidence: Strong familiarity with version control (GitHub), CI/CD, and modern development workflows.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong familiarity with version control (GitHub), CI/CD, and modern development workflows.
+      alternative_group: null
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with product analytics tools (Mixpanel, Segment, Amplitude)
+      alternative_group: alt2
+  - name: Segment
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with product analytics tools (Mixpanel, Segment, Amplitude)
+      alternative_group: alt2
+  - name: Amplitude
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with product analytics tools (Mixpanel, Segment, Amplitude)
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience modeling high-volume, semi-structured product event data, including JSON payloads, nested properties, user/account identifiers, sessions, funnels, cohorts, and behavioral metrics.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer, Product
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in Analytics Engineering, Data Engineering, Data Science, or similar field.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10516078'
+  url: https://builtin.com/job/senior-analytics-engineer-product/10516078
+  scraped_date: '2026-12-05'
+  raw_file: 10516078_Harvey_Senior_Analytics_Engineer_Product.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:46:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: da9ecdebbad6776ee5c9537a48b1ce9db779d6dfe7c14dde5634595a63d74d7c
+  extracted_at: '2026-12-05T12:34:45Z'
+  attempts: 2

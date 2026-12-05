@@ -1,0 +1,194 @@
+company:
+  name: Attain Finance
+  focus: Consumer credit lender offering financial services across the U.S. and Canada
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Principal Data Engineer is a hands-on technical leader responsible for shaping and improving Attain Finance's data architecture and engineering practices.
+  - '- Data engineering: Lead the design and hands-on implementation of complex data pipelines, integration patterns, data models, and orchestration frameworks'
+  - '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+  family: mixed
+  support_activity: null
+  primary_output: Modernized data architecture, data pipelines, and reusable engineering practices
+  consumer: business stakeholders, Data Engineering, Software Engineering, BI, Cloud, and Security teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Data engineering: Lead the design and hands-on implementation of complex data pipelines, integration patterns, data models, and orchestration frameworks'
+  - tag: modeling_and_metrics
+    evidence: boundaries, and integration requirements. Translate these into appropriate data models and architectural solutions.
+  - tag: warehousing_and_lakehouse
+    evidence: across Snowflake, AWS, and Airflow.
+  - tag: quality_and_reliability
+    evidence: '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+  - tag: governance_and_security
+    evidence: '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+  - tag: migration
+    evidence: '- Experience modernizing legacy data architectures or implementing domain-oriented data architectures.'
+  - tag: ai_assisted_coding
+    evidence: '- Experience applying AI-assisted tools to data engineering workflows.'
+  duties:
+  - action: evaluate
+    object: existing data architecture and improvement gaps
+    evidence: '- Architecture and technical direction: Proactively evaluate the existing data architecture, identify gaps and improvement opportunities, and propose solutions'
+  - action: provide
+    object: architectural guidance and design reviews
+    evidence: '- Solution architecture: Provide architectural guidance and design reviews across projects, ensuring solutions follow consistent engineering principles and'
+  - action: translate
+    object: business processes into data models and solutions
+    evidence: '- Business and domain architecture: Partner with business stakeholders and Software Engineering to understand business processes, data domains, ownership'
+  - action: lead
+    object: data pipelines, integration patterns, and orchestration frameworks
+    evidence: '- Data engineering: Lead the design and hands-on implementation of complex data pipelines, integration patterns, data models, and orchestration frameworks'
+  - action: design
+    object: reusable data quality, testing, and lineage practices
+    evidence: '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+  - action: improve
+    object: platform performance, cost, observability, and CI/CD
+    evidence: '- Platform reliability and efficiency: Identify and lead improvements in performance, cost, observability, CI/CD, deployment automation, and operational'
+  - action: mentor
+    object: engineers and reusable engineering standards
+    evidence: '- Technical leadership: Drive technical initiatives from proposal through implementation, build alignment across teams, mentor engineers, and establish reusable'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: across Snowflake, AWS, and Airflow.
+      alternative_group: null
+    - context: required
+      evidence: '- Advanced hands-on experience with Snowflake, SQL, Python, and Apache Airflow, including data modeling, pipeline development, performance optimization, and'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: across Snowflake, AWS, and Airflow.
+      alternative_group: null
+    - context: required
+      evidence: '- Experience designing data integration and cloud-based data architectures, including AWS services.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: across Snowflake, AWS, and Airflow.
+      alternative_group: null
+    - context: required
+      evidence: '- Advanced hands-on experience with Snowflake, SQL, Python, and Apache Airflow, including data modeling, pipeline development, performance optimization, and'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced hands-on experience with Snowflake, SQL, Python, and Apache Airflow, including data modeling, pipeline development, performance optimization, and'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced hands-on experience with Snowflake, SQL, Python, and Apache Airflow, including data modeling, pipeline development, performance optimization, and'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Advanced hands-on experience with Snowflake, SQL, Python, and Apache Airflow, including data modeling, pipeline development, performance optimization, and'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Platform reliability and efficiency: Identify and lead improvements in performance, cost, observability, CI/CD, deployment automation, and operational'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong understanding of data quality, metadata, lineage, security, automated testing, CI/CD, and Infrastructure as Code.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Data quality and governance: Design and implement reusable practices for automated data quality, testing, metadata, lineage, data access, and security.'
+      alternative_group: null
+  - name: Infrastructure as Code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data quality, metadata, lineage, security, automated testing, CI/CD, and Infrastructure as Code.'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL Server, PostgreSQL, change data capture (CDC), or event-driven architectures.'
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL Server, PostgreSQL, change data capture (CDC), or event-driven architectures.'
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL Server, PostgreSQL, change data capture (CDC), or event-driven architectures.'
+      alternative_group: alt1
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data catalogs, data contracts, semantic layers, or data observability.'
+      alternative_group: null
+  - name: ai_assisted_coding
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience applying AI-assisted tools to data engineering workflows.'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: The Principal Data Engineer is a hands-on technical leader responsible for shaping and improving Attain Finance's data architecture and engineering practices.
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience in data engineering, data architecture, or data platform development, including technical leadership of complex production systems.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Data Engineering, Information Technology, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11970925'
+  url: https://builtin.com/job/principal-data-engineer/11970925
+  scraped_date: '2026-12-05'
+  raw_file: 11970925_Attain_Finance_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T19:21:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6c0725e0456c070f492c0f4d88ffb78ac922d8c2d1635ac1236e2c17a5c1002b
+  extracted_at: '2026-12-05T13:04:30Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

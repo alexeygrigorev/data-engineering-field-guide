@@ -1,0 +1,259 @@
+company:
+  name: Crypto.com
+  focus: Global cryptocurrency trading and financial services platform
+position:
+  title: Trading Analytics Developer, Quantitative Trading
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+  - Design and build unified analytics engine designed for processing large-scale data using Apache Spark and related tools
+  - Design, build, and operate internal AI platforms serving multiple trading teams
+  family: data_delivery
+  support_activity: null
+  primary_output: Streaming and batch trading data pipelines and analytics models serving quant trading teams
+  consumer: trading teams, quantitative analysts
+  tags:
+  - tag: streaming
+    evidence: Kafka, Flink, and event processing in production environments
+  - tag: ingestion_and_integration
+    evidence: Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+  - tag: modeling_and_metrics
+    evidence: Develop and optimize analytical data models for time-series, financial metrics, and trading activity
+  - tag: quality_and_reliability
+    evidence: Create comprehensive monitoring for data quality, freshness, and pipeline reliability
+  - tag: ai_ml_data
+    evidence: Build reusable AI tooling including standardized RAG pipelines, prompt management, and self-service workflows
+  - tag: self_service_platform
+    evidence: Build reusable AI tooling including standardized RAG pipelines, prompt management, and self-service workflows
+  duties:
+  - action: build
+    object: batch and streaming data pipelines
+    evidence: Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+  - action: build
+    object: large-scale analytics engine
+    evidence: Design and build unified analytics engine designed for processing large-scale data using Apache Spark and related tools
+  - action: develop
+    object: analytical data models
+    evidence: Develop and optimize analytical data models for time-series, financial metrics, and trading activity
+  - action: manage
+    object: analytical databases
+    evidence: Implement and manage analytical databases (ClickHouse, MongoDB, BigQuery, Snowflake, or similar) with cost-aware architecture
+  - action: build
+    object: idempotent pipelines with backfill
+    evidence: Build idempotent data pipelines with robust backfill and reconciliation capabilities
+  - action: create
+    object: data quality monitoring
+    evidence: Create comprehensive monitoring for data quality, freshness, and pipeline reliability
+  - action: operate
+    object: internal AI platforms
+    evidence: Design, build, and operate internal AI platforms serving multiple trading teams
+  - action: build
+    object: RAG pipelines and AI tooling
+    evidence: Build reusable AI tooling including standardized RAG pipelines, prompt management, and self-service workflows
+  - action: maintain
+    object: AI agent systems
+    evidence: Create and maintain agent systems using modern frameworks (LangGraph, A2A, MCP) with focus on controllability and auditability
+  - action: implement
+    object: trading metrics
+    evidence: Metric design and implementation for trading analytics (PnL, risk, balance and trade reconciliation, backfill and performance tuning)
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years production experience with both Python and Java in high-performance environments
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years production experience with both Python and Java in high-performance environments
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL with window functions and query optimization
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design and build unified analytics engine designed for processing large-scale data using Apache Spark and related tools
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Implement and manage analytical databases (ClickHouse, MongoDB, BigQuery, Snowflake, or similar)
+      alternative_group: alt1
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Implement and manage analytical databases (ClickHouse, MongoDB, BigQuery, Snowflake, or similar)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Implement and manage analytical databases (ClickHouse, MongoDB, BigQuery, Snowflake, or similar)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Implement and manage analytical databases (ClickHouse, MongoDB, BigQuery, Snowflake, or similar)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data workflow and messaging orchestration (Airflow, Jenkins, AMPS etc.)
+      alternative_group: alt2
+  - name: Jenkins
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with data workflow and messaging orchestration (Airflow, Jenkins, AMPS etc.)
+      alternative_group: alt2
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Time-series data visualization with Grafana, TradingView, web-based interactive dashboards and BI tools etc.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience with AWS cloud services and Kubernetes orchestration
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience with AWS cloud services and Kubernetes orchestration
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Expertise in Linux, Github, and modern CI/CD practices
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Expertise in Linux, Github, and modern CI/CD practices
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Understanding of market data, data subscription using Rest API / Web Socket
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Create comprehensive monitoring for data quality, freshness, and pipeline reliability
+      alternative_group: null
+  - name: LangGraph
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Create and maintain agent systems using modern frameworks (LangGraph, A2A, MCP)
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: RAG pipeline architecture and optimization techniques
+      alternative_group: null
+  - name: LLMOps
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: LLMOps practices including model lifecycle and prompt management
+      alternative_group: null
+  - name: A2A
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with AI agent frameworks in production settings like A2A and MCP
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with AI agent frameworks in production settings like A2A and MCP
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Expertise in Linux, Github, and modern CI/CD practices
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python and Java
+    requirement: required
+    evidence: 5+ years production experience with both Python and Java in high-performance environments
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11184255'
+  url: https://builtin.com/job/trading-analytics-developer-quantitative-trading/11184255
+  scraped_date: '2026-12-05'
+  raw_file: 11184255_Crypto_com_Trading_Analytics_Developer_Quantitative_Trading.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-15'
+  valid_through: '2026-10-15T14:57:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  - Los Angeles, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a7c3fc81f4a8109b629874162b219cc9e7c207c4469415ba5f2e8f379d4c4c1d
+  extracted_at: '2026-12-05T12:46:26Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

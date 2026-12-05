@@ -1,0 +1,194 @@
+company:
+  name: BetterUp
+  focus: Coaching platform for human transformation and employee development
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - BetterUp is looking for a Senior Analytics Engineer with experience building data modeling systems within a modern data stack, supported by intelligent data
+  - Architect, build and maintain efficient and reliable data products (dbt models, pipelines, Looker explores, visualizations, etc.) that enable data driven
+  - Build and maintain ELT pipelines from source systems to data warehouses.
+  family: data_delivery
+  support_activity: null
+  primary_output: dbt data models, ELT pipelines, and Looker BI products
+  consumer: business decision makers and end users of self-service analytics
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Expertise with data modeling and ETL/ELT (dbt preferred, pipeline development a plus)
+  - tag: warehousing_and_lakehouse
+    evidence: Advanced SQL skills with 5+ years of deep experience with Snowflake or similar DB
+  - tag: ingestion_and_integration
+    evidence: Build and maintain ELT pipelines from source systems to data warehouses.
+  - tag: quality_and_reliability
+    evidence: Build scalable AI-powered systems, such as intelligent pipeline monitoring, automated data quality checks, and AI-assisted development, that change how
+  - tag: governance_and_security
+    evidence: Contribute towards a robust data security strategy protecting sensitive information and content.
+  - tag: ai_ml_data
+    evidence: 'Architect domain-level AI reinvention: identify the highest-leverage AI opportunities in how we build and scale our data products, secure the resources to test'
+  - tag: ai_assisted_coding
+    evidence: Hands-on experience using AI tools in your development workflow (e.g., Claude Code, Cursor, AI-assisted dbt and SQL development)
+  duties:
+  - action: build and maintain
+    object: dbt models and data products
+    evidence: Architect, build and maintain efficient and reliable data products (dbt models, pipelines, Looker explores, visualizations, etc.) that enable data driven
+  - action: build and maintain
+    object: ELT pipelines to warehouses
+    evidence: Build and maintain ELT pipelines from source systems to data warehouses.
+  - action: deliver
+    object: self-service business intelligence
+    evidence: Influence strategy and drive execution of our analytical roadmap delivering self-service business intelligence at scale.
+  - action: mentor
+    object: other engineers
+    evidence: Provide leadership and mentorship to other engineers fostering collaboration, knowledge sharing and a high bar for quality.
+  - action: drive
+    object: data discoverability, observability and lineage practices
+    evidence: Improve end users trust and confidence by driving best practices with regards to data discoverability, observability, lineage and stewardship.
+  - action: contribute to
+    object: data security strategy
+    evidence: Contribute towards a robust data security strategy protecting sensitive information and content.
+  - action: build
+    object: AI-powered pipeline monitoring and data quality systems
+    evidence: Build scalable AI-powered systems, such as intelligent pipeline monitoring, automated data quality checks, and AI-assisted development, that change how
+  - action: establish
+    object: AI usage governance frameworks
+    evidence: Establish governance frameworks and best practices for responsible AI usage at scale within the analytics function
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills with 5+ years of deep experience with Snowflake or similar DB
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills with 5+ years of deep experience with Snowflake or similar DB
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise with data modeling and ETL/ELT (dbt preferred, pipeline development a plus)
+      alternative_group: null
+    - context: responsibility
+      evidence: Architect, build and maintain efficient and reliable data products (dbt models, pipelines, Looker explores, visualizations, etc.) that enable data driven
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise with data modeling and ETL/ELT (dbt preferred, pipeline development a plus)
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise with data modeling and ETL/ELT (dbt preferred, pipeline development a plus)
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Seasoned developer (5+ years) within a modern business intelligence tool (Looker preferred)
+      alternative_group: null
+    - context: responsibility
+      evidence: Architect, build and maintain efficient and reliable data products (dbt models, pipelines, Looker explores, visualizations, etc.) that enable data driven
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise with data modeling and ETL/ELT (dbt preferred, pipeline development a plus)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience applying software engineering principles (testing, version control, code reviews, CI/CD, etc.) in your working process, to scale analytical
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build scalable AI-powered systems, such as intelligent pipeline monitoring, automated data quality checks, and AI-assisted development, that change how
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish governance frameworks and best practices for responsible AI usage at scale within the analytics function
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Improve end users trust and confidence by driving best practices with regards to data discoverability, observability, lineage and stewardship.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Improve end users trust and confidence by driving best practices with regards to data discoverability, observability, lineage and stewardship.
+      alternative_group: null
+  - name: AI-assisted development
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience using AI tools in your development workflow (e.g., Claude Code, Cursor, AI-assisted dbt and SQL development)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Minimum 5+ years of relevant experience in data engineering and/or analytics engineering
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Snowflake
+    requirement: required
+    evidence: Advanced SQL skills with 5+ years of deep experience with Snowflake or similar DB
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Looker
+    requirement: required
+    evidence: Seasoned developer (5+ years) within a modern business intelligence tool (Looker preferred)
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11824852'
+  url: https://builtin.com/job/senior-analytics-engineer/11824852
+  scraped_date: '2026-12-05'
+  raw_file: 11824852_BetterUp_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T00:21:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Austin, Texas, USA
+  - New York, New York, USA
+  - Arlington, Virginia, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8938078b3927c3ef2366226d3053e7128b914957f49c8404753d1aa76474cf90
+  extracted_at: '2026-12-05T13:00:58Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

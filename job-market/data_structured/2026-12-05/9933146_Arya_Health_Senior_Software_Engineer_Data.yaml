@@ -1,0 +1,205 @@
+company:
+  name: Arya Health
+  focus: Workforce platform software for customers
+position:
+  title: Senior Software Engineer, Data
+  role_type: data_engineering
+  role_evidence:
+  - Architect, build, and maintain ETL/ELT pipelines using Airbyte, Dagster, or similar frameworks.
+  - As a senior member of the engineering team, you’ll lead data projects end-to-end
+  - Fully own a subset of data integrations from development through monitoring.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Customer integrations and data pipelines delivering reliable data into the platform
+  consumer: Internal platform and customer-facing teams serving customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Integrate with REST, GraphQL, and file-based APIs, as well as RPA workflows.
+  - tag: warehousing_and_lakehouse
+    evidence: Optimize Postgres queries and schemas for performance at scale.
+  - tag: quality_and_reliability
+    evidence: Implement monitoring and alerting to ensure data quality and availability.
+  - tag: client_implementation
+    evidence: Deploy an RPA-based integration into production for a customer with limited API access.
+  duties:
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Architect, build, and maintain ETL/ELT pipelines using Airbyte, Dagster, or similar frameworks.
+  - action: integrate
+    object: customer systems via APIs and RPA
+    evidence: Integrate with REST, GraphQL, and file-based APIs, as well as RPA workflows.
+  - action: optimize
+    object: Postgres queries and schemas
+    evidence: Optimize Postgres queries and schemas for performance at scale.
+  - action: implement
+    object: monitoring and alerting
+    evidence: Implement monitoring and alerting to ensure data quality and availability.
+  - action: document
+    object: integration patterns
+    evidence: Document integration patterns and help evolve our data platform architecture.
+  - action: mentor
+    object: other engineers
+    evidence: Provide technical leadership and mentorship to other engineers working on data systems.
+  - action: join
+    object: customer onboarding calls
+    evidence: Participate in customer onboarding calls to understand integration pain points.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert in SQL and proficient with Postgres optimization.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Expert in SQL and proficient with Postgres optimization.
+      alternative_group: null
+    - context: team_stack
+      evidence: Access to and understanding of existing Airbyte/Dagster pipelines, Postgres schemas, and RPA workflows.
+      alternative_group: null
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Airbyte, Dagster, or similar tools.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Architect, build, and maintain ETL/ELT pipelines using Airbyte, Dagster, or similar frameworks.
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Airbyte, Dagster, or similar tools.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Architect, build, and maintain ETL/ELT pipelines using Airbyte, Dagster, or similar frameworks.
+      alternative_group: alt3
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Node.js or Python.
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Node.js or Python.
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Integrate with REST, GraphQL, and file-based APIs, as well as RPA workflows.
+      alternative_group: null
+  - name: GraphQL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Integrate with REST, GraphQL, and file-based APIs, as well as RPA workflows.
+      alternative_group: null
+  - name: RPA
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with RPA tools (e.g., UiPath, Automation Anywhere, Blue Prism) a strong plus.
+      alternative_group: null
+  - name: UiPath
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with RPA tools (e.g., UiPath, Automation Anywhere, Blue Prism) a strong plus.
+      alternative_group: alt4
+  - name: Automation Anywhere
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with RPA tools (e.g., UiPath, Automation Anywhere, Blue Prism) a strong plus.
+      alternative_group: alt4
+  - name: Blue Prism
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with RPA tools (e.g., UiPath, Automation Anywhere, Blue Prism) a strong plus.
+      alternative_group: alt4
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with CI/CD pipelines and cloud environments (GCP preferred).
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with CI/CD pipelines and cloud environments (GCP preferred).
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming data systems (Kafka, Pub/Sub).
+      alternative_group: alt5
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming data systems (Kafka, Pub/Sub).
+      alternative_group: alt5
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Architect, build, and maintain ETL/ELT pipelines using Airbyte, Dagster, or similar frameworks.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Exposure to data governance or compliance in regulated industries.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in software engineering with a focus on data systems or backend integrations.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9933146'
+  url: https://builtin.com/job/senior-software-engineer-data/9933146
+  scraped_date: '2026-12-05'
+  raw_file: 9933146_Arya_Health_Senior_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:13:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6e7051ce16130559cfa678c5df0e9e769accabab246a651bf5e80543022e4c2e
+  extracted_at: '2026-12-05T12:45:42Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'

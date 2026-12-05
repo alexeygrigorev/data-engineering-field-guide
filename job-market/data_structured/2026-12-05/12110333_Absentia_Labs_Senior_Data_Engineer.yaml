@@ -1,0 +1,189 @@
+company:
+  name: Absentia Labs
+  focus: data and intelligence infrastructure for biomedical discovery
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Senior Data Engineer
+  - As a Senior Data Engineer, you will own the design and evolution of Absentia Labs’ biomedical data platform. You will operate with a high degree of autonomy,
+  - Architect and lead the design of end-to-end data systems for large-scale biomedical datasets (chemical, biological, toxicology, omics, assay, clinical, and
+  - Design pipelines that support both batch and streaming access for ML training, evaluation, and inference.
+  family: data_delivery
+  support_activity: null
+  primary_output: biomedical data platform and pipelines serving ML-ready scientific datasets
+  consumer: ML engineers, scientists, product teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define and evolve schema-driven data models that reconcile noisy, semi-structured, and heterogeneous sources into coherent, interoperable representations.
+  - tag: quality_and_reliability
+    evidence: Establish best practices for data quality, validation, provenance, lineage, and versioning suitable for scientific and ML workflows.
+  - tag: warehousing_and_lakehouse
+    evidence: Build and maintain cloud-native data infrastructure (data lakes, warehouses, object storage, streaming systems) with an emphasis on scalability and reliability.
+  - tag: streaming
+    evidence: Design pipelines that support both batch and streaming access for ML training, evaluation, and inference.
+  - tag: ai_ml_data
+    evidence: Design pipelines that support both batch and streaming access for ML training, evaluation, and inference.
+  - tag: governance_and_security
+    evidence: Establish best practices for data quality, validation, provenance, lineage, and versioning suitable for scientific and ML workflows.
+  duties:
+  - action: architect
+    object: biomedical data systems
+    evidence: Architect and lead the design of end-to-end data systems for large-scale biomedical datasets (chemical, biological, toxicology, omics, assay, clinical, and
+  - action: define
+    object: schema-driven data models
+    evidence: Define and evolve schema-driven data models that reconcile noisy, semi-structured, and heterogeneous sources into coherent, interoperable representations.
+  - action: establish
+    object: data quality and lineage practices
+    evidence: Establish best practices for data quality, validation, provenance, lineage, and versioning suitable for scientific and ML workflows.
+  - action: build
+    object: cloud-native data infrastructure
+    evidence: Build and maintain cloud-native data infrastructure (data lakes, warehouses, object storage, streaming systems) with an emphasis on scalability and reliability.
+  - action: design
+    object: batch and streaming ML pipelines
+    evidence: Design pipelines that support both batch and streaming access for ML training, evaluation, and inference.
+  - action: partner
+    object: with ML engineers and scientists
+    evidence: Partner closely with ML engineers, scientists, and product leads to translate research needs into durable data abstractions.
+  - action: provide
+    object: technical leadership and mentorship
+    evidence: Provide technical leadership through design reviews, architectural guidance, and mentorship of other engineers.
+  - action: address
+    object: data integrity and scalability risks
+    evidence: Identify and proactively address systemic risks in data integrity, scalability, and operational complexity.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and data-centric software engineering practices.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud platforms (AWS, GCP, or Azure), including storage, compute, and security primitives.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud platforms (AWS, GCP, or Azure), including storage, compute, and security primitives.
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud platforms (AWS, GCP, or Azure), including storage, compute, and security primitives.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with distributed data processing and orchestration systems (e.g., Spark, Beam, Ray, Airflow, Dagster).
+      alternative_group: alt2
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with distributed data processing and orchestration systems (e.g., Spark, Beam, Ray, Airflow, Dagster).
+      alternative_group: alt2
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with distributed data processing and orchestration systems (e.g., Spark, Beam, Ray, Airflow, Dagster).
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with distributed data processing and orchestration systems (e.g., Spark, Beam, Ray, Airflow, Dagster).
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with distributed data processing and orchestration systems (e.g., Spark, Beam, Ray, Airflow, Dagster).
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming platforms (Kafka, Pub/Sub, Kinesis).
+      alternative_group: alt3
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming platforms (Kafka, Pub/Sub, Kinesis).
+      alternative_group: alt3
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming platforms (Kafka, Pub/Sub, Kinesis).
+      alternative_group: alt3
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and systems experience (Terraform, Docker, Kubernetes).
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and systems experience (Terraform, Docker, Kubernetes).
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and systems experience (Terraform, Docker, Kubernetes).
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering, platform engineering, or ML infrastructure roles, with clear ownership of production systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12110333'
+  url: https://builtin.com/job/senior-data-engineer/12110333
+  scraped_date: '2026-12-05'
+  raw_file: 12110333_Absentia_Labs_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T21:38:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Austin, Texas, USA
+  - Seattle, Washington, USA
+  - San Jose, California, USA
+  - Boston, Massachusetts, USA
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 67e2d3991a6295855d0878a0ef3db8e378741d74a70de6d5614efccaf8a7fcee
+  extracted_at: '2026-12-05T13:06:51Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

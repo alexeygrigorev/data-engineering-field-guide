@@ -1,5 +1,33 @@
 # Skills Employers Name
 
+## Requirements in the Job Descriptions
+
+I counted skills in the 408 data engineering ads with an end date on December 5, 2026 or later. Some skills are required on their own. If an ad asks for Python or Scala, each language goes in the options column. The full table includes skills employers prefer and tools they use on the job. [Skill counts](../analysis/current/output/2026-12-05/llm_skill_contexts.csv)
+
+| Skill | Standalone requirement | Accepted option in a requirement |
+|---|---:|---:|
+| SQL | 279 (68%) | 10 |
+| Python | 202 (50%) | 63 |
+| Data Modeling | 157 (38%) | 1 |
+| CI/CD | 127 (31%) | 1 |
+| Git | 91 (22%) | 2 |
+| Data Quality | 87 (21%) | 0 |
+| ETL | 86 (21%) | 11 |
+| dbt | 71 (17%) | 22 |
+| AWS | 65 (16%) | 46 |
+| Airflow | 36 (9%) | 35 |
+| Apache Spark | 41 (10%) | 30 |
+| Databricks | 42 (10%) | 42 |
+| Snowflake | 37 (9%) | 50 |
+| Google Cloud | 13 (3%) | 39 |
+| Microsoft Azure | 33 (8%) | 40 |
+
+SQL was a standalone requirement in 279 postings. Python was a standalone requirement in 202 and one accepted option in 63. The Huzzle ad gives a concrete example. It asks for SQL and accepts Python, Java or Scala for the programming requirement. [Huzzle](https://builtin.com/job/data-engineer/12126482)
+
+In data delivery, 198 of 256 ads required SQL on its own and 54 required dbt. Of the 92 shared data platform ads, 37 required SQL on its own, 17 required Kubernetes and 16 required Terraform. [Counts by family](../analysis/current/output/2026-12-05/llm_skill_contexts.csv)
+
+## Keyword Baseline
+
 I counted the tools and practices that data engineering postings name. The postings come from Built In on December 5, 2026, for New York, London, Berlin and Amsterdam. The search returned 2,406 distinct posting IDs before title screening. After screening, 851 individual-contributor postings with readable text remained.
 
 Two sets of postings appear on this page. The headline figures use the 324 postings whose listed end date was December 5 or later. The other 527 of the 851 had an end date in the past, though Built In still served them. A listed end date doesn't prove that an employer is still hiring. Figures for all 851 are marked as such.
@@ -11,7 +39,7 @@ The counts follow four rules:
 - A mention with neither marker is unspecified, and I never move it into either group
 - In the full snapshot, 82.3% of 8,178 tool mentions have a mandatory or preferred label
 
-## Languages and Cloud
+### Languages and Cloud
 
 Within the 324 postings inside their listed dates:
 
@@ -24,7 +52,7 @@ Within the 324 postings inside their listed dates:
 
 In all 851 postings, Python appears in 75.4% and SQL in 68.4%. Java (13.3%) and Scala (9.4%) are named far less often.
 
-## Processing and Orchestration
+### Processing and Orchestration
 
 Within the same 324 postings:
 
@@ -38,7 +66,7 @@ Within the same 324 postings:
 
 Job ads can offer several alternatives in the same requirement. A tool named as one option still counts, even if the employer would accept another.
 
-## Practices
+### Practices
 
 Postings spend as much space on how work is done as on the tools.
 
@@ -52,13 +80,13 @@ Within the 324 postings:
 - Testing: 128 (39.5%)
 - Real-time and streaming: 121 (37.3%)
 
-## AI in Data Engineering Postings
+### AI in Data Engineering Postings
 
 The broad "artificial intelligence" keyword group appears in 222 of 324 postings (68.5%) and is mandatory in 93 (28.7%). It covers many kinds of mention, from a company description to a duty. Narrower groups are smaller. AI agents appear in 70 postings (21.6%), LLMs in 48 (14.8%) and machine learning in 106 (32.7%).
 
 These shares count mentions. They don't show that the work consists of building AI features. The [earlier study](../archive/README.md) read a few postings where AI means daily use of coding assistants. In a few others it means preparing governed data for AI agents. Those are different skills, and the keyword counts don't separate them.
 
-## Years of Experience
+### Years of Experience
 
 Of the 324 postings, 204 state a minimum number of years and 120 (37.0%) state none.
 
@@ -71,7 +99,7 @@ The split across all 324:
 
 The table is [experience_years_date_valid.csv](../analysis/current/output/2026-12-05/experience_years_date_valid.csv).
 
-## Tables to Check
+### Tables to Check
 
 Each of these files has the denominator and a 95% interval for every row:
 

@@ -1,0 +1,134 @@
+company:
+  name: Camber
+  focus: Software to improve healthcare quality and accessibility for clinicians
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and build a platform that is reliable, observable, and scalable.
+  - Proven success building and scaling data pipelines, platform, and infrastructure
+  - Drive the strategy behind our data architecture and tooling.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable, reliable data platform and pipelines for company data
+  consumer: Engineers, analysts, product, and reporting teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: open-source data tools (e.g. Spark, Iceberg, Kafka, dbt, etc.)
+  - tag: quality_and_reliability
+    evidence: Design and build a platform that is reliable, observable, and scalable.
+  - tag: self_service_platform
+    evidence: Drive the strategy behind our data architecture and tooling.
+  duties:
+  - action: build
+    object: reliable scalable data platform
+    evidence: Design and build a platform that is reliable, observable, and scalable.
+  - action: drive
+    object: data architecture and tooling strategy
+    evidence: Drive the strategy behind our data architecture and tooling.
+  - action: collaborate
+    object: with product, reporting, and platform teams
+    evidence: Collaborate across the company with product, reporting, and platform teams to deliver the right data at the right time.
+  - action: mentor
+    object: other engineers and best practices
+    evidence: Level up the organization by mentoring other engineers, establishing best practices, and contributing to a high-trust culture.
+  - action: deliver
+    object: incremental improvements in ambiguous areas
+    evidence: Deliver incremental improvements, especially when things feel ambiguous or messy
+  - action: determine
+    object: internal teams' data tooling needs
+    evidence: You can drive communication and prioritization with other internal teams to determine their data tooling needs.
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Deep knowledge of AWS and open-source data tools
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: open-source data tools (e.g. Spark, Iceberg, Kafka, dbt, etc.)
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: open-source data tools (e.g. Spark, Iceberg, Kafka, dbt, etc.)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: open-source data tools (e.g. Spark, Iceberg, Kafka, dbt, etc.)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: open-source data tools (e.g. Spark, Iceberg, Kafka, dbt, etc.)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Proficiency in Python, SQL, and infrastructure-as-code (Terraform preferred).
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Proficiency in Python, SQL, and infrastructure-as-code (Terraform preferred).
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: infrastructure-as-code (Terraform preferred)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: mentioned
+      evidence: maintain compliance with HIPAA security regulations
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 6+ years of experience in data engineering or adjacent backend roles
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8665690'
+  url: https://builtin.com/job/senior-data-engineer/8665690
+  scraped_date: '2026-12-05'
+  raw_file: 8665690_Camber_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-08'
+  valid_through: '2026-09-07T00:16:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 938f767dd61d0cd4bf9e1b519a9ab363a622916016396b565fd9a547924b6816
+  extracted_at: '2026-12-05T12:18:54Z'
+  attempts: 1

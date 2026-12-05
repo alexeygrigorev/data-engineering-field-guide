@@ -1,0 +1,163 @@
+company:
+  name: Whatnot
+  focus: Live shopping marketplace operating across North America and Europe
+position:
+  title: Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - '- Define technical direction and lead development of critical data platform systems that power next-generation capabilities at Whatnot'
+  - '- Lead the buildout and evolution of our Flink platform, helping drive stream processing from early platform investment to production-ready usage across the'
+  - '- Design scalable, reliable, multi-tenant streaming infrastructure rather than simply building pipelines on top of an existing platform.'
+  - '- Experience building multi-tenant or end-to-end streaming infrastructure that supports multiple teams or production use cases.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Multi-tenant streaming data platform services for real-time processing
+  consumer: product, platform, ML, and data teams across the company
+  tags:
+  - tag: streaming
+    evidence: '- Lead the buildout and evolution of our Flink platform, helping drive stream processing from early platform investment to production-ready usage across the'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Expertise in managing cloud data stores (Snowflake, BigQuery, Redshift, etc.) for processing and serving data products'
+  - tag: self_service_platform
+    evidence: '- Design scalable, reliable, multi-tenant streaming infrastructure rather than simply building pipelines on top of an existing platform.'
+  - tag: quality_and_reliability
+    evidence: '- Own core platform concerns including scalability, performance, reliability, SLOs, and operational excellence for stream processing systems.'
+  - tag: ai_ml_data
+    evidence: '- Build high-quality systems that support real-time analytics, event-driven applications, and machine learning infrastructure needs across Whatnot.'
+  duties:
+  - action: lead development of
+    object: data platform systems
+    evidence: '- Define technical direction and lead development of critical data platform systems that power next-generation capabilities at Whatnot'
+  - action: build and evolve
+    object: Flink stream processing platform
+    evidence: '- Lead the buildout and evolution of our Flink platform, helping drive stream processing from early platform investment to production-ready usage across the'
+  - action: design
+    object: multi-tenant streaming infrastructure
+    evidence: '- Design scalable, reliable, multi-tenant streaming infrastructure rather than simply building pipelines on top of an existing platform.'
+  - action: own
+    object: scalability, reliability and SLOs of stream systems
+    evidence: '- Own core platform concerns including scalability, performance, reliability, SLOs, and operational excellence for stream processing systems.'
+  - action: support
+    object: real-time analytics and ML infrastructure
+    evidence: '- Build high-quality systems that support real-time analytics, event-driven applications, and machine learning infrastructure needs across Whatnot.'
+  - action: decide
+    object: data systems integration architecture
+    evidence: '- Make key decisions about how data systems should be integrated across Whatnot, and then partner cross-functionally to bring that architecture to life'
+  - action: operate
+    object: monitoring, alerting and incident management
+    evidence: '- Strong experience supporting operational systems to ensure uptime, reliability, and maintainability, including monitoring, alerting, and incident management'
+  skills:
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Lead the buildout and evolution of our Flink platform, helping drive stream processing from early platform investment to production-ready usage across the'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong experience with streaming data systems such as Kafka, Flink, or Pulsar, with particular strength in building or evolving the platform layer itself -'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong experience with streaming data systems such as Kafka, Flink, or Pulsar, with particular strength in building or evolving the platform layer itself -'
+      alternative_group: alt1
+  - name: Pulsar
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong experience with streaming data systems such as Kafka, Flink, or Pulsar, with particular strength in building or evolving the platform layer itself -'
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expertise in managing cloud data stores (Snowflake, BigQuery, Redshift, etc.) for processing and serving data products'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expertise in managing cloud data stores (Snowflake, BigQuery, Redshift, etc.) for processing and serving data products'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expertise in managing cloud data stores (Snowflake, BigQuery, Redshift, etc.) for processing and serving data products'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience managing cloud technologies (AWS or Google Cloud) and comfort with infrastructure-as-code approaches (for example, Terraform)'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience managing cloud technologies (AWS or Google Cloud) and comfort with infrastructure-as-code approaches (for example, Terraform)'
+      alternative_group: alt2
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience managing cloud technologies (AWS or Google Cloud) and comfort with infrastructure-as-code approaches (for example, Terraform)'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in at least one server-side programming language (preferably Python), common algorithms and data structures, and software design principles'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong experience supporting operational systems to ensure uptime, reliability, and maintainability, including monitoring, alerting, and incident management'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 'As our next Software Engineer, Data Platform, you should have 5+ years of experience, plus:'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12315342'
+  url: https://builtin.com/job/software-engineer-data-platform/12315342
+  scraped_date: '2026-12-05'
+  raw_file: 12315342_Whatnot_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T23:17:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Seattle, Washington, USA
+  - New York, New York, USA
+  - Los Angeles, California, USA
+  - San Francisco, California, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 931c5acfea6aee2d31fb42f031c715332ca5232469521ec0a7c227687cda14cb
+  extracted_at: '2026-12-05T13:12:58Z'
+  attempts: 1
+  normalization_notes:
+  - duplicate skill entry 'Flink' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

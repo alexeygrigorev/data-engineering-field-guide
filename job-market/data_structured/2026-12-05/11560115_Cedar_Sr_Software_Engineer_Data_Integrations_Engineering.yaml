@@ -1,0 +1,220 @@
+company:
+  name: Cedar
+  focus: Healthcare payments and billing platform for providers and payers
+position:
+  title: Sr. Software Engineer (Data & Integrations Engineering)
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a seasoned Sr. Software Engineer to join our Data & Integrations Engineering team on the Integrations Engineering squad to integrate with new
+  - This team owns implementations, migration, and live integration support for the flagship Cedar Pay product. You will be partnering closely with Data &
+  - '- Lead the design, implementation, and evolution of the interfaces that connect live integration data to the rest of Cedar.'
+  - understandable and consumable across the company.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Client system integrations and data pipelines feeding the Cedar Pay product
+  consumer: Internal Cedar teams and live healthcare provider clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: client systems and enhance the integrations of our live clients.
+  - tag: migration
+    evidence: This team owns implementations, migration, and live integration support for the flagship Cedar Pay product. You will be partnering closely with Data &
+  - tag: quality_and_reliability
+    evidence: '- Apply rigorous software engineering practices to the data domain, including version control, automated testing (unit/integration), CI/CD, and structured'
+  - tag: client_implementation
+    evidence: This team owns implementations, migration, and live integration support for the flagship Cedar Pay product. You will be partnering closely with Data &
+  - tag: governance_and_security
+    evidence: strategic investments in our core data pipelines through data semantics, 835 processing, and data catalog and lineage.
+  - tag: ai_ml_data
+    evidence: '- Technical expertise across the data ecosystem: storage, query and ETL orchestration technology; governance and quality; analytics, visualization, and AI/ML'
+  duties:
+  - action: lead design of
+    object: interfaces connecting live integration data
+    evidence: '- Lead the design, implementation, and evolution of the interfaces that connect live integration data to the rest of Cedar.'
+  - action: deliver
+    object: tools and data abstractions for internal users
+    evidence: understandable and consumable across the company.
+  - action: enhance
+    object: integrations for existing live clients
+    evidence: '- Support our existing live clients by implementing strategic enhancements to their integrations.'
+  - action: mentor
+    object: team coding standards and best practices
+    evidence: '- Act as a technical mentor for the team, establishing coding standards and best practices for our evolving data platform.'
+  - action: improve
+    object: quality and scalability of provider data integrations
+    evidence: '- Collaborate closely with delivery engineering teams on mechanisms to improve the quality, speed and scalability of data integration with healthcare providers.'
+  - action: apply
+    object: software engineering practices to the data domain
+    evidence: '- Apply rigorous software engineering practices to the data domain, including version control, automated testing (unit/integration), CI/CD, and structured'
+  - action: build
+    object: data semantics, 835 processing, catalog and lineage
+    evidence: strategic investments in our core data pipelines through data semantics, 835 processing, and data catalog and lineage.
+  - action: drive
+    object: scalability into data tools and processes
+    evidence: '- Continuously drive scalability into data tools, processes and engineering practices in order to reduce implementation and analytic timelines, customer'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Comfort with Python/Django'
+      alternative_group: null
+  - name: Django
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Comfort with Python/Django'
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Healthcare Interoperability Standards such as HL7/FHIR, X12, etc.'
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Healthcare Interoperability Standards such as HL7/FHIR, X12, etc.'
+      alternative_group: null
+  - name: X12
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Healthcare Interoperability Standards such as HL7/FHIR, X12, etc.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiar with data engineering paradigms like ETL, ELT, Medallion Architecture, and Data Mesh, and can reason between them.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiar with data engineering paradigms like ETL, ELT, Medallion Architecture, and Data Mesh, and can reason between them.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: SQLAlchemy
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data engineering tools like dbt, Snowflake, Apache Airflow, Dagster, SQL Alchemy, Fivetran, and Kafka.'
+      alternative_group: null
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Kotlin and Go.'
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Kotlin and Go.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Apply rigorous software engineering practices to the data domain, including version control, automated testing (unit/integration), CI/CD, and structured'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: logging/observability.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Technical expertise across the data ecosystem: storage, query and ETL orchestration technology; governance and quality; analytics, visualization, and AI/ML'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Technical expertise across the data ecosystem: storage, query and ETL orchestration technology; governance and quality; analytics, visualization, and AI/ML'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: strategic investments in our core data pipelines through data semantics, 835 processing, and data catalog and lineage.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are seeking a seasoned Sr. Software Engineer to join our Data & Integrations Engineering team on the Integrations Engineering squad to integrate with new
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of professional software development experience, ideally in data/system integrations roles.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11560115'
+  url: https://builtin.com/job/sr-software-engineer-data-integrations-engineering/11560115
+  scraped_date: '2026-12-05'
+  raw_file: 11560115_Cedar_Sr_Software_Engineer_Data_Integrations_Engineering.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-07'
+  valid_through: '2026-11-06T20:32:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2848b3de0698bed5545f011a17f73e14187a065388f890ac8b51664591eff116
+  extracted_at: '2026-12-05T12:56:13Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

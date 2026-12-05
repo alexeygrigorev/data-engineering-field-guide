@@ -1,0 +1,180 @@
+company:
+  name: Telefónica Tech
+  focus: Technology services provider offering cloud, data, AI, and security solutions
+position:
+  title: Senior Data Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - the Senior Data Analytics Engineer is responsible for designing, building, and continuously improving analytics data products across the full platform lifecycle
+  - Design and build ingestion pipelines across a variety of sources using ADF and Databricks orchestration patterns
+  - Build and optimise data transformations in Databricks, including fact/dimension modelling for data marts
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Analytics data products: ingestion pipelines, data models, and semantic models'
+  consumer: Business stakeholders, data product owners, and reporting/BI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and build ingestion pipelines across a variety of sources using ADF and Databricks orchestration patterns
+  - tag: modeling_and_metrics
+    evidence: Build and optimise data transformations in Databricks, including fact/dimension modelling for data marts
+  - tag: warehousing_and_lakehouse
+    evidence: 'Data warehouse and data mart modeling: fact/dimension design, slowly changing dimensions, schema evolution'
+  - tag: quality_and_reliability
+    evidence: Automated data testing, observability, and troubleshooting of orchestration runs
+  - tag: governance_and_security
+    evidence: Designing and maintaining a business data ontology with canonical entities, relationships, and shared vocabulary
+  duties:
+  - action: build
+    object: ingestion pipelines
+    evidence: Design and build ingestion pipelines across a variety of sources using ADF and Databricks orchestration patterns
+  - action: build
+    object: data transformations and data marts
+    evidence: Build and optimise data transformations in Databricks, including fact/dimension modelling for data marts
+  - action: implement
+    object: metadata-driven engineering practices
+    evidence: Implement metadata-driven engineering practices that use platform contracts and orchestration metadata to improve consistency, reusability, and scale
+  - action: evolve
+    object: semantic models
+    evidence: Partner with data product owners and reporting teams to evolve semantic models and ensure curated data aligns with reporting requirements
+  - action: support
+    object: CI/CD delivery across environments
+    evidence: Support CI/CD delivery across environments, and participate in release hardening
+  - action: maintain
+    object: business data ontology
+    evidence: Designing and maintaining a business data ontology with canonical entities, relationships, and shared vocabulary
+  - action: lead
+    object: a small engineering team
+    evidence: This role leads a small engineering team, with accountability for their day-to-day output, growth, and ways of working
+  - action: gather
+    object: business requirements
+    evidence: Facilitate requirements-gathering conversations and workshops, asking the right questions to uncover underlying needs rather than surface-level requests
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python, PySpark, Spark SQL, SQL (T-SQL), Delta Lake patterns
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Python, PySpark, Spark SQL, SQL (T-SQL), Delta Lake patterns
+      alternative_group: null
+  - name: Spark SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python, PySpark, Spark SQL, SQL (T-SQL), Delta Lake patterns
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python, PySpark, Spark SQL, SQL (T-SQL), Delta Lake patterns
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Python, PySpark, Spark SQL, SQL (T-SQL), Delta Lake patterns
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Databricks notebooks and workflows; Azure Data Factory pipelines
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Databricks notebooks and workflows; Azure Data Factory pipelines
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Power BI / Fabric semantic model and report delivery workflows
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Power BI / Fabric semantic model and report delivery workflows
+      alternative_group: alt1
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Azure DevOps pipelines (YAML); multi-environment deployment practices
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Git-based collaboration, PR workflows, and code review standards
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Azure DevOps pipelines (YAML); multi-environment deployment practices
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Data warehouse and data mart modeling: fact/dimension design, slowly changing dimensions, schema evolution'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Data quality discipline: designs for validation, testability, lineage awareness, and predictable operational behaviour'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Documentation of data contracts, lineage, and platform standards
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Microsoft: Top 3 Service Providers, Azure Expert Status, Fastrack & Inner Circle Partner'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: As a senior member of the team, this role also carries responsibility for leading a small group of engineers
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '10313744'
+  url: https://builtin.com/job/senior-data-analytics-engineer/10313744
+  scraped_date: '2026-12-05'
+  raw_file: 10313744_Telefonica_Tech_Senior_Data_Analytics_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-17'
+  valid_through: '2026-09-16T00:03:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 119e9362fc6cbfedef86e5aa88822dfa2fc355b2bebee5e218646261d5cef18d
+  extracted_at: '2026-12-05T12:30:53Z'
+  attempts: 2

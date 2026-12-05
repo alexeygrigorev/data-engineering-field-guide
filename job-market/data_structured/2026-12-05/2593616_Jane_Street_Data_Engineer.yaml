@@ -1,0 +1,98 @@
+company:
+  name: Jane Street
+  focus: Proprietary trading firm using data to understand markets
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - build pipelines that ingest and transform external data
+  - turn messy, real-world datasets into reliable inputs for research and trading
+  - you'll own your work from end to end
+  family: data_delivery
+  support_activity: null
+  primary_output: Pipelines that ingest and transform external datasets into clean inputs
+  consumer: Trading desks and researchers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: build pipelines that ingest and transform external data
+  - tag: quality_and_reliability
+    evidence: turn messy, real-world datasets into reliable inputs for research and trading
+  - tag: modeling_and_metrics
+    evidence: figure out what data means and how best to represent it
+  duties:
+  - action: build
+    object: ingestion and transformation pipelines for external data
+    evidence: build pipelines that ingest and transform external data
+  - action: identify
+    object: data needs of trading desks
+    evidence: work closely with trading desks to identify Jane Street's data needs
+  - action: evaluate
+    object: candidate external datasets
+    evidence: evaluate datasets
+  - action: model
+    object: data representation and semantics
+    evidence: figure out what data means and how best to represent it
+  - action: investigate
+    object: unfamiliar datasets
+    evidence: the detective work required to make sense of unfamiliar datasets
+  - action: build
+    object: internal tools and software
+    evidence: We build our own tools and software when needed, so you'll also help shape the systems you use every day
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Have strong programming skills in any language (Python a plus)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient with SQL or DataFrame libraries like pandas or Polars
+      alternative_group: alt1
+  - name: pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficient with SQL or DataFrame libraries like pandas or Polars
+      alternative_group: alt1
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficient with SQL or DataFrame libraries like pandas or Polars
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '2593616'
+  url: https://builtin.com/job/data-engineer/2593616
+  scraped_date: '2026-12-05'
+  raw_file: 2593616_Jane_Street_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:12:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 36797faf202630d16de1cb4c8f197d03b98ef8a89411619a7c0720c877b5b1ee
+  extracted_at: '2026-12-05T12:12:22Z'
+  attempts: 3

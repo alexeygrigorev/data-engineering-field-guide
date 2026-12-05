@@ -1,0 +1,197 @@
+company:
+  name: CrowdStrike
+  focus: cybersecurity platform stopping breaches
+position:
+  title: Software Engineer II, Data Platform (Hybrid, London)
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Software Engineer II (Data) to join our Data Engineering team. In this role, you will design, build, and maintain scalable data pipelines
+  - and backend services that ingest, process, and replay massive volumes of security telemetry. You will work closely with senior engineers to implement robust
+  - data architecture, optimize Spark job and query performance, and ensure high reliability across our distributed data systems.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable pipelines and backend services processing security telemetry
+  consumer: internal teams relying on security telemetry workflows
+  tags:
+  - tag: streaming
+    evidence: '- Work with distributed messaging systems such as Kafka to handle real-time streaming data flows.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Implement data modeling, partitioning, and storage optimization across data lake table formats and columnar/analytical stores (e.g., Apache Iceberg, Parquet,'
+  - tag: ingestion_and_integration
+    evidence: We are looking for a Software Engineer II (Data) to join our Data Engineering team. In this role, you will design, build, and maintain scalable data pipelines
+  - tag: quality_and_reliability
+    evidence: '- Write unit, integration, and performance tests to guarantee pipeline stability, scalability, and data accuracy.'
+  - tag: ai_ml_data
+    evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+  duties:
+  - action: build
+    object: Spark/Flink processing and replay pipelines
+    evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+  - action: implement
+    object: backend microservices and APIs
+    evidence: '- Implement scalable backend microservices and REST/gRPC APIs with guidance from senior engineers to support self-service data workflows.'
+  - action: handle
+    object: real-time streaming data flows
+    evidence: '- Work with distributed messaging systems such as Kafka to handle real-time streaming data flows.'
+  - action: optimize
+    object: data lake storage and partitioning
+    evidence: '- Implement data modeling, partitioning, and storage optimization across data lake table formats and columnar/analytical stores (e.g., Apache Iceberg, Parquet,'
+  - action: write
+    object: unit, integration and performance tests
+    evidence: '- Write unit, integration, and performance tests to guarantee pipeline stability, scalability, and data accuracy.'
+  - action: participate in
+    object: code reviews and CI/CD deployment
+    evidence: '- Participate in team code reviews, CI/CD deployment pipelines, and operational monitoring/alerting using tools like Grafana and Prometheus.'
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Mandatory Must-Have: Hands-on production experience designing, building, and tuning large-scale data pipelines using Apache Spark or Apache Flink (PySpark,'
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Mandatory Must-Have: Hands-on production experience designing, building, and tuning large-scale data pipelines using Apache Spark or Apache Flink (PySpark,'
+      alternative_group: alt1
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+      alternative_group: alt3
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and tune high-throughput Apache Spark or Flink data processing and replay pipelines (using Python/PySpark, Java, or Scala) handling massive'
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Work with distributed messaging systems such as Kafka to handle real-time streaming data flows.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Implement scalable backend microservices and REST/gRPC APIs with guidance from senior engineers to support self-service data workflows.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Big Data & Storage Ecosystem: Practical experience with distributed streaming and data lake technologies including Kafka, Apache Iceberg (or Delta Lake/Hive),'
+      alternative_group: alt4
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Big Data & Storage Ecosystem: Practical experience with distributed streaming and data lake technologies including Kafka, Apache Iceberg (or Delta Lake/Hive),'
+      alternative_group: alt4
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Big Data & Storage Ecosystem: Practical experience with distributed streaming and data lake technologies including Kafka, Apache Iceberg (or Delta Lake/Hive),'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud & Distributed Systems: Hands-on experience running distributed data workloads and managing storage/compute on cloud services (AWS, GCP, or OCI).'
+      alternative_group: alt5
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud & Distributed Systems: Hands-on experience running distributed data workloads and managing storage/compute on cloud services (AWS, GCP, or OCI).'
+      alternative_group: alt5
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Operational Readiness: Familiarity with containerized deployments (Docker, Kubernetes), CI/CD pipelines, and production monitoring/observability tools'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Operational Readiness: Familiarity with containerized deployments (Docker, Kubernetes), CI/CD pipelines, and production monitoring/observability tools'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Participate in team code reviews, CI/CD deployment pipelines, and operational monitoring/alerting using tools like Grafana and Prometheus.'
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Go (Golang)'
+      alternative_group: null
+  - name: gRPC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Protocol Buffers / gRPC'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 7
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Experience Level: 3 to 7 years of professional software/data engineering experience with a BS (or 2+ years with an MS) focusing on big data infrastructure and'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Experience Level: 3 to 7 years of professional software/data engineering experience with a BS (or 2+ years with an MS) focusing on big data infrastructure and'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12343622'
+  url: https://builtin.com/job/software-engineer-ii-data-platform-hybrid-london/12343622
+  scraped_date: '2026-12-05'
+  raw_file: 12343622_CrowdStrike_Software_Engineer_II_Data_Platform_Hybrid_London.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T18:01:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5b6107e76df7f97fe21c921edd01d40dbc594dd410e612af66254b8aff663527
+  extracted_at: '2026-12-05T13:14:07Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  - seniority mid not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

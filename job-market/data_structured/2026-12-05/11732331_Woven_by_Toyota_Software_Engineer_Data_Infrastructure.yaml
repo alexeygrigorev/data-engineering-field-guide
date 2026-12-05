@@ -1,0 +1,146 @@
+company:
+  name: Woven by Toyota
+  focus: Automotive software and autonomous driving technology development
+position:
+  title: Software Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Build efficient data pipelines for ingestion from the vehicle fleet.
+  - Understand the complex data requirements of modern ML development and tailor our data ecosystem to these needs.
+  - Work on distributed systems that serve, process and transform large quantities of data in the cloud.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and cloud data services for autonomous driving fleet data
+  consumer: ML and computer vision engineers developing automated driving products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build efficient data pipelines for ingestion from the vehicle fleet.
+  - tag: ai_ml_data
+    evidence: Understand the complex data requirements of modern ML development and tailor our data ecosystem to these needs.
+  - tag: quality_and_reliability
+    evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+  - tag: streaming
+    evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+  duties:
+  - action: build
+    object: fleet data ingestion pipelines
+    evidence: Build efficient data pipelines for ingestion from the vehicle fleet.
+  - action: tailor
+    object: data ecosystem for ML needs
+    evidence: Understand the complex data requirements of modern ML development and tailor our data ecosystem to these needs.
+  - action: develop
+    object: distributed cloud data systems
+    evidence: Work on distributed systems that serve, process and transform large quantities of data in the cloud.
+  - action: collaborate
+    object: with CV and ML engineers
+    evidence: Work with Computer Vision and Machine Learning engineers on high-impact projects and innovate new solutions to problems in the self-driving space.
+  - action: automate
+    object: data connections with SQS and Kafka
+    evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Extensive experience in Python (or other Object Oriented language).
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Our ML and Data pipelines are built on-top of the open-source Flyte orchestration framework and are deployed to AWS. Pipeline code is written in Python. We use
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Extensive experience in Python (or other Object Oriented language).
+      alternative_group: alt2
+  - name: Flyte
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Our ML and Data pipelines are built on-top of the open-source Flyte orchestration framework and are deployed to AWS. Pipeline code is written in Python. We use
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+      alternative_group: null
+  - name: ElasticSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+      alternative_group: null
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: SQS and Kafka to automate data connections and leverage BigQuery and ElasticSearch for data storage. We believe strongly in automation and testing to ensure
+      alternative_group: null
+  - name: gRPC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Working with RPC protocols such as gRPC/protobuf.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience developing cloud applications (e.g. AWS, GCP, Azure).
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Our ML and Data pipelines are built on-top of the open-source Flyte orchestration framework and are deployed to AWS. Pipeline code is written in Python. We use
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience developing cloud applications (e.g. AWS, GCP, Azure).
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience developing cloud applications (e.g. AWS, GCP, Azure).
+      alternative_group: alt3
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11732331'
+  url: https://builtin.com/job/software-engineer-data-infrastructure/11732331
+  scraped_date: '2026-12-05'
+  raw_file: 11732331_Woven_by_Toyota_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T22:55:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 880825fffffcd89da8cee4c63ab4a1890599978a7a161c68b6b586c1f38e8204
+  extracted_at: '2026-12-05T12:58:51Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

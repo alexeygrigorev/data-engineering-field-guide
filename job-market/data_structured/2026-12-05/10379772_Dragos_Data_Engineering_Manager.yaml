@@ -1,0 +1,153 @@
+company:
+  name: Dragos
+  focus: OT/ICS cybersecurity protecting critical infrastructure
+position:
+  title: Data Engineering Manager
+  role_type: data_engineering
+  role_evidence:
+  - lead the engineering teams responsible for the detection engines, alerting, and case-management backbone that turns raw OT/ICS telemetry into something a SOC analyst can act on
+  - 'Own the technical strategy for the data platform: database version upgrades, migrating off legacy datastores, and shaping what powers heavy analytics going forward.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platform and pipelines turning OT telemetry into actionable detection data
+  consumer: SOC analysts and product teams
+  tags:
+  - tag: migration
+    evidence: 'Own the technical strategy for the data platform: database version upgrades, migrating off legacy datastores'
+  - tag: operational_data_serving
+    evidence: the pipeline that ingests, baselines, and serves network-communications data
+  - tag: quality_and_reliability
+    evidence: Own production support for fielded deployments, including incident response.
+  - tag: ai_assisted_coding
+    evidence: Champion the adoption of AI-assisted development tools and workflows.
+  duties:
+  - action: lead and mentor
+    object: team of data engineers
+    evidence: Lead and mentor a team of data engineers, driving their technical growth and professional development.
+  - action: own
+    object: data platform technical strategy
+    evidence: 'Own the technical strategy for the data platform: database version upgrades, migrating off legacy datastores'
+  - action: define
+    object: data models and analytics architecture
+    evidence: Collaborate with product and engineering to define data models, schemas, and analytics architecture.
+  - action: plan
+    object: migration timing for customer deployments
+    evidence: Plan migration and reindex timing with product for customer-operated, on-prem deployments.
+  - action: optimize
+    object: data platform performance
+    evidence: Drive performance optimization across the data platform these teams own.
+  - action: champion
+    object: AI-assisted development tools
+    evidence: Champion the adoption of AI-assisted development tools and workflows.
+  - action: own
+    object: production support and incident response
+    evidence: Own production support for fielded deployments, including incident response.
+  - action: drive
+    object: hiring and team growth
+    evidence: Drive hiring and team growth to scale with roadmap demands.
+  skills:
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: including production experience with PostgreSQL at scale
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Prior experience as an engineer with some combination of Elasticsearch, Airflow, Docker, Kubernetes, Python, and Rust.
+      alternative_group: alt1
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: migrating off a legacy datastore (MongoDB, MariaDB, or similar)
+      alternative_group: alt2
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: migrating off a legacy datastore (MongoDB, MariaDB, or similar)
+      alternative_group: alt2
+  - name: AI-assisted development tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Hands-on daily use of AI-assisted development tools.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Collaborate with product and engineering to define data models, schemas, and analytics architecture.
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Data Engineering Manager
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 7+ years of engineering management experience.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '10379772'
+  url: https://builtin.com/job/data-engineering-manager/10379772
+  scraped_date: '2026-12-05'
+  raw_file: 10379772_Dragos_Data_Engineering_Manager.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-08-19'
+  valid_through: '2026-09-18T00:05:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2ad090850fe94a3507d51dfba18b30c4e0368202ff806ad7e108ecb7b7dd9a4e
+  extracted_at: '2026-12-05T12:35:08Z'
+  attempts: 2

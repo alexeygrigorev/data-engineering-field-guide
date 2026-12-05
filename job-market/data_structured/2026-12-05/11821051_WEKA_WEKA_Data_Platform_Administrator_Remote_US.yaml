@@ -1,0 +1,197 @@
+company:
+  name: WEKA
+  focus: AI-native enterprise data infrastructure software for accelerated compute workloads.
+position:
+  title: WEKA Data Platform Administrator (Remote US)
+  role_type: data_engineering_support
+  role_evidence:
+  - As a WEKA Data Platform Administrator, you own that outcome. You run the WEKA deployment for these cloud companies as an extension of their team, day to day, so
+  - '- Run the WEKA environment day to day: monitoring, health, upgrades, capacity, configuration, and audits.'
+  - '- Create and manage file systems, tiering to object storage, snapshots, quotas, and protocol configuration (POSIX, NFS, SMB, S3) as tenants onboard and grow.'
+  - '- Build and maintain customer operating runbooks that a qualified backup can follow: procedures, access guidance, validation, rollback, and recovery steps.'
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: A healthy, tuned, documented WEKA storage platform operating reliably for tenant workloads.
+  consumer: AI Hyperscaler customers, their tenants and platform teams.
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Run the WEKA environment day to day: monitoring, health, upgrades, capacity, configuration, and audits.'
+  - tag: operational_data_serving
+    evidence: '- Create and manage file systems, tiering to object storage, snapshots, quotas, and protocol configuration (POSIX, NFS, SMB, S3) as tenants onboard and grow.'
+  - tag: client_implementation
+    evidence: '- Onboard new tenants and clients with a repeatable, verified procedure. Check configuration and scripts before they reach production, not during an escalation.'
+  - tag: governance_and_security
+    evidence: '- Watch for drift, capacity pressure, and anomalies. Raise them early with a recommended path.'
+  duties:
+  - action: operate
+    object: WEKA deployment health and upgrades
+    evidence: '- Run the WEKA environment day to day: monitoring, health, upgrades, capacity, configuration, and audits.'
+  - action: manage
+    object: file systems, tiering, snapshots and quotas
+    evidence: '- Create and manage file systems, tiering to object storage, snapshots, quotas, and protocol configuration (POSIX, NFS, SMB, S3) as tenants onboard and grow.'
+  - action: tune
+    object: storage configuration for tenant workloads
+    evidence: '- Tune WEKA to fit the workload. Filesystem layout, tiering, snapshot policy, quotas, and per-tenant QoS.'
+  - action: standardize
+    object: GPU client and networking configuration
+    evidence: '- Validate and standardize the client layer: GPU node clients, BlueField-3 and SR-IOV networking, mount options, cgroups and kubelet CPU policy, and the WEKA'
+  - action: onboard
+    object: new tenants and clients
+    evidence: '- Onboard new tenants and clients with a repeatable, verified procedure. Check configuration and scripts before they reach production, not during an escalation.'
+  - action: baseline
+    object: performance benchmarks
+    evidence: '- Establish performance baselines. Run benchmarks and tests with tenants, and report what changed and why.'
+  - action: build
+    object: operating runbooks
+    evidence: '- Build and maintain customer operating runbooks that a qualified backup can follow: procedures, access guidance, validation, rollback, and recovery steps.'
+  - action: automate
+    object: repeated manual work
+    evidence: '- Turn repeated manual work into scripts, automation, or checklists. Use Python, Bash, and Ansible.'
+  - action: escalate
+    object: support cases to engineering
+    evidence: Technical Services, GRE, and R&D.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Bash, or Ansible. You automate what you repeat.'
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Bash, or Ansible. You automate what you repeat.'
+      alternative_group: alt1
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Bash, or Ansible. You automate what you repeat.'
+      alternative_group: alt1
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep Linux administration skills, including RHEL-family and Ubuntu, in distributed environments.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Kubernetes and containers, including persistent storage, CSI, and operators.'
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with monitoring and alerting stacks (Prometheus, Grafana, log and metrics tooling).'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with monitoring and alerting stacks (Prometheus, Grafana, log and metrics tooling).'
+      alternative_group: null
+  - name: Jira
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with ticketing systems such as Jira, and discipline in major incident management.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud: AWS, Azure, Google Cloud, or Oracle Cloud.'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud: AWS, Azure, Google Cloud, or Oracle Cloud.'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud: AWS, Azure, Google Cloud, or Oracle Cloud.'
+      alternative_group: alt2
+  - name: Oracle Cloud
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud: AWS, Azure, Google Cloud, or Oracle Cloud.'
+      alternative_group: alt2
+  - name: InfiniBand
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with high-speed networking: Ethernet and InfiniBand, RDMA, and the fundamentals of DNS, ACLs, and TCP/IP.'
+      alternative_group: null
+  - name: RDMA
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with high-speed networking: Ethernet and InfiniBand, RDMA, and the fundamentals of DNS, ACLs, and TCP/IP.'
+      alternative_group: null
+  - name: Slurm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience running Slurm or Kubernetes-based AI/ML platforms.'
+      alternative_group: null
+  - name: Confluence
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Confluence, Slack, and other collaboration tools.'
+      alternative_group: null
+  - name: Slack
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Confluence, Slack, and other collaboration tools.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 10+ years administering enterprise infrastructure at scale, with strong storage experience (file, object, or block).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11821051'
+  url: https://builtin.com/job/weka-data-platform-administrator-remote-us/11821051
+  scraped_date: '2026-12-05'
+  raw_file: 11821051_WEKA_WEKA_Data_Platform_Administrator_Remote_US.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T20:21:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2569c5af7e257f08d9701df604885b7dafb2ffcef0da40d7e477939ac19f321b
+  extracted_at: '2026-12-05T13:00:47Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

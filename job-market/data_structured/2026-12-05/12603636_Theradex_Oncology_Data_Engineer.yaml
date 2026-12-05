@@ -1,0 +1,186 @@
+company:
+  name: Theradex Oncology
+  focus: Contract research organization managing global oncology clinical trials
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer will be responsible for management and maintenance of our critical database systems (Oracle + PostgreSQL), while designing and implementing
+  - robust data integration solutions that support groundbreaking cancer research.
+  - '- Design, develop, and implement ETL processes to extract data from various sources, transform it according to business requirements, and load it into target'
+  - systems (e.g., data warehouse, data lake).
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines and maintained Oracle/PostgreSQL database systems
+  consumer: business analysts, data scientists, application development teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop and maintain data pipelines using ETL tools (e.g., Talend, SQL Scripts, Power Automate, etc.).'
+  - tag: warehousing_and_lakehouse
+    evidence: systems (e.g., data warehouse, data lake).
+  - tag: quality_and_reliability
+    evidence: '- Perform data profiling and data quality analysis to ensure data accuracy and consistency.'
+  - tag: governance_and_security
+    evidence: '- Implement data governance and data quality rules within ETL processes.'
+  - tag: migration
+    evidence: '- Participate in the planning and execution of database migrations from on-premises environments to AWS RDS for Oracle.'
+  duties:
+  - action: maintain
+    object: database instances across environments
+    evidence: '- Install, configure, and maintain database instances across development, testing, production, on-prem, and AWS cloud environments.'
+  - action: perform
+    object: database upgrades, patching and migrations
+    evidence: '- Perform database upgrades, patching, migrations.'
+  - action: monitor
+    object: database performance and bottlenecks
+    evidence: '- Monitor performance and proactively resolve bottlenecks; implement security measures, develop and implement backup/recovery strategies, and troubleshoot'
+  - action: automate
+    object: routine DBA tasks
+    evidence: '- Automate routine DBA tasks using scripting languages (SQL, PL/SQL, Shell scripting) and stay current with database technologies and best practices.'
+  - action: plan
+    object: migration to AWS RDS for Oracle
+    evidence: '- Participate in the planning and execution of database migrations from on-premises environments to AWS RDS for Oracle.'
+  - action: build
+    object: ETL processes into warehouse and data lake
+    evidence: '- Design, develop, and implement ETL processes to extract data from various sources, transform it according to business requirements, and load it into target'
+  - action: develop
+    object: data pipelines with ETL tools
+    evidence: '- Develop and maintain data pipelines using ETL tools (e.g., Talend, SQL Scripts, Power Automate, etc.).'
+  - action: profile
+    object: data quality and accuracy analysis
+    evidence: '- Perform data profiling and data quality analysis to ensure data accuracy and consistency.'
+  - action: document
+    object: architecture and data lineage artifacts
+    evidence: '- Develop and maintain system architecture diagrams, data flow diagrams, integration diagrams, technical design documentation, source-to-target mappings, and'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in SQL and PL/SQL
+      alternative_group: null
+  - name: PL/SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in SQL and PL/SQL
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with scripting languages (e.g., Shell scripting, Python).
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with scripting languages (e.g., Shell scripting, Python).
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: The Data Engineer will be responsible for management and maintenance of our critical database systems (Oracle + PostgreSQL), while designing and implementing
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: The Data Engineer will be responsible for management and maintenance of our critical database systems (Oracle + PostgreSQL), while designing and implementing
+      alternative_group: null
+  - name: AWS RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud database technologies (AWS RDS preferably)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- AWS certification preferred'
+      alternative_group: null
+  - name: Talend
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain data pipelines using ETL tools (e.g., Talend, SQL Scripts, Power Automate, etc.).'
+      alternative_group: alt1
+  - name: Power Automate
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain data pipelines using ETL tools (e.g., Talend, SQL Scripts, Power Automate, etc.).'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, develop, and implement ETL processes to extract data from various sources, transform it according to business requirements, and load it into target'
+      alternative_group: null
+  - name: Data Warehousing
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong understanding of data warehousing concepts and methodologies.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Perform data profiling and data quality analysis to ensure data accuracy and consistency.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data governance and data quality rules within ETL processes.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: data lineage artifacts to support data platforms and integrations.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: 10
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7-10 years of prior experience as an Oracle DBA or Data Engineer with ETL tools (e.g, Talend, SQL Scripts, Power Automate, etc.)
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in Computer Science, Information Systems, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12603636'
+  url: https://builtin.com/job/data-engineer/12603636
+  scraped_date: '2026-12-05'
+  raw_file: 12603636_Theradex_Oncology_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T15:20:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  - Princeton, New Jersey, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e16d2a2c580c4ba6d2b24a0292af989a51df44b6fcf5e1aa3a126248976b72e7
+  extracted_at: '2026-12-05T13:19:34Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

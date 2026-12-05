@@ -1,0 +1,115 @@
+company:
+  name: Fospha Marketing
+  focus: Marketing measurement platform for retail and ecommerce brands
+position:
+  title: Graduate Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Write and maintain dbt models and SQL as part of our production data engineering pipelines
+  - Help build and maintain Python-based data ingestion services, with guidance from senior engineers
+  - Contribute to pipelines that move data from ingestion through transformation to the APIs that serve it
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and dbt models powering marketing measurement products
+  consumer: Measurement products, analysts, and marketing teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Write and maintain dbt models and SQL as part of our production data engineering pipelines
+  - tag: ingestion_and_integration
+    evidence: Help build and maintain Python-based data ingestion services, with guidance from senior engineers
+  - tag: quality_and_reliability
+    evidence: Debug data quality issues systematically, learning to trace problems back through the pipeline
+  - tag: ai_assisted_coding
+    evidence: Hands-on exposure to Gen AI tooling and AI-assisted coding (we use Claude Code day-to-day)
+  duties:
+  - action: write and maintain
+    object: dbt models and SQL
+    evidence: Write and maintain dbt models and SQL as part of our production data engineering pipelines
+  - action: build and maintain
+    object: Python ingestion services
+    evidence: Help build and maintain Python-based data ingestion services, with guidance from senior engineers
+  - action: contribute to
+    object: end-to-end data pipelines
+    evidence: Contribute to pipelines that move data from ingestion through transformation to the APIs that serve it
+  - action: debug
+    object: data quality issues
+    evidence: Debug data quality issues systematically, learning to trace problems back through the pipeline
+  - action: write
+    object: clean, tested code
+    evidence: Write clean, tested code and get comfortable with code review from both sides
+  - action: collaborate with
+    object: data engineers, analysts, and product stakeholders
+    evidence: Collaborate with data engineers, analysts, and product stakeholders to understand what the data needs to support
+  - action: work with
+    object: AI agents for AI-assisted engineering
+    evidence: Work with AI agents as part of our AI-first operating model, learning to write clear specifications
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Some experience with SQL and Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Some experience with SQL and Python
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Exposure to dbt or another SQL transformation framework
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Git/GitHub and PR-based workflows
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Some exposure to AWS or another cloud environment
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: we use Claude Code day-to-day
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: Graduate Data Engineer
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: A relevant degree (Computer Science, Data Engineering, Mathematics, or similar), or equivalent experience through internships/placements/personal projects
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11206207'
+  url: https://builtin.com/job/graduate-data-engineer/11206207
+  scraped_date: '2026-12-05'
+  raw_file: 11206207_Fospha_Marketing_Graduate_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-16'
+  valid_through: '2026-10-16T14:38:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8717bd30dac6ee1f387eba462ec4d0dc447715857dbdd025db58e3f799118bd5
+  extracted_at: '2026-12-05T12:46:41Z'
+  attempts: 1

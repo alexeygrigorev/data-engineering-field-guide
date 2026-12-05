@@ -1,0 +1,239 @@
+company:
+  name: Capital One
+  focus: financial services company modernizing enterprise data technology
+position:
+  title: Data Engineer 5 (Senior Manager, IC)-Enterprise Data Tech
+  role_type: data_engineering
+  role_evidence:
+  - '- Independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers'
+  - '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: cloud data pipelines and reusable platform design patterns
+  consumer: internal data analysts, data scientists and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- At least 4 years of experience designing and developing data pipelines'
+  - tag: streaming
+    evidence: '- Design, implement, and operate real-time or streaming data pipelines - Kafka'
+  - tag: modeling_and_metrics
+    evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - tag: warehousing_and_lakehouse
+    evidence: including Databricks and Snowflake
+  - tag: self_service_platform
+    evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - tag: ai_ml_data
+    evidence: for AI-driven capabilities and advancing enterprise data systems.
+  duties:
+  - action: design and build
+    object: data pipelines and platforms
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - action: operate
+    object: streaming data pipelines
+    evidence: '- Design, implement, and operate real-time or streaming data pipelines - Kafka'
+  - action: architect and enforce
+    object: common data engineering design patterns
+    evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - action: lead
+    object: transformative data initiatives end to end
+    evidence: '- Lead and execute large-scale, transformative data initiatives from end to end, independently driving critical architectural decisions and evaluating platform'
+  - action: deliver
+    object: cloud-first data solutions with product teams
+    evidence: '- Collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of'
+  - action: evaluate
+    object: platform choices such as Snowflake versus Databricks
+    evidence: choices, such as Snowflake versus Databricks, based on technical and business requirements
+  - action: mentor
+    object: peers and junior engineers
+    evidence: '- Serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and'
+  - action: develop
+    object: user-centric reusable data products
+    evidence: '- 3+ years of experience developing user-centric reusable data products'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience with SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt3
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt5
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Design, implement, and operate real-time or streaming data pipelines - Kafka'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt6
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt4
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience designing and developing data pipelines'
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Data Engineer 5 (Senior Manager, IC)-Enterprise Data Tech
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 6 years of experience in application development (Internship experience does not apply)'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: distributed data
+    requirement: required
+    evidence: '- At least 4 years of experience in distributed data'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- At least 4 years of experience with SQL'
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 4 years of experience designing and developing data pipelines'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 8+ years of experience in data engineering'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: cloud data workloads
+    requirement: preferred
+    evidence: '- 5+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Kafka streaming pipelines
+    requirement: preferred
+    evidence: '- 5+ years of experience designing, implementing, and operating real-time or streaming data pipelines using Kafka'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics,'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12480644'
+  url: https://builtin.com/job/data-engineer-5-senior-manager-ic-enterprise-data-tech/12480644
+  scraped_date: '2026-12-05'
+  raw_file: 12480644_Capital_One_Data_Engineer_5_Senior_Manager_IC_Enterprise_Data_Tech.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T20:09:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - McLean, Virginia, USA
+  - Richmond, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3e8d3b746673c067d0847afce9af3a88e60ce88da975b3f97cea185fa8b8e5f9
+  extracted_at: '2026-12-05T13:18:10Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

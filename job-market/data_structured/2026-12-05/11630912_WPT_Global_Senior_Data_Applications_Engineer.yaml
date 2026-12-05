@@ -1,0 +1,258 @@
+company:
+  name: WPT Global
+  focus: Online poker and gaming platform for players worldwide
+position:
+  title: Senior Data Applications Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You’ll help turn our data into useful applications, APIs and internal tools, not just tables and dashboards.
+  - '- Build data applications end to end using AI, from data models and infrastructure through to APIs and user interfaces.'
+  - '- Turn data into internal tools, APIs and self-service products for teams across the business.'
+  - '- Work across Databricks workspaces, dbt projects and data pipelines.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data applications, APIs and internal tools built on data models and pipelines
+  consumer: Business teams across the company (product, marketing, fraud, operations)
+  tags:
+  - tag: ai_ml_data
+    evidence: We build the data models, pipelines and applications that support the business, from product and marketing analytics through to fraud detection and internal
+  - tag: ai_assisted_coding
+    evidence: We work AI-first. Coding agents write a significant amount of our code, while we focus on architecture, testing, guardrails and making sure AI-assisted
+  - tag: modeling_and_metrics
+    evidence: '- Strong SQL and data modelling skills.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Hands-on data engineering experience with warehouses or lakehouses, pipelines and dbt.'
+  - tag: operational_data_serving
+    evidence: You’ll help turn our data into useful applications, APIs and internal tools, not just tables and dashboards.
+  - tag: self_service_platform
+    evidence: '- Turn data into internal tools, APIs and self-service products for teams across the business.'
+  - tag: quality_and_reliability
+    evidence: '- Review AI-generated code, identify weaknesses and turn recurring issues into automated checks and guardrails.'
+  duties:
+  - action: build
+    object: data applications end to end
+    evidence: '- Build data applications end to end using AI, from data models and infrastructure through to APIs and user interfaces.'
+  - action: deliver
+    object: internal tools, APIs and self-service products
+    evidence: '- Turn data into internal tools, APIs and self-service products for teams across the business.'
+  - action: work across
+    object: Databricks workspaces, dbt projects and pipelines
+    evidence: '- Work across Databricks workspaces, dbt projects and data pipelines.'
+  - action: shape
+    object: technical direction for architecture and data modelling
+    evidence: '- Help shape technical direction across application architecture, APIs, data modelling, testing, security and performance.'
+  - action: review
+    object: AI-generated code and add automated guardrails
+    evidence: '- Review AI-generated code, identify weaknesses and turn recurring issues into automated checks and guardrails.'
+  - action: improve
+    object: codebases and workflows for engineers and coding agents
+    evidence: '- Improve our codebases and workflows so both engineers and coding agents can work more effectively.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep Python backend experience, including APIs, authentication and testing.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and data modelling skills.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong TypeScript / React experience.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: React
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Strong TypeScript / React experience.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on data engineering experience with warehouses or lakehouses, pipelines and dbt.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and data modelling skills.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on data engineering experience with warehouses or lakehouses, pipelines and dbt.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Work across Databricks workspaces, dbt projects and data pipelines.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Databricks / Spark.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Databricks / Spark.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- PostgreSQL, MySQL and SparkSQL performance optimisation.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- PostgreSQL, MySQL and SparkSQL performance optimisation.'
+      alternative_group: null
+  - name: SparkSQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- PostgreSQL, MySQL and SparkSQL performance optimisation.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with containers, CI/CD and cloud deployment. AWS preferred.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with containers, CI/CD and cloud deployment. AWS preferred.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with containers, CI/CD and cloud deployment. AWS preferred.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Kubernetes.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Strong AI-first development experience, using tools such as Claude Code, Codex or Cursor regularly.'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Strong AI-first development experience, using tools such as Claude Code, Codex or Cursor regularly.'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Strong AI-first development experience, using tools such as Claude Code, Codex or Cursor regularly.'
+      alternative_group: alt1
+  - name: FastAPI
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: Next.js
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Python, FastAPI, PostgreSQL, TypeScript, React / Next.js, Databricks, dbt, AWS, Kubernetes, Claude Code and Codex.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep Python backend experience, including APIs, authentication and testing.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We’re looking for a Senior Data Applications Engineer to join our small, all-senior data team.
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience building production software across backend and frontend.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11630912'
+  url: https://builtin.com/job/senior-data-applications-engineer/11630912
+  scraped_date: '2026-12-05'
+  raw_file: 11630912_WPT_Global_Senior_Data_Applications_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-13'
+  valid_through: '2026-11-12T11:22:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - ESP
+  - MLT
+  - POL
+  - PRT
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e7b84dcba0432323ebb4bd6a66fbefaafa4996950af73997e4830cfa255f7ad3
+  extracted_at: '2026-12-05T12:58:00Z'
+  attempts: 2
+  normalization_notes:
+  - duplicate skill entry 'SQL' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

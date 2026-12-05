@@ -1,0 +1,150 @@
+company:
+  name: LSEG (London Stock Exchange Group)
+  focus: Global exchange group and clearing house for financial markets
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Technology owner of the end-to-end data solutions for reporting and data analytics across SwapClear and Listed Rates.
+  - You will lead a team of engineers to deliver the reporting and data analytics transformation
+  - Lead the safe migration from legacy Oracle / Informatica platform to the target cloud architecture
+  family: mixed
+  support_activity: null
+  primary_output: Cloud-native reporting and data analytics platform for the clearing house
+  consumer: regulators, members, clients, internal analytics and risk teams
+  tags:
+  - tag: migration
+    evidence: Lead the safe migration from legacy Oracle / Informatica platform to the target cloud architecture.
+  - tag: warehousing_and_lakehouse
+    evidence: Cloud data lake and data warehouse solutions
+  - tag: modeling_and_metrics
+    evidence: Immutable, incremental and versioned data architectures
+  - tag: governance_and_security
+    evidence: Data governance, lineage and control frameworks
+  - tag: ai_ml_data
+    evidence: Practical and relevant AI experience in data engineering / migrations use cases
+  duties:
+  - action: own
+    object: end-to-end reporting and analytics data solutions
+    evidence: Technology owner of the end-to-end data solutions for reporting and data analytics across SwapClear and Listed Rates.
+  - action: lead
+    object: legacy-to-cloud platform migration
+    evidence: Lead the safe migration from legacy Oracle / Informatica platform to the target cloud architecture. Take accountability for successful legacy decommissioning, not just building the new platform.
+  - action: define
+    object: strategic cloud data platform evolution
+    evidence: Define and drive evolution of the Strategic Cloud data platform, ensure it is fit for purpose for SwapClear and Listed Rates use cases.
+  - action: lead
+    object: team of engineers
+    evidence: You will lead a team of engineers to deliver the reporting and data analytics transformation, with responsibility for technical standards and professional development.
+  - action: ensure
+    object: platform availability, performance and resilience
+    evidence: Ensure the E2E platform meets availability, performance, resilience and security expected of a "systemically important" clearing house.
+  - action: partner
+    object: architecture and governance bodies
+    evidence: Act as a senior technical partner to Group Architecture Authority, Group Data Governance and Product and business partners.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Shown leadership of enterprise scale Snowflake (or similar) data platform implementations.
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: ELT data architectures, using dbt or similar
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: ELT data architectures, using dbt or similar
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid experience of data-centric solution using SQL, PL/SQL and Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid experience of data-centric solution using SQL, PL/SQL and Python
+      alternative_group: null
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Prior experience working with Informatica PowerCenter or similar solutions.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data warehouse modelling approaches
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Data governance, lineage and control frameworks
+      alternative_group: null
+  - name: DataDog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience of modern observability platforms e.g. DataDog
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Partner with Quality engineering to ensure that all aspects of the software development lifecycle is delivered to high levels of quality
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Manager, Data Engineering Lead
+  experience:
+  - min_years: 15
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 15+ years of hands-on software engineering experience, including at least 5+ years as a technical lead
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: including at least 5+ years as a technical lead
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: Degree in Computer Science, Software Engineering or equivalent.
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '9890005'
+  url: https://builtin.com/job/data-engineering-lead/9890005
+  scraped_date: '2026-12-05'
+  raw_file: 9890005_LSEG_London_Stock_Exchange_Group_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:16:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d68599d76c0de2189a5a0cdf37fb791abb23d965eceefe4e83a5c24a1872845c
+  extracted_at: '2026-12-05T12:48:54Z'
+  attempts: 4

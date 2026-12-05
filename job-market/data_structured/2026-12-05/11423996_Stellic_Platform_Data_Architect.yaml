@@ -1,0 +1,151 @@
+company:
+  name: Stellic
+  focus: student success platform for universities serving over a million students
+position:
+  title: Platform Data Architect
+  role_type: data_engineering
+  role_evidence:
+  - own the pipeline that turns any student information system into something the platform can use, and to make each integration cost less than the one before it.
+  - Product Delivery Leads own what gets built on that data. You own the data itself.
+  - New partner deployments, end to end. Source discovery onsite or remote, writing the queries, standing up the feeds, validating the output, and getting a
+  - Upgrades and migrations for partners already live. Every feature we ship means going back through the institutions already running on the platform and bringing
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Validated student data feeds from university systems into the platform
+  consumer: internal platform teams and partner universities
+  tags:
+  - tag: ingestion_and_integration
+    evidence: New partner deployments, end to end. Source discovery onsite or remote, writing the queries, standing up the feeds, validating the output, and getting a
+  - tag: migration
+    evidence: Upgrades and migrations for partners already live. Every feature we ship means going back through the institutions already running on the platform and bringing
+  - tag: modeling_and_metrics
+    evidence: Data modeling instincts, and feeds that had to keep running. Scheduled extracts rather than one-time pulls. You design an integration that's still correct three
+  - tag: quality_and_reliability
+    evidence: The translation between policy and data. Turning how an institution actually operates into an extract that reflects it, and catching the mismatch before it
+  - tag: client_implementation
+    evidence: The integration for a named set of universities. You own them from the first data conversation through to a signed-off feed, and you stay with them afterwards.
+  - tag: governance_and_security
+    evidence: Standardization over one-offs. Documentation, patterns and decisions written down, and the integration pain we hit repeatedly turned into a standard approach,
+  duties:
+  - action: own
+    object: university data integrations
+    evidence: The integration for a named set of universities. You own them from the first data conversation through to a signed-off feed, and you stay with them afterwards.
+  - action: deliver
+    object: new partner data deployments
+    evidence: New partner deployments, end to end. Source discovery onsite or remote, writing the queries, standing up the feeds, validating the output, and getting a
+  - action: run
+    object: upgrades and migrations for live partners
+    evidence: Upgrades and migrations for partners already live. Every feature we ship means going back through the institutions already running on the platform and bringing
+  - action: translate
+    object: institutional policy into extracts
+    evidence: The translation between policy and data. Turning how an institution actually operates into an extract that reflects it, and catching the mismatch before it
+  - action: define
+    object: feed inspection and logging visibility
+    evidence: The visibility that keeps data problems out of your inbox. Defining what the team needs to be able to see, in inspection and in logs, so a Product Delivery Lead
+  - action: standardize
+    object: integration patterns and documentation
+    evidence: Standardization over one-offs. Documentation, patterns and decisions written down, and the integration pain we hit repeatedly turned into a standard approach,
+  - action: write
+    object: SQL queries and schemas
+    evidence: Proficiency in SQL & RDBMS. You've built the queries, understand schemas, nuances of datatypes and can do debug queries on your own.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL & RDBMS. You've built the queries, understand schemas, nuances of datatypes and can do debug queries on your own.
+      alternative_group: null
+  - name: RDBMS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL & RDBMS. You've built the queries, understand schemas, nuances of datatypes and can do debug queries on your own.
+      alternative_group: null
+  - name: PeopleSoft
+    group: other
+    mentions:
+    - context: required
+      evidence: Real depth in two or more SIS platforms, with PeopleSoft as one of them. Banner, Colleague, Workday, Jenzabar, Power Campus, or a homegrown system all count for
+      alternative_group: null
+  - name: Banner
+    group: other
+    mentions:
+    - context: preferred
+      evidence: the second.
+      alternative_group: alt1
+  - name: Colleague
+    group: other
+    mentions:
+    - context: preferred
+      evidence: the second.
+      alternative_group: alt1
+  - name: Workday
+    group: other
+    mentions:
+    - context: preferred
+      evidence: the second.
+      alternative_group: alt1
+  - name: Jenzabar
+    group: other
+    mentions:
+    - context: preferred
+      evidence: the second.
+      alternative_group: alt1
+  - name: Power Campus
+    group: other
+    mentions:
+    - context: preferred
+      evidence: the second.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data modeling instincts, and feeds that had to keep running. Scheduled extracts rather than one-time pulls. You design an integration that's still correct three
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Data modeling instincts, and feeds that had to keep running. Scheduled extracts rather than one-time pulls. You design an integration that's still correct three
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: student information systems
+    requirement: required
+    evidence: 5+ years working hands-on with student information systems, either inside a university or building integrations against them.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11423996'
+  url: https://builtin.com/job/partner-data-architect/11423996
+  scraped_date: '2026-12-05'
+  raw_file: 11423996_Stellic_Platform_Data_Architect.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-09-29'
+  valid_through: '2026-10-29T18:07:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 67542b534ec22a531b8eb91c4b8157325b75feba5494261aa72401d446a2a44b
+  extracted_at: '2026-12-05T12:54:08Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,175 @@
+company:
+  name: Walker & Dunlop
+  focus: Commercial real estate finance and capital lending
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Define and maintain architectural standards for the enterprise data platform, including data modeling, pipeline design, orchestration, and observability practices.
+  - Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+  - supporting the adoption of modern data engineering capabilities across the organization
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Architectural standards and a modernized, reliable enterprise data platform
+  consumer: Data Engineering teams and cross-functional stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+  - tag: modeling_and_metrics
+    evidence: Define and maintain architectural standards for the enterprise data platform, including data modeling, pipeline design, orchestration, and observability practices.
+  - tag: quality_and_reliability
+    evidence: Identify and help address technical debt, platform fragmentation, scalability concerns, and reliability improvements.
+  - tag: governance_and_security
+    evidence: Familiarity with data governance, lineage, data quality, and data contract concepts.
+  duties:
+  - action: define
+    object: enterprise data platform architecture standards
+    evidence: Define and maintain architectural standards for the enterprise data platform, including data modeling, pipeline design, orchestration, and observability practices.
+  - action: lead
+    object: technical design review process
+    evidence: Lead the Technical Design Document (TDD) process, including authoring, reviewing, and approving technical designs for complex initiatives.
+  - action: conduct
+    object: design and production readiness reviews
+    evidence: Conduct design reviews and production readiness reviews across Data Engineering teams.
+  - action: evolve
+    object: core data platform stack
+    evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+  - action: establish
+    object: engineering standards and practices
+    evidence: Establish and promote engineering standards related to code quality, testing, CI/CD, documentation, and release management.
+  - action: reduce
+    object: technical debt and reliability issues
+    evidence: Identify and help address technical debt, platform fragmentation, scalability concerns, and reliability improvements.
+  - action: mentor
+    object: engineers on architecture and best practices
+    evidence: Mentor and coach engineers on architecture, engineering best practices, and technical leadership skills.
+  - action: evaluate
+    object: new data engineering tools and frameworks
+    evidence: Support evaluation and adoption of new tools, frameworks, and technologies related to data engineering, transformation, quality, and governance.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, data modeling, and modern data engineering practices.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+      alternative_group: null
+    - context: required
+      evidence: Experience with modern data engineering tools and technologies including Airflow, Kafka, Redshift, PostgreSQL, or similar platforms.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+      alternative_group: null
+    - context: required
+      evidence: Experience with modern data engineering tools and technologies including Airflow, Kafka, Redshift, PostgreSQL, or similar platforms.
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+      alternative_group: null
+    - context: required
+      evidence: Experience with modern data engineering tools and technologies including Airflow, Kafka, Redshift, PostgreSQL, or similar platforms.
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Guide the evolution of the core data platform stack, including Redshift, Airflow, Kafka, SQL Server, and Aurora PostgreSQL.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with modern data engineering tools and technologies including Airflow, Kafka, Redshift, PostgreSQL, or similar platforms.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience building and supporting cloud-native data platforms within AWS environments.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience implementing CI/CD practices, automated testing, and production support processes for data pipelines and platforms.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL, data modeling, and modern data engineering practices.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with data governance, lineage, data quality, and data contract concepts.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with data governance, lineage, data quality, and data contract concepts.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with data governance, lineage, data quality, and data contract concepts.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of monitoring, observability, and platform health practices for enterprise data systems.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in data engineering, including experience serving as a technical lead or senior individual contributor across multiple teams or initiatives.
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree preferred, preferably in Computer Science, Engineering, or a related field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9598806'
+  url: https://builtin.com/job/lead-data-engineer/9598806
+  scraped_date: '2026-12-05'
+  raw_file: 9598806_Walker_Dunlop_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:17:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7f67e7f8a5a460852e67a24af83f4ff512f157e0fee4fd6e0129b5a909c5177d
+  extracted_at: '2026-12-05T12:23:59Z'
+  attempts: 2

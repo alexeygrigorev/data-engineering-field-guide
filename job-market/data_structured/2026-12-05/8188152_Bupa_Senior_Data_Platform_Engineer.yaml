@@ -1,0 +1,163 @@
+company:
+  name: Bupa
+  focus: Health insurance and care provider
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - this is a Platform Engineering role rather than a Data Engineering position
+  - Contribute to the design and delivery of robust, automated, and scalable Azure and Snowflake data platform components
+  - Develop and maintain infrastructure-as-code using Terraform, ensuring consistency and reusability across environments
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Automated, secure Azure and Snowflake data platform infrastructure for data teams
+  consumer: data engineers, analytics and business intelligence teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: Implement observability practices including logging, metrics, and alerting using observability tools
+  - tag: warehousing_and_lakehouse
+    evidence: Expert-level knowledge of Azure and/or Snowflake services, including Data Factory, Data Lake
+  duties:
+  - action: design
+    object: Azure and Snowflake platform components
+    evidence: Contribute to the design and delivery of robust, automated, and scalable Azure and Snowflake data platform components
+  - action: maintain
+    object: infrastructure-as-code in Terraform
+    evidence: Develop and maintain infrastructure-as-code using Terraform, ensuring consistency and reusability across environments
+  - action: build
+    object: CI/CD deployment pipelines
+    evidence: Build and optimize CI/CD pipelines using Azure DevOps and GitHub Actions to support rapid, reliable deployments
+  - action: implement
+    object: observability practices
+    evidence: Implement observability practices including logging, metrics, and alerting using observability tools
+  - action: align
+    object: implementation with platform standards
+    evidence: Collaborate with the Lead Engineer and Architects to align implementation with platform standards and patterns
+  - action: mentor
+    object: mid-level engineers
+    evidence: Provide technical guidance and mentorship to mid-level engineers, promoting best practices in automation and. monitoring
+  - action: apply
+    object: cloud security controls
+    evidence: Deep understanding of cloud security, with experience applying secure-by-design principles in Azure and/or Snowflake (e.g., network isolation, IAM, data protection)
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive experience in platform engineering, with a strong emphasis on Azure-based data solutions
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Expert-level knowledge of Azure and/or Snowflake services, including Data Factory, Data Lake, Azure ML, and Power BI/Fabric
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience with infrastructure-as-code using Terraform and building CI/CD pipelines via Azure DevOps and GitHub Actions
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience with infrastructure-as-code using Terraform and building CI/CD pipelines via Azure DevOps and GitHub Actions
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: building CI/CD pipelines via Azure DevOps and GitHub Actions
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Build and optimize CI/CD pipelines using Azure DevOps and GitHub Actions to support rapid, reliable deployments
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong grasp of observability practices, including logging, metrics, alerting, and performance optimization
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement observability practices including logging, metrics, and alerting using observability tools
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: including Data Factory, Data Lake, Azure ML, and Power BI/Fabric
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expert-level knowledge of Azure and/or Snowflake services, including Data Factory, Data Lake, Azure ML, and Power BI/Fabric
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in scripting and automation using PowerShell, Bash, or Python
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in scripting and automation using PowerShell, Bash, or Python
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in scripting and automation using PowerShell, Bash, or Python
+      alternative_group: alt1
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: experience applying secure-by-design principles in Azure and/or Snowflake (e.g., network isolation, IAM, data protection)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8188152'
+  url: https://builtin.com/job/senior-data-platform-engineer/8188152
+  scraped_date: '2026-12-05'
+  raw_file: 8188152_Bupa_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-08'
+  valid_through: '2026-09-07T00:13:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Staines, England, GBR
+  - Central Parade, England, GBR
+  - Salford, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 47cce6882576021105a9352c0e3f0e80fbfb6fe48d796b83e2b35960d72ec179
+  extracted_at: '2026-12-05T12:17:19Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

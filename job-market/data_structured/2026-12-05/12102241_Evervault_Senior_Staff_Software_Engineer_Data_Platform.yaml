@@ -1,0 +1,122 @@
+company:
+  name: Evervault
+  focus: Modular payments infrastructure that keeps raw card data off customer systems
+position:
+  title: Senior/Staff Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - event data, models it, and serves it to customers with roughly 15-second freshness, including building our time-series foundations. This is a senior, hands-on
+  - 'Designing and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send'
+  - Rebuilding our event streaming layer, with the authority to choose how
+  - Designing the external data contracts and APIs customers build on, including versioning, reliability and isolation of each customer’s data
+  family: data_delivery
+  support_activity: null
+  primary_output: A real-time event data platform serving customer-facing data products
+  consumer: customers and internal product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Designing and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send'
+  - tag: streaming
+    evidence: Rebuilding our event streaming layer, with the authority to choose how
+  - tag: modeling_and_metrics
+    evidence: Modelling structured and time-series data in ClickHouse and Databricks so aggregations, trends and benchmarks are fast and cheap at scale (our current defaults,
+  - tag: operational_data_serving
+    evidence: Designing the external data contracts and APIs customers build on, including versioning, reliability and isolation of each customer’s data
+  - tag: quality_and_reliability
+    evidence: 'Owning the platform in production: monitoring, data quality, cost and on-call for the systems you build'
+  duties:
+  - action: build
+    object: real-time ingestion from three sources
+    evidence: 'Designing and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send'
+  - action: rebuild
+    object: event streaming layer
+    evidence: Rebuilding our event streaming layer, with the authority to choose how
+  - action: model
+    object: structured and time-series data
+    evidence: Modelling structured and time-series data in ClickHouse and Databricks so aggregations, trends and benchmarks are fast and cheap at scale (our current defaults,
+  - action: design
+    object: external data contracts and APIs
+    evidence: Designing the external data contracts and APIs customers build on, including versioning, reliability and isolation of each customer’s data
+  - action: define
+    object: event contracts for product engineers
+    evidence: Defining the event contracts our product engineers instrument against
+  - action: own
+    object: platform monitoring, data quality and on-call
+    evidence: 'Owning the platform in production: monitoring, data quality, cost and on-call for the systems you build'
+  skills:
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience building real-time or near-real-time ingestion with event streaming, such as Kafka, Kinesis or Redpanda
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience building real-time or near-real-time ingestion with event streaming, such as Kafka, Kinesis or Redpanda
+      alternative_group: alt1
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience building real-time or near-real-time ingestion with event streaming, such as Kafka, Kinesis or Redpanda
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with ClickHouse or a similar analytical database, including modelling time-series data for fast aggregation at volume
+      alternative_group: null
+    - context: responsibility
+      evidence: Modelling structured and time-series data in ClickHouse and Databricks so aggregations, trends and benchmarks are fast and cheap at scale (our current defaults,
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Modelling structured and time-series data in ClickHouse and Databricks so aggregations, trends and benchmarks are fast and cheap at scale (our current defaults,
+      alternative_group: null
+    - context: preferred
+      evidence: Databricks or Spark experience alongside ClickHouse
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Databricks or Spark experience alongside ClickHouse
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior/Staff Software Engineer, Data Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12102241'
+  url: https://builtin.com/job/senior-staff-software-engineer-data-platform/12102241
+  scraped_date: '2026-12-05'
+  raw_file: 12102241_Evervault_Senior_Staff_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T07:30:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 05edddb2e8b5668dec1c9dc71535b68c12bebe86696406d1d5af4666b7227fa6
+  extracted_at: '2026-12-05T13:06:14Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

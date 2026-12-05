@@ -1,0 +1,177 @@
+company:
+  name: Sapsol Technologies Inc
+  focus: null
+position:
+  title: Azure Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable data pipelines using Azure Data Factory and Databricks (Spark-based).
+  - Ingest, transform, and orchestrate data from various sources including Oracle and PostgreSQL databases.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data pipelines and clean reliable data on Azure
+  consumer: data analysts, data scientists, and other stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Ingest, transform, and orchestrate data from various sources including Oracle and PostgreSQL databases.
+  - tag: warehousing_and_lakehouse
+    evidence: Strong understanding of data modeling, warehousing concepts, and performance optimization.
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, lineage tracking, and monitoring processes.
+  - tag: governance_and_security
+    evidence: Follow and contribute to data governance, security, and compliance policies.
+  duties:
+  - action: build
+    object: scalable data pipelines
+    evidence: Design, build, and maintain scalable data pipelines using Azure Data Factory and Databricks (Spark-based).
+  - action: ingest
+    object: data from Oracle and PostgreSQL sources
+    evidence: Ingest, transform, and orchestrate data from various sources including Oracle and PostgreSQL databases.
+  - action: optimize
+    object: data workflow performance on Azure
+    evidence: Optimize performance of data workflows, especially within Azure environments.
+  - action: implement
+    object: data quality and monitoring checks
+    evidence: Implement data quality checks, lineage tracking, and monitoring processes.
+  - action: contribute
+    object: data governance and compliance policies
+    evidence: Follow and contribute to data governance, security, and compliance policies.
+  - action: participate
+    object: code reviews and documentation
+    evidence: Participate in code reviews, documentation, and continuous improvement initiatives.
+  skills:
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Certification: Required – Microsoft Certified: Azure Data Engineer Associate (or higher), Azure Data Factory,'
+      alternative_group: null
+  - name: Azure Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with Azure Data Factory and Azure Databricks (PySpark/Scala preferred).
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Strong hands-on experience with Azure Data Factory and Azure Databricks (PySpark/Scala preferred).
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong hands-on experience with Azure Data Factory and Azure Databricks (PySpark/Scala preferred).
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable data pipelines using Azure Data Factory and Databricks (Spark-based).
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Solid working knowledge of Oracle and PostgreSQL databases, including writing efficient SQL queries.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Solid working knowledge of Oracle and PostgreSQL databases, including writing efficient SQL queries.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: including writing efficient SQL queries
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proficient in building ETL/ELT workflows and data orchestration on Azure.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proficient in building ETL/ELT workflows and data orchestration on Azure.
+      alternative_group: null
+  - name: Azure Blob Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with Azure storage solutions (Blob Storage, ADLS Gen2).
+      alternative_group: null
+  - name: Azure Data Lake Storage Gen2
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with Azure storage solutions (Blob Storage, ADLS Gen2).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data modeling, warehousing concepts, and performance optimization.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: contribute to our cloud data platform initiatives using the Microsoft Azure ecosystem
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with CI/CD pipelines in Azure DevOps is a plus.
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with CI/CD pipelines in Azure DevOps is a plus.
+      alternative_group: null
+  - name: Azure Data Engineer Associate certification
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Certification: Required – Microsoft Certified: Azure Data Engineer Associate (or higher),'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '7362307'
+  url: https://builtin.com/job/azure-data-engineer/7362307
+  scraped_date: '2026-12-05'
+  raw_file: 7362307_Sapsol_Technologies_Inc_Azure_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a6f1316a870a9f42bad506f8d96624c5357dab046d95106660c85773afc56958
+  extracted_at: '2026-12-05T12:16:04Z'
+  attempts: 2

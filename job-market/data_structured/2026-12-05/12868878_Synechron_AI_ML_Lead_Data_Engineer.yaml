@@ -1,0 +1,310 @@
+company:
+  name: Synechron
+  focus: global digital consulting for financial services and technology firms
+position:
+  title: AI/ML-Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a highly skilled Senior Data Engineer to design, develop, optimize, and maintain enterprise-scale data integration and data warehousing
+  - engineering practices. This role will involve collaborating with business stakeholders, data analysts, data architects, and application teams to deliver
+  - '- Design and implement scalable, secure, and governed data pipelines for finance analytics and enterprise reporting.'
+  family: data_delivery
+  support_activity: null
+  primary_output: enterprise-scale data pipelines and warehousing solutions for finance analytics and reporting
+  consumer: business stakeholders, data analysts, and reporting teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop high-performance data ingestion and transformation processes at enterprise scale.'
+  - tag: modeling_and_metrics
+    evidence: '- Design and implement dimensional data models, including star and snowflake schemas.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain Lakehouse architectures using Bronze, Silver, and Gold data layers.'
+  - tag: streaming
+    evidence: '- Build and optimize batch and near-real-time data pipelines.'
+  - tag: quality_and_reliability
+    evidence: '- Perform data profiling, cleansing, validation, reconciliation, and data quality assessments.'
+  - tag: governance_and_security
+    evidence: '- Establish and enforce data governance, security, access control, privacy, and compliance standards.'
+  - tag: ai_ml_data
+    evidence: reliable, scalable, secure, and high-performance data pipelines and analytics solutions, particularly for finance and enterprise reporting environments.
+  duties:
+  - action: design
+    object: governed data pipelines for finance analytics
+    evidence: '- Design and implement scalable, secure, and governed data pipelines for finance analytics and enterprise reporting.'
+  - action: build
+    object: Lakehouse Bronze/Silver/Gold layers
+    evidence: '- Build and maintain Lakehouse architectures using Bronze, Silver, and Gold data layers.'
+  - action: develop
+    object: ETL/ELT ingestion and transformation processes
+    evidence: '- Develop high-performance data ingestion and transformation processes at enterprise scale.'
+  - action: optimize
+    object: batch and near-real-time pipelines
+    evidence: '- Build and optimize batch and near-real-time data pipelines.'
+  - action: perform
+    object: data quality profiling and reconciliation
+    evidence: '- Perform data profiling, cleansing, validation, reconciliation, and data quality assessments.'
+  - action: implement
+    object: dimensional data models
+    evidence: '- Design and implement dimensional data models, including star and snowflake schemas.'
+  - action: integrate
+    object: data from databases, APIs, files and SaaS sources
+    evidence: '- Integrate data from relational databases, APIs, files, SaaS applications, and other enterprise data sources.'
+  - action: establish
+    object: governance, security and privacy standards
+    evidence: '- Establish and enforce data governance, security, access control, privacy, and compliance standards.'
+  - action: troubleshoot
+    object: pipeline failures and production incidents
+    evidence: '- Troubleshoot data pipeline failures, performance issues, data discrepancies, and production incidents.'
+  - action: maintain
+    object: technical documentation and source-to-target mappings
+    evidence: '- Maintain technical documentation, data dictionaries, source-to-target mappings, and pipeline design specifications.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL and experience working with relational databases.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Optimize SQL queries, database performance, data processing, and ETL workflows for high-volume environments.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Apache Spark'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- ETL/ELT platforms'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- ETL/ELT platforms'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with version control systems such as Git.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with CI/CD, automated testing, deployment pipelines, and infrastructure automation.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Microsoft Azure'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Amazon Web Services'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Google Cloud Platform'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Databricks'
+      alternative_group: alt2
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Azure Data Factory, Dagster, Prefect, or similar orchestration tools.'
+      alternative_group: alt3
+  - name: Azure Synapse Analytics
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Azure Synapse Analytics'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Amazon Redshift'
+      alternative_group: alt2
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- AWS Glue'
+      alternative_group: alt2
+  - name: Amazon EMR
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Amazon EMR'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Google BigQuery'
+      alternative_group: alt2
+  - name: Google Cloud Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Google Cloud Dataflow'
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Delta Lake, Apache Iceberg, or Apache Hudi.'
+      alternative_group: alt4
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Delta Lake, Apache Iceberg, or Apache Hudi.'
+      alternative_group: alt4
+  - name: Apache Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Delta Lake, Apache Iceberg, or Apache Hudi.'
+      alternative_group: alt4
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Apache Kafka, Azure Event Hubs, Amazon Kinesis, or other streaming technologies.'
+      alternative_group: alt5
+  - name: Azure Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Apache Kafka, Azure Event Hubs, Amazon Kinesis, or other streaming technologies.'
+      alternative_group: alt5
+  - name: Amazon Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Apache Kafka, Azure Event Hubs, Amazon Kinesis, or other streaming technologies.'
+      alternative_group: alt5
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Azure Data Factory, Dagster, Prefect, or similar orchestration tools.'
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Azure Data Factory, Dagster, Prefect, or similar orchestration tools.'
+      alternative_group: alt3
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Azure Data Factory, Dagster, Prefect, or similar orchestration tools.'
+      alternative_group: alt3
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Familiarity with dbt or other modern ELT frameworks.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with Power BI, Tableau, or other business intelligence platforms.'
+      alternative_group: alt6
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with Power BI, Tableau, or other business intelligence platforms.'
+      alternative_group: alt6
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Knowledge of containerization and deployment technologies such as Docker and Kubernetes.'
+      alternative_group: alt7
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Knowledge of containerization and deployment technologies such as Docker and Kubernetes.'
+      alternative_group: alt7
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data modeling concepts, including dimensional modeling, fact and dimension tables, slowly changing dimensions, star schemas, and'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Knowledge of data quality, data validation, reconciliation, metadata management, and data governance practices.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Knowledge of data quality, data validation, reconciliation, metadata management, and data governance practices.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are seeking a highly skilled Senior Data Engineer to design, develop, optimize, and maintain enterprise-scale data integration and data warehousing
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in Computer Science, Information Technology, Engineering, Data Science, or a related field.'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12868878'
+  url: https://builtin.com/job/ai-ml-lead-data-engineer/12868878
+  scraped_date: '2026-12-05'
+  raw_file: 12868878_Synechron_AI_ML_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T19:57:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3ae042c007a4aba4e0256d17607978c26e77a3bbd9cf9086de96c97ffe33f8aa
+  extracted_at: '2026-12-05T13:23:31Z'
+  attempts: 2
+  normalization_notes:
+  - skill name 'Apache Spark' mapped to 'Spark'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

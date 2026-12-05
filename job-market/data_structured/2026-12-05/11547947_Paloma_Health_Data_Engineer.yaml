@@ -1,0 +1,214 @@
+company:
+  name: Paloma Health
+  focus: NHS autism and ADHD assessments and care for children
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and maintain ELT pipelines: own the end-to-end lifecycle of data pipelines that move, transform, and land data reliably into the warehouse,'
+  - '- Own and evolve the data warehouse structure: maintain a well-organised, documented, and performant BigQuery warehouse that serves business needs. This'
+  - '- Build and maintain reporting infrastructure: translating business and financial reporting requirements into reliable datasets and data models, ensuring'
+  - '- Ingest and standardise data from diverse sources: own the ingestion of structured and unstructured files (CSV, JSON, clinical exports, third-party feeds) from'
+  family: data_delivery
+  support_activity: null
+  primary_output: ELT pipelines and a well-organised BigQuery data warehouse with reporting datasets
+  consumer: business, finance, BI and product stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Ingest and standardise data from diverse sources: own the ingestion of structured and unstructured files (CSV, JSON, clinical exports, third-party feeds) from'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Own and evolve the data warehouse structure: maintain a well-organised, documented, and performant BigQuery warehouse that serves business needs. This'
+  - tag: modeling_and_metrics
+    evidence: '- Build and maintain reporting infrastructure: translating business and financial reporting requirements into reliable datasets and data models, ensuring'
+  - tag: quality_and_reliability
+    evidence: '- Champion data quality, governance, and documentation: implement and maintain data quality checks, testing frameworks, and alerting across pipelines; enforce'
+  - tag: governance_and_security
+    evidence: data governance standards including access controls, PII handling, and lineage tracking; and ensure the warehouse is well-documented so that any team member can
+  - tag: streaming
+    evidence: '- Working with event-driven or streaming data pipelines (Pub/Sub, Kafka, or equivalent)'
+  duties:
+  - action: build
+    object: ELT pipelines
+    evidence: '- Design, build, and maintain ELT pipelines: own the end-to-end lifecycle of data pipelines that move, transform, and land data reliably into the warehouse,'
+  - action: own
+    object: BigQuery warehouse structure
+    evidence: '- Own and evolve the data warehouse structure: maintain a well-organised, documented, and performant BigQuery warehouse that serves business needs. This'
+  - action: maintain
+    object: reporting datasets and models
+    evidence: '- Build and maintain reporting infrastructure: translating business and financial reporting requirements into reliable datasets and data models, ensuring'
+  - action: ingest
+    object: data from diverse sources
+    evidence: a variety of sources including transactional Databases, cloud storage, and external APIs, applying robust validation, error handling, and schema management
+  - action: implement
+    object: data quality checks and alerting
+    evidence: '- Champion data quality, governance, and documentation: implement and maintain data quality checks, testing frameworks, and alerting across pipelines; enforce'
+  - action: enforce
+    object: data governance standards
+    evidence: data governance standards including access controls, PII handling, and lineage tracking; and ensure the warehouse is well-documented so that any team member can
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL, including complex queries, window functions, and performance optimisation.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Google BigQuery, including table design, partitioning, clustering, and query performance tuning'
+      alternative_group: null
+    - context: responsibility
+      evidence: using Dataform and BigQuery as the core of the transformation layer.
+      alternative_group: null
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Dataform or equivalent transformation frameworks (dbt, etc.), writing SQLX, managing dependencies, and maintaining modular, well-tested transformation logic'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: using Dataform and BigQuery as the core of the transformation layer.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Dataform or equivalent transformation frameworks (dbt, etc.), writing SQLX, managing dependencies, and maintaining modular, well-tested transformation logic'
+      alternative_group: alt3
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of ETL/ELT pipeline design, including incremental loads, idempotency, error handling, and pipeline monitoring'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of ETL/ELT pipeline design, including incremental loads, idempotency, error handling, and pipeline monitoring'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working with event-driven or streaming data pipelines (Pub/Sub, Kafka, or equivalent)'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Broader Google Cloud Platform ecosystem, like Cloud Run, Cloud Functions, Cloud Storage, Pub/Sub, and Cloud Scheduler'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working with event-driven or streaming data pipelines (Pub/Sub, Kafka, or equivalent)'
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python or JS for data pipeline scripting, transformation logic, or tooling'
+      alternative_group: alt1
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python or JS for data pipeline scripting, transformation logic, or tooling'
+      alternative_group: alt3
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Version control (Git) and collaborative engineering workflows'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong attention to data quality, experience implementing data validation, testing, and alerting within pipelines'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience ingesting and processing structured and unstructured files (CSV, JSON, XML, Parquet, PDF) from a variety of sources, including cloud storage'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Broader Google Cloud Platform ecosystem, like Cloud Run, Cloud Functions, Cloud Storage, Pub/Sub, and Cloud Scheduler'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Data orchestration tools such as Cloud Composer (Airflow), Prefect, or equivalent'
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Data orchestration tools such as Cloud Composer (Airflow), Prefect, or equivalent'
+      alternative_group: alt4
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Looker/Data Studio and “Conventional analytics” (aka. BQ agenta)'
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: data governance standards including access controls, PII handling, and lineage tracking; and ensure the warehouse is well-documented so that any team member can
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: data governance standards including access controls, PII handling, and lineage tracking; and ensure the warehouse is well-documented so that any team member can
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Four years of hands-on experience in data engineering or related roles, with a proven track record of building and maintaining production-grade data pipelines'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s or master''s degree in Computer Science, Engineering, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11547947'
+  url: https://builtin.com/job/data-engineer/11547947
+  scraped_date: '2026-12-05'
+  raw_file: 11547947_Paloma_Health_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-07'
+  valid_through: '2026-11-06T16:18:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f70d4f7f219b93bd5096fff7a898faab8e53f2e3477ffecbcd6b5bac28a90844
+  extracted_at: '2026-12-05T12:56:05Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

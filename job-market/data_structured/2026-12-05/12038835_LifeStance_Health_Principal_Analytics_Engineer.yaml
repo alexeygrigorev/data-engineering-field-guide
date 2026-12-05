@@ -1,0 +1,182 @@
+company:
+  name: LifeStance Health
+  focus: Mental healthcare practice providing clinical services to individuals, families, and communities
+position:
+  title: Principal Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Architect, build, and maintain SQL-based data transformations that convert data from EHR and other enterprise systems into clean, tested, analysis-ready'
+  - '- Lead the design of reusable enterprise data models and semantic layers that support consistent analysis of patient demand and conversion, patient engagement'
+  - '- Establish the foundation for analytics engineering adoption, including modeling patterns, development standards, testing practices, documentation'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted SQL-based data transformations, semantic models, and analysis-ready datasets
+  consumer: Business leaders, data analysts, product teams, operational and executive stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: and retention, clinician capacity and productivity, scheduling and access, and other priority KPIs
+  - tag: warehousing_and_lakehouse
+    evidence: '- Architect, build, and maintain SQL-based data transformations that convert data from EHR and other enterprise systems into clean, tested, analysis-ready'
+  - tag: quality_and_reliability
+    evidence: '- Lead troubleshooting and root-cause analysis for complex data quality and metric-consistency issues, and implement durable controls that improve trust,'
+  - tag: governance_and_security
+    evidence: '- Collaborate with data engineering, platform, governance, and analytics teams to align enterprise models with target architecture, privacy and security'
+  duties:
+  - action: build
+    object: SQL-based data transformations
+    evidence: '- Architect, build, and maintain SQL-based data transformations that convert data from EHR and other enterprise systems into clean, tested, analysis-ready'
+  - action: design
+    object: reusable enterprise data models and semantic layers
+    evidence: and retention, clinician capacity and productivity, scheduling and access, and other priority KPIs
+  - action: establish
+    object: analytics engineering standards and practices
+    evidence: '- Establish the foundation for analytics engineering adoption, including modeling patterns, development standards, testing practices, documentation'
+  - action: maintain
+    object: datasets for Power BI dashboards
+    evidence: '- Develop and maintain the datasets utilized by enterprise dashboards and analytical products in Power BI or similar tools that provide actionable insights and'
+  - action: translate
+    object: business questions into metric definitions
+    evidence: '- Partner closely and iteratively with business leaders, data analysts, product teams, and subject matter experts to translate ambiguous questions into clear'
+  - action: advise
+    object: teams on model design and metric governance
+    evidence: '- Serve as an internal expert on analytics engineering, advising teams on model design, metric governance, source-of-truth decisions, data quality, performance,'
+  - action: mentor
+    object: data analysts in SQL and modeling
+    evidence: '- Mentor data analysts in SQL, dimensional modeling, version-controlled development, testing, documentation, and reuse of governed data assets, helping analysts'
+  - action: lead
+    object: data quality root-cause analysis
+    evidence: '- Lead troubleshooting and root-cause analysis for complex data quality and metric-consistency issues, and implement durable controls that improve trust,'
+  - action: align
+    object: enterprise models with architecture and privacy requirements
+    evidence: '- Collaborate with data engineering, platform, governance, and analytics teams to align enterprise models with target architecture, privacy and security'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 10+ years of experience using advanced SQL to build production-grade data transformations, analytical datasets, and reusable models supporting BI, analytics,'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Architect, build, and maintain SQL-based data transformations that convert data from EHR and other enterprise systems into clean, tested, analysis-ready'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert-level skills in analytics data model design and execution with dbt, including facts and dimensions, modularity, normalization and denormalization'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- 8+ years of experience designing flexible, scalable analytics and data modeling solutions in healthcare environments, including dimensional models, semantic'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- 8+ years of experience designing flexible, scalable analytics and data modeling solutions in healthcare environments, including dimensional models, semantic'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain the datasets utilized by enterprise dashboards and analytical products in Power BI or similar tools that provide actionable insights and'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: alt1
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Deep experience with cloud data platforms such as Snowflake, Redshift, or Databricks and modern transformation and software-development practices using dbt,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Lead troubleshooting and root-cause analysis for complex data quality and metric-consistency issues, and implement durable controls that improve trust,'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong healthcare or similarly complex regulated-industry experience, with working knowledge of data privacy, security, minimum-necessary access,'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Analytics Engineer
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- 10+ years of experience using advanced SQL to build production-grade data transformations, analytical datasets, and reusable models supporting BI, analytics,'
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience designing flexible, scalable analytics and data modeling solutions in healthcare environments, including dimensional models, semantic'
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of experience operating independently in a senior or lead role, partnering with business and technical stakeholders to define metrics, resolve'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in Data Analytics, Statistics, Computer Science, Engineering, Informatics, or another discipline with relevant work experience required'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12038835'
+  url: https://builtin.com/job/principal-analytics-engineer/12038835
+  scraped_date: '2026-12-05'
+  raw_file: 12038835_LifeStance_Health_Principal_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T19:14:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b831b9d166bc11c7c46898652a9af064babb01cfe8e918ddb4ffed872ee27896
+  extracted_at: '2026-12-05T13:05:02Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

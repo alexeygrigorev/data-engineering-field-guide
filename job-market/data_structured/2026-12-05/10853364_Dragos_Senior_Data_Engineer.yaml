@@ -1,0 +1,151 @@
+company:
+  name: Dragos
+  focus: xOT cybersecurity for critical infrastructure systems
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Create and manage a data transformation layer that can become a core part of our analytic process.
+  - Model complex data sources into performant analytics.
+  - Collaborate with product engineering teams to deliver data solutions that enhance customer-facing products.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, transformation layer, and analytics models for products
+  consumer: product engineering teams and analytics processes
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Experience with dimensional modeling and working with incremental data models.
+  - tag: governance_and_security
+    evidence: Create sustainable data contracts that address data governance requirements.
+  - tag: streaming
+    evidence: Experience with message queuing, stream processing on deployable infrastructure.
+  - tag: quality_and_reliability
+    evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+  duties:
+  - action: create
+    object: data contracts with governance requirements
+    evidence: Create sustainable data contracts that address data governance requirements.
+  - action: model
+    object: complex data sources into analytics
+    evidence: Model complex data sources into performant analytics.
+  - action: manage
+    object: data transformation layer
+    evidence: Create and manage a data transformation layer that can become a core part of our analytic process.
+  - action: collaborate
+    object: data solutions for customer-facing products
+    evidence: Collaborate with product engineering teams to deliver data solutions that enhance customer-facing products.
+  - action: build
+    object: shared observability and lineage tooling
+    evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Go, JVM-family, Python, and/or Node.js languages
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Go, JVM-family, Python, and/or Node.js languages
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Go, JVM-family, Python, and/or Node.js languages
+      alternative_group: alt1
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Go, JVM-family, Python, and/or Node.js languages
+      alternative_group: alt1
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dimensional modeling and working with incremental data models.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Skilled in implementing data observability frameworks, designing robust data contracts
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Skilled in implementing data observability frameworks, designing robust data contracts
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Create sustainable data contracts that address data governance requirements.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: with deployments on Kubernetes and Docker
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: with deployments on Kubernetes and Docker
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with message queuing, stream processing on deployable infrastructure.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of data engineering experience.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10853364'
+  url: https://builtin.com/job/senior-data-engineer/10853364
+  scraped_date: '2026-12-05'
+  raw_file: 10853364_Dragos_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-26'
+  valid_through: '2026-09-25T19:59:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 41f9a3ded4c05fb421cce89668aa3687f6487fab491d80b94f9561bf51bce9a2
+  extracted_at: '2026-12-05T12:42:27Z'
+  attempts: 1

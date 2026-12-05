@@ -1,0 +1,194 @@
+company:
+  name: Kestra Medical Technologies Inc.
+  focus: Wearable cardiac monitoring medical devices
+position:
+  title: Sr Manager, Enterprise Data Platform & Governance
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Manager, Enterprise Data Platform & Governance owns Kestra’s enterprise data platform and the standards that govern how data is used across the
+  - '- Own the design, implementation, and operation of the enterprise data platform, including the Microsoft Fabric transition plan from the current Azure-based'
+  - outsourced engineering, administration, and development resources today, with the opportunity to build an internal team as the platform matures and serves as a
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Governed enterprise data platform with certified models and standards
+  consumer: Embedded business analysts and functional leaders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Define and maintain the enterprise data architecture, including Lakehouse design, semantic models, data ingestion patterns, and environment strategy across'
+  - tag: self_service_platform
+    evidence: '- Make the governed path the easiest path by providing certified datasets, templates, documentation, training, and office hours for self-service users.'
+  - tag: governance_and_security
+    evidence: '- Implement data protection controls in partnership with the Director of IT Security and Compliance, including sensitivity labeling of PHI, PII, and financial'
+  - tag: quality_and_reliability
+    evidence: '- Operationalize the MDM program, including master data domains, ownership, stewardship processes, data quality rules, and supporting tools.'
+  - tag: modeling_and_metrics
+    evidence: '- Experience designing semantic models and governing self-service BI environments, preferably Power BI'
+  - tag: ai_ml_data
+    evidence: '- Prepare the data platform for AI and automation use cases, including Microsoft Copilot experiences, such as Copilot in Fabric and Power BI and Microsoft 365'
+  - tag: ingestion_and_integration
+    evidence: '- Define and maintain the enterprise data architecture, including Lakehouse design, semantic models, data ingestion patterns, and environment strategy across'
+  duties:
+  - action: own
+    object: enterprise data platform
+    evidence: '- Own the design, implementation, and operation of the enterprise data platform, including the Microsoft Fabric transition plan from the current Azure-based'
+  - action: define
+    object: enterprise data architecture
+    evidence: '- Define and maintain the enterprise data architecture, including Lakehouse design, semantic models, data ingestion patterns, and environment strategy across'
+  - action: manage
+    object: platform capacity and reliability
+    evidence: '- Manage platform capacity, performance, reliability, and cost, and recommend licensing and capacity adjustments to the CIO.'
+  - action: operationalize
+    object: master data management program
+    evidence: '- Operationalize the MDM program, including master data domains, ownership, stewardship processes, data quality rules, and supporting tools.'
+  - action: govern
+    object: BI workspaces and publishing standards
+    evidence: '- Own governance for all users creating reports, dashboards, and BI content from the data platform, including workspace standards, publishing and certification'
+  - action: implement
+    object: data protection and access controls
+    evidence: '- Implement data protection controls in partnership with the Director of IT Security and Compliance, including sensitivity labeling of PHI, PII, and financial'
+  - action: mentor
+    object: embedded business analysts
+    evidence: '- Serve as the expert guide and technical mentor to data analysts embedded in functions across the company, raising capability and consistency without becoming'
+  - action: manage
+    object: outsourced technical resources
+    evidence: '- Manage outsourced developers, administrators, and other technical resources that support the data platform, including scope, prioritization, quality, and'
+  - action: ensure
+    object: regulatory compliance of data assets
+    evidence: '- Ensuring enterprise data assets and platform processes comply with HIPAA, SOX, and other applicable requirements.'
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on architecture experience with Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, or comparable modern data platforms'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Own the design, implementation, and operation of the enterprise data platform, including the Microsoft Fabric transition plan from the current Azure-based'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Hands-on architecture experience with Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, or comparable modern data platforms'
+      alternative_group: alt3
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on architecture experience with Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, or comparable modern data platforms'
+      alternative_group: alt5
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on architecture experience with Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, or comparable modern data platforms'
+      alternative_group: alt6
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Own the design, implementation, and operation of the enterprise data platform, including the Microsoft Fabric transition plan from the current Azure-based'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience designing semantic models and governing self-service BI environments, preferably Power BI'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience designing semantic models and governing self-service BI environments, preferably Power BI'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience implementing data governance and data protection controls for regulated data such as PHI or PII'
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Microsoft Purview, sensitivity labeling, and data loss prevention'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Operationalize the MDM program, including master data domains, ownership, stewardship processes, data quality rules, and supporting tools.'
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Salesforce, Microsoft Dynamics 365, or healthcare billing system data'
+      alternative_group: alt2
+  - name: Microsoft Dynamics 365
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Salesforce, Microsoft Dynamics 365, or healthcare billing system data'
+      alternative_group: alt4
+  - name: AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience preparing data platforms for AI, machine learning, or Microsoft Copilot use cases, including Copilot in Fabric and Power BI or Microsoft 365'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Sr Manager, Enterprise Data Platform & Governance
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Minimum of 10 years’ experience in data engineering, data architecture, or business intelligence'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Minimum of 5 years’ experience leading enterprise data platform or data governance programs'
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Minimum of 3 years’ experience managing technical teams, including outsourced or offshore resources'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- BS or BA required, preferably in Computer Science, Information Systems, Engineering, Business, or related field; MS or MBA preferred'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11954974'
+  url: https://builtin.com/job/sr-manager-enterprise-data-platform-governance/11954974
+  scraped_date: '2026-12-05'
+  raw_file: 11954974_Kestra_Medical_Technologies_Inc_Sr_Manager_Enterprise_Data_Platform_Governance.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T04:13:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 367b9129b5ea3d8986067ba9c4ff3962988f866d1ac9c1cdf91955c62eb75520
+  extracted_at: '2026-12-05T13:02:52Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

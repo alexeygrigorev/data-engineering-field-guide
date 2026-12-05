@@ -1,0 +1,156 @@
+company:
+  name: Sunset
+  focus: Helps businesses license historical operating data to AI labs for model training
+position:
+  title: Backend Engineer — Data Pipeline
+  role_type: data_engineering
+  role_evidence:
+  - Design and ship backend systems for multi-stage, high-volume data processing
+  - hiring a backend engineer to make the pipeline that de-identifies sensitive enterprise data correct, replayable, operable, and safe to change
+  - You will own the backend systems and contracts that make those failure modes visible, preventable, and recoverable
+  family: data_delivery
+  support_activity: null
+  primary_output: A de-identification pipeline producing verifiable, safely releasable enterprise datasets
+  consumer: AI and data labs, plus internal ML, product, and release teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: Build independent reconciliation and verification instead of treating job success as proof of correct output
+  - tag: governance_and_security
+    evidence: Improve correctness, throughput, and operating leverage without weakening privacy, security, or release confidence
+  - tag: migration
+    evidence: Make retries, checkpoints, partial failures, replay, backfills, migrations, and rollbacks safe and understandable
+  - tag: ai_ml_data
+    evidence: we help businesses monetize their historical operating data by licensing it to the frontier AI and data labs for model training
+  - tag: ai_assisted_coding
+    evidence: Use AI deeply in development and in bounded verification systems, with explicit evaluation and independent checks
+  duties:
+  - action: design and ship
+    object: multi-stage high-volume data processing systems
+    evidence: Design and ship backend systems for multi-stage, high-volume data processing
+  - action: define
+    object: versioned data and lineage contracts
+    evidence: Define authoritative, versioned contracts for manifests, artifacts, lineage, and state transitions
+  - action: ensure
+    object: safe retries, replay, backfills, and rollbacks
+    evidence: Make retries, checkpoints, partial failures, replay, backfills, migrations, and rollbacks safe and understandable
+  - action: build
+    object: reconciliation and verification checks
+    evidence: Build independent reconciliation and verification instead of treating job success as proof of correct output
+  - action: turn
+    object: recurring failures into regression coverage
+    evidence: Turn escaped and recurring failures into fixtures, regression coverage, release gates, and durable recovery paths
+  - action: expose
+    object: run state and release controls
+    evidence: Expose trustworthy run state and safe controls to the products people use to investigate and release data
+  - action: diagnose
+    object: production behavior across stores and versions
+    evidence: Diagnose production behavior across code, queues, stores, artifacts, data formats, and deployed versions
+  - action: use
+    object: AI in development and verification
+    evidence: Use AI deeply in development and in bounded verification systems, with explicit evaluation and independent checks
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Python, AWS, Airflow, Batch, SQS, S3, DynamoDB, PostgreSQL, or comparable systems
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with schema evolution, manifests, lineage, CDC, migrations, reindexing, or backfills
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience in payments, ledgers, reconciliation, claims, fraud, identity, search quality, observability, or another domain with delayed or weak ground truth
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with schema evolution, manifests, lineage, CDC, migrations, reindexing, or backfills
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build independent reconciliation and verification instead of treating job success as proof of correct output
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: You have at least three years of professional software engineering experience, including personal ownership of production backend systems
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11029602'
+  url: https://builtin.com/job/backend-engineer-data-pipeline/11029602
+  scraped_date: '2026-12-05'
+  raw_file: 11029602_Sunset_Backend_Engineer_Data_Pipeline.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-04'
+  valid_through: '2026-10-04T22:44:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c6789e993661f890878adae972607532ee90ecc5dc5bd15011b364e72638be78
+  extracted_at: '2026-12-05T12:43:28Z'
+  attempts: 1

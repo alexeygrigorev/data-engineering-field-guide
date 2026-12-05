@@ -1,0 +1,202 @@
+company:
+  name: Everfield
+  focus: acquiring and operating European vertical market software companies
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Create new data pipeline solutions on various data sources (ERP, CRMs, etc.)
+  - Design and model data in a common data model and Kimball-style dimensional models, making it ready for consumption in Power BI and other tools
+  - Develop data pipelines in Azure Databricks and Azure Synapse Analytics, along with data ingestion and process scripts using PySpark and Pandas, while managing
+  - Monitor the data platform (including data pipelines, ingestion/processing jobs, and alerts), while continuously improving logging and monitoring practices.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: scalable Lakehouse data platform, pipelines, dimensional models and an MCP data server
+  consumer: BI team, executives, finance, sales, marketing, portfolio companies
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Create new data pipeline solutions on various data sources (ERP, CRMs, etc.)
+  - tag: modeling_and_metrics
+    evidence: Design and model data in a common data model and Kimball-style dimensional models, making it ready for consumption in Power BI and other tools
+  - tag: warehousing_and_lakehouse
+    evidence: Continuously improve scalability and stability of our data platform called the Lakehouse
+  - tag: quality_and_reliability
+    evidence: Monitor the data platform (including data pipelines, ingestion/processing jobs, and alerts), while continuously improving logging and monitoring practices.
+  - tag: ai_ml_data
+    evidence: Further developing Lakehouse Lumen, our MCP server that makes Lakehouse data available to Claude for end users
+  - tag: ai_assisted_coding
+    evidence: For many use cases we work in an agentic way, using Claude to plan and implement them. To support this, we built the "Lakehouse DevKit". A set of agents and
+  duties:
+  - action: improve
+    object: data platform scalability and stability
+    evidence: Continuously improve scalability and stability of our data platform called the Lakehouse
+  - action: build
+    object: data pipelines from ERP and CRM sources
+    evidence: Create new data pipeline solutions on various data sources (ERP, CRMs, etc.)
+  - action: design
+    object: common and Kimball dimensional models
+    evidence: Design and model data in a common data model and Kimball-style dimensional models, making it ready for consumption in Power BI and other tools
+  - action: develop
+    object: MCP server serving Lakehouse data to Claude
+    evidence: Further developing Lakehouse Lumen, our MCP server that makes Lakehouse data available to Claude for end users
+  - action: develop
+    object: pipelines and ingestion scripts in Databricks and Synapse
+    evidence: Develop data pipelines in Azure Databricks and Azure Synapse Analytics, along with data ingestion and process scripts using PySpark and Pandas, while managing
+  - action: create
+    object: unit tests and peer code reviews
+    evidence: Create unit tests, test your own work and review work of colleagues (via Pull Requests), to ensure quality control.
+  - action: extend
+    object: Lakehouse DevKit agentic development tooling
+    evidence: Extend the Lakehouse DevKit to support and accelerate agentic development workflows.
+  - action: maintain
+    object: deployment pipelines
+    evidence: Enhance and maintain deployment pipelines to facilitate smooth releases to end users.
+  - action: monitor
+    object: data platform jobs, alerts and logging
+    evidence: Monitor the data platform (including data pipelines, ingestion/processing jobs, and alerts), while continuously improving logging and monitoring practices.
+  skills:
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expert in PySpark and Pandas for data processing.
+      alternative_group: null
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expert in PySpark and Pandas for data processing.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with Databricks for advanced analytics.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong knowledge of SQL and data modeling (especially star schema).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong knowledge of SQL and data modeling (especially star schema).
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Design and model data in a common data model and Kimball-style dimensional models, making it ready for consumption in Power BI and other tools
+      alternative_group: null
+  - name: NetSuite
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with financial systems (ERP, NetSuite, SAP) and/or experience with CRM systems and customer data.
+      alternative_group: alt1
+  - name: SAP
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with financial systems (ERP, NetSuite, SAP) and/or experience with CRM systems and customer data.
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience deploying Azure resources like Azure Container Apps.
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with Claude Code (agents, skills)
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Knowledge of Power Query and Power BI for data visualization.
+      alternative_group: null
+  - name: Power Query
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Knowledge of Power Query and Power BI for data visualization.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: version control through Git.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: transformation, Power BI for data visualization and Azure Container Apps to expose data via a MCP server to Claude. For most solutions, the team uses Python and
+      alternative_group: null
+  - name: Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: The team builds pipelines with Azure Databricks and Azure Synapse Analytics to ingest the data into our data platform, uses Azure Databricks for data
+      alternative_group: null
+  - name: Azure Container Apps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: transformation, Power BI for data visualization and Azure Container Apps to expose data via a MCP server to Claude. For most solutions, the team uses Python and
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Everfield: Senior Data Engineer'
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ year of experience as Data Engineer, and 5+ years of professional experience within Data or related fields.
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3+ year of experience as Data Engineer, and 5+ years of professional experience within Data or related fields.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12442339'
+  url: https://builtin.com/job/senior-data-engineer/12442339
+  scraped_date: '2026-12-05'
+  raw_file: 12442339_Everfield_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T15:03:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - ESP
+  - FRA
+  - Amsterdam, North Holland, NLD
+  - Copenhagen, Capital Region, DNK
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: df024791032f4a7cac08f16b9a30720812f794aa286d917ec842575a273b3dbe
+  extracted_at: '2026-12-05T13:16:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

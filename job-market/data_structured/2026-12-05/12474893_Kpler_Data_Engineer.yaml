@@ -1,0 +1,154 @@
+company:
+  name: Kpler
+  focus: Commodities, energy and maritime trade intelligence platforms
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Enhance and scale ingestion pipelines: Improve and expand data pipelines that retrieve, normalize, and process external provider data across new European power'
+  - 'Optimize API performance and distribution: Ensure high availability, speed, and reliability across our RESTful APIs to deliver real-time and forecasted power'
+  - coverage and equip global power traders and analysts with reliable, actionable intelligence.
+  family: data_delivery
+  support_activity: null
+  primary_output: Ingestion pipelines and APIs delivering European power market datasets
+  consumer: power traders, analysts, data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Enhance and scale ingestion pipelines: Improve and expand data pipelines that retrieve, normalize, and process external provider data across new European power'
+  - tag: operational_data_serving
+    evidence: 'Optimize API performance and distribution: Ensure high availability, speed, and reliability across our RESTful APIs to deliver real-time and forecasted power'
+  - tag: quality_and_reliability
+    evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to maintain data integrity and pipeline health.'
+  duties:
+  - action: enhance and scale
+    object: external data ingestion pipelines
+    evidence: 'Enhance and scale ingestion pipelines: Improve and expand data pipelines that retrieve, normalize, and process external provider data across new European power'
+  - action: optimize
+    object: REST API performance and availability
+    evidence: 'Optimize API performance and distribution: Ensure high availability, speed, and reliability across our RESTful APIs to deliver real-time and forecasted power'
+  - action: build
+    object: observability and alerting tools
+    evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to maintain data integrity and pipeline health.'
+  - action: integrate
+    object: proprietary research datasets
+    evidence: 'Partner across research and domain teams: Work closely with Data Scientists, Analysts, and market experts to integrate proprietary datasets, such as real-time'
+  - action: design and ship
+    object: new data product features
+    evidence: 'Enrich product capabilities: Collaborate with engineering and product teams to design and ship new data features that expand our European power offering.'
+  - action: plan
+    object: technical roadmaps with product and DevOps
+    evidence: 'Shape sustainable product roadmaps: Collaborate with the Product Manager, Engineering Manager, and DevOps teams to plan ambitious, sustainable technical'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Strong Python & API skills: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: FastAPI
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: 'Strong Python & API skills: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Strong Python & API skills: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Database & performance expertise: Hands-on experience with PostgreSQL or similar data stores, paired with a solid understanding of performance optimization and'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Modern engineering workflows: Comfortable working with Git, peer code reviews, and Agile methodologies, supported by a BSc/MSc in Computer Science, Computer'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & infrastructure tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform), Docker, and Kubernetes.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & infrastructure tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform), Docker, and Kubernetes.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & infrastructure tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform), Docker, and Kubernetes.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & infrastructure tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform), Docker, and Kubernetes.'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Observability & NoSQL databases: Practical experience with monitoring solutions (e.g., Datadog, Grafana) and NoSQL data stores.'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Observability & NoSQL databases: Practical experience with monitoring solutions (e.g., Datadog, Grafana) and NoSQL data stores.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to maintain data integrity and pipeline health.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Data engineering foundation: Circa 3–5 years of experience as a data-focused Software Engineer building and maintaining production pipelines.'
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: true
+    evidence: 'Modern engineering workflows: Comfortable working with Git, peer code reviews, and Agile methodologies, supported by a BSc/MSc in Computer Science, Computer'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12474893'
+  url: https://builtin.com/job/data-engineer/12474893
+  scraped_date: '2026-12-05'
+  raw_file: 12474893_Kpler_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T17:01:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - FRA
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fdf6f5a780d7e9060f4c4f06f60e9b9b629f2af96275229e03e9868f6ee6f329
+  extracted_at: '2026-12-05T13:17:38Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

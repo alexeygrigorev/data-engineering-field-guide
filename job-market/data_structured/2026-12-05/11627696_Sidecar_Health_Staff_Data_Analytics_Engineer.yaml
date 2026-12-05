@@ -1,0 +1,175 @@
+company:
+  name: Sidecar Health
+  focus: health insurance offering affordable, accessible healthcare
+position:
+  title: Staff Data Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Sidecar Health’s Business Analytics team is looking for a Staff Data Analytics Engineer to build the data foundation our product teams rely on. You’ll embed
+  - 'with Product and own the path from raw data to a metric people trust: designing data models, building pipelines when needed, defining the metrics that show'
+  - '- Design, build, and maintain dbt models and semantic models in Snowflake that give product teams a reliable, well-documented view of key metrics'
+  family: data_delivery
+  support_activity: null
+  primary_output: dbt and semantic data models plus pipelines delivering trusted product metrics
+  consumer: product teams and product managers
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design, build, and maintain dbt models and semantic models in Snowflake that give product teams a reliable, well-documented view of key metrics'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain dbt models and semantic models in Snowflake that give product teams a reliable, well-documented view of key metrics'
+  - tag: ingestion_and_integration
+    evidence: '- Build the pipelines behind those models when needed, from ingestion through transformation, and align with data engineering on shared infrastructure and'
+  - tag: quality_and_reliability
+    evidence: '- Commitment to data quality, with experience building tests and monitoring that catch issues before stakeholders do'
+  - tag: governance_and_security
+    evidence: '- Build compliance into your designs, including HIPAA considerations and role-based and row-level access controls'
+  - tag: ai_ml_data
+    evidence: '- Build AI-ready data: semantic models, metric definitions, and documentation that let Cortex and CoWork agents answer business questions accurately'
+  - tag: ai_assisted_coding
+    evidence: '- Use AI coding tools and Snowflake Cortex to speed up development, and review, test, and validate AI-generated code and outputs before they ship'
+  duties:
+  - action: design and build
+    object: dbt and semantic models
+    evidence: '- Design, build, and maintain dbt models and semantic models in Snowflake that give product teams a reliable, well-documented view of key metrics'
+  - action: build
+    object: ingestion and transformation pipelines
+    evidence: '- Build the pipelines behind those models when needed, from ingestion through transformation, and align with data engineering on shared infrastructure and'
+  - action: build
+    object: AI-ready semantic models and metric documentation
+    evidence: '- Build AI-ready data: semantic models, metric definitions, and documentation that let Cortex and CoWork agents answer business questions accurately'
+  - action: define
+    object: product success metrics
+    evidence: '- Partner with product managers to turn roadmap goals and feature hypotheses into measurable success metrics'
+  - action: resolve
+    object: data collection gaps
+    evidence: '- Identify gaps in data collection and drive them to resolution with Product and Engineering'
+  - action: provide
+    object: product analyses and experiment readouts
+    evidence: '- Provide analysis to inform product decisions and evaluate feature performance, including occasional statistical work such as experiment readouts and'
+  - action: validate
+    object: AI-generated code and outputs
+    evidence: '- Use AI coding tools and Snowflake Cortex to speed up development, and review, test, and validate AI-generated code and outputs before they ship'
+  - action: implement
+    object: HIPAA and access control compliance
+    evidence: '- Build compliance into your designs, including HIPAA considerations and role-based and row-level access controls'
+  - action: review
+    object: SQL, dbt and AI-generated code
+    evidence: '- Review SQL, dbt, and AI-generated code for correctness, not just style, and raise the technical standard for the team'
+  - action: document
+    object: models and design decisions
+    evidence: '- Document models, metric definitions, and design decisions so others can build on them'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and dbt skills, including incremental models and testing'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and dbt skills, including incremental models and testing'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on Snowflake experience, including semantic modeling'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Commitment to data quality, with experience building tests and monitoring that catch issues before stakeholders do'
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Fluency with AI coding tools like Claude, with the judgment to use, build, and validate AI-generated code'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Snowflake Cortex, CoWork agents, or other LLM-based tooling'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Python for pipelines or lightweight applications'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Fivetran or other ELT experience, including troubleshooting sync and CDC issues'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Fivetran or other ELT experience, including troubleshooting sync and CDC issues'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Fivetran or other ELT experience, including troubleshooting sync and CDC issues'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Tableau or other BI tools'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Build compliance into your designs, including HIPAA considerations and role-based and row-level access controls'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Analytics Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of experience in analytics or data engineering (or a closely related role), building and maintaining data models and pipelines'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s Degree in Computer Science, Mathematics, Statistics, Economics, a related technical field, or equivalent professional experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11627696'
+  url: https://builtin.com/job/staff-data-analytics-engineer/11627696
+  scraped_date: '2026-12-05'
+  raw_file: 11627696_Sidecar_Health_Staff_Data_Analytics_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-13'
+  valid_through: '2026-11-12T04:53:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5e65bc8e5233f4928f56e4ff1d5fe8769067e1f50a9b4a8cc03fbf145cbe685c
+  extracted_at: '2026-12-05T12:58:33Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

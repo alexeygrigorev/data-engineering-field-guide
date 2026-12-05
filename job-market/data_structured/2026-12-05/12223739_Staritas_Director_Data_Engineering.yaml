@@ -1,0 +1,221 @@
+company:
+  name: Staritas
+  focus: Mission-driven organization serving healthcare
+position:
+  title: Director, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking an experienced Director of Data Engineering to lead our enterprise data engineering strategy, platform modernization, and operational excellence
+  - '- Lead and develop high-performing teams of managers, architects, and data engineers.'
+  - '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
+  family: mixed
+  support_activity: null
+  primary_output: Enterprise data platforms, governance standards, and trusted data foundations
+  consumer: Analytics, AI, BI teams and business leaders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
+  - tag: governance_and_security
+    evidence: '- Establish standards for data architecture, integration, governance, quality, security, observability, and DataOps.'
+  - tag: ingestion_and_integration
+    evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
+  - tag: ai_ml_data
+    evidence: '- Enable AI, machine learning, advanced analytics, and self-service reporting through trusted data foundations.'
+  - tag: quality_and_reliability
+    evidence: '- DataOps, observability, and operational excellence'
+  - tag: migration
+    evidence: '- Drive modernization initiatives that improve scalability, reduce technical debt, and enhance operational efficiency.'
+  duties:
+  - action: define
+    object: enterprise data engineering strategy and roadmap
+    evidence: '- Define and execute the enterprise data engineering strategy, roadmap, and operating model.'
+  - action: lead
+    object: teams of managers, architects, and data engineers
+    evidence: '- Lead and develop high-performing teams of managers, architects, and data engineers.'
+  - action: oversee
+    object: enterprise data platforms and analytical data products
+    evidence: '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
+  - action: establish
+    object: standards for architecture, governance, quality, and DataOps
+    evidence: '- Establish standards for data architecture, integration, governance, quality, security, observability, and DataOps.'
+  - action: drive
+    object: platform modernization initiatives
+    evidence: '- Drive modernization initiatives that improve scalability, reduce technical debt, and enhance operational efficiency.'
+  - action: enable
+    object: AI, analytics, and self-service reporting foundations
+    evidence: '- Enable AI, machine learning, advanced analytics, and self-service reporting through trusted data foundations.'
+  - action: manage
+    object: technology investments, vendors, and budgets
+    evidence: '- Manage technology investments, vendor relationships, budgets, and resource planning.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL skills and experience with relational and analytical databases.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
+      alternative_group: alt1
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with Informatica or similar enterprise integration platforms.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: '- Agile methodologies, CI/CD pipelines, and source control platforms such as GitHub and GitLab'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: mentioned
+      evidence: '- Agile methodologies, CI/CD pipelines, and source control platforms such as GitHub and GitLab'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: '- Data governance, metadata management, and lineage'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: mentioned
+      evidence: '- Data governance, metadata management, and lineage'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: mentioned
+      evidence: '- Data governance, metadata management, and lineage'
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: About the Role
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 12+ years of progressive experience in data engineering, architecture, analytics engineering, or enterprise data platform leadership.'
+  - min_years: 7
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 7+ years leading technical teams in complex enterprise environments.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Information Systems, Engineering, Mathematics, or related field, or equivalent experience.'
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '12223739'
+  url: https://builtin.com/job/director-data-engineering/12223739
+  scraped_date: '2026-12-05'
+  raw_file: 12223739_Staritas_Director_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T21:40:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 162c58a3459fe6575e76fc4bea56f9777a9913d7503ad97c80cff896675fe26d
+  extracted_at: '2026-12-05T13:09:35Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

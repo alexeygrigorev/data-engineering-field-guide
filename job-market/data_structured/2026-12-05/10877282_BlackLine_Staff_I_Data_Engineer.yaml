@@ -1,0 +1,147 @@
+company:
+  name: BlackLine
+  focus: Finance automation software with AI-driven accounting agents
+position:
+  title: Staff I Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Lead data pipeline development: Build and maintain PySpark ETL pipelines with high data quality and performance'
+  - Design and build infrastructure for optimal extraction, transformation, and loading (ETL) of data from a wide variety of data sources
+  - Establish robust connections to client data sources via APIs and tools like FiveTran, Plaid, and BlackLine’s own internal connector ecosystem
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable, high-quality ETL data pipelines feeding AI accounting agents
+  consumer: AI accounting agents, data scientists, analysts, business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Establish robust connections to client data sources via APIs and tools like FiveTran, Plaid, and BlackLine’s own internal connector ecosystem
+  - tag: quality_and_reliability
+    evidence: 'Ensure reliability: Monitor pipeline performance, automate testing, and validate data accuracy'
+  - tag: ai_ml_data
+    evidence: design, build, and optimize data pipelines that power our next-generation AI-driven accounting agents
+  - tag: governance_and_security
+    evidence: Design and implement data security and governance protocols to ensure the accuracy and reliability of data.
+  - tag: modeling_and_metrics
+    evidence: including data identification, mapping, aggregation, conditioning, cleansing, and analyzing
+  duties:
+  - action: build
+    object: PySpark ETL pipelines
+    evidence: 'Lead data pipeline development: Build and maintain PySpark ETL pipelines with high data quality and performance'
+  - action: manage
+    object: client data source integrations
+    evidence: Establish robust connections to client data sources via APIs and tools like FiveTran, Plaid, and BlackLine’s own internal connector ecosystem
+  - action: monitor
+    object: pipeline performance and data accuracy
+    evidence: 'Ensure reliability: Monitor pipeline performance, automate testing, and validate data accuracy'
+  - action: optimize
+    object: large-scale dataset performance
+    evidence: 'Optimize for scale: Implement performance improvements (e.g., CDC mechanisms, indexing strategies) for large-scale datasets'
+  - action: automate
+    object: manual processes and delivery
+    evidence: 'Identify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability'
+  - action: refine
+    object: data requirements with stakeholders
+    evidence: Work with business stakeholders to refine data requirements and integrate cutting-edge AI and big data technologies
+  - action: design
+    object: data security and governance protocols
+    evidence: Design and implement data security and governance protocols to ensure the accuracy and reliability of data.
+  - action: coach
+    object: junior staff
+    evidence: Coach and technically train junior staff on design and development standards and best practices.
+  skills:
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain PySpark ETL pipelines with high data quality and performance
+      alternative_group: null
+    - context: required
+      evidence: 'Technical skills: Expertise in PySpark and data transformation pipelines.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise in PySpark and data transformation pipelines.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Establish robust connections to client data sources via APIs
+      alternative_group: null
+  - name: FiveTran
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: tools like FiveTran, Plaid, and BlackLine’s own internal connector ecosystem
+      alternative_group: null
+  - name: Plaid
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: tools like FiveTran, Plaid, and BlackLine’s own internal connector ecosystem
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Implement performance improvements (e.g., CDC mechanisms, indexing strategies)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with AI technologies and cloud platforms (AWS, Azure) is a plus
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with AI technologies and cloud platforms (AWS, Azure) is a plus
+      alternative_group: alt1
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Design and implement data security and governance protocols
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff I Data Engineer
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience as a Data Engineer or a similar role
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in Computer Science, Engineering or a related field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10877282'
+  url: https://builtin.com/job/staff-i-data-engineer/10877282
+  scraped_date: '2026-12-05'
+  raw_file: 10877282_BlackLine_Staff_I_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-04'
+  valid_through: '2026-10-04T00:31:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e5976d2dc5fd00a992033134b344d5ca880e4fc980af1e7ff2d2c534df02a163
+  extracted_at: '2026-12-05T12:40:23Z'
+  attempts: 1

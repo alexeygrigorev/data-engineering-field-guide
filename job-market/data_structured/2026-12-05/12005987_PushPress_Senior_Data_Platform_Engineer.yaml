@@ -1,0 +1,222 @@
+company:
+  name: PushPress
+  focus: AI-powered gym management software for boutique fitness businesses
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'We''re hiring our first Data Platform Engineer to own the foundation that all of it runs on: how data gets in, where it lives, how it''s governed, how it''s'
+  - with, should get answers they can rely on without waiting on the Data team. You'll design the platform that makes that possible and support the teams who build
+  - Fast, trustworthy data for 5,000+ gyms
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform foundation powering reporting and AI features for gyms
+  consumer: internal data and R&D teams, AI features, gym owners via products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Managed ingestion tools (Hevo, Fivetran) and custom pipelines when they fall short, including at least one of CDC, streaming or event-driven'
+  - tag: warehousing_and_lakehouse
+    evidence: '- A cloud warehouse experience at scale: performance tuning, cost management, access controls (RBAC, masking) and schema design'
+  - tag: quality_and_reliability
+    evidence: '- Data quality checks and alerting you built (Monte Carlo, Elementary, or your own), with a runbook someone else can follow'
+  - tag: governance_and_security
+    evidence: '- Protect the gym and member data entrusted to us: who can see what, a record of every access by a person or an AI agent, and safeguards no AI system can change'
+  - tag: modeling_and_metrics
+    evidence: '- Make business definitions readable by people and AI, so a metric means the same thing in a dashboard, a chat or a Board deck'
+  - tag: ai_ml_data
+    evidence: '- Give our AI Assistant, AI Member Intel, and AI reporting the context they need to give gym owners useful, personal answers'
+  - tag: streaming
+    evidence: '- Managed ingestion tools (Hevo, Fivetran) and custom pipelines when they fall short, including at least one of CDC, streaming or event-driven'
+  - tag: self_service_platform
+    evidence: '- Help every team at PushPress answer its own questions through AI, safely and with clear limits on cost and access'
+  duties:
+  - action: own
+    object: data platform foundation
+    evidence: 'We''re hiring our first Data Platform Engineer to own the foundation that all of it runs on: how data gets in, where it lives, how it''s governed, how it''s'
+  - action: design
+    object: self-serve data platform
+    evidence: with, should get answers they can rely on without waiting on the Data team. You'll design the platform that makes that possible and support the teams who build
+  - action: improve
+    object: reporting freshness and uptime
+    evidence: '- Set the bar for freshness and uptime, take part in incident response, and fix root causes so problems don''t come back'
+  - action: integrate
+    object: product, payment and third-party data
+    evidence: '- Bring product, payment and third-party data together so we can see how gyms and their members use PushPress, from first inquiry to daily check-in'
+  - action: simplify
+    object: data movement paths and costs
+    evidence: '- Simplify how data moves: fewer paths and tools, each with a clear owner, and costs that stay visible and in check'
+  - action: protect
+    object: gym and member data privacy
+    evidence: '- Protect the gym and member data entrusted to us: who can see what, a record of every access by a person or an AI agent, and safeguards no AI system can change'
+  - action: enable
+    object: AI features with governed context
+    evidence: '- Give our AI Assistant, AI Member Intel, and AI reporting the context they need to give gym owners useful, personal answers'
+  - action: standardize
+    object: business metric definitions
+    evidence: '- Make business definitions readable by people and AI, so a metric means the same thing in a dashboard, a chat or a Board deck'
+  - action: respond
+    object: data incidents and root causes
+    evidence: '- Set the bar for freshness and uptime, take part in incident response, and fix root causes so problems don''t come back'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with solid software engineering habits (testing, CI/CD, code review, infrastructure as code such as Terraform)'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with solid software engineering habits (testing, CI/CD, code review, infrastructure as code such as Terraform)'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: TypeScript codebases, alongside the product engineers who produce our data
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with solid software engineering habits (testing, CI/CD, code review, infrastructure as code such as Terraform)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with solid software engineering habits (testing, CI/CD, code review, infrastructure as code such as Terraform)'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience initiating, maintaining, and running an orchestrator like Airflow or Dagster in production, not just writing DAGs'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience initiating, maintaining, and running an orchestrator like Airflow or Dagster in production, not just writing DAGs'
+      alternative_group: alt1
+  - name: Hevo
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Managed ingestion tools (Hevo, Fivetran) and custom pipelines when they fall short, including at least one of CDC, streaming or event-driven'
+      alternative_group: alt2
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Managed ingestion tools (Hevo, Fivetran) and custom pipelines when they fall short, including at least one of CDC, streaming or event-driven'
+      alternative_group: alt2
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Managed ingestion tools (Hevo, Fivetran) and custom pipelines when they fall short, including at least one of CDC, streaming or event-driven'
+      alternative_group: alt2
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- A real-time analytics database such as ClickHouse, and a view on when to use it instead of a warehouse'
+      alternative_group: null
+  - name: Monte Carlo
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality checks and alerting you built (Monte Carlo, Elementary, or your own), with a runbook someone else can follow'
+      alternative_group: alt3
+  - name: Elementary
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality checks and alerting you built (Monte Carlo, Elementary, or your own), with a runbook someone else can follow'
+      alternative_group: alt3
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality checks and alerting you built (Monte Carlo, Elementary, or your own), with a runbook someone else can follow'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Privacy and governance requirements under GDPR, CCPA or PCI (access, auditing, retention and deletion)'
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Event platforms or CDPs (Segment, RudderStack, Snowplow, PostHog) and identity resolution across product, billing and CRM data'
+      alternative_group: alt4
+  - name: RudderStack
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Event platforms or CDPs (Segment, RudderStack, Snowplow, PostHog) and identity resolution across product, billing and CRM data'
+      alternative_group: alt4
+  - name: Snowplow
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Event platforms or CDPs (Segment, RudderStack, Snowplow, PostHog) and identity resolution across product, billing and CRM data'
+      alternative_group: alt4
+  - name: PostHog
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Event platforms or CDPs (Segment, RudderStack, Snowplow, PostHog) and identity resolution across product, billing and CRM data'
+      alternative_group: alt4
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- A cloud warehouse experience at scale: performance tuning, cost management, access controls (RBAC, masking) and schema design'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in data engineering, data platform, data infrastructure, or software engineering roles, with production infrastructure you owned end to end (ideally'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12005987'
+  url: https://builtin.com/job/senior-data-platform-engineer/12005987
+  scraped_date: '2026-12-05'
+  raw_file: 12005987_PushPress_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-02'
+  valid_through: '2026-12-02T16:02:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 64e416bb5e50dcdf332db6ace17f3c04e5c4055c00ddb9798efc499ba63de3f2
+  extracted_at: '2026-12-05T13:04:27Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,114 @@
+company:
+  name: Cohere AI
+  focus: Enterprise AI foundation models and products
+position:
+  title: Staff Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - The Data Infrastructure team at Cohere is responsible for the storage and data movement layer underlying every model training run. We're building the unified
+  - Design, architect, and operate the distributed storage system that feeds model training and evaluation, driving the technical vision from concept through
+  - Lead and own the deployment of this system across multiple Kubernetes clusters at petabyte scale, setting standards and best practices for the organization.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Petabyte-scale distributed storage platform serving model training data and checkpoints
+  consumer: Researchers and training infrastructure teams
+  tags:
+  - tag: ai_ml_data
+    evidence: Design, architect, and operate the distributed storage system that feeds model training and evaluation, driving the technical vision from concept through
+  - tag: operational_data_serving
+    evidence: from the ground up, serving petabytes of training data and model checkpoints fast enough to keep thousands of GPUs busy across several training clusters. You'd
+  - tag: quality_and_reliability
+    evidence: time-to-insight as the key metrics of success — and drive the solutions that improve them.
+  duties:
+  - action: design and operate
+    object: distributed storage system for training
+    evidence: Design, architect, and operate the distributed storage system that feeds model training and evaluation, driving the technical vision from concept through
+  - action: lead deployment
+    object: storage system across Kubernetes clusters
+    evidence: Lead and own the deployment of this system across multiple Kubernetes clusters at petabyte scale, setting standards and best practices for the organization.
+  - action: define
+    object: data read/write patterns and platform requirements
+    evidence: durability requirements that shape the platform's roadmap.
+  - action: solve
+    object: dataset and checkpoint movement challenges
+    evidence: Navigate the networking, I/O, and consistency challenges of moving large datasets and checkpoints across regions and backends, with GPU idle time and
+  - action: mentor
+    object: other engineers in Python and Go
+    evidence: Strong coding ability in Python and Go, with the ability to lead implementations and mentor others in either language, and the willingness to contribute to the
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong coding ability in Python and Go, with the ability to lead implementations and mentor others in either language, and the willingness to contribute to the
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong coding ability in Python and Go, with the ability to lead implementations and mentor others in either language, and the willingness to contribute to the
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience running stateful systems on Kubernetes, including Persistent Volumes, CSI drivers, and StatefulSets, with the capacity to design and execute
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience with cloud object storage such as S3 as well as POSIX-style filesystems.
+      alternative_group: null
+  - name: Weka
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with parallel or HPC filesystems such as Weka, VAST, or Lustre, and a track record of applying them at scale.
+      alternative_group: null
+  - name: Lustre
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with parallel or HPC filesystems such as Weka, VAST, or Lustre, and a track record of applying them at scale.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data Infrastructure
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12272585'
+  url: https://builtin.com/job/staff-software-engineer-data-infrastructure/12272585
+  scraped_date: '2026-12-05'
+  raw_file: 12272585_Cohere_AI_Staff_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T18:36:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - CAN
+  - USA
+  - Ottawa, Ontario, CAN
+  - Toronto, Ontario, CAN
+  - Montréal, Québec, CAN
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b1dc947cf1a03b35b5a54fc084a946fe8003b0e3cc87f4217fa0280b9683b30c
+  extracted_at: '2026-12-05T13:11:35Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

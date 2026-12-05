@@ -1,0 +1,85 @@
+company:
+  name: ElevenLabs
+  focus: AI voice and audio research and product company
+position:
+  title: Research Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Building large-scale data pipelines for collecting, processing, filtering, and transforming datasets used to train state-of-the-art models.
+  - you will own the systems that make world-class data possible
+  family: data_delivery
+  support_activity: null
+  primary_output: Large-scale data pipelines and curation infrastructure for model training datasets
+  consumer: AI researchers training frontier models
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Building large-scale data pipelines for collecting, processing, filtering, and transforming datasets
+  - tag: quality_and_reliability
+    evidence: deduplication, quality scoring, labeling, and augmentation that measurably improve model performance
+  - tag: ai_ml_data
+    evidence: datasets used to train state-of-the-art models
+  - tag: ai_assisted_coding
+    evidence: We use AI to move faster with higher-quality results
+  duties:
+  - action: build
+    object: large-scale data pipelines for training datasets
+    evidence: Building large-scale data pipelines for collecting, processing, filtering, and transforming datasets used to train state-of-the-art models.
+  - action: train
+    object: data processing models like classifiers and filters
+    evidence: Training models used in our data processing pipelines, such as classifiers, quality filters, and labeling models.
+  - action: design
+    object: data curation strategies
+    evidence: Designing data curation strategies such as deduplication, quality scoring, labeling, and augmentation
+  - action: create
+    object: tooling for dataset exploration and training
+    evidence: Creating tooling and infrastructure that lets researchers explore and train on massive datasets quickly and reliably.
+  skills:
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong engineering skills in distributed data processing at scale (e.g., Kubernetes, or custom pipelines over large datasets).
+      alternative_group: alt1
+  - name: Web crawlers
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 'Bonus: Experience building or operating web crawlers.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10909291'
+  url: https://builtin.com/job/research-engineer-data-infrastructure/10909291
+  scraped_date: '2026-12-05'
+  raw_file: 10909291_ElevenLabs_Research_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-20'
+  valid_through: '2026-11-19T00:53:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - POL
+  - BGR
+  - USA
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f1ab5c01f3bbc7d1d03625ebcd72c69dcbd2eabd9ad0b0fe4e591cffacadb259
+  extracted_at: '2026-12-05T12:55:19Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

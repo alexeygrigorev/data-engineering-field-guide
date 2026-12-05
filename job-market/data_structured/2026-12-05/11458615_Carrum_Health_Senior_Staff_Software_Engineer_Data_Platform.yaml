@@ -1,0 +1,242 @@
+company:
+  name: Carrum Health
+  focus: Healthcare marketplace connecting employers with specialty care providers
+position:
+  title: Senior/Staff Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'hiring a Senior Software Engineer, Data Platform to systematically eliminate that. The mission is to build a real data platform: production services,'
+  - 'Own and extend the data pipeline platform: The core data pipeline is a Ruby/Rake/Bash orchestration system with 230+ active carrier integrations. Your job is to'
+  - 'Build production platform services: Write the Python and SQL for batch jobs, Lambda functions, and data services that ingest, transform, validate, and route'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform services and reusable tooling that automate carrier data ingestion
+  consumer: internal teams, analytics engineers, data scientists, client-facing teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'The Data Operations team owns the end-to-end data supply chain at Carrum Health: ingesting eligibility and claims data from dozens of insurance carriers and'
+  - tag: warehousing_and_lakehouse
+    evidence: 'Drive platform modernization: Evaluate and integrate Databricks as a near-term roadmap item. Drive the architectural decisions that come with it: storage'
+  - tag: modeling_and_metrics
+    evidence: dbt proficiency. Modeling, testing, documentation, and the discipline to deprecate what shouldn't exist.
+  - tag: quality_and_reliability
+    evidence: 'Build observability into the platform: Structured JSON logging, Datadog monitors and log pipelines, SLOs, data quality checks (including statistical anomaly'
+  - tag: governance_and_security
+    evidence: 'Learn the domain: Develop fluency in healthcare data: medical claims, insurance eligibility, HIPAA, and build a platform that is operationally and clinically'
+  - tag: self_service_platform
+    evidence: 'Build platform tooling that creates leverage: Some of the highest-value work here is building tools for the team: code generators for eligibility automation,'
+  - tag: ai_ml_data
+    evidence: 'use today for job monitoring and failure summarization. A meaningful part of this role''s mandate is extending that foundation: building AI-assisted ingestion,'
+  - tag: ai_assisted_coding
+    evidence: Daily AI usage in your engineering workflow. This is not a nice-to-have. We expect you to use AI tools every day to ship code, design systems, debug, and
+  - tag: migration
+    evidence: Long-term we are moving toward Python and Spark-based compute; you will help shape that path.
+  - tag: streaming
+    evidence: Experience with streaming or CDC architectures (Kafka, Kinesis, Flink, Debezium, or similar), real-time data delivery is a current need.
+  duties:
+  - action: evolve
+    object: data pipeline orchestration platform
+    evidence: 'Own and extend the data pipeline platform: The core data pipeline is a Ruby/Rake/Bash orchestration system with 230+ active carrier integrations. Your job is to'
+  - action: build
+    object: batch jobs and data services
+    evidence: 'Build production platform services: Write the Python and SQL for batch jobs, Lambda functions, and data services that ingest, transform, validate, and route'
+  - action: build
+    object: team tooling and code generators
+    evidence: 'Build platform tooling that creates leverage: Some of the highest-value work here is building tools for the team: code generators for eligibility automation,'
+  - action: design
+    object: Terraform infrastructure modules
+    evidence: 'Treat infrastructure as a first-class engineering discipline: Design and extend Terraform modules. Build environment promotion, secret management, IAM patterns,'
+  - action: add
+    object: observability and data quality checks
+    evidence: 'Build observability into the platform: Structured JSON logging, Datadog monitors and log pipelines, SLOs, data quality checks (including statistical anomaly'
+  - action: extend
+    object: AI-assisted ingestion and classification tooling
+    evidence: ingestion tooling, data classification, and transformation assistance. We want someone who is hands-on with this technology, not just curious.
+  - action: modernize
+    object: platform toward Databricks lakehouse
+    evidence: 'Drive platform modernization: Evaluate and integrate Databricks as a near-term roadmap item. Drive the architectural decisions that come with it: storage'
+  - action: define
+    object: testing and CI/CD engineering patterns
+    evidence: 'Raise the engineering bar: Define patterns for testing, code review, CI/CD, deployment, and incident response. Document architectural decisions. Write code the'
+  - action: learn
+    object: healthcare claims and eligibility domain
+    evidence: 'Learn the domain: Develop fluency in healthcare data: medical claims, insurance eligibility, HIPAA, and build a platform that is operationally and clinically'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL. The batch jobs and Lambda functions that do the real work here are Python. SQL is Trino/Athena dialect via dbt. You write clean, tested,
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL. The batch jobs and Lambda functions that do the real work here are Python. SQL is Trino/Athena dialect via dbt. You write clean, tested,
+      alternative_group: null
+  - name: Ruby
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Comfort reading and navigating Ruby/Rake. Our current data pipeline is Ruby-based. You don't need to be a Ruby engineer, but you need to be able to read it,
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: 'Own and extend the data pipeline platform: The core data pipeline is a Ruby/Rake/Bash orchestration system with 230+ active carrier integrations. Your job is to'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: dbt proficiency. Modeling, testing, documentation, and the discipline to deprecate what shouldn't exist.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks or comparable lakehouse platforms (Delta Lake, Spark, Iceberg), directly relevant to our near-term roadmap.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks or comparable lakehouse platforms (Delta Lake, Spark, Iceberg), directly relevant to our near-term roadmap.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'PostgreSQL depth: data modeling, indexing, query performance, and understanding of how application-layer data flows into the warehouse.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Deep AWS experience. ECS, Batch, Lambda, S3, RDS, Athena, Step Functions, EventBridge, Transfer Family, IAM, Secrets Manager, and CloudWatch. You have operated
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Terraform fluency. Not "I've used Terraform" — you have designed or extended Terraform modules that other engineers built on. You understand environment
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: new code. CI/CD comfort (GitHub Actions, CircleCI, or comparable). A commitment to shipping code that holds up under load and over time.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with data quality frameworks (dbt tests, Great Expectations, Monte Carlo) and proactive observability with Datadog or comparable tooling.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with data quality frameworks (dbt tests, Great Expectations, Monte Carlo) and proactive observability with Datadog or comparable tooling.
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: Datadog for observability. We are also an AI-forward engineering culture. Every engineer uses AI tooling every day. AWS Bedrock (Claude) is in active production
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Deep AWS experience. ECS, Batch, Lambda, S3, RDS, Athena, Step Functions, EventBridge, Transfer Family, IAM, Secrets Manager, and CloudWatch. You have operated
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks or comparable lakehouse platforms (Delta Lake, Spark, Iceberg), directly relevant to our near-term roadmap.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks or comparable lakehouse platforms (Delta Lake, Spark, Iceberg), directly relevant to our near-term roadmap.
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming or CDC architectures (Kafka, Kinesis, Flink, Debezium, or similar), real-time data delivery is a current need.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming or CDC architectures (Kafka, Kinesis, Flink, Debezium, or similar), real-time data delivery is a current need.
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming or CDC architectures (Kafka, Kinesis, Flink, Debezium, or similar), real-time data delivery is a current need.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: LLM/RAG experience. Bedrock (Claude) is in production. We are actively building AI-assisted ingestion and classification tooling. Experience with LLM APIs, RAG
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: 'PostgreSQL depth: data modeling, indexing, query performance, and understanding of how application-layer data flows into the warehouse.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Raise the engineering bar: Define patterns for testing, code review, CI/CD, deployment, and incident response. Document architectural decisions. Write code the'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a full time position, and spans multiple levels. The salary range for this role is $180,000 - $250,000 depending on level of experience and geographic
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional software engineering experience, with a track record of owning production systems end to end.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11458615'
+  url: https://builtin.com/job/senior-staff-software-engineer-data-platform/11458615
+  scraped_date: '2026-12-05'
+  raw_file: 11458615_Carrum_Health_Senior_Staff_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T11:21:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 03b09e805c27e5808dcf7aa1b78339a13879d3cf8b939cddc9d2ffa37f87139a
+  extracted_at: '2026-12-05T12:54:53Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

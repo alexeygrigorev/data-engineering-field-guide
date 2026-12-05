@@ -1,0 +1,195 @@
+company:
+  name: Yahoo
+  focus: consumer internet brands and services at massive scale
+position:
+  title: Principal Engineer – Data Intelligence
+  role_type: data_engineering
+  role_evidence:
+  - lead the architecture and development of AI-powered data intelligence platforms operating at Yahoo scale
+  - building reusable platform capabilities that can be adopted across engineering, analytics, governance, and business organizations
+  - Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: AI-powered data intelligence platform serving metadata and telemetry insights
+  consumer: engineers, analytics, governance and business teams across Yahoo
+  tags:
+  - tag: streaming
+    evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+  - tag: ai_ml_data
+    evidence: 'Build production RAG and multi-agent systems: semantic metadata integration, agent orchestration.'
+  - tag: governance_and_security
+    evidence: connecting metadata, lineage, operational telemetry, business context, and governance signals
+  - tag: ai_assisted_coding
+    evidence: Use AI development tools to accelerate design, implement the bar for how the org validates AI-generated code
+  - tag: quality_and_reliability
+    evidence: Establish evaluation frameworks — retrieval quality, agent accuracy, hallucination rate, operational safety
+  duties:
+  - action: define
+    object: technical vision and architecture
+    evidence: Define technical vision and architecture for Yahoo's AI-powered data intelligence platform.
+  - action: architect
+    object: petabyte-scale batch and streaming systems
+    evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+  - action: build
+    object: RAG and multi-agent systems
+    evidence: 'Build production RAG and multi-agent systems: semantic metadata integration, agent orchestration.'
+  - action: establish
+    object: AI evaluation frameworks
+    evidence: Establish evaluation frameworks — retrieval quality, agent accuracy, hallucination rate, operational safety
+  - action: drive
+    object: adoption of RAG and agentic patterns
+    evidence: Drive adoption of RAG and agentic patterns across engineers.
+  - action: validate
+    object: AI-generated code and agent plans
+    evidence: implement the bar for how the org validates AI-generated code and agent plans.
+  - action: partner
+    object: with product, governance and infrastructure teams
+    evidence: Partner with product, governance, infrastructure, and exit-form priorities.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep Python expertise and strong software engineering fun
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience with batch and streaming processing (Kafka, or equivalent).
+      alternative_group: null
+    - context: responsibility
+      evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+      alternative_group: null
+  - name: Dataflow
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Architect petabyte-scale batch and streaming systems with Beam, Dataflow, Spark, and Kafka.
+      alternative_group: null
+    - context: preferred
+      evidence: 'GCP: Vertex AI, Gemini, BigQuery, Vector Search, Dataflow'
+      alternative_group: null
+  - name: LangGraph
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Agentic AI frameworks (LangGraph, CrewAI, AutoGen, Semant)
+      alternative_group: alt1
+  - name: CrewAI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Agentic AI frameworks (LangGraph, CrewAI, AutoGen, Semant)
+      alternative_group: alt1
+  - name: AutoGen
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Agentic AI frameworks (LangGraph, CrewAI, AutoGen, Semant)
+      alternative_group: alt1
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: 'GCP: Vertex AI, Gemini, BigQuery, Vector Search, Dataflow'
+      alternative_group: null
+  - name: Gemini
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: 'GCP: Vertex AI, Gemini, BigQuery, Vector Search, Dataflow'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'GCP: Vertex AI, Gemini, BigQuery, Vector Search, Dataflow'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'GCP: Vertex AI, Gemini, BigQuery, Vector Search, Dataflow'
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Shipped and operated RAG applications in production; search, and reranking.
+      alternative_group: null
+  - name: Knowledge graphs
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Knowledge graphs and semantic reasoning systems.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Enterprise metadata, lineage, governance, or observability
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Enterprise metadata, lineage, governance, or observability
+      alternative_group: null
+  - name: AI pair-programming tools
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Daily use of AI pair-programming tools (Claude, Copilot, g workflows).
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: We are seeking a Principal Engineer (IC5)
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years building distributed systems and large-scale data platforms, or equivalent experience.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Degree in CS, AI/ML, Engineering, Math, or related field,
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10782530'
+  url: https://builtin.com/job/principal-engineer-data-intelligence/10782530
+  scraped_date: '2026-12-05'
+  raw_file: 10782530_Yahoo_Principal_Engineer_Data_Intelligence.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T20:04:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0a9d3c4e83a428061660c1669eb22b2b69652fdb1101122b6bd716ea0da9944f
+  extracted_at: '2026-12-05T12:39:15Z'
+  attempts: 1

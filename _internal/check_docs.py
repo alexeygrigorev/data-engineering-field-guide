@@ -26,7 +26,7 @@ TOTALS = [
     ("README.md", "2,406"),
     ("README.md", "998"),
     ("README.md", "831"),
-    ("README.md", "324"),
+    ("README.md", "1,216"),
     ("job-market/README.md", "2,878"),
     ("job-market/README.md", "2,406"),
     ("job-market/README.md", "1,249"),

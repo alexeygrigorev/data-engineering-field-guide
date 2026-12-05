@@ -1,0 +1,278 @@
+company:
+  name: EXL
+  focus: data and AI professional services and solutions
+position:
+  title: AVP - Lead Databricks Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The ideal candidate will lead the design, development, modernization, and optimization of enterprise-scale data platforms using Databricks Lakehouse
+  - The candidate will be responsible for defining data engineering standards, mentoring teams, driving modernization initiatives, and delivering high-performance
+  - '- Design and implement enterprise-scale data platforms using Databricks Lakehouse architecture.'
+  - '- Serve as the technical lead for Databricks and Data Engineering programs.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise-scale Databricks lakehouse data platform and pipelines
+  consumer: analytics, AI/ML, business intelligence teams and business stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and implement enterprise-scale data platforms using Databricks Lakehouse architecture.'
+  - tag: ingestion_and_integration
+    evidence: '- Architect and develop scalable ETL/ELT data pipelines for batch and real-time processing.'
+  - tag: modeling_and_metrics
+    evidence: '- Define enterprise data models, ingestion frameworks, and transformation strategies.'
+  - tag: streaming
+    evidence: '- Architect and develop scalable ETL/ELT data pipelines for batch and real-time processing.'
+  - tag: governance_and_security
+    evidence: '- Establish data governance, lineage, cataloging, and security controls.'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality frameworks and monitoring solutions.'
+  - tag: migration
+    evidence: '- Drive cloud data platform modernization and migration initiatives.'
+  - tag: ai_ml_data
+    evidence: data solutions that support analytics, AI/ML, and business intelligence initiatives.
+  duties:
+  - action: design
+    object: enterprise Databricks lakehouse platform
+    evidence: '- Design and implement enterprise-scale data platforms using Databricks Lakehouse architecture.'
+  - action: develop
+    object: ETL/ELT batch and streaming pipelines
+    evidence: '- Architect and develop scalable ETL/ELT data pipelines for batch and real-time processing.'
+  - action: define
+    object: enterprise data models and ingestion frameworks
+    evidence: '- Define enterprise data models, ingestion frameworks, and transformation strategies.'
+  - action: lead
+    object: Delta Lake, Unity Catalog and governance implementation
+    evidence: '- Lead the implementation of Delta Lake, Unity Catalog, and data governance frameworks.'
+  - action: optimize
+    object: Spark and PySpark large-volume solutions
+    evidence: '- Build and optimize highly scalable Spark and PySpark solutions handling large-volume datasets.'
+  - action: drive
+    object: cloud data platform modernization and migration
+    evidence: '- Drive cloud data platform modernization and migration initiatives.'
+  - action: establish
+    object: engineering standards and architecture guidelines
+    evidence: '- Establish engineering best practices, coding standards, and architecture guidelines.'
+  - action: mentor
+    object: data engineers and junior team members
+    evidence: '- Mentor and guide Data Engineers, Technical Leads, and junior team members.'
+  - action: implement
+    object: data quality and monitoring frameworks
+    evidence: '- Implement data quality frameworks and monitoring solutions.'
+  - action: lead
+    object: CI/CD and infrastructure-as-code for data workloads
+    evidence: '- Lead CI/CD and Infrastructure-as-Code implementation for data workloads.'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Databricks Lakehouse Platform'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Delta Lake'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Kafka'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Apache Spark'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Cloud Platforms (Strong Experience in One or More)Azure
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: GCP
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Scala (Preferred)'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Git'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Terraform'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Docker'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Kubernetes'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- S3'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Redshift'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- BigQuery'
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Snowflake and Databricks integration experience.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Dimensional Modeling'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Vault'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data Governance Frameworks'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Architect and develop scalable ETL/ELT data pipelines for batch and real-time processing.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Architect and develop scalable ETL/ELT data pipelines for batch and real-time processing.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Lead CI/CD and Infrastructure-as-Code implementation for data workloads.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Define and implement monitoring, observability, and operational excellence practices.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality frameworks and monitoring solutions.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: 'Job Title: Lead Databricks Data Engineer'
+  experience:
+  - min_years: 10
+    max_years: 12
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Experience: 10-12 Years'
+  - min_years: 12
+    max_years: 15
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 12-15 years of overall IT experience.'
+  - min_years: 6
+    max_years: null
+    scope: specific_skill
+    subject: Databricks
+    requirement: required
+    evidence: '- Minimum 6+ years of hands-on Databricks experience.'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: Spark
+    requirement: required
+    evidence: '- 7+ years of experience in Spark/PySpark-based data engineering.'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s or Master''s Degree in Computer Science, Engineering, Information Technology, or related field.'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12390739'
+  url: https://builtin.com/job/avp-lead-databricks-data-engineer/12390739
+  scraped_date: '2026-12-05'
+  raw_file: 12390739_EXL_AVP_Lead_Databricks_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-21'
+  valid_through: '2026-12-21T02:21:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 44385d00b944035db15ec2d85d2eafa40dd4a0d0bf737675ddcdb6ff3c16e9ff
+  extracted_at: '2026-12-05T13:16:14Z'
+  attempts: 5
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

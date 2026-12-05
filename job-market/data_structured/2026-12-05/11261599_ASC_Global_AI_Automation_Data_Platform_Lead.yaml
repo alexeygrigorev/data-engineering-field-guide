@@ -1,0 +1,219 @@
+company:
+  name: ASC Global
+  focus: global distributor and sourcing company for electronic components and hardware
+position:
+  title: AI Automation & Data Platform Lead
+  role_type: data_engineering
+  role_evidence:
+  - Build and operate the crawling, data-ingestion, normalization and matching platform - handling static and JavaScript-rendered sites, PDFs, pagination and
+  - Design the canonical product/supplier/offer data model and the entity-resolution logic that matches listings to real parts
+  - This is not a role where you hand requirements to someone else and wait. You'll write the code, deploy the system, and also run the workshops that get people
+  family: data_delivery
+  support_activity: null
+  primary_output: AI-driven sourcing platform with normalized product, supplier and offer data
+  consumer: buyers, sales, operations, finance and leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and operate the crawling, data-ingestion, normalization and matching platform - handling static and JavaScript-rendered sites, PDFs, pagination and
+  - tag: modeling_and_metrics
+    evidence: Design the canonical product/supplier/offer data model and the entity-resolution logic that matches listings to real parts
+  - tag: quality_and_reliability
+    evidence: Source-health monitoring in place
+  - tag: ai_ml_data
+    evidence: Use LLMs where they genuinely help (extraction, translation, classification) with proper evaluation, confidence thresholds and human review - never letting a
+  - tag: operational_data_serving
+    evidence: Searchable, normalized product and supplier data
+  duties:
+  - action: build
+    object: crawling and ingestion platform
+    evidence: Build and operate the crawling, data-ingestion, normalization and matching platform - handling static and JavaScript-rendered sites, PDFs, pagination and
+  - action: design
+    object: canonical product data model
+    evidence: Design the canonical product/supplier/offer data model and the entity-resolution logic that matches listings to real parts
+  - action: implement
+    object: entity-resolution logic
+    evidence: Design the canonical product/supplier/offer data model and the entity-resolution logic that matches listings to real parts
+  - action: apply
+    object: LLMs for extraction and classification
+    evidence: Use LLMs where they genuinely help (extraction, translation, classification) with proper evaluation, confidence thresholds and human review - never letting a
+  - action: integrate
+    object: Zoho CRM RFQ workflow and QuickBooks
+    evidence: Connect the platform to Zoho CRM's RFQ workflow and, downstream, QuickBooks
+  - action: operate
+    object: source-health monitoring
+    evidence: Source-health monitoring in place
+  - action: deliver
+    object: AI/automation pilots with departments
+    evidence: Work with Sales, Purchasing, Operations and Finance to spot other processes AI or automation can improve, turn those into real pilots, train employees to use
+  - action: train
+    object: employees on AI use cases
+    evidence: them, and track the impact
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced Python and strong SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced Python and strong SQL
+      alternative_group: null
+  - name: Scrapy
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with a production crawling framework (e.g. Scrapy) and browser automation (Playwright or Selenium) for JavaScript-rendered sites
+      alternative_group: alt1
+  - name: Playwright
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with a production crawling framework (e.g. Scrapy) and browser automation (Playwright or Selenium) for JavaScript-rendered sites
+      alternative_group: alt5
+  - name: Selenium
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with a production crawling framework (e.g. Scrapy) and browser automation (Playwright or Selenium) for JavaScript-rendered sites
+      alternative_group: alt5
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong PostgreSQL (or similar), plus Docker and at least one major cloud platform
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong PostgreSQL (or similar), plus Docker and at least one major cloud platform
+      alternative_group: null
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Temporal, Dagster, Prefect or Airflow
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Temporal, Dagster, Prefect or Airflow
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Temporal, Dagster, Prefect or Airflow
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Temporal, Dagster, Prefect or Airflow
+      alternative_group: alt2
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: OpenSearch or Elasticsearch
+      alternative_group: alt3
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: OpenSearch or Elasticsearch
+      alternative_group: alt3
+  - name: RapidFuzz
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: RapidFuzz, Splink or embeddings-based matching
+      alternative_group: alt4
+  - name: Splink
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: RapidFuzz, Splink or embeddings-based matching
+      alternative_group: alt4
+  - name: LLM APIs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Comfortable using LLM APIs in production - structured outputs, evaluation, cost control - without treating them as a replacement for deterministic checks
+      alternative_group: null
+  - name: Entity Resolution
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience building normalized pipelines from messy, conflicting data, plus entity resolution / fuzzy matching / deduplication work backed by real accuracy
+      alternative_group: null
+  - name: Zoho
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Connect the platform to Zoho CRM's RFQ workflow and, downstream, QuickBooks
+      alternative_group: null
+  - name: QuickBooks
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Connect the platform to Zoho CRM's RFQ workflow and, downstream, QuickBooks
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Zoho, Salesforce, HubSpot, QuickBooks or other ERP integrations
+      alternative_group: null
+  - name: Web Crawling
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Five or more years of hands-on software/data-engineering experience with real production ownership of web-crawling or large-scale data-acquisition systems - not
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: AI Automation & Data Platform Lead
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Five or more years of hands-on software/data-engineering experience with real production ownership of web-crawling or large-scale data-acquisition systems - not
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11261599'
+  url: https://builtin.com/job/ai-automation-data-platform-lead/11261599
+  scraped_date: '2026-12-05'
+  raw_file: 11261599_ASC_Global_AI_Automation_Data_Platform_Lead.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-09-18'
+  valid_through: '2026-10-18T21:00:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 841d810d8abb48a03b6771f2271e7eac0aa4d12ddf2d95e050ef19ee0afc5b68
+  extracted_at: '2026-12-05T12:53:48Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

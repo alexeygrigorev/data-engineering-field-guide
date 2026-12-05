@@ -1,0 +1,235 @@
+company:
+  name: WeBuild-AI
+  focus: AI consulting helping enterprises become AI-powered and data-driven
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and implement scalable data architectures to support AI-driven solutions.
+  - Establish data strategy roadmaps and build scalable data platforms.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data platforms and architectures supporting customer AI transformations
+  consumer: enterprise clients and AI engineers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+  - tag: modeling_and_metrics
+    evidence: Data modelling and wrangling expertise to support advanced analytical use cases and ML, AI opportunities.
+  - tag: governance_and_security
+    evidence: Establish the required governance and control planes for structured and unstructured data interaction for AI systems.
+  - tag: ai_ml_data
+    evidence: Collaborate with AI Engineers to ensure data structures support advanced AI capabilities.
+  - tag: ai_assisted_coding
+    evidence: Familiarity with AI developer tools like Cursor and GitHub Copilot and desire to use them to 10x your throughput.
+  - tag: client_implementation
+    evidence: Work with clients to understand their data landscape and transformation needs.
+  duties:
+  - action: build
+    object: scalable data platforms
+    evidence: Establish data strategy roadmaps and build scalable data platforms.
+  - action: design
+    object: data architectures for AI solutions
+    evidence: Design and implement scalable data architectures to support AI-driven solutions.
+  - action: implement
+    object: data mesh and data fabric solutions
+    evidence: Design and implement data mesh and data fabric solutions to optimise data
+  - action: establish
+    object: governance control planes for AI data
+    evidence: Establish the required governance and control planes for structured and unstructured data interaction for AI systems.
+  - action: develop
+    object: AWS and Azure data solutions
+    evidence: Develop data solutions across a raft of AWS and Azure data services.
+  - action: support
+    object: Pathway platform and AI agents
+    evidence: Support the ongoing development of our Pathway platform and play a key role in the creation and ongoing delivery of AI agents across the end to end data lifecycle.
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS data services with exposure to AI systems (e.g., AWS DataZone, Bedrock, Redshift, Glue)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS data services with exposure to AI systems (e.g., AWS DataZone, Bedrock, Redshift, Glue)
+      alternative_group: null
+  - name: Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: MSK
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency with Python for data processing and pipeline development.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerisation technologies (Docker, Kubernetes) for scalable data solutions.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerisation technologies (Docker, Kubernetes) for scalable data solutions.
+      alternative_group: null
+  - name: Pinecone
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with vector databases and graph databases (e.g., Pinecone, Neo4j, AWS Neptune).
+      alternative_group: null
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with vector databases and graph databases (e.g., Pinecone, Neo4j, AWS Neptune).
+      alternative_group: null
+  - name: AWS Neptune
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with vector databases and graph databases (e.g., Pinecone, Neo4j, AWS Neptune).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data modelling and wrangling expertise to support advanced analytical use cases and ML, AI opportunities.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API specifications and data integrations acrossETL and streaming services (Glue, MSK, Kinesis, Kafka)
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with AI developer tools like Cursor and GitHub Copilot and desire to use them to 10x your throughput.
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with AI developer tools like Cursor and GitHub Copilot and desire to use them to 10x your throughput.
+      alternative_group: null
+  - name: AWS DataZone
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS data services with exposure to AI systems (e.g., AWS DataZone, Bedrock, Redshift, Glue)
+      alternative_group: null
+  - name: Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS data services with exposure to AI systems (e.g., AWS DataZone, Bedrock, Redshift, Glue)
+      alternative_group: null
+  - name: Azure OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: and/or Azure data services (e.g., Azure OpenSearch, Azure OpenAI, Fabric, Purview, Data Factory, Synapse)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '7318545'
+  url: https://builtin.com/job/data-platform-engineer/7318545
+  scraped_date: '2026-12-05'
+  raw_file: 7318545_WeBuild_AI_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T15:16:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6992a74559699cc73a7b2d8e8f04d13f3ade4116b82756d06e7aa09d215e6f22
+  extracted_at: '2026-12-05T12:16:10Z'
+  attempts: 2

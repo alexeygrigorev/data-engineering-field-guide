@@ -1,0 +1,199 @@
+company:
+  name: Statista
+  focus: Business data and statistics platform offering analytics products and services
+position:
+  title: Analytics Engineer - Data Platform (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - Design, implement, and maintain backend services in Python that power our data access and distribution layer
+  - Build access-layer data models in our analytics environment (e.g., Snowflake) so applications can work with the data directly
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data access and distribution services with governed schemas and access-layer models
+  consumer: product teams, AI agents, downstream data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: publish them to downstream consumers via our Kafka-based distribution platform and schema registry
+  - tag: modeling_and_metrics
+    evidence: Design and maintain data models and schemas (Avro, SQL) for our data pipelines and services
+  - tag: warehousing_and_lakehouse
+    evidence: Build access-layer data models in our analytics environment (e.g., Snowflake)
+  - tag: streaming
+    evidence: Hands-on experience with event streaming and message distribution, ideally Kafka
+  - tag: operational_data_serving
+    evidence: building access layers that serve applications via API
+  - tag: ai_ml_data
+    evidence: This gives product teams and AI agents a trusted foundation to build new applications and features
+  - tag: ai_assisted_coding
+    evidence: Openness to AI-assisted development workflows (e.g., Claude Code or similar).
+  duties:
+  - action: build
+    object: Python backend data services
+    evidence: Design, implement, and maintain backend services in Python that power our data access and distribution layer
+  - action: operate
+    object: CI/CD deployment pipelines
+    evidence: Build and operate automated build, test, and deployment pipelines following CI/CD and GitOps practices, running on AWS and Kubernetes
+  - action: design
+    object: pipeline data models and schemas
+    evidence: Design and maintain data models and schemas (Avro, SQL) for our data pipelines and services
+  - action: publish
+    object: schemas via Kafka distribution
+    evidence: publish them to downstream consumers via our Kafka-based distribution platform and schema registry
+  - action: build
+    object: warehouse access-layer models
+    evidence: Build access-layer data models in our analytics environment (e.g., Snowflake) so applications can work with the data directly
+  - action: coordinate
+    object: cross-division schema alignment
+    evidence: Act as the coordination interface between the Data and Tech divisions, aligning priorities, schemas, and timelines across upstream and downstream teams
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Design, implement, and maintain backend services in Python
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and solid experience in data modeling
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with event streaming and message distribution, ideally Kafka
+      alternative_group: null
+    - context: responsibility
+      evidence: publish them to downstream consumers via our Kafka-based distribution platform
+      alternative_group: null
+  - name: Avro
+    group: other
+    mentions:
+    - context: required
+      evidence: schema management with the Kafka schema registry (Avro, Protobuf, or JSON Schema)
+      alternative_group: alt1
+  - name: Protobuf
+    group: other
+    mentions:
+    - context: required
+      evidence: schema management with the Kafka schema registry (Avro, Protobuf, or JSON Schema)
+      alternative_group: alt1
+  - name: JSON Schema
+    group: other
+    mentions:
+    - context: required
+      evidence: schema management with the Kafka schema registry (Avro, Protobuf, or JSON Schema)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Build access-layer data models in our analytics environment (e.g., Snowflake)
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with cloud data warehouses (e.g., Snowflake, BigQuery, Redshift)
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud data warehouses (e.g., Snowflake, BigQuery, Redshift)
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud data warehouses (e.g., Snowflake, BigQuery, Redshift)
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: modern data stack tools (e.g., dbt, CI/CD)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build and operate automated build, test, and deployment pipelines following CI/CD and GitOps practices
+      alternative_group: null
+    - context: preferred
+      evidence: modern data stack tools (e.g., dbt, CI/CD)
+      alternative_group: null
+  - name: GitOps
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: following CI/CD and GitOps practices
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: running on AWS and Kubernetes
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: running on AWS and Kubernetes
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: solid experience in data modeling (e.g., dimensional modeling, star schemas)
+      alternative_group: null
+  - name: Data Contracts
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience designing data contracts and schemas between upstream producers and downstream consumers
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Openness to AI-assisted development workflows (e.g., Claude Code or similar)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience in analytics engineering, data engineering, or a related role.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10314296'
+  url: https://builtin.com/job/data-analytics-engineer-m-f-d/10314296
+  scraped_date: '2026-12-05'
+  raw_file: 10314296_Statista_Analytics_Engineer_Data_Platform_m_f_d.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-17'
+  valid_through: '2026-09-16T00:04:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ac170fcc9cc295a8edf5477ff5773b3a979f7f9b32a56fada6ad605d9f641230
+  extracted_at: '2026-12-05T12:34:06Z'
+  attempts: 2

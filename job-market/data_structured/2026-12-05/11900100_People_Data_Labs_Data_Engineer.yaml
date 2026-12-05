@@ -1,0 +1,229 @@
+company:
+  name: People Data Labs
+  focus: provider of people and company data as a service
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+  - Building an organic entity resolution framework capable of correctly merging hundreds of billions of individual entities into a number of clean, consumable
+  - Developing CI/CD pipelines and anomaly detection systems capable of continuously improving the quality of data we're pushing into production.
+  family: data_delivery
+  support_activity: null
+  primary_output: Clean, consumable entity datasets and the pipelines producing them
+  consumer: customers building data and AI solutions
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+  - tag: modeling_and_metrics
+    evidence: Knowledge of modern data design and storage patterns (e.g., incremental updating, partitioning and segmentation, rebuilds and backfills)
+  - tag: warehousing_and_lakehouse
+    evidence: Experience working in Databricks (including delta live tables, data lakehouse patterns, etc.)
+  - tag: quality_and_reliability
+    evidence: Developing CI/CD pipelines and anomaly detection systems capable of continuously improving the quality of data we're pushing into production.
+  - tag: ai_ml_data
+    evidence: datasets into a single, developer-friendly source of truth. Leading companies across the world use PDL’s workforce data to enrich recruiting platforms, power AI
+  duties:
+  - action: build
+    object: ingestion and transformation infrastructure
+    evidence: Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+  - action: develop
+    object: entity resolution framework
+    evidence: Building an organic entity resolution framework capable of correctly merging hundreds of billions of individual entities into a number of clean, consumable
+  - action: develop
+    object: CI/CD and anomaly detection systems
+    evidence: Developing CI/CD pipelines and anomaly detection systems capable of continuously improving the quality of data we're pushing into production.
+  - action: design
+    object: solutions for undefined data problems
+    evidence: Dreaming up solutions to largely undefined data engineering and data science problems.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with Python
+      alternative_group: null
+    - context: preferred
+      evidence: Expertise with Python and the Python data stack (e.g., numpy, pandas)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with SQL
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise with Apache Spark (Java, Scala, and/or Python-based)
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise with Apache Spark (Java, Scala, and/or Python-based)
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expertise with Apache Spark (Java, Scala, and/or Python-based)
+      alternative_group: null
+    - context: responsibility
+      evidence: Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience using developer-oriented data pipeline and workflow orchestration (e.g., Airflow (preferred), dbt, dagster or similar)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience using developer-oriented data pipeline and workflow orchestration (e.g., Airflow (preferred), dbt, dagster or similar)
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience using developer-oriented data pipeline and workflow orchestration (e.g., Airflow (preferred), dbt, dagster or similar)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working in Databricks (including delta live tables, data lakehouse patterns, etc.)
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with data warehousing (e.g., Databricks, Snowflake, Redshift, BigQuery, or similar)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with data warehousing (e.g., Databricks, Snowflake, Redshift, BigQuery, or similar)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with data warehousing (e.g., Databricks, Snowflake, Redshift, BigQuery, or similar)
+      alternative_group: alt1
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Understanding of modern data storage formats and tools (e.g., parquet, ORC, Avro, Delta Lake)
+      alternative_group: alt1
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Understanding of modern data storage formats and tools (e.g., parquet, ORC, Avro, Delta Lake)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud computing services (AWS (preferred), GCP, Azure or similar)
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Build infrastructure for ingestion, transformation, and loading an exponentially increasing volume of data from a variety of sources using Spark, SQL, AWS, and
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud computing services (AWS (preferred), GCP, Azure or similar)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud computing services (AWS (preferred), GCP, Azure or similar)
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Developing CI/CD pipelines and anomaly detection systems capable of continuously improving the quality of data we're pushing into production.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience evaluating data quality and maintaining consistently high data standards across new feature releases (e.g., consistency, accuracy, validity,
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming platforms (e.g., Kafka)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience working with data acquisition / data integration
+      alternative_group: null
+  - name: pandas
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Expertise with Python and the Python data stack (e.g., numpy, pandas)
+      alternative_group: null
+  - name: numpy
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Expertise with Python and the Python data stack (e.g., numpy, pandas)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 3-5+ years of industry experience with clear examples of strategic technical problem-solving and implementation
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11900100'
+  url: https://builtin.com/job/data-engineer/11900100
+  scraped_date: '2026-12-05'
+  raw_file: 11900100_People_Data_Labs_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T00:19:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d1ae8bd0419cb1ab29dec7c39fe5db918c038f7a2526eef9b31cb34efb06deff
+  extracted_at: '2026-12-05T13:02:37Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

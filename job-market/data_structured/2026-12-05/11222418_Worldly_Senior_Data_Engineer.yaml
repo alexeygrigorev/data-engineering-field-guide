@@ -1,0 +1,242 @@
+company:
+  name: Worldly
+  focus: ESG and supply-chain impact intelligence platform for brands and manufacturers
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Worldly is hiring a hands-on data engineer with a passion for sustainability to join our dynamic team. You will take on a primary role in building, operating,
+  - Own our production data lake — a CDC-fed, medallion (bronze/silver/gold) lake on Apache Iceberg, queried through Trino — as well as our independent Postgres
+  - 'Own the lake end-to-end: CDC ingestion (source database → message bus → streaming writer → Iceberg bronze/silver/gold), the Trino query layer, and the table'
+  - Own pipelines integrating the graph database with the warehouse, lake, and primary databases, working within canonical data models and a single write path.
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data lake, Postgres warehouse, and analytics datasets powering internal and customer analytics
+  consumer: Internal analytics teams, data science, and customer-facing analytics platforms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Own the lake end-to-end: CDC ingestion (source database → message bus → streaming writer → Iceberg bronze/silver/gold), the Trino query layer, and the table'
+  - tag: warehousing_and_lakehouse
+    evidence: Operate and evolve our Postgres data warehouse (schema, performance, access controls) and build analytics-ready datasets from it.
+  - tag: modeling_and_metrics
+    evidence: definitions across dashboards.
+  - tag: quality_and_reliability
+    evidence: Own pipeline health — latency SLAs, schema-drift detection, source reconciliation — and the GitOps/Terraform infrastructure and backup/DR posture underneath it.
+  - tag: streaming
+    evidence: 'Own the lake end-to-end: CDC ingestion (source database → message bus → streaming writer → Iceberg bronze/silver/gold), the Trino query layer, and the table'
+  - tag: governance_and_security
+    evidence: Operate our BI/reporting layer, including per-user, policy-based data access enforced at the query engine (not just the dashboard), and consistent metric
+  - tag: ai_ml_data
+    evidence: Support and extend production genAI workflows — embeddings/similarity search, LLM-based extraction and classification — and keep our data infrastructure
+  - tag: migration
+    evidence: Play a core role in integrating our graph database with the warehouse, lake, and primary databases, including migrating legacy pipelines onto a single, governed
+  duties:
+  - action: own
+    object: production data lake and Iceberg medallion layers
+    evidence: 'Own the lake end-to-end: CDC ingestion (source database → message bus → streaming writer → Iceberg bronze/silver/gold), the Trino query layer, and the table'
+  - action: operate
+    object: Postgres data warehouse and analytics datasets
+    evidence: Operate and evolve our Postgres data warehouse (schema, performance, access controls) and build analytics-ready datasets from it.
+  - action: maintain
+    object: Dagster-orchestrated dbt pipelines with quality tests
+    evidence: 'Maintain and evolve our Dagster-orchestrated dbt pipelines: sensor-triggered and scheduled builds, data quality tests, branch-based versioning for curated'
+  - action: own
+    object: pipeline health, SLAs and schema-drift detection
+    evidence: Own pipeline health — latency SLAs, schema-drift detection, source reconciliation — and the GitOps/Terraform infrastructure and backup/DR posture underneath it.
+  - action: build
+    object: graph database integration pipelines
+    evidence: Own pipelines integrating the graph database with the warehouse, lake, and primary databases, working within canonical data models and a single write path.
+  - action: extend
+    object: production genAI embeddings and extraction workflows
+    evidence: Support and extend production genAI workflows — embeddings/similarity search, LLM-based extraction and classification — and keep our data infrastructure
+  - action: operate
+    object: BI reporting layer with policy-based access
+    evidence: Operate our BI/reporting layer, including per-user, policy-based data access enforced at the query engine (not just the dashboard), and consistent metric
+  - action: document
+    object: lineage and schemas across acquired data estate
+    evidence: Bring consistent schemas, documented lineage, and clear ownership to a data estate that's grown quickly through acquisitions.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL and relational database experience (Postgres, MongoDB).
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python skills for pipelines, automation, and operational tooling.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced SQL and relational database experience (Postgres, MongoDB).
+      alternative_group: alt1
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced SQL and relational database experience (Postgres, MongoDB).
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with open table formats and medallion lake architectures (e.g., Apache Iceberg) and distributed SQL engines (e.g., Trino, Presto).
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with open table formats and medallion lake architectures (e.g., Apache Iceberg) and distributed SQL engines (e.g., Trino, Presto).
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with streaming/CDC pipelines (e.g., Kafka or Pulsar, Debezium, Flink or similar).
+      alternative_group: alt1
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with streaming/CDC pipelines (e.g., Kafka or Pulsar, Debezium, Flink or similar).
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with streaming/CDC pipelines (e.g., Kafka or Pulsar, Debezium, Flink or similar).
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt orchestrated by a modern scheduler (e.g., Dagster, Airflow).
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with dbt orchestrated by a modern scheduler (e.g., Dagster, Airflow).
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with dbt orchestrated by a modern scheduler (e.g., Dagster, Airflow).
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS infrastructure experience (EKS, VPC, IAM, S3) via infrastructure-as-code (e.g., Terraform), plus CI/CD, GitOps (e.g., ArgoCD), and Docker.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS infrastructure experience (EKS, VPC, IAM, S3) via infrastructure-as-code (e.g., Terraform), plus CI/CD, GitOps (e.g., ArgoCD), and Docker.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: AWS infrastructure experience (EKS, VPC, IAM, S3) via infrastructure-as-code (e.g., Terraform), plus CI/CD, GitOps (e.g., ArgoCD), and Docker.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS infrastructure experience (EKS, VPC, IAM, S3) via infrastructure-as-code (e.g., Terraform), plus CI/CD, GitOps (e.g., ArgoCD), and Docker.
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with streaming/CDC pipelines (e.g., Kafka or Pulsar, Debezium, Flink or similar).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with analytics data modeling, metric definitions, and automated monitoring/data-quality controls.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with analytics data modeling, metric definitions, and automated monitoring/data-quality controls.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Bring consistent schemas, documented lineage, and clear ownership to a data estate that's grown quickly through acquisitions.
+      alternative_group: null
+  - name: Superset
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with BI tooling supporting per-user, policy-based data access (e.g., Superset with SSO impersonation).
+      alternative_group: null
+  - name: OPA
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with policy-based access control (e.g., OPA) and identity platforms (e.g., Keycloak).
+      alternative_group: null
+  - name: Keycloak
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with policy-based access control (e.g., OPA) and identity platforms (e.g., Keycloak).
+      alternative_group: null
+  - name: ArgoCD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS infrastructure experience (EKS, VPC, IAM, S3) via infrastructure-as-code (e.g., Terraform), plus CI/CD, GitOps (e.g., ArgoCD), and Docker.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years in data engineering, analytics engineering, or data platform engineering.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11222418'
+  url: https://builtin.com/job/senior-data-engineer/11222418
+  scraped_date: '2026-12-05'
+  raw_file: 11222418_Worldly_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-17'
+  valid_through: '2026-10-17T06:44:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9f67623a55f90870d22b3d27a15a40dc5b1d69dc7144c4a25c94d6ad7eeb08f5
+  extracted_at: '2026-12-05T12:53:13Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

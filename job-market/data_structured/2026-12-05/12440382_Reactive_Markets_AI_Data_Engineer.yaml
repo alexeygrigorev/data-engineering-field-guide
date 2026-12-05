@@ -1,0 +1,161 @@
+company:
+  name: Reactive Markets
+  focus: OTC trading platform for FX, equities and crypto markets
+position:
+  title: AI & Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  - 'anomalies before clients notice them, and AI agents that turn hours of manual trawling into seconds of guided investigation. You''ll work across the full stack:'
+  - We're looking for a polyglot engineer who is comfortable across the data stack. This is someone who can build AI-powered tools and data infrastructure that make
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, ClickHouse analytics infrastructure, and AI-powered internal tools
+  consumer: internal engineers, TechOps and operators, eventually clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  - tag: warehousing_and_lakehouse
+    evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  - tag: ai_ml_data
+    evidence: AI-powered investigation tools — Slack-based bots and agents that automatically analyse support tickets, query production logs, and surface relevant context for
+  - tag: quality_and_reliability
+    evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  duties:
+  - action: build
+    object: ClickHouse analytics pipelines
+    evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  - action: develop
+    object: real-time anomaly detection and health monitoring
+    evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+  - action: build
+    object: Slack bots and agents for incident investigation
+    evidence: AI-powered investigation tools — Slack-based bots and agents that automatically analyse support tickets, query production logs, and surface relevant context for
+  - action: implement
+    object: MCP servers for AI agent access to systems
+    evidence: MCP (Model Context Protocol) servers — authenticated access to ClickHouse, Kubernetes, Atlassian, and GitHub, enabling AI agents to interact with real systems
+  - action: curate
+    object: knowledge corpus for AI tools
+    evidence: 'Knowledge engineering — building and curating the corpus that makes our AI tools accurate: documentation, training material, structured metadata, and feedback'
+  - action: build
+    object: internal full-stack tooling
+    evidence: Internal tooling — full-stack applications that bridge the gap between data, AI, and the people who need answers
+  - action: own
+    object: production behaviour of built systems
+    evidence: You own it. When you build something, you take responsibility for its behaviour in production. You monitor it, you fix it, you make it better
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python — your primary language for AI tooling, data pipelines, and backend services
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: TypeScript / JavaScript — for Slack integrations, web interfaces, and full-stack tooling
+      alternative_group: null
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: TypeScript / JavaScript — for Slack integrations, web interfaces, and full-stack tooling
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Go experience is a bonus — we use Go extensively for backend services and CLI tooling
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL — comfortable writing analytical queries against large datasets (ClickHouse, PostgreSQL, or similar)
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: SQL — comfortable writing analytical queries against large datasets (ClickHouse, PostgreSQL, or similar)
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Data infrastructure — ClickHouse analytics pipelines, real-time anomaly detection, and platform health monitoring (our "Radar" initiative)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: SQL — comfortable writing analytical queries against large datasets (ClickHouse, PostgreSQL, or similar)
+      alternative_group: alt1
+  - name: LLM APIs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Familiarity with LLM APIs and tooling — Claude, OpenAI, or similar; prompt engineering, function calling, tool use
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Kubernetes, and AWS — your tools will run in production infrastructure
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Kubernetes, and AWS — your tools will run in production infrastructure
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Kubernetes, and AWS — your tools will run in production infrastructure
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Git and Linux fundamentals
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Git and Linux fundamentals
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12440382'
+  url: https://builtin.com/job/ai-data-engineer/12440382
+  scraped_date: '2026-12-05'
+  raw_file: 12440382_Reactive_Markets_AI_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T12:11:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 70bc710a047da3d2a6c2dea33a0eafb1d61797f6a9a6699aca10e35a9d5e2a75
+  extracted_at: '2026-12-05T13:16:48Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

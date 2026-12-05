@@ -1,0 +1,204 @@
+company:
+  name: EXL
+  focus: null
+position:
+  title: Snowflake Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and support end-to-end data pipelines using Fivetran, dbt, and Snowflake.'
+  - data products consumed by analytics and business teams.
+  family: data_delivery
+  support_activity: null
+  primary_output: Ingestion and transformation pipelines feeding enterprise data products
+  consumer: Analytics and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Configure and manage Fivetran connectors across SaaS applications, databases, APIs, and file-based sources.'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain dbt models, including staging, intermediate, mart, and publish layers.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Develop optimized Snowflake SQL and scalable analytical data models.'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality, reconciliation, monitoring, and operational alerting.'
+  - tag: ai_assisted_coding
+    evidence: Familiarity with Claude and AI-assisted development workflows is preferred; deep AI/LLM development experience is not required.
+  duties:
+  - action: build
+    object: end-to-end data pipelines
+    evidence: '- Design, build, and support end-to-end data pipelines using Fivetran, dbt, and Snowflake.'
+  - action: configure
+    object: Fivetran connectors
+    evidence: '- Configure and manage Fivetran connectors across SaaS applications, databases, APIs, and file-based sources.'
+  - action: develop
+    object: dbt models
+    evidence: '- Develop and maintain dbt models, including staging, intermediate, mart, and publish layers.'
+  - action: implement
+    object: dbt testing and macros
+    evidence: '- Implement dbt testing, source freshness, incremental processing, documentation, and reusable macros.'
+  - action: develop
+    object: Snowflake SQL and data models
+    evidence: '- Develop optimized Snowflake SQL and scalable analytical data models.'
+  - action: support
+    object: Snowflake security and data sharing
+    evidence: '- Support Snowflake objects, security/RBAC, stages, data sharing, and data-loading patterns.'
+  - action: implement
+    object: data quality and monitoring
+    evidence: '- Implement data quality, reconciliation, monitoring, and operational alerting.'
+  - action: troubleshoot
+    object: production pipelines
+    evidence: '- Troubleshoot production pipelines and perform root-cause analysis across ingestion and transformation layers.'
+  - action: participate
+    object: Git and CI/CD workflows
+    evidence: '- Participate in Git-based development, CI/CD, code reviews, and DEV/QA/PROD deployments.'
+  - action: collaborate
+    object: onboarding of new data sources
+    evidence: '- Collaborate with application, infrastructure, security, analytics, and business teams to onboard new data sources.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Snowflake – Advanced SQL, data modeling, performance optimization, RBAC, stages, and data integration patterns.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- dbt / dbt Cloud – Models, tests, macros, incremental models, sources, documentation, jobs, and deployment patterns.'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Fivetran – Connector configuration, schema management, sync troubleshooting, monitoring, and ingestion architecture.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL – Complex joins, CTEs, window functions, reconciliation, and query optimization.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git / CI/CD – Branching, pull requests, code reviews, and automated deployment workflows.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git / CI/CD – Branching, pull requests, code reviews, and automated deployment workflows.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Working knowledge of Python is preferred, particularly for data processing, automation, API integrations, file processing, data validation, and operational
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Claude and AI-assisted development workflows is preferred; deep AI/LLM development experience is not required.
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Cursor'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Apache Airflow / AWS MWAA for orchestration.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- AWS services such as S3, IAM, Lambda, Secrets Manager, and FSx.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- AWS services such as S3, IAM, Lambda, Secrets Manager, and FSx.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- REST API and SFTP/file-based ingestion.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Databricks.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform / Infrastructure as Code.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience modernizing or migrating legacy ETL/integration platforms.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Data quality and observability frameworks.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of Data Engineering or related experience.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Snowflake and dbt
+    requirement: required
+    evidence: '- 2+ years of hands-on experience with Snowflake and dbt.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: QualificationsGraduate in Computer Science, Data Science, or a related field. 4-6 years of experience in data modelling or data analysis.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12091445'
+  url: https://builtin.com/job/snowflake-data-engineer/12091445
+  scraped_date: '2026-12-05'
+  raw_file: 12091445_EXL_Snowflake_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T11:03:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 751b5fbf17ae69b340d84177e2008ee20291aa0254bd6ea6f4e880483fe43a56
+  extracted_at: '2026-12-05T13:05:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,154 @@
+company:
+  name: Extend
+  focus: Post-purchase protection and automated solutions platform for retail merchants
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will design, build, and improve the data pipelines, integrations, and foundational data models that power Extend's analytics and financial systems. Working
+  - Data Integrations & Foundational Modeling. Develop and improve integrations with internal systems, merchants, payment platforms, and external partners. Build
+  - well-structured, reusable dbt models that transform raw source data into trusted datasets for downstream analytics, financial systems, and reporting.
+  - practices. This is a hands-on senior role for someone who combines strong SQL and data engineering skills with technical leadership and independent
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, integrations, and foundational dbt models feeding analytics and financial systems
+  consumer: Analytics, Finance, Operations, and Engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Data Integrations & Foundational Modeling. Develop and improve integrations with internal systems, merchants, payment platforms, and external partners. Build
+  - tag: modeling_and_metrics
+    evidence: well-structured, reusable dbt models that transform raw source data into trusted datasets for downstream analytics, financial systems, and reporting.
+  - tag: warehousing_and_lakehouse
+    evidence: Data Architecture & Engineering. Design, build, and maintain scalable data pipelines and architecture across Snowflake, dbt, and AWS. Lead technical decisions
+  - tag: quality_and_reliability
+    evidence: Data Quality & Governance. Establish standards for data testing, monitoring, validation, documentation, and governance. Implement automated controls to identify
+  - tag: governance_and_security
+    evidence: Data Quality & Governance. Establish standards for data testing, monitoring, validation, documentation, and governance. Implement automated controls to identify
+  - tag: ai_assisted_coding
+    evidence: AI-Enabled Development. Incorporate AI coding agents and tools into everyday development workflows. Identify repeatable processes that can be turned into
+  duties:
+  - action: build and maintain
+    object: scalable data pipelines
+    evidence: Data Architecture & Engineering. Design, build, and maintain scalable data pipelines and architecture across Snowflake, dbt, and AWS. Lead technical decisions
+  - action: lead decisions
+    object: ingestion, transformation, orchestration, modeling
+    evidence: around ingestion, transformation, orchestration, and data modeling, ensuring our infrastructure is reliable, performant, and built to scale.
+  - action: develop
+    object: integrations with internal and external systems
+    evidence: Data Integrations & Foundational Modeling. Develop and improve integrations with internal systems, merchants, payment platforms, and external partners. Build
+  - action: build
+    object: reusable dbt models
+    evidence: well-structured, reusable dbt models that transform raw source data into trusted datasets for downstream analytics, financial systems, and reporting.
+  - action: establish
+    object: data testing, monitoring, governance standards
+    evidence: Data Quality & Governance. Establish standards for data testing, monitoring, validation, documentation, and governance. Implement automated controls to identify
+  - action: partner with
+    object: cross-functional teams on data specs
+    evidence: Cross-Functional Partnership. Partner with Engineering, Analytics, Finance, Operations, and Financial Systems to understand business requirements, define data
+  - action: mentor
+    object: teammates and drive best practices
+    evidence: opportunities to optimize performance, simplify architecture, and reduce manual processes. Mentor teammates, provide technical guidance, and help shape the
+  - action: incorporate
+    object: AI coding agents into workflows
+    evidence: AI-Enabled Development. Incorporate AI coding agents and tools into everyday development workflows. Identify repeatable processes that can be turned into
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL skills, including complex joins, window functions, advanced transformations, and query optimization across large datasets.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong production experience with dbt and cloud data warehouses, preferably Snowflake, including data modeling, testing, documentation, and deployment'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong production experience with dbt and cloud data warehouses, preferably Snowflake, including data modeling, testing, documentation, and deployment'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of data modeling principles, including dimensional modeling, facts and dimensions, slowly changing dimensions, and incremental models.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with Git-based development workflows, including pull requests, code reviews, CI/CD, and collaborative development practices.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with Git-based development workflows, including pull requests, code reviews, CI/CD, and collaborative development practices.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Data Architecture & Engineering. Design, build, and maintain scalable data pipelines and architecture across Snowflake, dbt, and AWS. Lead technical decisions
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS data services such as S3, Glue, and Lambda.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of Python for automation and validation (the role is SQL/dbt-first).'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with APIs and external data integrations.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience as an Analytics Engineer, Data Engineer, or in a similar role focused on data infrastructure, analytics, or operational data'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12123397'
+  url: https://builtin.com/job/senior-analytics-engineer/12123397
+  scraped_date: '2026-12-05'
+  raw_file: 12123397_Extend_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T02:43:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e84c74c04b705756dd8fa623acb34ba03b3f40b8e05966dc3274d85524adcccb
+  extracted_at: '2026-12-05T13:12:19Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,208 @@
+company:
+  name: General Dynamics Information Technology
+  focus: Government IT services and technology solutions for US federal agencies
+position:
+  title: Senior Data Engineer (AWS & Databricks)
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer will be responsible for designing, building, testing, and maintaining scalable data engineering components and platform services that
+  - '- Design and develop data ingestion, ETL/ELT pipelines for integrating data from multiple enterprise sources, and transformation logic for near-real-time and'
+  - '- Develop and implement a scalable, secure, cloud-based data platform supporting operational data, reporting, and analytics delivering cloud-based architecture'
+  - '- Develop and maintain downstream data marts and / or consumable data and their corresponding ETL/ELT processes (on a near real-time basis or overnight batch'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, lakehouse data marts, and platform services for a federal case management program
+  consumer: Federal courts program teams, reporting/analytics consumers, governance and migration teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design and develop data ingestion, ETL/ELT pipelines for integrating data from multiple enterprise sources, and transformation logic for near-real-time and'
+  - tag: modeling_and_metrics
+    evidence: '- Produce and maintain dimensional data models that form the basis for the data marts to satisfy the requirements of the data products'
+  - tag: warehousing_and_lakehouse
+    evidence: (data lake, lakehouse, or data warehouse).
+  - tag: streaming
+    evidence: '- Develop and maintain downstream data marts and / or consumable data and their corresponding ETL/ELT processes (on a near real-time basis or overnight batch'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks, validations, and error-handling mechanisms'
+  - tag: governance_and_security
+    evidence: '- Support the operationalization CMM Data Classification Standards, including workshops, security controls, metadata requirements, and integration into system'
+  - tag: migration
+    evidence: '- Partners closely with the Data Architecture, Data Governance, and Migration teams to execute the data migration, archival, and disaster recovery (DR) strategy'
+  - tag: ai_ml_data
+    evidence: '- Support development of the Data and Technology Enabler Roadmap across data engineering, reporting/analytics, and AI/ML use cases'
+  duties:
+  - action: build
+    object: cloud data platform (lake/lakehouse/warehouse)
+    evidence: '- Develop and implement a scalable, secure, cloud-based data platform supporting operational data, reporting, and analytics delivering cloud-based architecture'
+  - action: develop
+    object: ETL/ELT ingestion pipelines
+    evidence: '- Design and develop data ingestion, ETL/ELT pipelines for integrating data from multiple enterprise sources, and transformation logic for near-real-time and'
+  - action: maintain
+    object: dimensional models and data marts
+    evidence: '- Produce and maintain dimensional data models that form the basis for the data marts to satisfy the requirements of the data products'
+  - action: implement
+    object: data quality checks and error handling
+    evidence: '- Implement data quality checks, validations, and error-handling mechanisms'
+  - action: configure
+    object: metadata structures and catalog entries
+    evidence: '- Configure metadata structures, workflows, automation, and security settings; develop ingestion processes and attribute definitions for catalog entries'
+  - action: optimize
+    object: pipeline performance and cost
+    evidence: '- Optimize pipeline performance, scalability, and cost efficiency.'
+  - action: support
+    object: CI/CD deployments and automated testing
+    evidence: '- Support CI/CD-enabled deployments, including automated testing and promotion across environments'
+  - action: execute
+    object: data migration, archival, and DR strategy
+    evidence: '- Partners closely with the Data Architecture, Data Governance, and Migration teams to execute the data migration, archival, and disaster recovery (DR) strategy'
+  - action: support
+    object: incident resolution for pipeline failures
+    evidence: '- Support incident resolution and root cause analysis for data pipeline failures'
+  - action: develop
+    object: reports and dashboards
+    evidence: '- Develop, deploy and maintain the data presentation and data reports for each of the data products using visualization or presentation tool(s) selected by the'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Required: Bachelor’s degree in Data Science or closely-related discipline and 5+ years of specialized experience with AWS Cloud & Databricks'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Required: Bachelor’s degree in Data Science or closely-related discipline and 5+ years of specialized experience with AWS Cloud & Databricks'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on experience with Databricks, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Deep, hands-on experience with Databricks, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in Python, PySpark, SQL, and data transformation techniques'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in Python, PySpark, SQL, and data transformation techniques'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced proficiency in Python, PySpark, SQL, and data transformation techniques'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proficiency with ETL/ELT frameworks'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design and develop data ingestion, ETL/ELT pipelines for integrating data from multiple enterprise sources, and transformation logic for near-real-time and'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control (Git), containerization, CI/CD, and data governance frameworks (e.g., Unity Catalog)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control (Git), containerization, CI/CD, and data governance frameworks (e.g., Unity Catalog)'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control (Git), containerization, CI/CD, and data governance frameworks (e.g., Unity Catalog)'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Produce and maintain dimensional data models that form the basis for the data marts to satisfy the requirements of the data products'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality checks, validations, and error-handling mechanisms'
+      alternative_group: null
+  - name: IaC
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Implement operational databases supporting data migration, archival, DR, document storage, indexing services, schemas, and secure data APIs using IaC for'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (AWS & Databricks)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: AWS Cloud & Databricks
+    requirement: required
+    evidence: '- Required: Bachelor’s degree in Data Science or closely-related discipline and 5+ years of specialized experience with AWS Cloud & Databricks'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: AWS Cloud & Databricks
+    requirement: preferred
+    evidence: '- Preferred: Bachelor’s degree and 7+ years of specialized experience with AWS Cloud & Databricks -or- Master’s degree and 5+ years specialized experience with'
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5 + years of related experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Required: Bachelor’s degree in Data Science or closely-related discipline and 5+ years of specialized experience with AWS Cloud & Databricks'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12034726'
+  url: https://builtin.com/job/senior-data-engineer-aws-databricks/12034726
+  scraped_date: '2026-12-05'
+  raw_file: 12034726_General_Dynamics_Information_Technology_Senior_Data_Engineer_AWS_Databricks.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T16:58:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e10ddc20605241390160f295299ead44bd4dca9d0da354bcea465ea7dc57155d
+  extracted_at: '2026-12-05T13:04:51Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

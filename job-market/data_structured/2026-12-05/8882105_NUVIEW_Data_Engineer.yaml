@@ -1,0 +1,245 @@
+company:
+  name: NUVIEW
+  focus: Data analytics consulting helping growth-stage companies speed up insights
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable data pipelines for clients across industries
+  - Architect and optimize cloud data warehouse solutions, adapting to each client's stack
+  - Lead data integration projects from source system to analytical layer, including scoping, delivery, and handoff
+  - You'll work across the modern data stack, designing pipelines, architecting warehouses, and enabling the analytical layer that our clients depend on
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable pipelines, warehouse models, and documented data infrastructure for clients
+  consumer: Clients' analysts, data scientists, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Lead data integration projects from source system to analytical layer, including scoping, delivery, and handoff
+  - tag: warehousing_and_lakehouse
+    evidence: Architect and optimize cloud data warehouse solutions, adapting to each client's stack
+  - tag: modeling_and_metrics
+    evidence: Data warehouse modeling (dimensional, medallion/lakehouse architectures)
+  - tag: quality_and_reliability
+    evidence: Champion data quality, testing, and observability best practices across client engagements
+  - tag: client_implementation
+    evidence: Participate in client-facing communication, including requirements gathering and progress updates
+  - tag: governance_and_security
+    evidence: clear technical documentation including pipeline architecture, data dictionaries, lineage maps, and runbooks
+  duties:
+  - action: build
+    object: client data pipelines
+    evidence: Design, build, and maintain scalable data pipelines for clients across industries
+  - action: architect
+    object: cloud data warehouses
+    evidence: Architect and optimize cloud data warehouse solutions, adapting to each client's stack, which may include Snowflake, BigQuery, Redshift, Microsoft Fabric, or similar platforms
+  - action: lead
+    object: source-to-analytical-layer integrations
+    evidence: Lead data integration projects from source system to analytical layer, including scoping, delivery, and handoff
+  - action: ensure
+    object: clean, reliable, well-modeled data
+    evidence: Collaborate with analysts and data scientists to ensure data is clean, reliable, and well-modeled
+  - action: maintain
+    object: technical documentation
+    evidence: Produce and maintain clear technical documentation including pipeline architecture, data dictionaries, lineage maps, and runbooks
+  - action: mentor
+    object: junior team members
+    evidence: Train and mentor junior team members on engineering standards, pipeline design, and best practices
+  - action: gather
+    object: client requirements
+    evidence: Participate in client-facing communication, including requirements gathering and progress updates
+  - action: support
+    object: Power BI dashboards and reporting
+    evidence: contribute to analyst-side deliverables such as Power BI dashboard development, ad-hoc reporting, or data visualization
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'SQL Expert: complex query authoring, query optimization, stored procedures'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Python Required: pipeline scripting, automation, data processing'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Transformation Tools: dbt required; Spark experience a plus'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Transformation Tools: dbt required; Spark experience a plus'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Ingestion Tools: Fivetran, Airbyte, Rivery, Microsoft Fabric Data Factory, or similar'
+      alternative_group: alt1
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Ingestion Tools: Fivetran, Airbyte, Rivery, Microsoft Fabric Data Factory, or similar'
+      alternative_group: alt1
+  - name: Rivery
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Ingestion Tools: Fivetran, Airbyte, Rivery, Microsoft Fabric Data Factory, or similar'
+      alternative_group: alt1
+  - name: Microsoft Fabric Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Ingestion Tools: Fivetran, Airbyte, Rivery, Microsoft Fabric Data Factory, or similar'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Orchestration: Airflow, Prefect, Azure Data Factory, Microsoft Fabric, or equivalent'
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Orchestration: Airflow, Prefect, Azure Data Factory, Microsoft Fabric, or equivalent'
+      alternative_group: alt2
+  - name: Azure Data Factory
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Orchestration: Airflow, Prefect, Azure Data Factory, Microsoft Fabric, or equivalent'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehouses: Snowflake, BigQuery, Redshift, Microsoft Fabric, Azure Synapse, or equivalent'
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehouses: Snowflake, BigQuery, Redshift, Microsoft Fabric, Azure Synapse, or equivalent'
+      alternative_group: alt3
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehouses: Snowflake, BigQuery, Redshift, Microsoft Fabric, Azure Synapse, or equivalent'
+      alternative_group: alt3
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehouses: Snowflake, BigQuery, Redshift, Microsoft Fabric, Azure Synapse, or equivalent'
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Implementations across platforms such as Microsoft Fabric, Databricks, and Snowflake, meeting clients where they are
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Cloud Platforms: Azure (preferred), AWS, or GCP experience'
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Cloud Platforms: Azure (preferred), AWS, or GCP experience'
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Cloud Platforms: Azure (preferred), AWS, or GCP experience'
+      alternative_group: alt4
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Version Control: Git required; branching strategies, pull requests, and code review workflows'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Data warehouse modeling (dimensional, medallion/lakehouse architectures)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: ETL/ELT pipeline development and optimization
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: ETL/ELT pipeline development and optimization
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: contribute to analyst-side deliverables such as Power BI dashboard development
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Implementations across platforms such as Microsoft Fabric, Databricks, and Snowflake, meeting clients where they are
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 2–5 years of relevant data engineering or software engineering experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's Degree in Computer Science, Engineering, Mathematics, or a related field
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '8882105'
+  url: https://builtin.com/job/data-engineer-remote/8882105
+  scraped_date: '2026-12-05'
+  raw_file: 8882105_NUVIEW_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-02'
+  valid_through: '2026-09-01T00:14:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0fbead4e0048c5d285f3cf97a894939ae983b01cf7f7cc2b09f7ef4a181e78fe
+  extracted_at: '2026-12-05T12:19:32Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

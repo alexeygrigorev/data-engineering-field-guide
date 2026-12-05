@@ -1,0 +1,167 @@
+company:
+  name: Ceox Services Ltd
+  focus: Consultancy delivering data engineering for a UK public sector project
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Data Engineer to support delivery of key data components within our evolving data ecosystem. This role will work closely with architects,
+  - You will contribute to the development of scalable data flows, optimise ingestion & transformation activities, and ensure solutions meet technical standards,
+  - performance expectations, and security controls. This is a hands-on engineering role ideal for someone who enjoys building, shaping, and improving modern data
+  - '- Deliver datasets, transformations and performance-optimised data products.'
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines, data models and curated datasets on Azure
+  consumer: analysts, engineers and wider delivery teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Support ingestion activity and onboarding of new data sources.'
+  - tag: modeling_and_metrics
+    evidence: '- Construct raw, refined and curated data layers; catalogue assets appropriately.'
+  - tag: warehousing_and_lakehouse
+    evidence: A highly capable Data Engineer with hands-on experience building ETL pipelines, implementing Data Lake architectures, and working across Azure platform
+  - tag: quality_and_reliability
+    evidence: '- Monitor and measure pipeline performance; support incident resolution.'
+  - tag: governance_and_security
+    evidence: '- Knowledge of Secure ETL design with Entra IMID/SCIM integration.'
+  duties:
+  - action: build
+    object: ETL pipelines in cloud data platforms
+    evidence: '- Build and maintain ETL pipelines and code in cloud data platforms.'
+  - action: support
+    object: onboarding of new data sources
+    evidence: '- Support ingestion activity and onboarding of new data sources.'
+  - action: develop
+    object: Databricks data engineering workloads
+    evidence: '- Work with the Databricks Data Intelligence Platform and'
+  - action: construct
+    object: raw, refined and curated data layers
+    evidence: '- Construct raw, refined and curated data layers; catalogue assets appropriately.'
+  - action: deliver
+    object: performance-optimised data products
+    evidence: '- Deliver datasets, transformations and performance-optimised data products.'
+  - action: improve
+    object: engineering patterns and reusable tooling
+    evidence: '- Improve processes, engineering patterns, and reusable tooling.'
+  - action: monitor
+    object: pipeline performance and incidents
+    evidence: '- Monitor and measure pipeline performance; support incident resolution.'
+  - action: validate
+    object: solutions against requirements
+    evidence: '- Validate solutions against functional and non-functional requirements.'
+  - action: build
+    object: Power BI models from Databricks sources
+    evidence: '- Ability to build and serve Power BI models via Databricks data sources.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Python, PySpark & SQL for data engineering.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Python, PySpark & SQL for data engineering.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong experience with Python, PySpark & SQL for data engineering.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure Databricks.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: A highly capable Data Engineer with hands-on experience building ETL pipelines, implementing Data Lake architectures, and working across Azure platform
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of Azure Data Factory & Fabric.'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of Azure Data Factory & Fabric.'
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Purview.'
+      alternative_group: null
+  - name: Event Grid
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Event-driven data ingestion (Event Grid / Pub-Sub).'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Ability to build and serve Power BI models via Databricks data sources.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain ETL pipelines and code in cloud data platforms.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: analysts, engineers, and wider delivery teams to implement pipeline builds, data models, and integration patterns aligned to the organisation’s new Target
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience delivering unit + integration testing in Databricks.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12132872'
+  url: https://builtin.com/job/senior-data-engineer/12132872
+  scraped_date: '2026-12-05'
+  raw_file: 12132872_Ceox_Services_Ltd_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T11:38:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7c0748caee06a5965adced2269b809edd31fddcab878610ac385991357bfb013
+  extracted_at: '2026-12-05T13:06:57Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

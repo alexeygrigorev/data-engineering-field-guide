@@ -1,0 +1,138 @@
+company:
+  name: CTM Data & Electrical
+  focus: Price and service comparison platform for financial products
+position:
+  title: Data Engineering Graduate
+  role_type: data_engineering
+  role_evidence:
+  - This is an exciting opportunity for a recent graduate looking to build a career in Data Engineering. You'll build the pipelines and data products behind our
+  - '- Build, test and run data pipelines and data products with guidance, owning small, well-defined parts of our platform.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and data products
+  consumer: analytics teams, AI systems, customer journeys
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build, test and run data pipelines and data products with guidance, owning small, well-defined parts of our platform.'
+  - tag: modeling_and_metrics
+    evidence: '- Model and transform data with SQL and Python so it is accurate, documented and easy to reuse.'
+  - tag: quality_and_reliability
+    evidence: '- Build data quality checks into pipelines and verify agent-produced code and queries before they run.'
+  - tag: governance_and_security
+    evidence: '- Handle personal and sensitive data correctly, including classification, access controls, retention and approved tools.'
+  - tag: ai_ml_data
+    evidence: '- Prepare data that AI can use well, with clear definitions, metadata and lineage that agents and models can rely on.'
+  - tag: ai_assisted_coding
+    evidence: '- Use agents every day to build, test and document your work.'
+  duties:
+  - action: build
+    object: data pipelines and data products
+    evidence: '- Build, test and run data pipelines and data products with guidance, owning small, well-defined parts of our platform.'
+  - action: model
+    object: data transformations
+    evidence: '- Model and transform data with SQL and Python so it is accurate, documented and easy to reuse.'
+  - action: operate
+    object: CI/CD, orchestration and monitoring
+    evidence: '- Use CI/CD, orchestration and monitoring to ship safely, measure that data is fresh, accurate and used, and help resolve incidents.'
+  - action: add
+    object: data quality checks
+    evidence: '- Build data quality checks into pipelines and verify agent-produced code and queries before they run.'
+  - action: prepare
+    object: AI-ready data with metadata and lineage
+    evidence: '- Prepare data that AI can use well, with clear definitions, metadata and lineage that agents and models can rely on.'
+  - action: protect
+    object: personal and sensitive data
+    evidence: '- Handle personal and sensitive data correctly, including classification, access controls, retention and approved tools.'
+  - action: use
+    object: AI agents for building and testing
+    evidence: '- Use agents every day to build, test and document your work.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Foundations in SQL and Python.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Model and transform data with SQL and Python so it is accurate, documented and easy to reuse.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Foundations in SQL and Python.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Model and transform data with SQL and Python so it is accurate, documented and easy to reuse.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Use CI/CD, orchestration and monitoring to ship safely, measure that data is fresh, accurate and used, and help resolve incidents.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Exposure to Spark, Kafka, Databricks, a cloud data platform, data modelling or workflow orchestration would be beneficial.
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Exposure to Spark, Kafka, Databricks, a cloud data platform, data modelling or workflow orchestration would be beneficial.
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Exposure to Spark, Kafka, Databricks, a cloud data platform, data modelling or workflow orchestration would be beneficial.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Exposure to Spark, Kafka, Databricks, a cloud data platform, data modelling or workflow orchestration would be beneficial.
+      alternative_group: alt1
+  - name: AI coding assistants
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Regular hands-on use of AI coding assistants or agents.'
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: This is an exciting opportunity for a recent graduate looking to build a career in Data Engineering. You'll build the pipelines and data products behind our
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- A recent graduate with a minimum of a 2:1 degree in Computer Science, Maths, Data Science or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12668882'
+  url: https://builtin.com/job/data-engineering-graduate/12668882
+  scraped_date: '2026-12-05'
+  raw_file: 12668882_CTM_Data_Electrical_Data_Engineering_Graduate.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T15:41:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Peterborough, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c5cb0fab7e450acef2e5b0960575fe28653ec41877c83da707b68ef442f52f3f
+  extracted_at: '2026-12-05T13:20:59Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

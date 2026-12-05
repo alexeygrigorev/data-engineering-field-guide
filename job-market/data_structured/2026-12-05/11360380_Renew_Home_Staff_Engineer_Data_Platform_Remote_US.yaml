@@ -1,0 +1,221 @@
+company:
+  name: Renew Home
+  focus: Residential energy management and virtual power plant services
+position:
+  title: Staff Engineer, Data Platform (Remote, US)
+  role_type: data_engineering
+  role_evidence:
+  - Lead the design and implementation of fault-tolerant batch and real-time streaming data infrastructure capable of continuously processing data from millions of connected devices.
+  - Define and drive the long-term data architecture vision, roadmap, and design standards across Everyday Electric's virtual power plant ecosystem
+  - This is a high-impact individual contributor role with meaningful technical leadership responsibility.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Streaming and batch data platform architecture and lakehouse infrastructure
+  consumer: analytics and application engineering teams, ML initiatives
+  tags:
+  - tag: streaming
+    evidence: designing, building, and operating production-grade high-volume batch and real-time data streaming architectures
+  - tag: warehousing_and_lakehouse
+    evidence: building scalable data lake architectures (AWS S3, Iceberg, AWS Glue, Delta Lake)
+  - tag: ingestion_and_integration
+    evidence: continuously processing data from millions of connected devices
+  - tag: quality_and_reliability
+    evidence: Set high technical standards for data pipeline development, monitoring, data quality, and uptime
+  - tag: ai_ml_data
+    evidence: support scalable analytics, operational insights, and machine learning initiatives
+  duties:
+  - action: define
+    object: data architecture vision and standards
+    evidence: Define and drive the long-term data architecture vision, roadmap, and design standards
+  - action: lead design of
+    object: streaming and batch data infrastructure
+    evidence: Lead the design and implementation of fault-tolerant batch and real-time streaming data infrastructure
+  - action: direct
+    object: database architecture and tuning
+    evidence: Direct database architecture and continuous performance tuning across PostgreSQL Aurora, AWS Redshift, and query engines
+  - action: set standards for
+    object: pipeline quality and uptime
+    evidence: Set high technical standards for data pipeline development, monitoring, data quality, and uptime
+  - action: participate in
+    object: on-call operations rotation
+    evidence: actively lead infrastructure management and support operations in our on-call rotation
+  - action: mentor
+    object: senior and mid-level data engineers
+    evidence: Mentor and guide senior and mid-level data engineers, promoting engineering best practices
+  - action: evaluate
+    object: modern data technologies
+    evidence: Continuously evaluate, prototype, and integrate modern data technologies and frameworks
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Mastery of Python and SQL with strong software engineering principles
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Mastery of Python and SQL with strong software engineering principles
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: performance tuning, query optimization, indexing, and partitioning with AWS Redshift and PostgreSQL Aurora
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: performance tuning, query optimization, indexing, and partitioning with AWS Redshift and PostgreSQL Aurora
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: using technologies like GCP PubSub, AWS Kinesis, AWS Lambda, Apache Kafka and Apache Flink
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: using technologies like GCP PubSub, AWS Kinesis, AWS Lambda, Apache Kafka and Apache Flink
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: using technologies like GCP PubSub, AWS Kinesis, AWS Lambda, Apache Kafka and Apache Flink
+      alternative_group: null
+  - name: GCP PubSub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: using technologies like GCP PubSub, AWS Kinesis, AWS Lambda, Apache Kafka and Apache Flink
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: using technologies like GCP PubSub, AWS Kinesis, AWS Lambda, Apache Kafka and Apache Flink
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: building scalable data lake architectures (AWS S3, Iceberg, AWS Glue, Delta Lake)
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: building scalable data lake architectures (AWS S3, Iceberg, AWS Glue, Delta Lake)
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: building scalable data lake architectures (AWS S3, Iceberg, AWS Glue, Delta Lake)
+      alternative_group: null
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: building scalable data lake architectures (AWS S3, Iceberg, AWS Glue, Delta Lake)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure as Code using Terraform, CDKTF and AWS CDK
+      alternative_group: null
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure as Code using Terraform, CDKTF and AWS CDK
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: strong software engineering principles, CI/CD, and Infrastructure as Code
+      alternative_group: null
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: (e.g., Python, Redshift, Postgres, AWS/GCP, Lambda, Kinesis, Prefect, Iceberg, Terraform)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: (e.g., Python, Redshift, Postgres, AWS/GCP, Lambda, Kinesis, Prefect, Iceberg, Terraform)
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: (e.g., Python, Redshift, Postgres, AWS/GCP, Lambda, Kinesis, Prefect, Iceberg, Terraform)
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with big data engines (e.g., Apache Spark, Ray)
+      alternative_group: null
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with big data engines (e.g., Apache Spark, Ray)
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Set high technical standards for data pipeline development, monitoring, data quality, and uptime
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Engineer, Data Platform (Remote, US)
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of software and data engineering experience, with a proven track record of architectural leadership at scale.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's or Master's degree in Computer Science, Software Engineering, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11360380'
+  url: https://builtin.com/job/staff-engineer-data-remote-us/11360380
+  scraped_date: '2026-12-05'
+  raw_file: 11360380_Renew_Home_Staff_Engineer_Data_Platform_Remote_US.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-24'
+  valid_through: '2026-10-24T19:10:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7220589740604865c8651504d36802ff084c0e1ea52b6477b9986903442bb483
+  extracted_at: '2026-12-05T12:51:46Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Kafka' mapped to 'Kafka'

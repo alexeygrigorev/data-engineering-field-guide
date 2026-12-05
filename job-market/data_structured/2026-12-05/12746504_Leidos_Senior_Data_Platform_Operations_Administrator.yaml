@@ -1,0 +1,186 @@
+company:
+  name: Leidos
+  focus: null
+position:
+  title: Senior Data Platform Operations Administrator
+  role_type: data_engineering_support
+  role_evidence:
+  - '- Administer, optimize, and secure various Data Platforms in support of Data pipelines.'
+  - '- Support user and developer requests for utilizing the Data Platform Solutions to build successful Data Products.'
+  - application security, and backup/recovery solutions. The Sr. Administrator will also have administrative experience supporting tools including support for Data
+  - column security. The ideal candidate will be responsible for designing, implementing, and supporting reliable, optimized, and scalable Data Platform solutions
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Reliable, secured, optimized data platform environments for pipelines
+  consumer: Data engineers, analysts, and business stakeholders building data products
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Administer, optimize, and secure various Data Platforms in support of Data pipelines.'
+  - tag: governance_and_security
+    evidence: '- Build and support database security requirements including supporting table row and column security'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and build the foundational data architecture for data storage and processing.'
+  duties:
+  - action: administer
+    object: data platforms supporting pipelines
+    evidence: '- Administer, optimize, and secure various Data Platforms in support of Data pipelines.'
+  - action: build
+    object: row and column database security
+    evidence: '- Build and support database security requirements including supporting table row and column security'
+  - action: design
+    object: foundational storage and processing architecture
+    evidence: '- Design and build the foundational data architecture for data storage and processing.'
+  - action: configure
+    object: platform performance against data contracts
+    evidence: '- Configure and optimize the data platforms to ensure the teams meet the Data Contracts for currency, throughput, and performance.'
+  - action: support
+    object: user and developer platform requests
+    evidence: '- Support user and developer requests for utilizing the Data Platform Solutions to build successful Data Products.'
+  - action: maintain
+    object: server configurations across environments
+    evidence: '- Support administration and configuration changes to Servers across environments.'
+  - action: collaborate
+    object: data requirements with stakeholders
+    evidence: '- Collaborate with data engineers, data analysts, and business stakeholders to understand data requirements and ensure alignment to Use Case.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and relational database skills.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS and Azure Cloud Servers and Architecture.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS and Azure Cloud Servers and Architecture.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong experience in CI/CD best practices for code migrations.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: tools, and data storage solutions for structured and unstructured data. This position requires experience in setting up Rest API connections, platform and
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience and understanding of large Cloud storage solutions such as Snowflake, Azure Blob Storage and AWS S3.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Experience with Snowflake Cloud Data Platform.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience and understanding of large Cloud storage solutions such as Snowflake, Azure Blob Storage and AWS S3.'
+      alternative_group: alt1
+  - name: Azure Blob Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience and understanding of large Cloud storage solutions such as Snowflake, Azure Blob Storage and AWS S3.'
+      alternative_group: alt1
+  - name: Immuta
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Immuta Security.'
+      alternative_group: null
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Collibra Data Governance and Data Quality.'
+      alternative_group: null
+  - name: Informatica IDMC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC SaaS, Terraform, dbt.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC SaaS, Terraform, dbt.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Informatica IDMC SaaS, Terraform, dbt.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Data Governance and Data Quality concepts and best practices.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Data Governance and Data Quality concepts and best practices.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: The Leidos Digital Sector is seeking a highly motivated Senior Level Data Platform Operations Administrator; this position will allow for full time telework
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Bachelor’s degree in Computer Science, Information Technology, or related field and a minimum of 8 years'' relevant experience; equivalent relevant experience'
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: Server Administration
+    requirement: required
+    evidence: '- 8+ years of experience as a Server Administrator managing multiple systems.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Information Technology, or related field and a minimum of 8 years'' relevant experience; equivalent relevant experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12746504'
+  url: https://builtin.com/job/senior-data-platform-operations-administrator/12746504
+  scraped_date: '2026-12-05'
+  raw_file: 12746504_Leidos_Senior_Data_Platform_Operations_Administrator.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T18:15:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b92a409701843cef66ec75f175bcb5eac3b2ee5ca43e5c36deca40b7c2f5e3b9
+  extracted_at: '2026-12-05T13:22:06Z'
+  attempts: 3
+  normalization_notes:
+  - duplicate skill entry 'Data Governance' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

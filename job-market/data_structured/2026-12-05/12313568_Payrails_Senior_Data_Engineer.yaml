@@ -1,0 +1,195 @@
+company:
+  name: Payrails
+  focus: payment operations software for enterprises
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Work alongside a talented team of analysts, data scientists and engineers to build data products and services that meet business requirements.
+  - Design, develop and maintain robust, scalable and observable batch and real-time data pipelines.
+  - Architect, build and maintain the data infrastructure at Payrails.
+  family: data_delivery
+  support_activity: null
+  primary_output: batch and real-time data pipelines, data products and data infrastructure
+  consumer: analysts, data scientists and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, develop and maintain robust, scalable and observable batch and real-time data pipelines.
+  - tag: streaming
+    evidence: Design, develop and maintain robust, scalable and observable batch and real-time data pipelines.
+  - tag: warehousing_and_lakehouse
+    evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+  - tag: modeling_and_metrics
+    evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+  - tag: governance_and_security
+    evidence: Advocate for and implement data governance and security best practices.
+  - tag: quality_and_reliability
+    evidence: Contribute to tooling that improves data quality, CI/CD workflows, and data observability.
+  duties:
+  - action: build
+    object: data products and services
+    evidence: Work alongside a talented team of analysts, data scientists and engineers to build data products and services that meet business requirements.
+  - action: develop
+    object: batch and real-time data pipelines
+    evidence: Design, develop and maintain robust, scalable and observable batch and real-time data pipelines.
+  - action: maintain
+    object: data infrastructure
+    evidence: Architect, build and maintain the data infrastructure at Payrails.
+  - action: implement
+    object: data governance and security practices
+    evidence: Advocate for and implement data governance and security best practices.
+  - action: contribute
+    object: tooling for data quality, CI/CD and observability
+    evidence: Contribute to tooling that improves data quality, CI/CD workflows, and data observability.
+  - action: collaborate
+    object: requirements and solution design with teams
+    evidence: Collaborate with cross-functional teams to understand requirements and design optimal solutions.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You have strong proficiency in Python. Experience with GoLang is a plus.
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: You have strong proficiency in Python. Experience with GoLang is a plus.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You are proficient in SQL, data modelling and operating common OLTP (e.g. PostgresSQL) and OLAP databases (e.g. Snowflake, Bigquery) at scale.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: You develop and maintain data pipelines using workflow management platforms such as Apache Airflow.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You are knowledgeable of containerization technologies such as Docker and container orchestration platforms like Kubernetes.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You are knowledgeable of containerization technologies such as Docker and container orchestration platforms like Kubernetes.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time streaming technologies (e.g. Kafka, Kinesis) and distributed stream processing technologies (e.g. Apache Flink, Apache Beam, Kafka
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time streaming technologies (e.g. Kafka, Kinesis) and distributed stream processing technologies (e.g. Apache Flink, Apache Beam, Kafka
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time streaming technologies (e.g. Kafka, Kinesis) and distributed stream processing technologies (e.g. Apache Flink, Apache Beam, Kafka
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity working with infrastructure as code (e.g. Terraform) is preferred.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Contribute to tooling that improves data quality, CI/CD workflows, and data observability.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Advocate for and implement data governance and security best practices.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Contribute to tooling that improves data quality, CI/CD workflows, and data observability.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Contribute to tooling that improves data quality, CI/CD workflows, and data observability.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: 7
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: You have 5-7 years of extensive experience in data engineering roles building reliable, scalable and observable production-grade data pipelines and services.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12313568'
+  url: https://builtin.com/job/senior-data-engineer/12313568
+  scraped_date: '2026-12-05'
+  raw_file: 12313568_Payrails_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T13:21:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5b744b6952625b1e021292e4bd435eb7c6d19993859a654d4c47ab48041b0bb5
+  extracted_at: '2026-12-05T13:13:00Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

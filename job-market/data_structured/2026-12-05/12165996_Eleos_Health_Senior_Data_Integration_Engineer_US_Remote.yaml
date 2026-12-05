@@ -1,0 +1,144 @@
+company:
+  name: Eleos Health
+  focus: AI-powered clinical documentation and care insights for behavioral health providers
+position:
+  title: Senior Data Integration Engineer (US, Remote)
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Senior Data Integration Engineer to join our expanding team and play a crucial role in building and maintaining the data integrations that
+  - '- Build, maintain, and investigate SQL-based data integrations end-to-end, covering clinical, operational, and financial data from healthcare systems.'
+  - '- Build reusable tooling, including extraction frameworks, automation, and validation tools, to accelerate integrations and improve reliability.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: SQL-based data integrations from healthcare EHR/EMR systems into the Eleos platform
+  consumer: Eleos platform teams and customers relying on clinical, operational, and financial data
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build, maintain, and investigate SQL-based data integrations end-to-end, covering clinical, operational, and financial data from healthcare systems.'
+  - tag: modeling_and_metrics
+    evidence: '- Experience with data extraction, ETL/ELT, data modeling, and data quality validation.'
+  - tag: quality_and_reliability
+    evidence: '- Resolve pipeline failures, discrepancies, and data quality issues by tracing them to their exact root cause.'
+  - tag: client_implementation
+    evidence: '- Work with customer technical teams to establish secure data access, translate business needs into technical specifications, investigate data structures, and'
+  - tag: governance_and_security
+    evidence: '- Work with customer technical teams to establish secure data access, translate business needs into technical specifications, investigate data structures, and'
+  duties:
+  - action: build
+    object: SQL-based data integrations
+    evidence: '- Build, maintain, and investigate SQL-based data integrations end-to-end, covering clinical, operational, and financial data from healthcare systems.'
+  - action: resolve
+    object: pipeline failures and data quality issues
+    evidence: '- Resolve pipeline failures, discrepancies, and data quality issues by tracing them to their exact root cause.'
+  - action: navigate
+    object: customer data models and business logic
+    evidence: '- Navigate intricate data models, relationships, and business logic, accounting for variations across customer environments.'
+  - action: build
+    object: reusable extraction and validation tooling
+    evidence: '- Build reusable tooling, including extraction frameworks, automation, and validation tools, to accelerate integrations and improve reliability.'
+  - action: document
+    object: data models and field mappings
+    evidence: '- Document data models, field mappings, business logic, and customer-specific configurations so knowledge is clear and reusable.'
+  - action: partner
+    object: with platform engineers on standardized data models
+    evidence: '- Partner with platform engineers to translate integration learnings into scalable infrastructure and standardized data models.'
+  - action: establish
+    object: secure customer data access
+    evidence: '- Work with customer technical teams to establish secure data access, translate business needs into technical specifications, investigate data structures, and'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL skills, including complex queries, joins, performance optimization, and experience with large relational databases. Minimum 8 years of'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Python or other programming languages for data engineering and automation.'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with data extraction, ETL/ELT, data modeling, and data quality validation.'
+      alternative_group: alt2
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with data extraction, ETL/ELT, data modeling, and data quality validation.'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with data extraction, ETL/ELT, data modeling, and data quality validation.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data extraction, ETL/ELT, data modeling, and data quality validation.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Familiarity with cloud data platforms (AWS, Azure, GCP).'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Familiarity with cloud data platforms (AWS, Azure, GCP).'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: Familiarity with cloud data platforms (AWS, Azure, GCP).'
+      alternative_group: alt1
+  seniority:
+    level: senior
+    evidence: Senior Data Integration Engineer (US, Remote)
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- Expert-level SQL skills, including complex queries, joins, performance optimization, and experience with large relational databases. Minimum 8 years of'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12165996'
+  url: https://builtin.com/job/senior-sql-data-integration-engineer-us-remote/12165996
+  scraped_date: '2026-12-05'
+  raw_file: 12165996_Eleos_Health_Senior_Data_Integration_Engineer_US_Remote.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T17:31:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6276536b548bfe6e8c5da7e3741153824f4f2889b81b90e8cb25c0939aa9b081
+  extracted_at: '2026-12-05T13:08:59Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

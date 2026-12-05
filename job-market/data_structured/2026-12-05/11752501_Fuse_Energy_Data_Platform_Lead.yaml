@@ -1,0 +1,109 @@
+company:
+  name: Fuse Energy
+  focus: AI-first integrated energy company building generation, hardware, trading and retail supply
+position:
+  title: Data Platform Lead
+  role_type: data_engineering
+  role_evidence:
+  - We’re hiring a Data Lead to own trading data end to end, from the moment external data enters Fuse to the moment a trader or model relies on it. You’ll be
+  - '- Ship datasets and pipelines to production quickly and find and fix performance bottlenecks across ingestion, storage and delivery.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trading data products and production pipelines for market, weather, grid and price data
+  consumer: Traders and quants, plus models making trading decisions
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Ship datasets and pipelines to production quickly and find and fix performance bottlenecks across ingestion, storage and delivery.'
+  - tag: modeling_and_metrics
+    evidence: '- Design canonical schemas that support point-in-time correctness, revisions and backtesting without lookahead bias, applying rigour where it pays off and'
+  - tag: quality_and_reliability
+    evidence: '- Build and run monitoring for freshness, completeness and anomalies with a clear process when a feed breaks.'
+  - tag: ai_ml_data
+    evidence: accountable for whether that data is correct, timely, reproducible and actually useful, and you’ll get it into production fast. Every model and trading decision
+  duties:
+  - action: own
+    object: trading data as a product
+    evidence: '- Own trading data as a product, covering power market data, weather forecasts, grid and system data, fuel prices and fundamentals, and be accountable for its'
+  - action: ship
+    object: datasets and pipelines to production
+    evidence: '- Ship datasets and pipelines to production quickly and find and fix performance bottlenecks across ingestion, storage and delivery.'
+  - action: design
+    object: canonical schemas with point-in-time correctness
+    evidence: '- Design canonical schemas that support point-in-time correctness, revisions and backtesting without lookahead bias, applying rigour where it pays off and'
+  - action: manage
+    object: data vendor relationships
+    evidence: '- Evaluate, onboard and manage data vendors, including coverage, latency, licensing and cost against trading value.'
+  - action: build
+    object: monitoring for feed freshness and anomalies
+    evidence: '- Build and run monitoring for freshness, completeness and anomalies with a clear process when a feed breaks.'
+  - action: lead
+    object: a team of engineers
+    evidence: '- Lead and grow a team of engineers and map how data flows across the business so you can plug in new sources quickly and block decisions that would cause'
+  - action: map
+    object: data flows across the business
+    evidence: '- Lead and grow a team of engineers and map how data flows across the business so you can plug in new sources quickly and block decisions that would cause'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL and experience running production pipelines at scale.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL and experience running production pipelines at scale.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong schema design for time series and event data, including revisions, late-arriving data and entity mapping across vendors.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Track record of owning and shipping data products to real users or customers, including the pipelines, data quality and delivery, and being accountable for'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and run monitoring for freshness, completeness and anomalies with a clear process when a feed breaks.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Data Platform Lead
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11752501'
+  url: https://builtin.com/job/data-platform-lead/11752501
+  scraped_date: '2026-12-05'
+  raw_file: 11752501_Fuse_Energy_Data_Platform_Lead.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T17:29:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6b2fd291556b6c735548ff3a4158abb3708f8fbbaa2cfefc212244a9ddc3012c
+  extracted_at: '2026-12-05T12:59:28Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

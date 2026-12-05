@@ -1,0 +1,139 @@
+company:
+  name: Confido
+  focus: AI operating system for CPG finance, sales and operations workflows
+position:
+  title: VP, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - 'many people. We’re hiring a VP of Data Engineering to own all of it: how data gets into our systems, how it’s stored and modeled, and how it shows up in the'
+  - Modeling. One set of core models and metric definitions that the whole company uses.
+  - Reporting. Internal dashboards and BI, plus the data behind customer-facing reports. If a number shows up somewhere at Confido, it’s yours.
+  - Write SQL, review PRs, and build things yourself while the team is small.
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Company-wide data platform: ingestion, warehouse, models, and trusted reporting'
+  consumer: internal teams and customers relying on reports and dashboards
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Ingestion. Every source that feeds our data, including product databases, event tracking, and third-party tools. You decide how data comes in, how often, and
+  - tag: warehousing_and_lakehouse
+    evidence: Warehouse and pipelines. Warehouse design, orchestration, and the infrastructure underneath, including its cost.
+  - tag: modeling_and_metrics
+    evidence: Modeling. One set of core models and metric definitions that the whole company uses.
+  - tag: quality_and_reliability
+    evidence: Quality and governance. Testing, monitoring, access controls, and data privacy. You’re accountable when numbers are wrong, and you put fixes in place so the
+  - tag: governance_and_security
+    evidence: Quality and governance. Testing, monitoring, access controls, and data privacy. You’re accountable when numbers are wrong, and you put fixes in place so the
+  duties:
+  - action: own
+    object: all data ingestion sources
+    evidence: Ingestion. Every source that feeds our data, including product databases, event tracking, and third-party tools. You decide how data comes in, how often, and
+  - action: design
+    object: warehouse, pipelines and infrastructure
+    evidence: Warehouse and pipelines. Warehouse design, orchestration, and the infrastructure underneath, including its cost.
+  - action: define
+    object: core models and metric definitions
+    evidence: Modeling. One set of core models and metric definitions that the whole company uses.
+  - action: own
+    object: internal and customer-facing reporting
+    evidence: Reporting. Internal dashboards and BI, plus the data behind customer-facing reports. If a number shows up somewhere at Confido, it’s yours.
+  - action: establish
+    object: testing, monitoring, access controls and privacy
+    evidence: Quality and governance. Testing, monitoring, access controls, and data privacy. You’re accountable when numbers are wrong, and you put fixes in place so the
+  - action: build
+    object: and lead the data org
+    evidence: Build and lead the data org, starting with our Senior Analytics Engineer. Decide which roles to hire and when, run the interviews, and develop the people you
+  - action: set
+    object: data roadmap and trade-offs
+    evidence: Set the data roadmap and explain the trade-offs to the leadership team and the rest of the company.
+  - action: decide
+    object: architecture, tooling, build vs buy
+    evidence: Make the big technical calls on architecture, tooling, and build vs. buy.
+  - action: write
+    object: SQL and review PRs hands-on
+    evidence: Write SQL, review PRs, and build things yourself while the team is small.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills, and experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years in data engineering, analytics engineering, or similar, with 4+ years leading data teams.
+  - min_years: 4
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 10+ years in data engineering, analytics engineering, or similar, with 4+ years leading data teams.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '12049836'
+  url: https://builtin.com/job/vp-data-engineering/12049836
+  scraped_date: '2026-12-05'
+  raw_file: 12049836_Confido_VP_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T23:23:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 81445ea630f3be97369d780f3c8be2558df062636fd9a8af99004be414a0da7c
+  extracted_at: '2026-12-05T13:05:13Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

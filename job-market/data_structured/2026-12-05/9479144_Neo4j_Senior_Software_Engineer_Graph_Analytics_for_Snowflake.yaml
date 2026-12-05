@@ -1,0 +1,180 @@
+company:
+  name: Neo4j
+  focus: Graph database and graph intelligence platform vendor
+position:
+  title: Senior Software Engineer - Graph Analytics for Snowflake
+  role_type: data_engineering
+  role_evidence:
+  - Build and evolve the Neo4j Graph Analytics for Snowflake application, embedding Neo4j Graph Data Science into the Snowflake platform.
+  - 'Own significant parts of the build, release, and deployment pipeline: Snowflake CLI, Gradle, container images, and the Java/Python runtimes'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Graph analytics application and SQL API running inside customers' Snowflake accounts
+  consumer: data engineers and data scientists at enterprise customers
+  tags: []
+  duties:
+  - action: build
+    object: Graph Analytics for Snowflake app
+    evidence: Build and evolve the Neo4j Graph Analytics for Snowflake application, embedding Neo4j Graph Data Science into the Snowflake platform.
+  - action: design
+    object: SQL-facing API
+    evidence: 'Design and improve our SQL-facing API: stored procedures, UDFs, and the surface area customers call from their warehouses.'
+  - action: own
+    object: build and release pipeline
+    evidence: 'Own significant parts of the build, release, and deployment pipeline: Snowflake CLI, Gradle, container images, and the Java/Python runtimes'
+  - action: improve
+    object: platform security posture
+    evidence: 'Improve the platform''s security posture: caller''s rights vs. owner''s rights stored procedures, restricted caller''s rights (RCR), grants, and proactive image scanning.'
+  - action: collaborate with
+    object: customers on features
+    evidence: Collaborate with customers and Solution Engineers to turn real-world requirements into scalable features.
+  - action: contribute to
+    object: operational excellence
+    evidence: 'Contribute to operational excellence: runbooks, release processes, observability, and reproducible dev environments.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and real experience integrating with cloud data warehouses
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid grounding in at least one of Java or Python
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid grounding in at least one of Java or Python
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: real experience integrating with cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks, or similar)
+      alternative_group: alt2
+    - context: preferred
+      evidence: Hands-on experience with Snowflake, especially Native Apps, Snowpark Container Services
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: real experience integrating with cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks, or similar)
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: real experience integrating with cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks, or similar)
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: real experience integrating with cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks, or similar)
+      alternative_group: alt2
+  - name: Gradle
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Own significant parts of the build, release, and deployment pipeline: Snowflake CLI, Gradle, container images'
+      alternative_group: null
+  - name: Snowpark Container Services
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: especially Native Apps, Snowpark Container Services, or building stored procedures and UDFs at scale
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Docker, OCI image registries, and security scanning tooling
+      alternative_group: null
+  - name: Snowflake CLI
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'deployment pipeline: Snowflake CLI, Gradle, container images'
+      alternative_group: null
+  - name: Semgrep
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: security scanning tooling (Semgrep, Snyk, Trivy, etc.)
+      alternative_group: alt3
+  - name: Snyk
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: security scanning tooling (Semgrep, Snyk, Trivy, etc.)
+      alternative_group: alt3
+  - name: Trivy
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: security scanning tooling (Semgrep, Snyk, Trivy, etc.)
+      alternative_group: alt3
+  - name: Graph Data Science
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Understanding of graph theory and graph algorithms (centrality, community detection, pathfinding, embeddings)
+      alternative_group: null
+  - name: Distributed Systems
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Background in distributed systems, JVM performance tuning, or columnar/analytical query engines
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: runbooks, release processes, observability, and reproducible dev environments
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a hands-on, mid-to-senior role
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of professional experience building and shipping production-quality software.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9479144'
+  url: https://builtin.com/job/senior-software-engineer-graph-analytics-snowflake/9479144
+  scraped_date: '2026-12-05'
+  raw_file: 9479144_Neo4j_Senior_Software_Engineer_Graph_Analytics_for_Snowflake.yaml
+  role_class: adjacent
+  title_rule: A0-stack-specific
+  date_posted: '2026-08-08'
+  valid_through: '2026-09-07T00:12:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a21b1d0a3e1f0326aabf0461d648d400a0d35ff008eacbdde7e3c4035498323c
+  extracted_at: '2026-12-05T12:22:36Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,200 @@
+company:
+  name: Ontic
+  focus: AI-powered security operations software for corporate and government security teams
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and maintain scalable dbt data models in Snowflake that serve as trusted sources of truth across the business
+  - Architect data pipelines and transformation workflows using Fivetran and modern ELT practices
+  - Create reusable data assets that enable activation via Hightouch and analysis via Omni
+  family: data_delivery
+  support_activity: null
+  primary_output: Core data models, pipelines and reusable analytics assets
+  consumer: Product, Engineering, Finance, Sales, Marketing and other internal teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Partner with RevOps and Finance to define and operationalize core SaaS metrics (ARR, retention, expansion, pipeline, etc.)
+  - tag: warehousing_and_lakehouse
+    evidence: Design and maintain scalable dbt data models in Snowflake
+  - tag: ingestion_and_integration
+    evidence: Architect data pipelines and transformation workflows using Fivetran and modern ELT practices
+  - tag: governance_and_security
+    evidence: Establish modeling standards, documentation practices, and governance frameworks
+  - tag: ai_ml_data
+    evidence: Build data foundations that power internal AI applications and LLM-enabled workflows
+  - tag: ai_assisted_coding
+    evidence: Integrate analytics and AI into everyday workflows using tools such as Notion, Cursor, Glean, and other emerging platforms
+  duties:
+  - action: design
+    object: dbt data models in Snowflake
+    evidence: Design and maintain scalable dbt data models in Snowflake that serve as trusted sources of truth across the business
+  - action: architect
+    object: ELT pipelines and transformation workflows
+    evidence: Architect data pipelines and transformation workflows using Fivetran and modern ELT practices
+  - action: establish
+    object: modeling standards and governance frameworks
+    evidence: Establish modeling standards, documentation practices, and governance frameworks
+  - action: define
+    object: core SaaS metrics with RevOps and Finance
+    evidence: Partner with RevOps and Finance to define and operationalize core SaaS metrics (ARR, retention, expansion, pipeline, etc.)
+  - action: build
+    object: data foundations for AI and LLM workflows
+    evidence: Build data foundations that power internal AI applications and LLM-enabled workflows
+  - action: prototype
+    object: AI-driven operational use cases
+    evidence: Prototype and productionize AI-driven operational use cases
+  - action: create
+    object: reusable data assets for activation and analysis
+    evidence: Create reusable data assets that enable activation via Hightouch and analysis via Omni
+  - action: translate
+    object: business needs into scalable technical systems
+    evidence: Partner with leaders across Sales, CS, Marketing, Finance, Product, and Engineering to translate business needs into scalable technical systems
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and deep understanding of modern data modeling
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'Analytics: Fivetran, dbt, Snowflake, Hightouch, Omni'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: deep understanding of modern data modeling (dimensional modeling, transformations, data contracts, etc.)
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Analytics: Fivetran, dbt, Snowflake, Hightouch, Omni'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Architect data pipelines and transformation workflows using Fivetran and modern ELT practices
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience building in cloud data warehouses (Snowflake, BigQuery, Redshift, etc.)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience building in cloud data warehouses (Snowflake, BigQuery, Redshift, etc.)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience building in cloud data warehouses (Snowflake, BigQuery, Redshift, etc.)
+      alternative_group: alt1
+  - name: Hightouch
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Analytics: Fivetran, dbt, Snowflake, Hightouch, Omni'
+      alternative_group: null
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Analytics: Fivetran, dbt, Snowflake, Hightouch, Omni'
+      alternative_group: null
+  - name: Pendo
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Experience with Pendo, Amplitude, Heap, or Mixpanel'
+      alternative_group: alt2
+  - name: Amplitude
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Experience with Pendo, Amplitude, Heap, or Mixpanel'
+      alternative_group: alt2
+  - name: Heap
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Experience with Pendo, Amplitude, Heap, or Mixpanel'
+      alternative_group: alt2
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Experience with Pendo, Amplitude, Heap, or Mixpanel'
+      alternative_group: alt2
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: 'AI & Knowledge Systems: Notion, Cursor, Glean'
+      alternative_group: null
+  - name: Notion
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'AI & Knowledge Systems: Notion, Cursor, Glean'
+      alternative_group: null
+  - name: Glean
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'AI & Knowledge Systems: Notion, Cursor, Glean'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish modeling standards, documentation practices, and governance frameworks
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 6
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3-6 years of experience in analytics engineering, data engineering, or similar hands-on roles
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10714916'
+  url: https://builtin.com/job/analytics-engineer/10714916
+  scraped_date: '2026-12-05'
+  raw_file: 10714916_Ontic_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T14:26:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0fa14af8195c659f6f664dead365bd7c2da770e7d59fa248a5fd2f7cc530161f
+  extracted_at: '2026-12-05T12:42:02Z'
+  attempts: 5

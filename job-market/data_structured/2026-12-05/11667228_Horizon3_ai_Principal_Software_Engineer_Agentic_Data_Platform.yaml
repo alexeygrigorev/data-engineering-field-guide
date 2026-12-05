@@ -1,0 +1,146 @@
+company:
+  name: Horizon3.ai
+  focus: Cybersecurity platform offering autonomous penetration testing
+position:
+  title: Principal Software Engineer, Agentic Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - consequential database architecture decisions, define the standards that govern how NodeZero stores, queries, and migrates data at scale, and ensure the data
+  - 'Architecture Leadership: Own the most complex database architecture decisions — schema design, partitioning strategies, migration patterns, and scalability'
+  - 'deeply hands-on role: you will write code, author design documents, and set the technical direction that every engineer on the Database Platform team builds'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable, multi-tenant database architecture and standards for the NodeZero platform
+  consumer: Product engineering teams building on the NodeZero data layer
+  tags:
+  - tag: operational_data_serving
+    evidence: NodeZero's data layer is not simple. We store millions of discovered assets, graph-structured attack paths, time-series vulnerability data, and audit-critical
+  - tag: migration
+    evidence: 'Experience with schema migration at scale in production systems: zero-downtime migrations, backwards-compatible schema evolution, and migration tooling (Flyway,'
+  - tag: modeling_and_metrics
+    evidence: 'Graph & Multi-model Data: Architect and guide the evolution of NodeZero''s graph-based asset model — the data structure that represents how discovered hosts,'
+  - tag: governance_and_security
+    evidence: 'Schema Governance: Own schema design review processes. Ensure every migration is safe, reversible, and zero-downtime. Build the tooling and culture that treats'
+  duties:
+  - action: own
+    object: database architecture decisions
+    evidence: 'Architecture Leadership: Own the most complex database architecture decisions — schema design, partitioning strategies, migration patterns, and scalability'
+  - action: define
+    object: database platform technical roadmap
+    evidence: 'Technical Strategy: Define and drive the technical roadmap for the Database Platform in partnership with the Senior Engineering Manager and the broader Pentest'
+  - action: optimize
+    object: PostgreSQL performance and scaling
+    evidence: 'PostgreSQL Excellence: Be NodeZero''s definitive expert on PostgreSQL at scale — query optimization, indexing, partitioning, replication, and connection pooling.'
+  - action: architect
+    object: graph-based asset data model
+    evidence: 'Graph & Multi-model Data: Architect and guide the evolution of NodeZero''s graph-based asset model — the data structure that represents how discovered hosts,'
+  - action: govern
+    object: schema design reviews and migrations
+    evidence: 'Schema Governance: Own schema design review processes. Ensure every migration is safe, reversible, and zero-downtime. Build the tooling and culture that treats'
+  - action: mentor
+    object: engineers via reviews and pairing
+    evidence: 'Mentorship & Bar Raising: Mentor P5 and P4 engineers through code review, design review, and pairing. Be the person on the team that raises everyone else''s'
+  - action: partner
+    object: cross-team data contracts and standards
+    evidence: 'Cross-functional Influence: Partner with Data Ingestion, Asset Inventory, API Platform, and Security Research to define data contracts, query performance'
+  skills:
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Deep, production-proven PostgreSQL expertise: query planner internals, advanced indexing (partial, expression, GiST/GIN), partitioning strategies, logical'
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in Go or Python — able to write production application code, not just SQL.
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in Go or Python — able to write production application code, not just SQL.
+      alternative_group: alt1
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with graph data models and graph databases (Neo4j, AWS Neptune) or graph-like query patterns in relational systems (recursive CTEs, ltree, adjacency
+      alternative_group: alt2
+  - name: AWS Neptune
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with graph data models and graph databases (Neo4j, AWS Neptune) or graph-like query patterns in relational systems (recursive CTEs, ltree, adjacency
+      alternative_group: alt2
+  - name: Flyway
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with schema migration at scale in production systems: zero-downtime migrations, backwards-compatible schema evolution, and migration tooling (Flyway,'
+      alternative_group: alt3
+  - name: golang-migrate
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with schema migration at scale in production systems: zero-downtime migrations, backwards-compatible schema evolution, and migration tooling (Flyway,'
+      alternative_group: alt3
+  - name: TimescaleDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with time-series databases (TimescaleDB, InfluxDB) in addition to relational.
+      alternative_group: alt4
+  - name: InfluxDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with time-series databases (TimescaleDB, InfluxDB) in addition to relational.
+      alternative_group: alt4
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Experience architecting multi-tenant databases at scale: row-level security, tenant isolation, schema-per-tenant vs. shared-schema tradeoffs.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: The Principal Engineer for Database Platform is the technical anchor of NodeZero's data infrastructure. This is an individual contributor role with no direct
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11667228'
+  url: https://builtin.com/job/principal-software-engineer-agentic-data-platform/11667228
+  scraped_date: '2026-12-05'
+  raw_file: 11667228_Horizon3_ai_Principal_Software_Engineer_Agentic_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-13'
+  valid_through: '2026-11-12T23:06:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 612e326545dd7a628b462ab249ad0fcdceb5a220fb73e3b8a228d483c5e9d7e9
+  extracted_at: '2026-12-05T12:58:29Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

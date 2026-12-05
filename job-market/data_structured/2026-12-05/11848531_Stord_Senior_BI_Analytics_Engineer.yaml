@@ -1,0 +1,167 @@
+company:
+  name: Stord
+  focus: Commerce fulfillment and warehousing services with operator-built software
+position:
+  title: Senior BI Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Own the executive metrics layer: Define, certify, and maintain tiered metrics for revenue, margin, and on-time delivery in a governed semantic layer (dbt and'
+  - '- Automate recurring reporting: Replace manual spreadsheets and one-off analyses with repeatable, automated reporting, and work with the owning teams to resolve'
+  - executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed executive metrics layer, semantic models, and automated reporting
+  consumer: Executive leadership, board, investors, Finance and Strategy teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Own the executive metrics layer: Define, certify, and maintain tiered metrics for revenue, margin, and on-time delivery in a governed semantic layer (dbt and'
+  - tag: warehousing_and_lakehouse
+    evidence: executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+  - tag: quality_and_reliability
+    evidence: '- Reconcile Finance and Operations: Trace and resolve "the number doesn''t match" questions across source systems, finance reporting, and operational data, and'
+  - tag: ai_assisted_coding
+    evidence: '- Build with AI by default: Use Claude alongside a governed semantic layer to do the work of a small analyst pod, and critically review AI-generated SQL and dbt'
+  - tag: governance_and_security
+    evidence: data and requires a high standard of discretion.
+  duties:
+  - action: own
+    object: executive metrics layer
+    evidence: '- Own the executive metrics layer: Define, certify, and maintain tiered metrics for revenue, margin, and on-time delivery in a governed semantic layer (dbt and'
+  - action: reconcile
+    object: Finance and Operations numbers
+    evidence: '- Reconcile Finance and Operations: Trace and resolve "the number doesn''t match" questions across source systems, finance reporting, and operational data, and'
+  - action: answer
+    object: ad hoc executive questions
+    evidence: '- Answer executive questions fast and correctly: Triage ad hoc asks from C-level leaders, ask the right clarifying questions, and deliver a clear, defensible'
+  - action: build
+    object: board and investor dashboards
+    evidence: '- Support business reviews, board, and investor reporting: Build and maintain dashboards and reporting for WBR, MBR, QBR, Board of Directors meetings, and'
+  - action: build
+    object: recurring financial reporting
+    evidence: '- Support financial reporting: Build recurring reporting on revenue, margin, EBITDA, operating expenses, and headcount, including actuals vs. budget vs.'
+  - action: automate
+    object: recurring reporting replacing spreadsheets
+    evidence: '- Automate recurring reporting: Replace manual spreadsheets and one-off analyses with repeatable, automated reporting, and work with the owning teams to resolve'
+  - action: review
+    object: AI-generated SQL and dbt code
+    evidence: '- Build with AI by default: Use Claude alongside a governed semantic layer to do the work of a small analyst pod, and critically review AI-generated SQL and dbt'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL and dbt experience, ideally on BigQuery or a comparable cloud data warehouse, including work with large or complex datasets'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL and dbt experience, ideally on BigQuery or a comparable cloud data warehouse, including work with large or complex datasets'
+      alternative_group: null
+    - context: team_stack
+      evidence: executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Advanced SQL and dbt experience, ideally on BigQuery or a comparable cloud data warehouse, including work with large or complex datasets'
+      alternative_group: null
+    - context: team_stack
+      evidence: executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+    - context: team_stack
+      evidence: executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Omni, GCP, Looker, Tableau, Power BI, Python, or agentic analytics and LLM-assisted workflows'
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on fluency using AI tools such as Claude to build and review analytics work'
+      alternative_group: null
+    - context: team_stack
+      evidence: executive team. You will work in dbt, BigQuery on GCP, and Omni, with Claude as an everyday tool. This role handles sensitive financial, board-level, and people
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience designing semantic or metrics layers, with a strong understanding of financial and operational metrics and a high bar for data accuracy when'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior BI Analytics Engineer
+  experience:
+  - min_years: 3
+    max_years: 6
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 3–6+ years of experience in analytics engineering, business intelligence, or data engineering'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11848531'
+  url: https://builtin.com/job/bi-analytics-engineer/11848531
+  scraped_date: '2026-12-05'
+  raw_file: 11848531_Stord_Senior_BI_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T20:22:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - Atlanta, Georgia, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5c483ac4be73333ea2c32c0d73cd32d394b88dad073e4a842e6018c57eefde2b
+  extracted_at: '2026-12-05T13:01:28Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

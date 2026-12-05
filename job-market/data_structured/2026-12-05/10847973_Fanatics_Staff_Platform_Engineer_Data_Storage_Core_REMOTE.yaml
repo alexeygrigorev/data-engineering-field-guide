@@ -1,0 +1,151 @@
+company:
+  name: Fanatics
+  focus: Global sports commerce, collectibles, betting and fan engagement platform
+position:
+  title: Staff Platform Engineer, Data Storage - Core (REMOTE)
+  role_type: data_engineering
+  role_evidence:
+  - We own database and streaming reliability for dozens of product engineering teams, acting as both platform builders and embedded technical partners.
+  - Build and maintain self-service tooling that lets product teams provision database and streaming resources without a manual ticket queue.
+  - 'Operate and evolve our Kafka/MSK streaming platform: topic lifecycle management via GitOps, cluster health across environments, and CDC (Debezium) pipeline reliability.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reliable shared database and streaming platform with self-service provisioning tooling
+  consumer: Product engineering teams built on the platform
+  tags:
+  - tag: streaming
+    evidence: 'Operate and evolve our Kafka/MSK streaming platform: topic lifecycle management via GitOps'
+  - tag: self_service_platform
+    evidence: Build and maintain self-service tooling that lets product teams provision database and streaming resources
+  - tag: quality_and_reliability
+    evidence: Drive platform stability projects — operator/version upgrades, root-cause fixes for recurring operational issues
+  - tag: governance_and_security
+    evidence: query review, schema change approval, performance tuning, and incident triage
+  duties:
+  - action: own
+    object: production PostgreSQL database portfolio
+    evidence: Own database liaison responsibility for a portfolio of production PostgreSQL/RDS instances
+  - action: operate
+    object: Kafka/MSK streaming platform
+    evidence: 'Operate and evolve our Kafka/MSK streaming platform: topic lifecycle management via GitOps'
+  - action: maintain
+    object: CDC pipelines
+    evidence: CDC (Debezium) pipeline reliability
+  - action: build
+    object: self-service provisioning tooling
+    evidence: Build and maintain self-service tooling that lets product teams provision database and streaming resources without a manual ticket queue.
+  - action: lead
+    object: platform stability projects
+    evidence: Drive platform stability projects — operator/version upgrades, root-cause fixes for recurring operational issues
+  - action: escalate
+    object: cross-team platform incidents
+    evidence: Act as the technical escalation point for cross-team incidents where the root cause traces back to shared platform infrastructure
+  - action: mentor
+    object: engineers and on-call rotations
+    evidence: Mentor engineers and participate in on-call rotations.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong, hands-on Python — a primary tool of the role, not incidental.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL fluency — comfortable diagnosing query performance issues
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Infrastructure as Code (Terraform).
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: deep hands-on experience operating and running PostgreSQL (RDS) in production at scale
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong experience operating Kafka (MSK or self-managed) in production
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: CDC (Debezium) pipeline reliability
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: MongoDB or DynamoDB operational experience.
+      alternative_group: alt1
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: MongoDB or DynamoDB operational experience.
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with GitOps-managed Kubernetes operators (Strimzi or equivalent)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: GitOps managed infrastructure
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Platform Engineer, Data Storage - Core (REMOTE)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: 5+ years using Python day-to-day is a strong signal.
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in platform, infrastructure, or database engineering
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10847973'
+  url: https://builtin.com/job/staff-platform-engineer-data-storage-core/10847973
+  scraped_date: '2026-12-05'
+  raw_file: 10847973_Fanatics_Staff_Platform_Engineer_Data_Storage_Core_REMOTE.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-26'
+  valid_through: '2026-09-25T13:20:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5c886ba5b808ab73b04b7cd4db3481c43df0964d2041aef8ffdac266e65e9412
+  extracted_at: '2026-12-05T12:40:12Z'
+  attempts: 1

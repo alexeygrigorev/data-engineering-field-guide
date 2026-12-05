@@ -1,0 +1,201 @@
+company:
+  name: Revv
+  focus: AI-powered automotive repair and ADAS diagnostics platform
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We're looking for a senior data engineer who can walk into a complex, multi-cloud environment, make sense of it quickly, and chart a practical path forward.
+  - Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+  - Model data the business can trust. Build clean, tested, well-documented dbt models that our analytics team builds on in Power BI and Hex.
+  family: mixed
+  support_activity: null
+  primary_output: Integrated multi-cloud data platform and trusted dbt models for the combined business
+  consumer: analytics team, finance, sales, product and operations leadership
+  tags:
+  - tag: migration
+    evidence: Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+  - tag: warehousing_and_lakehouse
+    evidence: Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+  - tag: modeling_and_metrics
+    evidence: Model data the business can trust. Build clean, tested, well-documented dbt models that our analytics team builds on in Power BI and Hex.
+  - tag: ingestion_and_integration
+    evidence: Connect our business systems. Partner with finance and sales to integrate Salesforce and our ERP so revenue and operating metrics are consistent across the
+  - tag: governance_and_security
+    evidence: Define the foundations. Help establish how we handle data governance, quality, and ownership, including our SOC 2 and international data handling requirements.
+  - tag: ai_ml_data
+    evidence: strategically important assets. That data already powers customer-facing products, such as our AI that identifies which ADAS calibrations a vehicle needs, and
+  duties:
+  - action: assess
+    object: data needs and current infrastructure
+    evidence: Assess and set the strategy. In your first months, map data needs across engineering, product, finance, sales, and operations, evaluate the current state of our
+  - action: plan
+    object: multi-cloud data platform strategy
+    evidence: infrastructure, and lay out a plan for a data platform that scales across AWS and Azure.
+  - action: integrate
+    object: AirPro production data into Snowflake
+    evidence: Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+  - action: own
+    object: integration architecture decisions
+    evidence: → Snowflake pipelines. We're considering Azure Synapse for this; you'll pressure-test that choice and own the architecture.
+  - action: build
+    object: tested and documented dbt models
+    evidence: Model data the business can trust. Build clean, tested, well-documented dbt models that our analytics team builds on in Power BI and Hex.
+  - action: integrate
+    object: Salesforce and ERP business systems
+    evidence: Connect our business systems. Partner with finance and sales to integrate Salesforce and our ERP so revenue and operating metrics are consistent across the
+  - action: establish
+    object: data governance, quality and ownership practices
+    evidence: Define the foundations. Help establish how we handle data governance, quality, and ownership, including our SOC 2 and international data handling requirements.
+  - action: shape
+    object: connected data into new products
+    evidence: Turn data into an asset. As the integration matures, help shape how connected data across every customer touchpoint becomes new products and better experiences
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep, hands-on production experience with Snowflake and dbt.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep, hands-on production experience with Snowflake and dbt.
+      alternative_group: null
+    - context: team_stack
+      evidence: Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working familiarity with the Azure data ecosystem (SQL Server, Data Factory, Synapse, or similar). You don't need to be an Azure specialist, but you shouldn't
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Working familiarity with the Azure data ecosystem (SQL Server, Data Factory, Synapse, or similar). You don't need to be an Azure specialist, but you shouldn't
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Working familiarity with the Azure data ecosystem (SQL Server, Data Factory, Synapse, or similar). You don't need to be an Azure specialist, but you shouldn't
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: → Snowflake pipelines. We're considering Azure Synapse for this; you'll pressure-test that choice and own the architecture.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: infrastructure, and lay out a plan for a data platform that scales across AWS and Azure.
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Fivetran and modern orchestration tools (Airflow, Dagster, or similar).
+      alternative_group: null
+    - context: team_stack
+      evidence: Integrate two companies' data. Bring AirPro's production data (SQL Server on Azure) into our Snowflake data lake alongside Revv's existing AWS → Fivetran → dbt
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Fivetran and modern orchestration tools (Airflow, Dagster, or similar).
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Fivetran and modern orchestration tools (Airflow, Dagster, or similar).
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Model data the business can trust. Build clean, tested, well-documented dbt models that our analytics team builds on in Power BI and Hex.
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Model data the business can trust. Build clean, tested, well-documented dbt models that our analytics team builds on in Power BI and Hex.
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Connect our business systems. Partner with finance and sales to integrate Salesforce and our ERP so revenue and operating metrics are consistent across the
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Establishing data governance, SOC 2 controls, or data residency practices.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define the foundations. Help establish how we handle data governance, quality, and ownership, including our SOC 2 and international data handling requirements.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Typically 6+ years in data engineering, including ownership of platform-level design decisions.
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Typically 6+ years in data engineering, including ownership of platform-level design decisions.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11686556'
+  url: https://builtin.com/job/senior-staff-data-engineer/11686556
+  scraped_date: '2026-12-05'
+  raw_file: 11686556_Revv_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T18:30:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e08aab5036f38bda900607007e88949c2e3dba0d5a505581af73a55c97666519
+  extracted_at: '2026-12-05T12:58:21Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

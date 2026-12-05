@@ -1,0 +1,185 @@
+company:
+  name: Garner Health
+  focus: Healthcare navigation platform identifying top-performing doctors for employers' members
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build, optimize, and maintain data pipelines that power our business
+  - Define and build out abstracted reusable data sets to be used for Business Intelligence, Marketing, and Data Science Research
+  - Design, build, and evangelize a federated data validation frameworks to be used to monitor potential data inconsistencies
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and reusable datasets for analytics and research
+  consumer: Business Intelligence, Marketing, and Data Science Research teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, optimize, and maintain data pipelines that power our business
+  - tag: modeling_and_metrics
+    evidence: Expertise in building scalable data pipelines, query optimization, data modeling, and defining reusable datasets
+  - tag: warehousing_and_lakehouse
+    evidence: databases (especially PostgreSQL), datalakes (especially Iceberg), data warehouses (especially Snowflake)
+  - tag: quality_and_reliability
+    evidence: Design, build, and evangelize a federated data validation frameworks to be used to monitor potential data inconsistencies
+  - tag: governance_and_security
+    evidence: Protect our users’ privacy and security through best practices
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: Build, optimize, and maintain data pipelines that power our business
+  - action: define
+    object: reusable datasets
+    evidence: Define and build out abstracted reusable data sets to be used for Business Intelligence, Marketing, and Data Science Research
+  - action: design
+    object: data validation frameworks
+    evidence: Design, build, and evangelize a federated data validation frameworks to be used to monitor potential data inconsistencies
+  - action: protect
+    object: user privacy and security
+    evidence: Protect our users’ privacy and security through best practices
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in SQL, job experience, and demonstrated strength with Python
+      alternative_group: null
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: experience with a modern data stack and implementations of data pipelines using Python and SQL in AWS
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expertise with SQL tuning, Spark development, medallion and event-driven architectures.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience working with orchestration tools (especially Airflow)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with orchestration tools (especially Airflow), databases (especially PostgreSQL)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: data warehouses (especially Snowflake)
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: datalakes (especially Iceberg)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: implementations of data pipelines using Python and SQL in AWS
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Postgres/SQL, Snowflake, Python, AWS, Terraform, Argo, Airflow, Spark, DuckDB, Iceberg, Airbyte, DBT, ElasticSearch (aka OpenSearch), OpenTelemetry, Looker
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise in building scalable data pipelines, query optimization, data modeling, and defining reusable datasets
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 4+ years of software/data engineering experience (distributed data processing, data warehousing, data governance, Big Data, data variance, data privacy, and data quality)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: distributed data processing, data warehousing, data governance, Big Data, data variance, data privacy, and data quality
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise in building scalable data pipelines, query optimization, data modeling, and defining reusable datasets
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of software/data engineering experience (distributed data processing, data warehousing, data governance, Big Data, data variance, data privacy, and data quality)
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11019656'
+  url: https://builtin.com/job/senior-data-engineer/11019656
+  scraped_date: '2026-12-05'
+  raw_file: 11019656_Garner_Health_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-04'
+  valid_through: '2026-10-04T14:36:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 39a6af4a2eda99693de5f223d9062a08fe4c950ba60f619c30ca95405e91ea68
+  extracted_at: '2026-12-05T12:43:12Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

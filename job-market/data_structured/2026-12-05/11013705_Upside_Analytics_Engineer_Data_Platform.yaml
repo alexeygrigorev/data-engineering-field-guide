@@ -1,0 +1,174 @@
+company:
+  name: Upside
+  focus: Cashback offers platform for brick-and-mortar retail commerce
+position:
+  title: Analytics Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'Own a scoped domain of dbt models: design, build, test, ship, and monitor them, with a clear point of view on how they should be structured'
+  - The offers they see, the lifecycle messages they get, and the partner launches behind both all run on data models. You'll own a set of those
+  family: data_delivery
+  support_activity: null
+  primary_output: Owned dbt data models for marketing and lifecycle use cases
+  consumer: Marketing, Product, and MarTech stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: You have an opinion on modeling tradeoffs (dimensional vs. one big table)
+  - tag: warehousing_and_lakehouse
+    evidence: You've worked in Snowflake, or a comparable warehouse you could translate from
+  - tag: quality_and_reliability
+    evidence: Add monitoring and alerting to your models so your team catches problems before stakeholders do
+  - tag: ai_ml_data
+    evidence: Making warehouse data usable by AI tooling; semantic layers, data contracts, or documentation
+  duties:
+  - action: own
+    object: dbt models for a data domain
+    evidence: 'Own a scoped domain of dbt models: design, build, test, ship, and monitor them'
+  - action: translate
+    object: ambiguous business asks into scoped work
+    evidence: Turn ambiguous asks from Marketing and Product into scoped work
+  - action: write
+    object: design docs
+    evidence: Write the design doc for the features you own and break the work into pieces teammates can pick up
+  - action: add
+    object: monitoring and alerting on models
+    evidence: Add monitoring and alerting to your models so your team catches problems before stakeholders do
+  - action: support
+    object: on-call debugging of data issues
+    evidence: Take your turn on our support rotation, debug what breaks, and prevent the repeat
+  - action: document
+    object: runbooks and schema docs
+    evidence: Leave behind runbooks, schema docs, and diagrams that make your work easy for the next person to own
+  - action: coach
+    object: earlier-career engineers
+    evidence: Coach engineers earlier in their careers on the team, in code review and day to day
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You're fluent in SQL, comfortable with window functions and complex joins
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You know Python well enough to work in orchestration, transformations, and tests
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You've owned dbt models in a version-controlled repo; conventions, tests, CI
+      alternative_group: null
+    - context: team_stack
+      evidence: Team of six. Snowflake, dbt, Dagster, AWS.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You have an opinion on modeling tradeoffs (dimensional vs. one big table)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You've worked in Snowflake, or a comparable warehouse you could translate from
+      alternative_group: null
+    - context: team_stack
+      evidence: Team of six. Snowflake, dbt, Dagster, AWS.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Dagster, Airflow, or another modern orchestrator
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Team of six. Snowflake, dbt, Dagster, AWS.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Dagster, Airflow, or another modern orchestrator
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Team of six. Snowflake, dbt, Dagster, AWS.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: CI/CD for data, data governance, or cost-conscious warehouse design
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: CI/CD for data, data governance, or cost-conscious warehouse design
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: tools like Braze, Iterable, or Segment
+      alternative_group: alt2
+  - name: Braze
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: tools like Braze, Iterable, or Segment
+      alternative_group: alt2
+  - name: Iterable
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: tools like Braze, Iterable, or Segment
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: You've spent around 3–5 years in data or analytics engineering, or you've done comparable work under a different title
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11013705'
+  url: https://builtin.com/job/analytics-engineer-data-platform/11013705
+  scraped_date: '2026-12-05'
+  raw_file: 11013705_Upside_Analytics_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T20:13:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Austin, Texas, USA
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  - Washington, District of Columbia, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f705222b0b5455a7fd00420a84c84eb78f8cf60347392c1c34311ee13460a7d3
+  extracted_at: '2026-12-05T12:43:19Z'
+  attempts: 2

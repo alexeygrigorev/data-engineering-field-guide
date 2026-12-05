@@ -1,0 +1,141 @@
+company:
+  name: Quantum (quantum.media)
+  focus: data-driven affiliate marketing connecting brands with audiences
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards
+  - Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout
+  family: data_delivery
+  support_activity: null
+  primary_output: batch and streaming pipelines feeding the QiCore warehouse and single customer view
+  consumer: internal business and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards
+  - tag: warehousing_and_lakehouse
+    evidence: Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)
+  - tag: modeling_and_metrics
+    evidence: Model data for analytics and reporting, working to the architecture and governance principles the team sets
+  - tag: streaming
+    evidence: Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards
+  - tag: quality_and_reliability
+    evidence: Monitor pipeline health and data quality, fixing issues at the root rather than patching symptoms
+  - tag: migration
+    evidence: Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout
+  - tag: governance_and_security
+    evidence: Working knowledge of data governance, testing and data quality practices
+  duties:
+  - action: build
+    object: batch and streaming pipelines
+    evidence: Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards
+  - action: migrate
+    object: acquired business data into warehouse
+    evidence: Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout
+  - action: model
+    object: data for analytics and reporting
+    evidence: Model data for analytics and reporting, working to the architecture and governance principles the team sets
+  - action: monitor
+    object: pipeline health and data quality
+    evidence: Monitor pipeline health and data quality, fixing issues at the root rather than patching symptoms
+  - action: support
+    object: future acquisitions and platform migrations
+    evidence: Support future acquisitions and platform migrations, turning each one into a faster, repeatable process
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Several years of hands-on data engineering, writing production SQL and Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Several years of hands-on data engineering, writing production SQL and Python
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building ETL or ELT pipelines on a modern cloud warehouse or big data platform
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building ETL or ELT pipelines on a modern cloud warehouse or big data platform
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Working knowledge of data governance, testing and data quality practices
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Working knowledge of data governance, testing and data quality practices
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Comfortable with orchestration and version control, and with reviewing and being reviewed
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11824768'
+  url: https://builtin.com/job/data-engineer/11824768
+  scraped_date: '2026-12-05'
+  raw_file: 11824768_Quantum_quantum_media_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T00:11:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 719a73a931dc6e7f007729549bed56395895bde8937b52aca56cf79fedffb0ee
+  extracted_at: '2026-12-05T13:00:54Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

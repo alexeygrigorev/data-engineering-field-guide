@@ -1,0 +1,172 @@
+company:
+  name: EnerMech
+  focus: Specialist services for complex energy and industrial projects worldwide
+position:
+  title: Senior Data Engineer - Azure Databricks Platform
+  role_type: data_engineering
+  role_evidence:
+  - The role will be responsible for taking technical ownership of key workstreams on EnerMech's Azure Databricks data platform, operating across the full platform
+  - '- Design, build, quality and reliable operation of assigned workstreams on the Azure Databricks data platform, from scoping through to production deployment.'
+  - '- Integrity of the medallion data model (bronze/silver/gold) for assigned data domains, ensuring data is modelled, validated, documented and certified for'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Workstreams on the Azure Databricks data platform, including pipelines and models
+  consumer: business stakeholders and downstream reporting and analytics teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Integrity of the medallion data model (bronze/silver/gold) for assigned data domains, ensuring data is modelled, validated, documented and certified for'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and optimise Delta tables and materialized views, with attention to performance at scale.'
+  - tag: quality_and_reliability
+    evidence: '- Design and implement data quality frameworks (preferably DQX or equivalent), including quarantine/error handling and validation against data contracts.'
+  - tag: governance_and_security
+    evidence: '- Implemented PII protection (masking, tokenisation or access tiering) across environments.'
+  - tag: ai_assisted_coding
+    evidence: '- Use AI-assisted tooling to support day-to-day development, validating outputs against authoritative sources (architecture decisions, technical leads,'
+  duties:
+  - action: build
+    object: Databricks platform workstreams end to end
+    evidence: '- Design, build, quality and reliable operation of assigned workstreams on the Azure Databricks data platform, from scoping through to production deployment.'
+  - action: own
+    object: medallion data model integrity
+    evidence: '- Integrity of the medallion data model (bronze/silver/gold) for assigned data domains, ensuring data is modelled, validated, documented and certified for'
+  - action: optimise
+    object: Delta tables and materialized views
+    evidence: '- Build and optimise Delta tables and materialized views, with attention to performance at scale.'
+  - action: implement
+    object: data quality frameworks and data contracts
+    evidence: '- Design and implement data quality frameworks (preferably DQX or equivalent), including quarantine/error handling and validation against data contracts.'
+  - action: configure
+    object: job-specific compute configurations
+    evidence: '- Define job-specific compute configurations appropriate to each workload, balancing performance and cost.'
+  - action: maintain
+    object: Azure DevOps build and release pipelines
+    evidence: '- Own and maintain Azure DevOps build and release pipelines, variable groups/libraries, and repository security, permissions and branch policies.'
+  - action: troubleshoot
+    object: Terraform-managed Azure infrastructure
+    evidence: '- Contribute to and troubleshoot Terraform-managed infrastructure (networking, storage, Key Vaults, Managed DevOps Pools, Dev Centers).'
+  - action: manage
+    object: Azure access and RBAC identities
+    evidence: '- Support environment-level Azure configuration, including subscription-level access, RBAC for user and pipeline (service principal) identities, and Terraform'
+  - action: use
+    object: AI-assisted development tooling
+    evidence: '- Use AI-assisted tooling to support day-to-day development, validating outputs against authoritative sources (architecture decisions, technical leads,'
+  skills:
+  - name: Azure Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: 'stack: data modelling and pipeline development in Databricks, the underlying Azure infrastructure, and the CI/CD, DevOps and DataOps practices that keep the'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Typically 6+ years in data engineering, including 3+ years hands-on with Azure Databricks in production.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Contribute to and troubleshoot Terraform-managed infrastructure (networking, storage, Key Vaults, Managed DevOps Pools, Dev Centers).'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Contribute to and troubleshoot Terraform-managed infrastructure (networking, storage, Key Vaults, Managed DevOps Pools, Dev Centers).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own and maintain Azure DevOps build and release pipelines, variable groups/libraries, and repository security, permissions and branch policies.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Implemented data quality frameworks and data contracts in production.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Demonstrated ownership of medallion architecture design and data modelling.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Build and optimise Delta tables and materialized views, with attention to performance at scale.'
+      alternative_group: null
+  - name: RBAC
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Support environment-level Azure configuration, including subscription-level access, RBAC for user and pipeline (service principal) identities, and Terraform'
+      alternative_group: null
+  - name: Entra ID
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Governance and identity patterns (e.g. Entra ID, RBAC scoping).'
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Applying regulatory frameworks (e.g. GDPR) to data platform design.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: platform reliable, secure and scalable.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer - Azure Databricks Platform
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Typically 6+ years in data engineering, including 3+ years hands-on with Azure Databricks in production.'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Azure Databricks
+    requirement: required
+    evidence: '- Typically 6+ years in data engineering, including 3+ years hands-on with Azure Databricks in production.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Engineering, Information Systems or a related discipline, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11965744'
+  url: https://builtin.com/job/senior-data-engineer-azure-databricks-platform/11965744
+  scraped_date: '2026-12-05'
+  raw_file: 11965744_EnerMech_Senior_Data_Engineer_Azure_Databricks_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T16:50:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d5f89de3258e61c1b06acbf612631f9cd34ed3b3abdbd20427b4c94da2f998d8
+  extracted_at: '2026-12-05T13:03:15Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,210 @@
+company:
+  name: Eve
+  focus: AI platform for plaintiff law firms
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll own the pipelines carrying all of that, end to end, from an ambiguous ask through to production. Moving nightly rebuilds onto incremental patterns.
+  - You'll have real say in how the platform gets built. You'll work on our central team and report to the Head of Data Engineering, who reports directly to the
+  - '- Own ingestion through Fivetran, third-party connectors, and custom extraction where no connector exists'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: End-to-end data pipelines and the central data platform standards
+  consumer: Analytics engineers, business analysts, AI agents, and leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own ingestion through Fivetran, third-party connectors, and custom extraction where no connector exists'
+  - tag: modeling_and_metrics
+    evidence: '- Contribute to the foundational modeling layer the Analytics Engineers build on: source-to-staging patterns, conformed dimensions, shared entities, and SCD'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Extend the medallion architecture and the Terraform-managed footprint, including full separation of development and production'
+  - tag: quality_and_reliability
+    evidence: '- Stand up observability: freshness SLAs on critical tables, alerting on failure and drift, and an incident path with clear ownership'
+  - tag: governance_and_security
+    evidence: '- Share Snowflake administration: implementing the role-based access model, security and network policies, data masking and PII controls, and storage'
+  - tag: ai_assisted_coding
+    evidence: '- Use AI-assisted development as part of how you work: Claude Code skills, agents, and evals, held to the same review bar as anything else'
+  duties:
+  - action: own
+    object: ingestion pipelines
+    evidence: '- Own ingestion through Fivetran, third-party connectors, and custom extraction where no connector exists'
+  - action: own
+    object: orchestration and materialization strategy
+    evidence: '- Own orchestration across dbt platform and GitHub Actions, own materialization strategy and model performance, move critical models off nightly full rebuilds'
+  - action: build
+    object: schema change detection
+    evidence: '- Build source-schema change detection, so an upstream field change surfaces as an alert before it reaches a report'
+  - action: stand up
+    object: observability and SLAs
+    evidence: '- Stand up observability: freshness SLAs on critical tables, alerting on failure and drift, and an incident path with clear ownership'
+  - action: respond
+    object: pipeline incidents
+    evidence: '- Be a first responder when pipelines break, and drive the fix upstream so the same failure doesn''t recur'
+  - action: manage
+    object: pipeline compute cost
+    evidence: '- Manage pipeline compute cost, and make the tradeoffs between freshness and spend explicit rather than accidental'
+  - action: implement
+    object: Snowflake access and security model
+    evidence: '- Share Snowflake administration: implementing the role-based access model, security and network policies, data masking and PII controls, and storage'
+  - action: extend
+    object: medallion architecture and Terraform footprint
+    evidence: '- Extend the medallion architecture and the Terraform-managed footprint, including full separation of development and production'
+  - action: contribute
+    object: foundational modeling layer
+    evidence: '- Contribute to the foundational modeling layer the Analytics Engineers build on: source-to-staging patterns, conformed dimensions, shared entities, and SCD'
+  - action: maintain
+    object: dev environments and CI for analysts
+    evidence: '- Build and maintain the development environments and CI that let analysts contribute models safely, and review their contributions so more of the company can'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience across ingestion (Fivetran or similar), orchestration (dbt platform, GitHub Actions, or Airflow), and cloud'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience across ingestion (Fivetran or similar), orchestration (dbt platform, GitHub Actions, or Airflow), and cloud'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Own ingestion through Fivetran, third-party connectors, and custom extraction where no connector exists'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience across ingestion (Fivetran or similar), orchestration (dbt platform, GitHub Actions, or Airflow), and cloud'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Own orchestration across dbt platform and GitHub Actions, own materialization strategy and model performance, move critical models off nightly full rebuilds'
+      alternative_group: null
+    - context: required
+      evidence: '- Practical dbt: incremental models, testing, macros, and a git-based workflow with CI. Experience building SCD tables from multiple sources'
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Own orchestration across dbt platform and GitHub Actions, own materialization strategy and model performance, move critical models off nightly full rebuilds'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience across ingestion (Fivetran or similar), orchestration (dbt platform, GitHub Actions, or Airflow), and cloud'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience across ingestion (Fivetran or similar), orchestration (dbt platform, GitHub Actions, or Airflow), and cloud'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Eve is doubling revenue quarter over quarter, and the platform is being built to keep pace. A medallion architecture is in place on a Terraform-managed
+      alternative_group: null
+    - context: required
+      evidence: '- Solid Snowflake: access control, warehouse sizing, query performance, and cost management'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Eve is doubling revenue quarter over quarter, and the platform is being built to keep pace. A medallion architecture is in place on a Terraform-managed
+      alternative_group: null
+    - context: required
+      evidence: '- Comfort in a Terraform-managed environment. Infrastructure changes go through code review here, not the Snowflake console'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Practical dbt: incremental models, testing, macros, and a git-based workflow with CI. Experience building SCD tables from multiple sources'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- You''ve built reliability practice where none existed: alerting, freshness SLAs, incident response, schema change detection'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Share Snowflake administration: implementing the role-based access model, security and network policies, data masking and PII controls, and storage'
+      alternative_group: null
+  - name: SCD
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Practical dbt: incremental models, testing, macros, and a git-based workflow with CI. Experience building SCD tables from multiple sources'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Proficiency with AI-assisted development such as Claude Code, including agentic pipeline design and skill-based workflows, and comfort integrating tools via'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: MCP servers
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to Iceberg, Parquet, or unstructured data at scale'
+      alternative_group: alt3
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Exposure to Iceberg, Parquet, or unstructured data at scale'
+      alternative_group: alt3
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in data engineering, owning production systems other people depended on'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11191764'
+  url: https://builtin.com/job/senior-data-engineer/11191764
+  scraped_date: '2026-12-05'
+  raw_file: 11191764_Eve_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T17:15:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e204571691809d8364262e98117002db24e96219abb5fa1999c5a3941df839ff
+  extracted_at: '2026-12-05T13:00:59Z'
+  attempts: 4
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

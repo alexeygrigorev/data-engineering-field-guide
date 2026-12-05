@@ -1,0 +1,216 @@
+company:
+  name: Alpha Alternatives (alternatives.alphafmc.com)
+  focus: Management consultancy serving the financial services industry
+position:
+  title: Senior Data Engineer (Databricks / Snowflake)
+  role_type: data_engineering
+  role_evidence:
+  - Build reliable ingestion pipelines that move client data from source systems into the platform efficiently and securely
+  - Build pipelines to agreed SLAs and own their reliability in production
+  - This is a hands-on build role with client exposure. You'll write code, review architecture decisions
+  - delivering production pipelines on Databricks or Snowflake (strong experience in one is sufficient)
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Client data platforms and production pipelines with trusted data models
+  consumer: Client business stakeholders in regulated financial services
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build reliable ingestion pipelines that move client data from source systems into the platform efficiently and securely
+  - tag: modeling_and_metrics
+    evidence: Design data models – Data Vault 2.0, Kimball Dimensional etc. that survive audit
+  - tag: quality_and_reliability
+    evidence: Build pipelines to agreed SLAs and own their reliability in production
+  - tag: client_implementation
+    evidence: building data platforms for clients in regulated financial services
+  - tag: ai_ml_data
+    evidence: Bring LLM-based processing into pipelines where it fits, document parsing, entity extraction
+  - tag: governance_and_security
+    evidence: a regulated environment where change control, data lineage and documentation matter
+  duties:
+  - action: build
+    object: ingestion pipelines
+    evidence: Build reliable ingestion pipelines that move client data from source systems into the platform efficiently and securely
+  - action: design
+    object: data models
+    evidence: Design data models – Data Vault 2.0, Kimball Dimensional etc. that survive audit and give the business one trusted version of the numbers
+  - action: own
+    object: pipeline reliability in production
+    evidence: Build pipelines to agreed SLAs and own their reliability in production
+  - action: translate
+    object: business logic into pipeline logic
+    evidence: Work with domain SMEs to translate business logic into pipeline logic that produces correct numbers
+  - action: add
+    object: LLM-based processing to pipelines
+    evidence: Bring LLM-based processing into pipelines where it fits, document parsing, entity extraction, unstructured data classification
+  - action: build
+    object: AI-powered business solutions
+    evidence: Build AI-powered business solutions on the platform, agents, search, and applied use cases on Mosaic AI or Cortex
+  - action: mentor
+    object: junior engineers
+    evidence: Lead and mentor junior engineers on your delivery workstream, reviewing their code and data model decisions
+  - action: support
+    object: pre-sales sizing and technical approach
+    evidence: Support pre-sales by sizing effort and cost for prospective engagements, contribute to delivery plans
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfort with PySpark or Snowpark
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfort with PySpark or Snowpark
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfort with PySpark or Snowpark
+      alternative_group: alt1
+  - name: Snowpark
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; comfort with PySpark or Snowpark
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: at least 2 years on Databricks or Snowflake in production (one platform is sufficient)
+      alternative_group: alt2
+    - context: preferred
+      evidence: Snowflake or Databricks certifications
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: at least 2 years on Databricks or Snowflake in production (one platform is sufficient)
+      alternative_group: alt2
+    - context: preferred
+      evidence: Snowflake or Databricks certifications
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with at least one cloud vendor, Azure, AWS, or GCP
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with at least one cloud vendor, Azure, AWS, or GCP
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with at least one cloud vendor, Azure, AWS, or GCP
+      alternative_group: alt4
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Working knowledge of dimensional modelling (Kimball) and/or Data Vault 2.0
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Working knowledge of dimensional modelling (Kimball) and/or Data Vault 2.0
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with supporting tooling such as IaC; Transformation (dbt); DevOps
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: iPaaS/ELT, Orchestration
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: DevOps; Data Quality; Data Modelling; Data Glossary/Governance
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Data Glossary/Governance
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: mentioned
+      evidence: a regulated environment where change control, data lineage and documentation matter
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with supporting tooling such as IaC; Transformation (dbt); DevOps
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with supporting tooling such as IaC; Transformation (dbt); DevOps
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (Databricks / Snowflake)
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years in data engineering, with at least 2 years on Databricks or Snowflake in production
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Databricks or Snowflake
+    requirement: required
+    evidence: at least 2 years on Databricks or Snowflake in production (one platform is sufficient)
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10117509'
+  url: https://builtin.com/job/senior-data-engineer-databricks-snowflake/10117509
+  scraped_date: '2026-12-05'
+  raw_file: 10117509_Alpha_Alternatives_alternatives_alphafmc_com_Senior_Data_Engineer_Databricks_Snowflake.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:19:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1a7482c4ebd6d839b10ccc311f707a0e88cb632d1822c0097ebe5503af4549d5
+  extracted_at: '2026-12-05T12:30:40Z'
+  attempts: 3
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

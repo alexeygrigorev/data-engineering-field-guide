@@ -1,0 +1,181 @@
+company:
+  name: Seqana GmbH
+  focus: Climate data science delivering auditable climate results
+position:
+  title: Senior Software Engineer (Data & Platform)
+  role_type: data_engineering
+  role_evidence:
+  - Our growing team is looking for a senior software engineer to lead the evolution of the infrastructure that turns our science into trustworthy climate results.
+  - In this role, you'll own the platform that takes our data, models and estimation methods from R&D to auditable client deliverables, and you'll be a trusted
+  - reviewer and guide across software and data engineering. As a small team, you'll also shape how we build our geospatial pipelines and internal analytics.
+  - around them. You'll work closely with fellow software and data engineers, data scientists and solutions engineers, turning research code into robust,
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reproducible platform and pipelines turning research data and models into client deliverables
+  consumer: data scientists, solutions engineers, clients
+  tags:
+  - tag: quality_and_reliability
+    evidence: with data, models and environments versioned end to end.
+  - tag: governance_and_security
+    evidence: '* Own our GCP infrastructure: architecture, infrastructure-as-code, monitoring, cost and access management, and its evolution as the company grows.'
+  - tag: ingestion_and_integration
+    evidence: '* Shape our geospatial workflows: how we store and process vector and high-resolution raster data at scale, and how the databases behind our models and'
+  - tag: ai_ml_data
+    evidence: '* Experience building model serving, model registries or other MLOps tooling (e.g. DVC, MLFlow)'
+  - tag: warehousing_and_lakehouse
+    evidence: '* Experience with data warehouse design (e.g. BigQuery, PostgreSQL, dbt) and data engineering workflows'
+  duties:
+  - action: own
+    object: reproducible model-to-deliverable platform
+    evidence: '* Shorten the path from experiment to production: own how models and estimation features move from research into reproducible, auditable client deliverables,'
+  - action: own
+    object: developer platform and CI/CD standards
+    evidence: '* Own our developer platform and engineering standards: environments, containers, project templates, CI/CD and pipeline orchestration across a multi-repo Python'
+  - action: manage
+    object: GCP infrastructure and IaC
+    evidence: '* Own our GCP infrastructure: architecture, infrastructure-as-code, monitoring, cost and access management, and its evolution as the company grows.'
+  - action: shape
+    object: geospatial vector and raster processing
+    evidence: '* Shape our geospatial workflows: how we store and process vector and high-resolution raster data at scale, and how the databases behind our models and'
+  - action: review
+    object: pipeline and core infrastructure design docs
+    evidence: '* Be the key reviewer for core and pipeline infra: write design docs for your own areas and review those of others, keeping our architecture coherent as the'
+  - action: mentor
+    object: software and data engineers
+    evidence: '* Raise the bar across engineering: mentor other engineers, and support our software & data engineering team with feedback and guidance on design and'
+  - action: coordinate
+    object: infrastructure development priorities
+    evidence: '* Over time, coordinate our infrastructure development goals: set priorities and align work across software and data engineering.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '* Expert Python and strong SQL, with solid experience designing schemas and data models for production systems'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '* Expert Python and strong SQL, with solid experience designing schemas and data models for production systems'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '* Hands-on experience with workflow and pipeline tooling (e.g. Airflow, Dagster), experiment tracking and data versioning'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '* Hands-on experience with workflow and pipeline tooling (e.g. Airflow, Dagster), experiment tracking and data versioning'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '* Own our GCP infrastructure: architecture, infrastructure-as-code, monitoring, cost and access management, and its evolution as the company grows.'
+      alternative_group: null
+    - context: preferred
+      evidence: '* Hands-on experience running production cloud infrastructure, ideally GCP; infrastructure-as-code (e.g. Terraform/OpenTofu), IAM, as well as containers and'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '* Hands-on experience running production cloud infrastructure, ideally GCP; infrastructure-as-code (e.g. Terraform/OpenTofu), IAM, as well as containers and'
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: reproducible environments (e.g. Docker, devcontainers)
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '* Own our developer platform and engineering standards: environments, containers, project templates, CI/CD and pipeline orchestration across a multi-repo Python'
+      alternative_group: null
+    - context: required
+      evidence: '* Deep experience across the software development lifecycle (Python packaging, containers, testing strategies, CI/CD, observability) and opinions on how to do'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '* Experience with data warehouse design (e.g. BigQuery, PostgreSQL, dbt) and data engineering workflows'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '* Experience with data warehouse design (e.g. BigQuery, PostgreSQL, dbt) and data engineering workflows'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '* Experience with data warehouse design (e.g. BigQuery, PostgreSQL, dbt) and data engineering workflows'
+      alternative_group: alt2
+  - name: DVC
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '* Experience building model serving, model registries or other MLOps tooling (e.g. DVC, MLFlow)'
+      alternative_group: alt3
+  - name: MLFlow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '* Experience building model serving, model registries or other MLOps tooling (e.g. DVC, MLFlow)'
+      alternative_group: alt3
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '* Experience building BI or dashboarding tooling (e.g. Streamlit) for non-technical users'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Our growing team is looking for a senior software engineer to lead the evolution of the infrastructure that turns our science into trustworthy climate results.
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '* 6+ years of experience in engineering roles, including significant time designing and running data-intensive backend systems and pipelines in production'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '* A degree in Software Engineering, Computer Science, or equivalent practical experience'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11952804'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/11952804
+  scraped_date: '2026-12-05'
+  raw_file: 11952804_Seqana_GmbH_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T01:47:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 004bc713c00a5aec47ce4b21220911a9f8c3dcc655c93f12e8fce3730cd87401
+  extracted_at: '2026-12-05T13:02:49Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

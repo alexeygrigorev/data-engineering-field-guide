@@ -1,0 +1,149 @@
+company:
+  name: SMX
+  focus: Government consulting firm providing technical and mission solutions for defense and healthcare clients
+position:
+  title: Junior Data Engineer (5566)
+  role_type: data_engineering
+  role_evidence:
+  - Design new solutions using Databricks (SQL, Python, Pyspark) and Palantir Foundry to deliver capabilities meeting business functional requirements.
+  - Build data models and reports using datasets from ERPs and legacy systems.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models, pipelines and reports on Databricks/Foundry for an Army client
+  consumer: Army client stakeholders and business users
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build data models and reports using datasets from ERPs and legacy systems.
+  - tag: quality_and_reliability
+    evidence: Define test cases and verify test results to ensure solutions are functioning as designed.
+  - tag: client_implementation
+    evidence: Coordinate with stakeholders and users to determine reporting requirements and convert business requirements into technical specifications.
+  - tag: ai_ml_data
+    evidence: Experience working in data engineering, data science and data analytics.
+  duties:
+  - action: design
+    object: solutions in Databricks and Palantir Foundry
+    evidence: Design new solutions using Databricks (SQL, Python, Pyspark) and Palantir Foundry to deliver capabilities meeting business functional requirements.
+  - action: modify
+    object: existing data model solutions
+    evidence: Design modifications to existing data model solutions as needed.
+  - action: define
+    object: test cases and test verification
+    evidence: Define test cases and verify test results to ensure solutions are functioning as designed.
+  - action: build
+    object: data models and reports from ERP and legacy data
+    evidence: Build data models and reports using datasets from ERPs and legacy systems.
+  - action: translate
+    object: business requirements into technical specifications
+    evidence: Coordinate with stakeholders and users to determine reporting requirements and convert business requirements into technical specifications.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL, Python and Pyspark.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL, Python and Pyspark.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL, Python and Pyspark.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with Databricks
+      alternative_group: null
+    - context: responsibility
+      evidence: Design new solutions using Databricks (SQL, Python, Pyspark) and Palantir Foundry to deliver capabilities meeting business functional requirements.
+      alternative_group: null
+  - name: Palantir Foundry
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design new solutions using Databricks (SQL, Python, Pyspark) and Palantir Foundry to deliver capabilities meeting business functional requirements.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Familiarity with database design and architecture; relational and non-relational databases
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Knowledge of cloud architecture: commercial cloud vendors (AWS/Azure)'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Knowledge of cloud architecture: commercial cloud vendors (AWS/Azure)'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with ETL pipelines, data pipelines, and/or workflow automation
+      alternative_group: null
+  - name: SAP ERP
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience working with GFEBS or other SAP ERP system
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Competence with software engineering tools and processes (estimation, issue tracking, version control, debugging, etc.)
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: Junior Data Engineer (5566)
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 2+ years hands on development experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in computer science, Computer Engineering or Electrical Engineering
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10978571'
+  url: https://builtin.com/job/junior-data-engineer-5566/10978571
+  scraped_date: '2026-12-05'
+  raw_file: 10978571_SMX_Junior_Data_Engineer_5566.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-04'
+  valid_through: '2026-12-04T22:15:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8cd19e48b6f2d667d8f3984bf44763aa034d3498805a99764ac6612deab7572f
+  extracted_at: '2026-12-05T12:44:42Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

@@ -2,16 +2,24 @@
 
 Data engineering job postings from Built In (builtin.com), collected on December 5, 2026 for New York, London, Berlin and Amsterdam. A separate set of archived Built In postings covers November 2025 to November 2026.
 
-For what the numbers show, see [skills](../role/02-skills.md) and [trends](../role/04-trends.md). For how to collect or rebuild the data, see [_internal/](../_internal/README.md).
+The findings are in [the role](../role/01-the-role.md), [skills](../role/02-skills.md) and [trends](../role/04-trends.md).
 
 ## Two Datasets
 
 The guide rests on two separate collections.
 
-- Current snapshot, source label `Built In` in [data/2026-12-05/](data/2026-12-05/). I searched Built In directly on December 5, 2026. The funnel below shows how 2,406 distinct posting IDs became the 851 postings that the tables count.
+- Current snapshot, source label `Built In` in [data/2026-12-05/](data/2026-12-05/). I searched Built In directly on December 5, 2026. The funnel below shows how 2,406 distinct posting IDs became the 851 postings in the keyword analysis.
 - Historical archive, source labels `builtin_archive` and `hn_whoishiring` in [trends/data/](../trends/data/). Archived pages recovered from Common Crawl (953 postings) and the Wayback Machine (45), plus 96 Hacker News "Who is hiring?" postings that are never mixed with Built In. The archive holds 998 cleaned Built In postings, 831 of them published between November 2025 and November 2026. The collection ran on December 5, 2026.
 
 The two datasets come from different routes and different postings, so don't add them together.
+
+## Structured Job Descriptions
+
+The structured records come from the December snapshot above. Of the 1,249 fetched descriptions, 30 are cross-posted copies and 3 are too short for extraction. The 1,216 remaining postings have a description-based role label, duties and skills. 486 had a listed end date on or after December 5.
+
+The index has a row per posting with the role type, data engineering family, support activity, source and YAML file. [Posting index](data_structured/2026-12-05/index.csv) · [Structured YAML](data_structured/2026-12-05/) · [Manifest](data_structured/2026-12-05/manifest.json)
+
+The tables distinguish skills mentioned in a requirement from choices an employer accepts. They also show responsibilities and skill counts by role family. [Role counts](../analysis/current/output/2026-12-05/llm_roles.json) · [Skill counts](../analysis/current/output/2026-12-05/llm_skill_contexts.csv) · [Audit results](../analysis/current/output/2026-12-05/llm_audit.json)
 
 ## The Snapshot Funnel
 
@@ -26,7 +34,7 @@ Searches used five queries in each city: Data Engineer, Data Engineering, ETL, A
 - 934 core postings, then minus 74 people-management titles and 9 talent-pool ads
 - 851 individual-contributor postings: the analysis set
 
-Core means data engineer and direct synonyms. Adjacent means related roles such as analytics engineer, data architect or data engineering manager. I report them separately, and the skill tables use core postings only. Of the 1,219 postings, 936 are core and 283 adjacent.
+Core means data engineer and direct synonyms. Adjacent means related roles such as analytics engineer, data architect or data engineering manager. The original keyword tables use the core group. Of the 1,219 postings, 936 are core and 283 adjacent.
 
 Within the 851, Built In supplied an end date on or after December 5 for 324. The other 527 had an earlier date. Tables whose file names end in `_date_valid` count the 324. The others count all 851. An end date does not prove that an employer is still hiring.
 
@@ -56,7 +64,7 @@ The snapshot has these limits:
 
 The generated check is [coverage.md](../analysis/current/output/2026-12-05/coverage.md).
 
-## Tables and Files
+## Keyword Tables and Source Files
 
 The generated requirement tables are in [analysis/current/output/2026-12-05/](../analysis/current/output/2026-12-05/):
 

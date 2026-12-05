@@ -1,0 +1,284 @@
+company:
+  name: Lockheed Martin
+  focus: Aerospace and defense technology company
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Join Lockheed Martin’s Data & AI Enablement organization and accelerate the company’s AI transformation. As a lead data engineer, you will design, build, and
+  - '- Lead end‑to‑end development of corporate and functional data models and pipelines – from raw data ingestion from source systems to gold-layer entities - so'
+  - productize data assets that power AI agents, analytics, and enterprise applications across the Enterprise Data Ecosystem (EDE). In addition, you will lead the
+  family: data_delivery
+  support_activity: null
+  primary_output: Certified enterprise data products, pipelines, and enterprise ontology
+  consumer: AI agents, analytics teams, and enterprise applications
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Lead end‑to‑end development of corporate and functional data models and pipelines – from raw data ingestion from source systems to gold-layer entities - so'
+  - tag: modeling_and_metrics
+    evidence: development, governance, and expansion of the enterprise ontology, ensuring consistent semantic definitions and relationships across all data products.
+  - tag: ai_ml_data
+    evidence: '- Ensure data models deliver clean, well‑documented feature sets for machine‑learning pipelines; work with data scientists to embed model‑ready attributes'
+  - tag: governance_and_security
+    evidence: '- Implement security, governance, and compliance (encryption, fine‑grained access, data lineage) via Unity Catalog and cloud IAM'
+  - tag: quality_and_reliability
+    evidence: '- Define product vision, roadmap, SLAs, usage metrics, and continuous‑improvement cycles for all data assets.'
+  duties:
+  - action: lead development of
+    object: corporate data models and pipelines
+    evidence: '- Lead end‑to‑end development of corporate and functional data models and pipelines – from raw data ingestion from source systems to gold-layer entities - so'
+  - action: define
+    object: data product vision, roadmap and SLAs
+    evidence: '- Define product vision, roadmap, SLAs, usage metrics, and continuous‑improvement cycles for all data assets.'
+  - action: govern
+    object: the Enterprise ontology
+    evidence: '- Develop, maintain, and govern the Enterprise ontology (concepts, relationships, taxonomies) and deploy it for use by AI agents and analytics applications'
+  - action: deliver
+    object: feature sets for ML pipelines
+    evidence: '- Ensure data models deliver clean, well‑documented feature sets for machine‑learning pipelines; work with data scientists to embed model‑ready attributes'
+  - action: implement
+    object: security, governance and compliance controls
+    evidence: '- Implement security, governance, and compliance (encryption, fine‑grained access, data lineage) via Unity Catalog and cloud IAM'
+  - action: optimize
+    object: Databricks performance
+    evidence: '- Optimize Databricks performance with auto‑scaling, caching, and Delta Lake tuning.'
+  - action: establish
+    object: standards and certification processes for data products
+    evidence: '- Establish standards, best practices, and certification processes for data products and ontology assets.'
+  - action: mentor
+    object: engineering talent
+    evidence: '- Mentor and develop engineering talent through code reviews, hands‑on workshops, paired‑programming, and defined growth paths/competency matrices.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL; proficient with Spark (PySpark/Scala) and deep experience with AI-assisted development..'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL; proficient with Spark (PySpark/Scala) and deep experience with AI-assisted development..'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL; proficient with Spark (PySpark/Scala) and deep experience with AI-assisted development..'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL; proficient with Spark (PySpark/Scala) and deep experience with AI-assisted development..'
+      alternative_group: null
+  - name: NiFi
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with data‑integration/orchestration tools (e.g., NiFi, Airflow) for pipeline development.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with data‑integration/orchestration tools (e.g., NiFi, Airflow) for pipeline development.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Databricks (Delta Lake, Unity Catalog, Jobs/Workflows).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Optimize Databricks performance with auto‑scaling, caching, and Delta Lake tuning.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Databricks (Delta Lake, Unity Catalog, Jobs/Workflows).'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement security, governance, and compliance (encryption, fine‑grained access, data lineage) via Unity Catalog and cloud IAM'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: (feature stores, lineage metadata).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- 7 + years of large-scale data architecture/engineering experience, with at least 4 years focused on productizing data assets for enterprise consumption.'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python and SQL; proficient with Spark (PySpark/Scala) and deep experience with AI-assisted development..'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Implement security, governance, and compliance (encryption, fine‑grained access, data lineage) via Unity Catalog and cloud IAM'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7 + years of large-scale data architecture/engineering experience, with at least 4 years focused on productizing data assets for enterprise consumption.'
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7 + years of large-scale data architecture/engineering experience, with at least 4 years focused on productizing data assets for enterprise consumption.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s (or higher) in Computer Science, Systems Engineering, Information Management, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12062359'
+  url: https://builtin.com/job/lead-data-engineer/12062359
+  scraped_date: '2026-12-05'
+  raw_file: 12062359_Lockheed_Martin_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-04'
+  valid_through: '2026-12-04T05:50:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - VAT
+  - MAC
+  - Iowa, USA
+  - Texas, USA
+  - Maryland, USA
+  - Utah, USA
+  - Kansas, USA
+  - Florida, USA
+  - Arkansas, USA
+  - Michigan, USA
+  - Nevada, USA
+  - Alabama, USA
+  - Georgia, USA
+  - Vermont, USA
+  - Illinois, USA
+  - Oklahoma, USA
+  - California, USA
+  - New Jersey, USA
+  - Arizona, USA
+  - Montana, USA
+  - Wyoming, USA
+  - Kentucky, USA
+  - Missouri, USA
+  - Nebraska, USA
+  - Virginia, USA
+  - Minnesota, USA
+  - Tennessee, USA
+  - Wisconsin, USA
+  - Connecticut, USA
+  - South Dakota, USA
+  - Massachusetts, USA
+  - Oregon, USA
+  - New Mexico, USA
+  - Washington, USA
+  - North Dakota, USA
+  - Rhode Island, USA
+  - Eliot, Maine, USA
+  - Pennsylvania, USA
+  - New Hampshire, USA
+  - West Virginia, USA
+  - Bryan, Texas, USA
+  - North Carolina, USA
+  - South Carolina, USA
+  - Omaha, Nebraska, USA
+  - Cicero, Illinois, USA
+  - Sandusky, Ohio, USA
+  - Joes, Colorado, USA
+  - Pueblo, Colorado, USA
+  - Wichita, Kansas, USA
+  - Lebanon, Missouri, USA
+  - Roseburg, Oregon, USA
+  - Four Mile, Ohio, USA
+  - Fresno, California, USA
+  - Golden, Mississippi, USA
+  - Newport, Tennessee, USA
+  - Three Oaks, Ohio, USA
+  - Viola, Idaho, USA
+  - Detroit, Michigan, USA
+  - Township 3, Kansas, USA
+  - Los Angeles, California, USA
+  - Key West, Florida, USA
+  - Valdosta, Georgia, USA
+  - Chongqing, Chongqing, CHN
+  - Hamburg, New Jersey, USA
+  - New York, New York, USA
+  - Threeway, Virginia, USA
+  - Maysville, Kentucky, USA
+  - St. Joseph, Missouri, USA
+  - Three Creek, Idaho, USA
+  - Nashville, Tennessee, USA
+  - Vancouver, Washington, USA
+  - Four Mile, Mississippi, USA
+  - Two Rivers, Alaska, USA
+  - Two Buttes, Colorado, USA
+  - One Suerte, California, USA
+  - Lawrenceville, Georgia, USA
+  - Germantown, Tennessee, USA
+  - Baton Rouge, Louisiana, USA
+  - Presque Isle, Maine, USA
+  - Four Corners, Oregon, USA
+  - Sierra Vista, Arizona, USA
+  - Worcester, Massachusetts, USA
+  - Old Harbor, Alaska, USA
+  - Pittsfield, Massachusetts, USA
+  - Charleston, South Carolina, USA
+  - New Orleans, Louisiana, USA
+  - Sioux Falls, South Dakota, USA
+  - Grand Rapids, Michigan, USA
+  - San Francisco, California, USA
+  - Fredericksburg, Virginia, USA
+  - 1 MD, Rajasthan, IND
+  - Three Rivers, Mississippi, USA
+  - Three Rivers, Massachusetts, USA
+  - 3 A, Rajasthan, IND
+  - Three-Way Corner, Oklahoma, USA
+  - Four Mile Prairie, Texas, USA
+  - Oaxaca, MEX
+  - Four County Farm, Maryland, USA
+  - ‘Alae Three-Four, Hawaii, USA
+  - Murray, Utah, USA
+  - Washington, District of Columbia, USA
+  - Peace River, British Columbia, CAN
+  - 2 H I, Rajasthan, IND
+  - Onema, Kasai-Oriental, COD
+  - Nagar, Rajasthan, IND
+  - Two Bridges, Rhineland-Palatinate, DEU
+  - Veracruz, MEX
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fa2c4a67dd1cab6b50877326620f7f0aca433fd0342b3c10770f158dcf6f7850
+  extracted_at: '2026-12-05T13:06:59Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

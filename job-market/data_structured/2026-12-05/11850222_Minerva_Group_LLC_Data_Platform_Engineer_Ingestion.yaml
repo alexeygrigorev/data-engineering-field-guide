@@ -1,0 +1,169 @@
+company:
+  name: Minerva Group, LLC
+  focus: AI agents that automate marketing workflows for commercial teams
+position:
+  title: Data Platform Engineer, Ingestion
+  role_type: data_engineering
+  role_evidence:
+  - You make new sources dependable and make the next one cheap. You build the ingestion pipelines for our customer and vendor data, automate onboarding from
+  - configuration to first delivery, and turn what you build into modules other Minerva teams can use without running platform infrastructure themselves.
+  - matter and what good data looks like. You own how it arrives and how it stays dependable.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable ingestion pipelines and onboarding modules for customer and vendor data
+  consumer: Internal Minerva teams building integrations and the data product team
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build pipelines for messy sources. APIs, files, database extracts and approved scraping sources, at high volume, with inconsistent formats and schemas that
+  - tag: self_service_platform
+    evidence: Build modules other teams use. Reusable connectors and storage components with tests, examples and clear interfaces, so a team building an API integration or a
+  - tag: quality_and_reliability
+    evidence: Make reruns safe. Incremental loads, backfills and retries that never duplicate or corrupt data. Bad records get quarantined, not loaded. Throughput and
+  - tag: governance_and_security
+    evidence: Enforce privacy controls so restricted data can't come back through a new load or a replay.
+  - tag: warehousing_and_lakehouse
+    evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+  duties:
+  - action: build
+    object: pipelines for messy sources
+    evidence: Build pipelines for messy sources. APIs, files, database extracts and approved scraping sources, at high volume, with inconsistent formats and schemas that
+  - action: ensure
+    object: safe reruns and quarantined bad records
+    evidence: Make reruns safe. Incremental loads, backfills and retries that never duplicate or corrupt data. Bad records get quarantined, not loaded. Throughput and
+  - action: automate
+    object: source onboarding
+    evidence: Automate onboarding. The path from source configuration and access checks through provisioning, validation, deployment and first delivery runs without
+  - action: build
+    object: reusable connectors and storage components
+    evidence: Build modules other teams use. Reusable connectors and storage components with tests, examples and clear interfaces, so a team building an API integration or a
+  - action: maintain
+    object: source metadata and privacy controls
+    evidence: Keep the origin of every value. Carry source metadata through the pipeline (which vendor, which delivery, when) so we can always say where a value came from.
+  - action: own
+    object: integrations in production
+    evidence: Own your integrations in production. Connect each one to shared monitoring, write its recovery runbook and fix source-specific problems when they break.
+  skills:
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Orchestration: Dagster, with Airflow still running the workloads that haven''t moved.'
+      alternative_group: null
+    - context: preferred
+      evidence: Dagster, Iceberg or Snowflake in production.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Orchestration: Dagster, with Airflow still running the workloads that haven''t moved.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'Transformation: dbt and SQLMesh.'
+      alternative_group: null
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'Transformation: dbt and SQLMesh.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+      alternative_group: null
+    - context: preferred
+      evidence: Dagster, Iceberg or Snowflake in production.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+      alternative_group: null
+    - context: preferred
+      evidence: Dagster, Iceberg or Snowflake in production.
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+      alternative_group: null
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Storage: Snowflake, plus a lakehouse on Spark, Iceberg, Trino and AWS Glue.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Code: Python on AWS.'
+      alternative_group: null
+    - context: required
+      evidence: Strong Python and SQL.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Code: Python on AWS.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL.
+      alternative_group: null
+  seniority:
+    level: mid
+    evidence: This is a mid-level individual contributor seat on the data platform team, reporting to our Head of Data Platform. Our data product team decides which sources
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Typically three or more years building and supporting production data pipelines, or equivalent ownership.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11850222'
+  url: https://builtin.com/job/data-platform-engineer-ingestion/11850222
+  scraped_date: '2026-12-05'
+  raw_file: 11850222_Minerva_Group_LLC_Data_Platform_Engineer_Ingestion.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T21:22:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d3edb7cfa81ad88b652eab906311c1f70a52bb3b9ef3929c78c0596af4a81563
+  extracted_at: '2026-12-05T13:01:41Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

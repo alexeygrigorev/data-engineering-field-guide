@@ -1,0 +1,111 @@
+company:
+  name: Qube Research & Technologies
+  focus: global quantitative and systematic investment manager
+position:
+  title: Software Engineer - Data Lifecycle
+  role_type: data_engineering
+  role_evidence:
+  - Designing and building scalable, high-performance systems for trade and position lifecycle management
+  - Building and maintaining high-quality reference data platforms used across trading and research
+  - Delivering real-time and end-of-day reporting pipelines for internal and external stakeholders
+  family: data_delivery
+  support_activity: null
+  primary_output: Reference data platforms and reporting pipelines for trade lifecycle data
+  consumer: trading, research, risk, operations teams and external stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Delivering real-time and end-of-day reporting pipelines for internal and external stakeholders
+  - tag: modeling_and_metrics
+    evidence: Building and maintaining high-quality reference data platforms used across trading and research
+  - tag: quality_and_reliability
+    evidence: Ensuring data accuracy, integrity, and consistency across systems and workflows
+  - tag: operational_data_serving
+    evidence: Designing and building scalable, high-performance systems for trade and position lifecycle management
+  duties:
+  - action: build
+    object: trade and position lifecycle systems
+    evidence: Designing and building scalable, high-performance systems for trade and position lifecycle management
+  - action: automate
+    object: lifecycle events
+    evidence: Developing solutions to automate lifecycle events such as corporate actions, expiries, and cash flows across asset classes
+  - action: maintain
+    object: reference data platforms
+    evidence: Building and maintaining high-quality reference data platforms used across trading and research
+  - action: deliver
+    object: reporting pipelines
+    evidence: Delivering real-time and end-of-day reporting pipelines for internal and external stakeholders
+  - action: ensure
+    object: data accuracy and consistency
+    evidence: Ensuring data accuracy, integrity, and consistency across systems and workflows
+  - action: support
+    object: production systems
+    evidence: Supporting production systems and continuously improving reliability, monitoring, and performance
+  - action: contribute
+    object: CI/CD pipelines
+    evidence: Writing well-tested, maintainable code and contributing to CI/CD and deployment pipelines
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python (experience with C# is a plus)
+      alternative_group: null
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong programming skills in Python (experience with C# is a plus)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience working with SQL and relational databases
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with testing frameworks and CI/CD practices
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: 10
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5–10 years of software engineering experience, ideally in a high-performance or data-intensive environment
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8597902'
+  url: https://builtin.com/job/software-engineer-data-core/8597902
+  scraped_date: '2026-12-05'
+  raw_file: 8597902_Qube_Research_Technologies_Software_Engineer_Data_Lifecycle.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:10:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f0ffeebb597f54579dd6b728b14756bb5171dc7ec35b5a524db1667b4a21a7dd
+  extracted_at: '2026-12-05T12:18:52Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

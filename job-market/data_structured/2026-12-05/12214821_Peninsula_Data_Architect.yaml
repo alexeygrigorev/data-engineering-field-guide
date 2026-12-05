@@ -1,0 +1,166 @@
+company:
+  name: Peninsula
+  focus: Global provider of marine energy services and solutions
+position:
+  title: Data Architect
+  role_type: other
+  role_evidence:
+  - We are seeking an experienced SQL Database Architect Administrator to lead the design, implementation, optimisation, security, and administration of enterprise
+  - database environments. This role combines strategic database architecture with hands-on database administration, ensuring that business-critical systems remain
+  - '- Design and manage high-availability and disaster recovery solutions, including backup, restore, clustering, and replication technologies.'
+  - '- Plan and execute database upgrades, migrations, patches, and platform enhancements.'
+  family: null
+  support_activity: null
+  primary_output: Secure, highly available enterprise SQL database architectures and administration
+  consumer: Application development teams and business stakeholders
+  tags:
+  - tag: governance_and_security
+    evidence: '- Implement and maintain database security controls, access management, encryption, and compliance requirements.'
+  - tag: operational_data_serving
+    evidence: '- Administer and support Microsoft SQL Server environments across development, testing, and production platforms.'
+  - tag: migration
+    evidence: '- Plan and execute database upgrades, migrations, patches, and platform enhancements.'
+  duties:
+  - action: design
+    object: SQL database architectures
+    evidence: '- Design and maintain scalable, secure, and high-performance SQL database architectures.'
+  - action: administer
+    object: SQL Server environments
+    evidence: '- Administer and support Microsoft SQL Server environments across development, testing, and production platforms.'
+  - action: maintain
+    object: security controls and access management
+    evidence: '- Implement and maintain database security controls, access management, encryption, and compliance requirements.'
+  - action: manage
+    object: high-availability and disaster recovery solutions
+    evidence: '- Design and manage high-availability and disaster recovery solutions, including backup, restore, clustering, and replication technologies.'
+  - action: support
+    object: cloud and hybrid database platforms
+    evidence: '- Support cloud-based database services, including Microsoft Azure SQL and hybrid database architectures.'
+  - action: monitor
+    object: database performance and optimisation
+    evidence: '- Monitor database performance and proactively identify opportunities for optimisation.'
+  - action: plan
+    object: database upgrades, migrations and patches
+    evidence: '- Plan and execute database upgrades, migrations, patches, and platform enhancements.'
+  - action: troubleshoot
+    object: complex database incidents
+    evidence: '- Troubleshoot complex database issues and provide technical leadership during incident resolution.'
+  - action: conduct
+    object: capacity planning and forecasting
+    evidence: '- Conduct capacity planning and forecasting to support future business requirements.'
+  - action: mentor
+    object: database administrators and developers
+    evidence: '- Provide technical mentoring and guidance to database administrators and development teams.'
+  skills:
+  - name: Microsoft SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Advanced expertise in Microsoft SQL Server administration and architecture.'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in T-SQL, stored procedures, triggers, and query optimisation.'
+      alternative_group: null
+  - name: Azure SQL Database
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience managing Azure SQL Database, Azure Managed Instance, or other cloud database services.'
+      alternative_group: alt1
+  - name: Azure Managed Instance
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience managing Azure SQL Database, Azure Managed Instance, or other cloud database services.'
+      alternative_group: alt2
+  - name: SQL Server Always On Availability Groups
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with SQL Server Always On Availability Groups, Failover Clustering, Replication, and Log Shipping.'
+      alternative_group: null
+  - name: Replication
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with SQL Server Always On Availability Groups, Failover Clustering, Replication, and Log Shipping.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of database design principles, data modelling, normalisation, and performance tuning.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of ETL processes, data integration, and data warehousing concepts.'
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with PowerShell scripting and database automation tools.'
+      alternative_group: null
+  - name: Windows Server
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure concepts including Windows Server, networking, storage, and virtualisation technologies.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- DevOps, CI/CD pipelines, and Infrastructure-as-Code concepts.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data governance, regulatory compliance, and information security best practices.'
+      alternative_group: null
+  - name: Data Warehousing
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Knowledge of ETL processes, data integration, and data warehousing concepts.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This role is ideal for a senior database professional who can provide architectural leadership while ensuring the ongoing stability, security, and performance
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12214821'
+  url: https://builtin.com/job/data-architect/12214821
+  scraped_date: '2026-12-05'
+  raw_file: 12214821_Peninsula_Data_Architect.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T14:16:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cfe2fbb7b5592d8c92475ec88ee01036bef5ed50e318f687318459dee4d2ae3f
+  extracted_at: '2026-12-05T13:09:18Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

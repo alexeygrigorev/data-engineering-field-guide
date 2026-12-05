@@ -1,0 +1,179 @@
+company:
+  name: Defense Unicorns
+  focus: Secure software delivery and cloud-native solutions for U.S. government customers
+position:
+  title: Data Engineer (FedD024)
+  role_type: data_engineering
+  role_evidence:
+  - Designing data workflows, pipelines, and pathways to support ETL/ELT, while ensuring data-quality and exchange of sensitive information across AWS cloud and on-prem environments.
+  - Architecting, deploying, and operating data streaming technologies (Kafka, Redpanda, Kinesis, etc ) on Kubernetes
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and streaming data layer systems on AWS and Kubernetes
+  consumer: internal teams and mission owners exchanging sensitive data
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Designing data workflows, pipelines, and pathways to support ETL/ELT
+  - tag: streaming
+    evidence: Architecting, deploying, and operating data streaming technologies (Kafka, Redpanda, Kinesis, etc ) on Kubernetes
+  - tag: quality_and_reliability
+    evidence: Implementing systems engineering principles to ensure the reliability, scalability, and maintainability of data layer systems
+  - tag: governance_and_security
+    evidence: Ensuring that our data layer systems are compliant with industry and DoD regulations, standards, and best-practices
+  - tag: ai_ml_data
+    evidence: Experience with machine learning and generative AI models
+  duties:
+  - action: design
+    object: ETL/ELT data pipelines
+    evidence: Designing data workflows, pipelines, and pathways to support ETL/ELT, while ensuring data-quality and exchange of sensitive information across AWS cloud and on-prem environments.
+  - action: operate
+    object: streaming technologies on Kubernetes
+    evidence: Architecting, deploying, and operating data streaming technologies (Kafka, Redpanda, Kinesis, etc ) on Kubernetes with an emphasis on declarative definitions to reduce complexity in day-2 operations
+  - action: implement
+    object: reliability and backup strategies for data layer systems
+    evidence: Implementing systems engineering principles to ensure the reliability, scalability, and maintainability of data layer systems, including backup and recovery strategies
+  - action: automate
+    object: infrastructure provisioning and scaling
+    evidence: Working with a platform team to automate infrastructure provisioning, monitoring, and scaling using tools such as Terraform
+  - action: ensure
+    object: compliance of data layer systems
+    evidence: Ensuring that our data layer systems are compliant with industry and DoD regulations, standards, and best-practices
+  - action: secure
+    object: data layer against threats
+    evidence: working with cybersecurity SMEs to incorporate best practices and techniques to defend our data layer against potential threats
+  skills:
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Designing data workflows, pipelines, and pathways to support ETL/ELT
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Designing data workflows, pipelines, and pathways to support ETL/ELT
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience in designing, deploying, and operating Kafka / Redpanda data streaming solutions on Kubernetes
+      alternative_group: alt1
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience in designing, deploying, and operating Kafka / Redpanda data streaming solutions on Kubernetes
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Architecting, deploying, and operating data streaming technologies (Kafka, Redpanda, Kinesis, etc ) on Kubernetes
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: building and maintaining production data pipelines, databases, and data exchange services on Kubernetes
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with containerization technologies such as Docker and container orchestration systems like Kubernetes
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: automate infrastructure provisioning, monitoring, and scaling using tools such as Terraform
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: exchange of sensitive information across AWS cloud and on-prem environments
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Cloud Environments (AWS/GCP and Azure)
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Cloud Environments (AWS/GCP and Azure)
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Helm/Kustomize-Value Stream Mapping
+      alternative_group: null
+  - name: Kustomize
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Helm/Kustomize-Value Stream Mapping
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Designing data workflows, pipelines, and pathways to support ETL/ELT, while ensuring data-quality
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Ensuring that our data layer systems are compliant with industry and DoD regulations, standards, and best-practices
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with API Security, Container Security, AWS Cloud Security
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: Demonstrated experience (minimum 5 years) in building and maintaining production data pipelines, databases, and data exchange services on Kubernetes
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9524263'
+  url: https://builtin.com/job/data-engineer/9524263
+  scraped_date: '2026-12-05'
+  raw_file: 9524263_Defense_Unicorns_Data_Engineer_FedD024.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:14:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 12b47c2707c4efb93e3b8ec83b10bb9938b239dd98f81707fbc6cc3f736c78bf
+  extracted_at: '2026-12-05T12:23:00Z'
+  attempts: 2

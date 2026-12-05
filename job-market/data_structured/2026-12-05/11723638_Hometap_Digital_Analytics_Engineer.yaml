@@ -1,0 +1,156 @@
+company:
+  name: Hometap
+  focus: Home equity investment fintech helping homeowners access their equity
+position:
+  title: Digital Analytics Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - As a Digital Analytics Engineer, you'll own how Hometap captures and governs its product and marketing event data. Today we track roughly 200 product events,
+  - '- Audit the current Segment inventory, consolidate duplicates and naming drift, and establish a governed object-action naming convention'
+  - '- Configure and manage Segment Protocols for schema validation and violation handling, and manage the sources feeding downstream tools'
+  - '- Document tracking standards, interact with teams so they instrument consistently, and run a review process for proposing, approving, and deprecating events'
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Governed product and marketing event tracking ecosystem
+  consumer: marketing, product, and engineering teams using event data
+  tags:
+  - tag: governance_and_security
+    evidence: '- Audit the current Segment inventory, consolidate duplicates and naming drift, and establish a governed object-action naming convention'
+  - tag: quality_and_reliability
+    evidence: '- Build automated monitoring for schema conformance, event volume, and property completeness that catches naming drift, type mutation, and alert on shift before'
+  - tag: ingestion_and_integration
+    evidence: '- Configure and manage Segment Protocols for schema validation and violation handling, and manage the sources feeding downstream tools'
+  duties:
+  - action: audit and standardize
+    object: Segment event inventory and naming
+    evidence: '- Audit the current Segment inventory, consolidate duplicates and naming drift, and establish a governed object-action naming convention'
+  - action: maintain
+    object: tracking plan and event taxonomy
+    evidence: '- Build and maintain the tracking plan, keeping it to a navigable size, and deprecating events deliberately as the product changes.'
+  - action: configure
+    object: Segment Protocols schema validation
+    evidence: '- Configure and manage Segment Protocols for schema validation and violation handling, and manage the sources feeding downstream tools'
+  - action: advise on
+    object: server-side vs client-side capture
+    evidence: '- Advise on our hybrid capture model with product and engineering; determine if events should be server-side, client-side, or both'
+  - action: translate
+    object: stakeholder requirements into event specs
+    evidence: '- Partner with marketing, product, and engineering on what gets tracked and what it means, and translate their requirements into well-formed event specs'
+  - action: document
+    object: tracking standards and review process
+    evidence: '- Document tracking standards, interact with teams so they instrument consistently, and run a review process for proposing, approving, and deprecating events'
+  - action: build
+    object: automated schema and event monitoring
+    evidence: '- Build automated monitoring for schema conformance, event volume, and property completeness that catches naming drift, type mutation, and alert on shift before'
+  skills:
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with Segment or a similar customer data platform. Familiarity with the broader analytics landscape like Amplitude, Mixpanel, PostHog, or GA4 is a'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Audit the current Segment inventory, consolidate duplicates and naming drift, and establish a governed object-action naming convention'
+      alternative_group: null
+  - name: Amplitude
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Segment or a similar customer data platform. Familiarity with the broader analytics landscape like Amplitude, Mixpanel, PostHog, or GA4 is a'
+      alternative_group: alt1
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Segment or a similar customer data platform. Familiarity with the broader analytics landscape like Amplitude, Mixpanel, PostHog, or GA4 is a'
+      alternative_group: alt1
+  - name: PostHog
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Segment or a similar customer data platform. Familiarity with the broader analytics landscape like Amplitude, Mixpanel, PostHog, or GA4 is a'
+      alternative_group: alt1
+  - name: GA4
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Segment or a similar customer data platform. Familiarity with the broader analytics landscape like Amplitude, Mixpanel, PostHog, or GA4 is a'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL proficiency and comfort querying data in a cloud data warehouse'
+      alternative_group: null
+  - name: JSON Schema
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of JSON Schema and JavaScript'
+      alternative_group: null
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of JSON Schema and JavaScript'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Git and CI/CD, and the instinct to treat tracking like code by wiring validation and tests into the pipeline'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Git and CI/CD, and the instinct to treat tracking like code by wiring validation and tests into the pipeline'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: As a Digital Analytics Engineer, you'll own how Hometap captures and governs its product and marketing event data. Today we track roughly 200 product events,
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience in a Data Analyst, Data Analytics, or similar role'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11723638'
+  url: https://builtin.com/job/digital-analytics-engineer/11723638
+  scraped_date: '2026-12-05'
+  raw_file: 11723638_Hometap_Digital_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T16:54:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ff965046ddeee69742ca49b6a2b01b10597fc6228ff86538abe5c9b3fdcc2bbf
+  extracted_at: '2026-12-05T12:58:49Z'
+  attempts: 1
+  normalization_notes:
+  - seniority junior not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

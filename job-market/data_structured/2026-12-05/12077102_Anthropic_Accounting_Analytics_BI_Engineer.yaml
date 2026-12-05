@@ -1,0 +1,146 @@
+company:
+  name: Anthropic
+  focus: AI safety research company
+position:
+  title: Accounting Analytics & BI Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows'
+  - You'll partner closely with the Accounting organization to build the data foundation that turns financial and operational data into reliable, self-serve insight
+  - '- Champion data quality, testing, and documentation across the data stack'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models, orchestration pipelines and self-serve analytics for accounting
+  consumer: Accounting and Finance stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with data modeling and orchestration tools (e.g., dbt and Airflow)'
+  - tag: quality_and_reliability
+    evidence: '- Champion data quality, testing, and documentation across the data stack'
+  - tag: ai_ml_data
+    evidence: '- Experience using AI to improve or automate analytical processes'
+  duties:
+  - action: build
+    object: data models and orchestration pipelines
+    evidence: '- Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows'
+  - action: develop
+    object: dashboards and data applications
+    evidence: '- Develop dashboards, visualizations, and data applications that give stakeholders self-serve access to their data'
+  - action: define
+    object: metrics and analytical tools
+    evidence: '- Translate stakeholders'' business questions into well-defined metrics and tools, and turn the resulting analysis into clear recommendations'
+  - action: support
+    object: financial reporting and close analytics
+    evidence: '- Build analytics that support financial reporting, the close process, reconciliations, and scenario analysis'
+  - action: automate
+    object: AI-powered accounting workflows
+    evidence: '- Define the future of AI-powered accounting automation in partnership with stakeholders, streamlining workflows and reducing manual effort'
+  - action: champion
+    object: data quality, testing and documentation
+    evidence: '- Champion data quality, testing, and documentation across the data stack'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python (or another object-oriented programming language)'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python (or another object-oriented programming language)'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with data modeling and orchestration tools (e.g., dbt and Airflow)'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with data modeling and orchestration tools (e.g., dbt and Airflow)'
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization and business intelligence tools (e.g., Looker, Tableau, Hex, Streamlit)'
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization and business intelligence tools (e.g., Looker, Tableau, Hex, Streamlit)'
+      alternative_group: alt3
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization and business intelligence tools (e.g., Looker, Tableau, Hex, Streamlit)'
+      alternative_group: alt3
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Experience with data visualization and business intelligence tools (e.g., Looker, Tableau, Hex, Streamlit)'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud computing platforms (e.g., AWS, GCP) and their cost structures'
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud computing platforms (e.g., AWS, GCP) and their cost structures'
+      alternative_group: alt4
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: 'Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12077102'
+  url: https://builtin.com/job/accounting-analytics-bi-engineer/12077102
+  scraped_date: '2026-12-05'
+  raw_file: 12077102_Anthropic_Accounting_Analytics_BI_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T21:01:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2b4085cf4f051216905e540c42409586fb0690ff298cbe3678c4d627aafcc3b4
+  extracted_at: '2026-12-05T13:07:59Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

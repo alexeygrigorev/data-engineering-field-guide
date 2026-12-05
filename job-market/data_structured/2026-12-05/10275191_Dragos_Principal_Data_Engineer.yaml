@@ -1,0 +1,170 @@
+company:
+  name: Dragos
+  focus: xOT cybersecurity protecting critical infrastructure systems worldwide
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Lead cross-functional efforts to re-architect or modernize core data systems.
+  - Enable scalable, secure, and reliable data pipelines that support both cloud and on-prem environments.
+  - You will be working cross-functionally to create analytics and pipelines to discover IOCs on xOT assets within networks.
+  family: mixed
+  support_activity: null
+  primary_output: Scalable data pipelines and modernized core data systems for threat detection
+  consumer: product engineering teams and company data strategy stakeholders
+  tags:
+  - tag: streaming
+    evidence: Implement real-time data processing solutions for configuration and asset communication pipelines.
+  - tag: warehousing_and_lakehouse
+    evidence: Architecture expertise creating scalable systems, designing efficient data storage and processing systems.
+  - tag: governance_and_security
+    evidence: Create sustainable data contracts that address data governance requirements.
+  - tag: quality_and_reliability
+    evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+  - tag: modeling_and_metrics
+    evidence: Expertise in data modeling, including incremental models, dimensional models, network topologies, and graph structures.
+  - tag: ai_ml_data
+    evidence: create analytics and pipelines to discover IOCs on xOT assets within networks
+  duties:
+  - action: lead
+    object: modernization of core data systems
+    evidence: Lead cross-functional efforts to re-architect or modernize core data systems.
+  - action: create
+    object: data contracts
+    evidence: Create sustainable data contracts that address data governance requirements.
+  - action: enable
+    object: cloud and on-prem data pipelines
+    evidence: Enable scalable, secure, and reliable data pipelines that support both cloud and on-prem environments.
+  - action: implement
+    object: real-time processing solutions
+    evidence: Implement real-time data processing solutions for configuration and asset communication pipelines.
+  - action: build
+    object: detection analytics pipelines
+    evidence: You will be working cross-functionally to create analytics and pipelines to discover IOCs on xOT assets within networks.
+  - action: establish
+    object: shared observability and lineage tooling
+    evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+  - action: deliver
+    object: data solutions for customer-facing products
+    evidence: Collaborate with product engineering teams to deliver data solutions that enhance customer-facing products.
+  - action: align
+    object: team efforts with company data strategy
+    evidence: Partner with leadership to align team efforts to broaden company data strategy.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Rust, Go, JVM-family, Python, and/or Node.js languages.
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Rust, Go, JVM-family, Python, and/or Node.js languages.
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Rust, Go, JVM-family, Python, and/or Node.js languages.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Rust, Go, JVM-family, Python, and/or Node.js languages.
+      alternative_group: alt1
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Software development skills in Rust, Go, JVM-family, Python, and/or Node.js languages.
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise in data modeling, including incremental models, dimensional models, network topologies, and graph structures.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Expertise in data modeling, including incremental models, dimensional models, network topologies, and graph structures.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Skilled in implementing data observability frameworks, designing robust data contracts, and optimizing data structures for performance and scalability.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Create sustainable data contracts that address data governance requirements.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish and contribute to shared tooling for observability, lineage tracking, and configuration validation.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of integrating cloud and on-premises technologies in industrial environments, with deployments on Kubernetes and Docker.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of integrating cloud and on-premises technologies in industrial environments, with deployments on Kubernetes and Docker.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with message queues, stream processing on deployable infrastructure.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of data engineering experience
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10275191'
+  url: https://builtin.com/job/principal-data-engineer/10275191
+  scraped_date: '2026-12-05'
+  raw_file: 10275191_Dragos_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:20:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0d2bd935db4844bd462bb741fa5debc6609111217c828614dfb07b9e530c6928
+  extracted_at: '2026-12-05T12:30:00Z'
+  attempts: 1

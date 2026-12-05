@@ -1,0 +1,221 @@
+company:
+  name: Datatonic
+  focus: Google Cloud AI, data engineering and analytics consultancy
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As Lead Data Engineer, you'll be our most senior data engineering expert and set the technical direction for data engineering across our Data & AI deliveries.
+  - Build the first version of new patterns and assets yourself, then hand them to the practice.
+  - Act as engineering authority on our largest and most complex data platform engagements, alongside the engagement's architect.
+  family: mixed
+  support_activity: null
+  primary_output: Reusable data platform assets, standards and technical direction for client deliveries
+  consumer: Client engagements and the internal data engineering practice
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+  - tag: self_service_platform
+    evidence: Own the roadmap for data engineering assets and accelerators, and make sure engagements build on them.
+  - tag: client_implementation
+    evidence: Act as engineering authority on our largest and most complex data platform engagements, alongside the engagement's architect.
+  - tag: ai_assisted_coding
+    evidence: 'Define how data engineers work with AI coding agents: tools, workflows, review standards and security guardrails.'
+  - tag: quality_and_reliability
+    evidence: Design reusable agent patterns for running data platforms, such as data quality monitoring, pipeline triage and metadata management.
+  - tag: migration
+    evidence: 'Migration Experience: Hands-on experience migrating data platforms to Google Cloud, whether from legacy on-prem environments (e.g. Teradata, Oracle) or other'
+  - tag: ai_ml_data
+    evidence: 'Data for AI: A strong view on how platforms should serve AI agents as first-class consumers, including semantic layers, metadata and MCP.'
+  duties:
+  - action: set
+    object: data engineering standards
+    evidence: Set the engineering standards for data products, data contracts, quality and consumption layers (BI, APIs and MCP servers for agents), in line with the
+  - action: own
+    object: roadmap for reusable assets and accelerators
+    evidence: Own the roadmap for data engineering assets and accelerators, and make sure engagements build on them.
+  - action: define
+    object: AI coding agent workflows and guardrails
+    evidence: 'Define how data engineers work with AI coding agents: tools, workflows, review standards and security guardrails.'
+  - action: build
+    object: shared specs and evaluation checks for agent output
+    evidence: Build the shared specs, context and evaluation checks that make agent output reliable across our codebases.
+  - action: design
+    object: reusable agent patterns for platform operations
+    evidence: Design reusable agent patterns for running data platforms, such as data quality monitoring, pipeline triage and metadata management.
+  - action: support
+    object: pre-sales scoping and solution design
+    evidence: Partner with sales and account teams on pre-sales activity, including scoping, solution design, estimation and proposal writing.
+  - action: act as
+    object: engineering authority on complex client engagements
+    evidence: Act as engineering authority on our largest and most complex data platform engagements, alongside the engagement's architect.
+  - action: build
+    object: first versions of new patterns and assets
+    evidence: Build the first version of new patterns and assets yourself, then hand them to the practice.
+  - action: unblock
+    object: hard technical delivery problems
+    evidence: Step into engagements to solve hard technical problems and unblock delivery.
+  - action: mentor
+    object: principals and senior engineers
+    evidence: Mentor principals and senior engineers, and help them grow towards Lead.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Expert Programming Skills: Expertise in Python and/or Java, with proficiency in SQL.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Expert Programming Skills: Expertise in Python and/or Java, with proficiency in SQL.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Expert Programming Skills: Expertise in Python and/or Java, with proficiency in SQL.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Cloud Composer
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: alt2
+  - name: Knowledge Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Deep Google Cloud data knowledge: BigQuery, Composer, Dataflow, Pub/Sub, Dataform or dbt, Knowledge Catalog and Looker, and how they fit together.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Engineering fundamentals: Terraform, CI/CD, security, FinOps and production operations.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Engineering fundamentals: Terraform, CI/CD, security, FinOps and production operations.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Data platform depth: Substantial experience (typically 7+ years) building data platforms, including designing enterprise-scale platforms on Google Cloud.'
+      alternative_group: null
+  - name: Teradata
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Migration Experience: Hands-on experience migrating data platforms to Google Cloud, whether from legacy on-prem environments (e.g. Teradata, Oracle) or other'
+      alternative_group: alt3
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Migration Experience: Hands-on experience migrating data platforms to Google Cloud, whether from legacy on-prem environments (e.g. Teradata, Oracle) or other'
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: clouds (e.g. Databricks, Azure, AWS).
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: clouds (e.g. Databricks, Azure, AWS).
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: clouds (e.g. Databricks, Azure, AWS).
+      alternative_group: alt4
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with Vertex AI, Gemini Enterprise Agent Platform or the Agent Development Kit.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Data platform depth: Substantial experience (typically 7+ years) building data platforms, including designing enterprise-scale platforms on Google Cloud.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12719301'
+  url: https://builtin.com/job/lead-data-engineer/12719301
+  scraped_date: '2026-12-05'
+  raw_file: 12719301_Datatonic_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T22:31:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9e11cb57fd724dc7331f57434b66db0ad6214af88b3f56a7b4f2b4e3c8e2df7d
+  extracted_at: '2026-12-05T13:21:37Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,190 @@
+company:
+  name: CTS EVENTIM
+  focus: Ticketing and live entertainment platform
+position:
+  title: Senior/ Staff Cloud Infrastructure Expert (GCP, Landing Zone & Data Platform) (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - design, build, and operate Eventim’s next-generation Data Platform on Google Cloud Platform (GCP)
+  - Build and maintain scalable, secure GCP-based environments specifically optimized for data workloads
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Secure, automated GCP data platform infrastructure
+  consumer: application, data, and security teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on experience with data-centric services such as BigQuery, Pub/Sub, and Dataflow to support large-scale analytics workloads
+  - tag: quality_and_reliability
+    evidence: Operate monitoring stacks to ensure peak performance, high availability, and proactive issue detection
+  - tag: governance_and_security
+    evidence: VPC Service Controls for data perimeter security
+  duties:
+  - action: design
+    object: GCP Landing Zone
+    evidence: Design and evolve the GCP Landing Zone, managing organization-level policies, folder hierarchies, and multi-project environments
+  - action: build
+    object: GCP environments for data workloads
+    evidence: Build and maintain scalable, secure GCP-based environments specifically optimized for data workloads
+  - action: develop
+    object: CI/CD workflows
+    evidence: Develop and optimize CI/CD workflows to streamline application delivery
+  - action: implement
+    object: Infrastructure as Code
+    evidence: Implement Infrastructure as Code (IaC) for consistent, secure, repeatable deployments
+  - action: operate
+    object: monitoring stacks
+    evidence: Operate monitoring stacks to ensure peak performance, high availability, and proactive issue detection
+  - action: advance
+    object: containerized workload lifecycle management
+    evidence: Advance the orchestration and lifecycle management of containerized workloads
+  - action: support
+    object: incident response
+    evidence: Support incident response and drive continuous improvements to platform stability
+  - action: partner
+    object: with data and security teams
+    evidence: Partner with application, data, and security teams to drive automation, scalability, and compliance
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: design, build, and operate Eventim’s next-generation Data Platform on Google Cloud Platform (GCP)
+      alternative_group: null
+  - name: Compute Engine
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: core services including Compute Engine, Cloud SQL, Google Cloud Storage (GCS), IAM, Cloud Functions
+      alternative_group: null
+  - name: Cloud SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: core services including Compute Engine, Cloud SQL, Google Cloud Storage (GCS), IAM, Cloud Functions
+      alternative_group: null
+  - name: Google Cloud Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: core services including Compute Engine, Cloud SQL, Google Cloud Storage (GCS), IAM, Cloud Functions
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data-centric services such as BigQuery, Pub/Sub, and Dataflow
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data-centric services such as BigQuery, Pub/Sub, and Dataflow
+      alternative_group: null
+  - name: Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data-centric services such as BigQuery, Pub/Sub, and Dataflow
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Expertise with Terraform or OpenTofu and a deep understanding of IaC principles
+      alternative_group: alt1
+  - name: OpenTofu
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Expertise with Terraform or OpenTofu and a deep understanding of IaC principles
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with Docker, Google Kubernetes Engine (GKE), and Cloud Run
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with Docker, Google Kubernetes Engine (GKE), and Cloud Run
+      alternative_group: null
+  - name: GitLab CI
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building workflows with GitLab CI, GitHub Actions, or ArgoCD
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building workflows with GitLab CI, GitHub Actions, or ArgoCD
+      alternative_group: alt2
+  - name: ArgoCD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building workflows with GitLab CI, GitHub Actions, or ArgoCD
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: powered by strong scripting proficiency in Python or Bash to automate platform tasks
+      alternative_group: alt3
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: powered by strong scripting proficiency in Python or Bash to automate platform tasks
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Develop and optimize CI/CD workflows to streamline application delivery
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Operate monitoring stacks to ensure peak performance, high availability, and proactive issue detection
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior/ Staff Cloud Infrastructure Expert
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10812988'
+  url: https://builtin.com/job/senior-staff-cloud-infrastructure-expert-gcp-landing-zone-data-platform-m-f-d/10812988
+  scraped_date: '2026-12-05'
+  raw_file: 10812988_CTS_EVENTIM_Senior_Staff_Cloud_Infrastructure_Expert_GCP_Landing_Zone_Data_Platform_m_f_d.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-08-23'
+  valid_through: '2026-09-22T06:11:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ee9914b356c9f4de904e7cd865c849442aa0b806c59dd9696cd160760819fcc6
+  extracted_at: '2026-12-05T12:40:42Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

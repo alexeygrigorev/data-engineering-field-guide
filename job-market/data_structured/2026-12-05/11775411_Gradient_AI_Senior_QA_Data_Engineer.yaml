@@ -1,0 +1,171 @@
+company:
+  name: Gradient AI
+  focus: AI solutions for insurance underwriting and claims risk prediction
+position:
+  title: Senior QA Data Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - We are looking for a detail-oriented and creative thinker to join our team as a Senior QA Data Engineer. In this role, you will establish the next generation of
+  - data quality and testing at Gradient AI. The successful candidate will be responsible for ensuring the quality and trustworthiness of the customer data that
+  - powers our products by designing, building, and running automated data quality checks across our data pipeline. This individual will collaborate with
+  - engineering and customer-facing teams to catch data issues before they reach production. The ideal candidate is meticulous, comfortable working in an agile
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Automated data quality checks and reports gating customer data promotion
+  consumer: engineering, customer-facing teams, downstream consumers
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Build and maintain an automated data quality suite that runs on data refreshes through Airflow, replacing manual, per-customer validation.'
+  - tag: governance_and_security
+    evidence: '- Define severity levels and per-customer overrides and produce a data quality report for each customer that gates promotion to downstream consumers.'
+  - tag: ai_ml_data
+    evidence: data quality and testing at Gradient AI. The successful candidate will be responsible for ensuring the quality and trustworthiness of the customer data that
+  - tag: warehousing_and_lakehouse
+    evidence: '- Reconcile data across Databricks layers and against downstream outputs such as pricing tools, at the portfolio, group, member, and claim level, using'
+  duties:
+  - action: build and maintain
+    object: automated data quality suite on Airflow
+    evidence: '- Build and maintain an automated data quality suite that runs on data refreshes through Airflow, replacing manual, per-customer validation.'
+  - action: define
+    object: checks as code with dbt tests and Soda
+    evidence: '- Define checks as code (dbt tests, Soda, custom SQL) managed through version control and CI, including baseline checks so that new pipelines get coverage by'
+  - action: validate
+    object: loads for completeness, sequencing, schema
+    evidence: '- Validate loads for completeness, sequencing, and schema before processing, and halt or quarantine failures.'
+  - action: reconcile
+    object: data across Databricks layers and pricing outputs
+    evidence: '- Reconcile data across Databricks layers and against downstream outputs such as pricing tools, at the portfolio, group, member, and claim level, using'
+  - action: detect
+    object: anomalies and edge cases between loads
+    evidence: '- Detect anomalies, edge cases, and unexpected changes in historical data between loads.'
+  - action: produce
+    object: per-customer data quality reports
+    evidence: '- Define severity levels and per-customer overrides and produce a data quality report for each customer that gates promotion to downstream consumers.'
+  - action: track
+    object: quality metrics over time
+    evidence: '- Track quality metrics over time to retire flaky checks and close coverage gaps.'
+  - action: partner with
+    object: engineers on built-in pipeline checks
+    evidence: '- Partner with engineers so that new pipelines ship with checks built in, and give engineers, stakeholders, and project managers timely feedback on quality'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills (Spark SQL a plus) and familiarity with Python.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Strong SQL skills (Spark SQL a plus) and familiarity with Python.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills (Spark SQL a plus) and familiarity with Python.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building automated data tests with Soda, dbt, or similar frameworks.'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Tools we use: dbt, Soda, SQL (Spark SQL), Python, Airflow, Databricks (Delta Lake)'
+      alternative_group: null
+  - name: Soda
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience building automated data tests with Soda, dbt, or similar frameworks.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow or similar orchestration tools, and with Databricks or a similar lakehouse environment (Delta Lake).'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow or similar orchestration tools, and with Databricks or a similar lakehouse environment (Delta Lake).'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: '- Experience with Airflow or similar orchestration tools, and with Databricks or a similar lakehouse environment (Delta Lake).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control and CI/CD.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Familiarity with version control and CI/CD.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of testing principles, including functional, integration, and regression testing, applied to data pipelines.'
+      alternative_group: null
+  - name: Cypress
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Bonus: Experience with health insurance or healthcare data, anomaly detection or data observability tools, or front-end test automation tools such as Cypress'
+      alternative_group: null
+  - name: Playwright
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Bonus: Experience with health insurance or healthcare data, anomaly detection or data observability tools, or front-end test automation tools such as Cypress'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior QA Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: quality assurance with backend automated testing
+    requirement: required
+    evidence: '- 5+ years of professional experience in quality assurance with a strong focus on backend automated testing.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11775411'
+  url: https://builtin.com/job/senior-qa-data-engineer/11775411
+  scraped_date: '2026-12-05'
+  raw_file: 11775411_Gradient_AI_Senior_QA_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T19:19:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2bcfe053f11219430e3b5e37d29e4f3adbc9d0acccaf8c288f3bfd51c7e84601
+  extracted_at: '2026-12-05T12:59:57Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

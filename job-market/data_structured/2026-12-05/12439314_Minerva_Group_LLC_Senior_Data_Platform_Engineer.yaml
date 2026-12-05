@@ -1,0 +1,141 @@
+company:
+  name: Minerva Group, LLC
+  focus: AI agents automating marketing workflows
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You own the hardest technical delivery on that team and set the standards everyone else builds to. You design shared platform capabilities across ingestion,
+  - Set the standards for data contracts, safe reprocessing, monitoring, alerting, releases and recovery, and get the team to adopt them.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared data platform capabilities and engineering standards for the data team
+  consumer: Internal data engineers and downstream data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and deliver shared platform capabilities across ingestion, transformation, storage and downstream delivery.
+  - tag: warehousing_and_lakehouse
+    evidence: Lead complex cross-system delivery, like moving consumers onto normalized lakehouse data with parity checks and a controlled cutover, and making sure a privacy
+  - tag: quality_and_reliability
+    evidence: Set the standards for data contracts, safe reprocessing, monitoring, alerting, releases and recovery, and get the team to adopt them.
+  - tag: governance_and_security
+    evidence: Lead complex cross-system delivery, like moving consumers onto normalized lakehouse data with parity checks and a controlled cutover, and making sure a privacy
+  - tag: migration
+    evidence: Lead complex cross-system delivery, like moving consumers onto normalized lakehouse data with parity checks and a controlled cutover, and making sure a privacy
+  duties:
+  - action: design and deliver
+    object: shared platform capabilities
+    evidence: Design and deliver shared platform capabilities across ingestion, transformation, storage and downstream delivery.
+  - action: set standards for
+    object: data contracts, monitoring and recovery
+    evidence: Set the standards for data contracts, safe reprocessing, monitoring, alerting, releases and recovery, and get the team to adopt them.
+  - action: solve
+    object: scale and correctness problems
+    evidence: 'Solve the scale and correctness problems: inconsistent data, partial failures and large backfills, balancing performance and cost.'
+  - action: lead
+    object: cross-system lakehouse delivery
+    evidence: Lead complex cross-system delivery, like moving consumers onto normalized lakehouse data with parity checks and a controlled cutover, and making sure a privacy
+  - action: ensure
+    object: verifiable privacy requests
+    evidence: Lead complex cross-system delivery, like moving consumers onto normalized lakehouse data with parity checks and a controlled cutover, and making sure a privacy
+  - action: own
+    object: pipeline health and alerting
+    evidence: engineer, pipeline health and alerting are yours too.
+  - action: mentor
+    object: engineers and design reviews
+    evidence: Make the team independent. Review designs, mentor engineers and hand over critical workflows with tested recovery.
+  skills:
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Depth of ownership matters more than an exact tool match. We run Dagster, Airflow, dbt, SQLMesh, Snowflake and a lakehouse on Spark, Iceberg, Trino and AWS
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12439314'
+  url: https://builtin.com/job/senior-data-platform-engineer/12439314
+  scraped_date: '2026-12-05'
+  raw_file: 12439314_Minerva_Group_LLC_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T10:21:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b3347fffdd3b53a8588348487e2a10a93923e1dc257bef1bee83b76649dbd926
+  extracted_at: '2026-12-05T13:19:25Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

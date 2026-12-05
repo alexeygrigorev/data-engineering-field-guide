@@ -1,0 +1,160 @@
+company:
+  name: Eneba
+  focus: Online gaming marketplace
+position:
+  title: Data Engineer, Product
+  role_type: data_engineering
+  role_evidence:
+  - Enable efficient data access by creating and maintaining data pipelines.
+  - Build data infrastructure from the vast amount of data for analytics, hypothesis testing and company metrics.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and data infrastructure for analytics and ML
+  consumer: data analysts, ML engineers, internal teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Enable efficient data access by creating and maintaining data pipelines.
+  - tag: modeling_and_metrics
+    evidence: Design new and improve current patterns for building data models
+  - tag: ai_ml_data
+    evidence: Collaborate with ML engineers to design and maintain automation for machine learning training
+  - tag: quality_and_reliability
+    evidence: automate manual processes
+  duties:
+  - action: build
+    object: data pipelines
+    evidence: Enable efficient data access by creating and maintaining data pipelines.
+  - action: maintain
+    object: ML training and release automation
+    evidence: Collaborate with ML engineers to design and maintain automation for machine learning training, quality assessment, and model release process.
+  - action: build
+    object: data infrastructure for analytics and metrics
+    evidence: Build data infrastructure from the vast amount of data for analytics, hypothesis testing and company metrics.
+  - action: improve
+    object: internal data delivery processes
+    evidence: Identify, design and implement improvement to internal processes allowing to optimize data delivery, automate manual processes.
+  - action: design
+    object: data model patterns
+    evidence: Design new and improve current patterns for building data models and implement necessary modifications.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Extensive experience with Apache Spark using Python for large-scale data processing.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Extensive experience with Apache Spark using Python for large-scale data processing.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Databricks or similar cloud data platforms (such as Snowflake) would be a significant advantage.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Databricks or similar cloud data platforms (such as Snowflake) would be a significant advantage.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure, or other Kubernetes platforms is a huge plus.
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure, or other Kubernetes platforms is a huge plus.
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS, Azure, or other Kubernetes platforms is a huge plus.
+      alternative_group: alt2
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Must have hands-on expertise with Git for version control and collaboration.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid knowledge of SQL, essential for querying and managing relational databases.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering or in a similar role.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11351894'
+  url: https://builtin.com/job/data-engineer-product/11351894
+  scraped_date: '2026-12-05'
+  raw_file: 11351894_Eneba_Data_Engineer_Product.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-24'
+  valid_through: '2026-10-24T13:29:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 334b1f390b597312a97ad63b66fac82d1e3aa0a328377679541ecbb1ad9262d9
+  extracted_at: '2026-12-05T12:51:48Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "model": "glm-5.3-flash",
+  "provider_tool": "Claude Code",
+  "endpoint": "https://api.z.ai/api/anthropic",
+  "prompt_sha256": "cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f",
+  "taxonomy": {
+    "file": "_internal/data-engineering-taxonomy.md",
+    "version": 1,
+    "sha256": "6523b04567d71c8699177b646ccd2f99634801956ad8fec33391eb32ac5e37e2"
+  },
+  "inputs": {
+    "raw_manifest_sha256": "8ce6b7582ef045d9cea54f86c8a85624390471c5dbc6909c95bc3241ec385d75",
+    "raw_records": 1249
+  },
+  "counts": {
+    "raw_records": 1249,
+    "targets": 1216,
+    "structured": 1216,
+    "failed_or_missing": 0,
+    "set_aside_cross_posted_copy": 30,
+    "set_aside_short_description": 3,
+    "stored_state": {
+      "done": 1216
+    }
+  },
+  "set_aside": {
+    "cross_posted_copy": [
+      "6196503",
+      "9154056",
+      "9815339",
+      "9923216",
+      "10170499",
+      "10726409",
+      "11264418",
+      "11349199",
+      "11349277",
+      "11391752",
+      "11491856",
+      "11518928",
+      "11817606",
+      "11992398",
+      "12089537",
+      "12127051",
+      "12143003",
+      "12147405",
+      "12161354",
+      "12210552",
+      "12296463",
+      "12353310",
+      "12353311",
+      "12353314",
+      "12361476",
+      "12361481",
+      "12515765",
+      "12540472",
+      "12679266",
+      "12823078"
+    ],
+    "short_description": [
+      "10227655",
+      "12186929",
+      "12323335"
+    ]
+  },
+  "failures": [],
+  "coverage": {
+    "visible": 1216,
+    "within_valid_through": 486,
+    "by_status": {
+      "expired_before_as_of": 730,
+      "valid_on_as_of": 486
+    }
+  },
+  "distributions": {
+    "evidence_mode": {
+      "numbered": 742,
+      "literal": 474
+    },
+    "role_type": {
+      "data_engineering": 1031,
+      "other": 105,
+      "data_engineering_support": 69,
+      "unclear": 11
+    },
+    "role_type_within_valid_through": {
+      "data_engineering": 408,
+      "other": 45,
+      "data_engineering_support": 31,
+      "unclear": 2
+    },
+    "family": {
+      "data_delivery": 646,
+      "shared_data_platform": 237,
+      "n/a": 185,
+      "data_integration_and_migration": 75,
+      "mixed": 57,
+      "unspecified": 16
+    },
+    "support_activity": {
+      "n/a": 1147,
+      "solutions_and_adoption": 26,
+      "governance_and_quality_enablement": 14,
+      "reliability_and_infrastructure": 14,
+      "mixed": 9,
+      "technical_delivery_coordination": 6
+    },
+    "title_screen_class_by_role_type": {
+      "core -> data_engineering": 818,
+      "adjacent -> data_engineering": 213,
+      "core -> other": 65,
+      "core -> data_engineering_support": 41,
+      "adjacent -> other": 40,
+      "adjacent -> data_engineering_support": 28,
+      "core -> unclear": 10,
+      "adjacent -> unclear": 1
+    },
+    "seniority": {
+      "unknown": 460,
+      "senior": 427,
+      "staff": 86,
+      "lead": 75,
+      "manager": 61,
+      "principal": 56,
+      "director": 19,
+      "mid": 13,
+      "junior": 11,
+      "intern": 8
+    },
+    "management": {
+      "individual_contributor": 1072,
+      "manages_people": 114,
+      "unknown": 30
+    },
+    "customer_facing": {
+      "internal": 693,
+      "unknown": 273,
+      "customer_facing": 250
+    },
+    "tags": {
+      "quality_and_reliability": 994,
+      "ingestion_and_integration": 814,
+      "modeling_and_metrics": 701,
+      "ai_ml_data": 685,
+      "warehousing_and_lakehouse": 684,
+      "governance_and_security": 629,
+      "streaming": 313,
+      "ai_assisted_coding": 287,
+      "self_service_platform": 210,
+      "client_implementation": 198,
+      "migration": 171,
+      "operational_data_serving": 121
+    },
+    "with_experience_years": 879,
+    "with_degree_stated": 484,
+    "with_alternative_groups": 832,
+    "with_normalization_notes": 508,
+    "skills_per_posting": {
+      "min": 0,
+      "max": 51,
+      "mean": 13.1
+    }
+  },
+  "run": {
+    "runs": 6,
+    "postings_requested": 1250,
+    "requests": 1964,
+    "request_failures": 34,
+    "retried_postings": 419,
+    "prompt_tokens": 7281757,
+    "completion_tokens": 2684024
+  },
+  "files": {
+    "count": 1216,
+    "tree_sha256": "bd5d499c523635a5c99ac77ef25f7e699537fb7d9ebc92f1b2329addb03c00c6"
+  }
+}

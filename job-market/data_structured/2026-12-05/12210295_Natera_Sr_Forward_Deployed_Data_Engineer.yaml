@@ -1,0 +1,251 @@
+company:
+  name: Natera
+  focus: Cell-free DNA genetic testing and diagnostics for healthcare
+position:
+  title: Sr. Forward Deployed Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Forward Deployed Data Engineer to work directly with internal business stakeholders and domain teams to design, build, and deploy
+  - builder for stakeholder initiatives, translating business needs into production-ready data and AI products. This is a hands-on, senior individual contributor
+  - '- Design, build, and maintain scalable data pipelines and transformations on our cloud data platform, sourcing clinical, laboratory, operational, and commercial'
+  - '- Develop governed data models and semantic layers that power self-service analytics, dashboards, and data products (e.g., Patient 360, Provider 360, Test 360)'
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines, semantic layers, and AI/LLM solutions for business stakeholders
+  consumer: internal business stakeholders and domain teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and maintain scalable data pipelines and transformations on our cloud data platform, sourcing clinical, laboratory, operational, and commercial'
+  - tag: modeling_and_metrics
+    evidence: '- Develop governed data models and semantic layers that power self-service analytics, dashboards, and data products (e.g., Patient 360, Provider 360, Test 360)'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep experience with a modern cloud data warehouse and cloud infrastructure (Snowflake/AWS preferred).'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks, contracts, lineage, and monitoring so that downstream consumers can trust the data by default.'
+  - tag: governance_and_security
+    evidence: '- Ensure pipelines handling PHI and genomic data meet HIPAA, CLIA, and internal security and governance requirements, including access controls, auditability,'
+  - tag: ai_ml_data
+    evidence: '- Develop AI solutions to enable business productivity and automation through use of agentic workflows, RAG/retrieval, and LLM pipelines'
+  - tag: ai_assisted_coding
+    evidence: '- Leverage AI coding assistants and agentic tools daily across the full software development lifecycle to accelerate solution development and deployment speed.'
+  duties:
+  - action: build
+    object: data pipelines and transformations
+    evidence: '- Design, build, and maintain scalable data pipelines and transformations on our cloud data platform, sourcing clinical, laboratory, operational, and commercial'
+  - action: develop
+    object: governed data models and semantic layers
+    evidence: '- Develop governed data models and semantic layers that power self-service analytics, dashboards, and data products (e.g., Patient 360, Provider 360, Test 360)'
+  - action: develop
+    object: agentic and LLM solutions
+    evidence: '- Develop AI solutions to enable business productivity and automation through use of agentic workflows, RAG/retrieval, and LLM pipelines'
+  - action: write
+    object: production SQL and Python
+    evidence: '- Write production-grade SQL and Python; contribute to shared frameworks, templates, and tooling that let the team deliver new analytics solutions faster.'
+  - action: implement
+    object: data quality checks, lineage, and monitoring
+    evidence: '- Implement data quality checks, contracts, lineage, and monitoring so that downstream consumers can trust the data by default.'
+  - action: own
+    object: SLAs, incident response, and cost efficiency
+    evidence: '- Own operational excellence for the team’s solutions: SLAs, incident response, and cost efficiency of compute and storage.'
+  - action: ensure
+    object: HIPAA/CLIA compliance for PHI pipelines
+    evidence: '- Ensure pipelines handling PHI and genomic data meet HIPAA, CLIA, and internal security and governance requirements, including access controls, auditability,'
+  - action: advise
+    object: business stakeholders on data and AI requirements
+    evidence: '- Embed closely with business stakeholders to deeply understand their data and AI requirements, serving as their primary technical advisor and engineer.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL and strong Python, with a track record of shipping and operating production data pipelines and data models at scale.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL and strong Python, with a track record of shipping and operating production data pipelines and data models at scale.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep experience with a modern cloud data warehouse and cloud infrastructure (Snowflake/AWS preferred).'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Snowflake experience, including performance tuning, cost management, and features such as dynamic tables, Snowpark, or Cortex.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep experience with a modern cloud data warehouse and cloud infrastructure (Snowflake/AWS preferred).'
+      alternative_group: alt3
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with transformation frameworks (dbt or equivalent) and workflow orchestration (Airflow, Dagster, Prefect, or similar).'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with transformation frameworks (dbt or equivalent) and workflow orchestration (Airflow, Dagster, Prefect, or similar).'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with transformation frameworks (dbt or equivalent) and workflow orchestration (Airflow, Dagster, Prefect, or similar).'
+      alternative_group: alt3
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with transformation frameworks (dbt or equivalent) and workflow orchestration (Airflow, Dagster, Prefect, or similar).'
+      alternative_group: alt5
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- 1-2 years of practical background building with LLM frameworks (LangChain, LangGraph, or equivalent) alongside managed AI services and model routing gateways'
+      alternative_group: alt1
+  - name: LangGraph
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- 1-2 years of practical background building with LLM frameworks (LangChain, LangGraph, or equivalent) alongside managed AI services and model routing gateways'
+      alternative_group: alt3
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: like Snowflake Cortex, AWS Bedrock, and foundational APIs.
+      alternative_group: alt1
+  - name: AWS Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: like Snowflake Cortex, AWS Bedrock, and foundational APIs.
+      alternative_group: alt3
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong grounding in analytical data modeling (dimensional or domain-driven), semantic layers, data quality engineering, and CI/CD for data systems.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong grounding in analytical data modeling (dimensional or domain-driven), semantic layers, data quality engineering, and CI/CD for data systems.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong grounding in analytical data modeling (dimensional or domain-driven), semantic layers, data quality engineering, and CI/CD for data systems.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Adhere to established engineering standards for pipeline design, data modeling, testing, version control (Git/GitLab branching, MRs, PRs) and CI/CD, ensuring'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Sigma experience, or experience with comparable BI and semantic-layer tools (Looker, Tableau, Power BI), and an understanding of how to design data models for'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Sigma experience, or experience with comparable BI and semantic-layer tools (Looker, Tableau, Power BI), and an understanding of how to design data models for'
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of Power BI, including dataset design, data source connectivity, and troubleshooting dashboards when upstream data changes.'
+      alternative_group: null
+  - name: Sigma
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Sigma experience, or experience with comparable BI and semantic-layer tools (Looker, Tableau, Power BI), and an understanding of how to design data models for'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with infrastructure-as-code (Terraform) and data observability tooling.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with infrastructure-as-code (Terraform) and data observability tooling.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: like Snowflake Cortex, AWS Bedrock, and foundational APIs.
+      alternative_group: null
+  - name: AI coding assistants
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Demonstrated, hands-on use of AI coding assistants and agentic tools in daily engineering work, with a point of view on how to use them well.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are looking for a Senior Forward Deployed Data Engineer to work directly with internal business stakeholders and domain teams to design, build, and deploy
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of data or software engineering experience, with a track record of forward-deployed or customer-facing engineering roles delivering analytics and AI'
+  - min_years: 1
+    max_years: 2
+    scope: specific_skill
+    subject: LLM frameworks
+    requirement: required
+    evidence: '- 1-2 years of practical background building with LLM frameworks (LangChain, LangGraph, or equivalent) alongside managed AI services and model routing gateways'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s or Master’s degree in Computer Science, Engineering, or a related quantitative field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12210295'
+  url: https://builtin.com/job/sr-forward-deployed-data-engineer/12210295
+  scraped_date: '2026-12-05'
+  raw_file: 12210295_Natera_Sr_Forward_Deployed_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T23:01:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 56b9d062b10d5fcc2d919a747ecbf694c9cf8d17e84926f1810b95d8b6546ce0
+  extracted_at: '2026-12-05T13:11:56Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

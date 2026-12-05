@@ -1,0 +1,208 @@
+company:
+  name: CrowdStrike
+  focus: Cybersecurity platform vendor protecting organizations from breaches
+position:
+  title: Engineer III - Platform Data Engineer (Remote)
+  role_type: data_engineering
+  role_evidence:
+  - We're seeking an experienced Sr. Platform Data Engineer to architect, deploy, and operate the core data infrastructure and platform services underpinning
+  - performance of our data platform.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reliable data platform infrastructure and services
+  consumer: Internal analytics teams and data builders
+  tags:
+  - tag: self_service_platform
+    evidence: '- Deploy, configure, and administer core platform tooling including Airflow, and Superset in production environments'
+  - tag: quality_and_reliability
+    evidence: CrowdStrike's analytics ecosystem. This role sits at the intersection of infrastructure and data engineering, owning the reliability, scalability, and
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain data models using DBT and catalog assets within OpenMetadata'
+  - tag: governance_and_security
+    evidence: '- Implement and enforce platform security, access controls, and compliance standards'
+  duties:
+  - action: administer
+    object: production platform tooling
+    evidence: '- Deploy, configure, and administer core platform tooling including Airflow, and Superset in production environments'
+  - action: manage
+    object: infrastructure-as-code for platform
+    evidence: '- Manage infrastructure-as-code (IaC) for data platform components using Terraform'
+  - action: build
+    object: CI/CD pipelines for platform services
+    evidence: '- Build and maintain CI/CD pipelines for platform services and data workflow deployments'
+  - action: enforce
+    object: platform security and access controls
+    evidence: '- Implement and enforce platform security, access controls, and compliance standards'
+  - action: develop
+    object: data models and catalog assets
+    evidence: '- Develop and maintain data models using DBT and catalog assets within OpenMetadata'
+  - action: write
+    object: Python automation and data processing code
+    evidence: '- Write efficient Python code for platform automation and data processing'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Mentor junior engineers and provide technical leadership'
+  skills:
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Deploy, configure, and administer core platform tooling including Airflow, and Superset in production environments'
+      alternative_group: null
+    - context: required
+      evidence: '- Expert knowledge of Apache Airflow deployment and administration'
+      alternative_group: null
+  - name: Superset
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Deploy, configure, and administer core platform tooling including Airflow, and Superset in production environments'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong experience deploying and managing Apache Superset or similar BI platforms'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Manage infrastructure-as-code (IaC) for data platform components using Terraform'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain CI/CD pipelines for platform services and data workflow deployments'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain data models using DBT and catalog assets within OpenMetadata'
+      alternative_group: null
+    - context: required
+      evidence: '- Knowledge and experience with DBT and OpenMetadata'
+      alternative_group: null
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain data models using DBT and catalog assets within OpenMetadata'
+      alternative_group: null
+    - context: required
+      evidence: '- Knowledge and experience with DBT and OpenMetadata'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Write efficient Python code for platform automation and data processing'
+      alternative_group: null
+    - context: required
+      evidence: '- Advanced Python programming (5+ years)'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud platform expertise across AWS, GCP, Azure, or OCI including IAM, networking, and managed services'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud platform expertise across AWS, GCP, Azure, or OCI including IAM, networking, and managed services'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud platform expertise across AWS, GCP, Azure, or OCI including IAM, networking, and managed services'
+      alternative_group: alt1
+  - name: OCI
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud platform expertise across AWS, GCP, Azure, or OCI including IAM, networking, and managed services'
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Container orchestration experience with Kubernetes and/or Docker in production'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Container orchestration experience with Kubernetes and/or Docker in production'
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL and data modeling expertise'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- SQL and data modeling expertise'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with data security and compliance requirements'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: performance of our data platform.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We're seeking an experienced Sr. Platform Data Engineer to architect, deploy, and operate the core data infrastructure and platform services underpinning
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of combined infrastructure and data engineering experience'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: '- Advanced Python programming (5+ years)'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s degree in Computer Science or related field'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11827840'
+  url: https://builtin.com/job/sr-engineer-platform-data-engineer-remote/11827840
+  scraped_date: '2026-12-05'
+  raw_file: 11827840_CrowdStrike_Engineer_III_Platform_Data_Engineer_Remote.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T08:16:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 356ccfde008a557cbb86c8b8f6de1b6746bc241a10a92f94cb9ce94a1057d299
+  extracted_at: '2026-12-05T13:01:05Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,214 @@
+company:
+  name: UBDS Digital
+  focus: Technology consulting firm delivering cloud, data, AI and cybersecurity solutions
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This is a hands-on engineering role focused on building scalable data pipelines, integrating data services and delivering secure, reliable cloud-based data
+  - '- Design, develop and maintain scalable data pipelines and integration solutions using Microsoft Azure.'
+  - '- Develop automated data ingestion, transformation and processing workflows.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable cloud-based data pipelines and services on Azure
+  consumer: analytics and BI teams, wider delivery teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop automated data ingestion, transformation and processing workflows.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data lake, lakehouse and modern data platform architectures.'
+  - tag: governance_and_security
+    evidence: '- Support data quality, lineage, classification and appropriate access controls.'
+  - tag: quality_and_reliability
+    evidence: '- Optimise data pipelines for performance, scalability, reliability and cost efficiency.'
+  - tag: modeling_and_metrics
+    evidence: '- Strong understanding of data modelling, transformation and integration principles.'
+  duties:
+  - action: design and build
+    object: data pipelines and integrations
+    evidence: '- Design, develop and maintain scalable data pipelines and integration solutions using Microsoft Azure.'
+  - action: develop
+    object: ingestion and transformation workflows
+    evidence: '- Develop automated data ingestion, transformation and processing workflows.'
+  - action: implement
+    object: data governance practices
+    evidence: '- Implement data governance and management practices aligned with Microsoft Purview.'
+  - action: maintain
+    object: CI/CD pipelines for deployments
+    evidence: '- Develop and maintain CI/CD pipelines to automate data platform deployments.'
+  - action: optimise
+    object: pipeline performance and cost
+    evidence: '- Optimise data pipelines for performance, scalability, reliability and cost efficiency.'
+  - action: troubleshoot
+    object: data processing and integration issues
+    evidence: '- Troubleshoot complex data processing, integration and deployment issues.'
+  - action: contribute to
+    object: technical design and code reviews
+    evidence: '- Contribute to technical design, code reviews, engineering standards and documentation.'
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience developing and supporting data solutions using Microsoft Azure.'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Azure Data Factory, Azure Databricks or Microsoft Fabric.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Azure Data Factory, Azure Databricks or Microsoft Fabric.'
+      alternative_group: alt2
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Azure Data Factory, Azure Databricks or Microsoft Fabric.'
+      alternative_group: alt3
+  - name: Azure Data Lake Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Azure Data Lake Storage and Azure SQL.'
+      alternative_group: null
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Azure Data Lake Storage and Azure SQL.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Python, SQL and PySpark.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Python, SQL and PySpark.'
+      alternative_group: alt2
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Python, SQL and PySpark.'
+      alternative_group: alt3
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of Microsoft Purview and data governance principles.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Microsoft Purview data cataloguing, lineage and governance.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD pipelines, deployment automation and version control.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform, Bicep or other Infrastructure as Code tooling.'
+      alternative_group: alt1
+  - name: Bicep
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform, Bicep or other Infrastructure as Code tooling.'
+      alternative_group: alt2
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Azure DevOps or GitHub Actions.'
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD pipelines, deployment automation and version control.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience designing and building ETL/ELT pipelines and data integration workflows.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience designing and building ETL/ELT pipelines and data integration workflows.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data modelling, transformation and integration principles.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Support data quality, lineage, classification and appropriate access controls.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of Microsoft Purview and data governance principles.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Support data quality, lineage, classification and appropriate access controls.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: At UBDS, we help organisations transform through cloud, cyber security, AI and digital innovation. We're looking for an experienced Senior Data Engineer to
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12284042'
+  url: https://builtin.com/job/senior-data-engineer/12284042
+  scraped_date: '2026-12-05'
+  raw_file: 12284042_UBDS_Digital_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T04:15:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Manchester, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9c555064e616a96f5f1134b0c34953380ce74b2ae82b58c451d02ee432b86594
+  extracted_at: '2026-12-05T13:12:02Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Microsoft Azure' mapped to 'Azure'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

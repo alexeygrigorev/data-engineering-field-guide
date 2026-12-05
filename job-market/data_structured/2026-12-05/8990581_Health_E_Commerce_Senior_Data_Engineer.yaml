@@ -1,0 +1,157 @@
+company:
+  name: Health-E Commerce
+  focus: E-commerce company selling health and wellness products
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, develop, and maintain robust data pipelines and infrastructure to support data integration, processing, and storage
+  - Develop and maintain ETL processes and data pipelines using Python scripting.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, warehouse data models and infrastructure
+  consumer: Analysts and business stakeholders across the organization
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and maintain ETL processes and data pipelines using Python scripting.
+  - tag: warehousing_and_lakehouse
+    evidence: Design and implement complex data models on Azure Synapse Analytics to support data warehousing
+  - tag: modeling_and_metrics
+    evidence: Senior level knowledge of data modeling, processes, and data warehouse concepts
+  - tag: quality_and_reliability
+    evidence: Ensure data quality and integrity across all platforms and systems.
+  - tag: governance_and_security
+    evidence: Implement best practices for data governance, security, and quality assurance
+  duties:
+  - action: build
+    object: data pipelines and infrastructure
+    evidence: Design, develop, and maintain robust data pipelines and infrastructure to support data integration, processing, and storage
+  - action: design
+    object: warehouse data models in Synapse
+    evidence: Design and implement complex data models on Azure Synapse Analytics to support data warehousing
+  - action: develop
+    object: ETL processes in Python
+    evidence: Develop and maintain ETL processes and data pipelines using Python scripting.
+  - action: manage
+    object: Spark pools for processing
+    evidence: Manage and optimize Apache Spark pools for high-performance data processing tasks.
+  - action: implement
+    object: CI/CD in Azure DevOps
+    evidence: Utilize Azure DevOps for continuous integration, continuous delivery, and agile project management.
+  - action: ensure
+    object: data quality and governance
+    evidence: Implement best practices for data governance, security, and quality assurance to ensure the reliability and accuracy of data
+  - action: translate
+    object: stakeholder data requirements
+    evidence: Collaborate with analysts and other stakeholders to understand data requirements and translate them into technical solutions
+  - action: evaluate
+    object: new data technologies
+    evidence: Explore and evaluate new technologies and tools to enhance our data infrastructure and capabilities
+  skills:
+  - name: Azure Synapse Analytics
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Azure Synapse Analytics, Azure DevOps, and Apache Spark pools.
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Azure Synapse Analytics, Azure DevOps, and Apache Spark pools.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Azure Synapse Analytics, Azure DevOps, and Apache Spark pools.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python scripting and other programming languages such as SQL and Java
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python scripting and other programming languages such as SQL and Java
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python scripting and other programming languages such as SQL and Java
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with data modeling, warehousing, and building ETL pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Senior level knowledge of data modeling, processes, and data warehouse concepts
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Azure Data Factory, Azure Data Lake Storage, and other Azure data services
+      alternative_group: null
+  - name: Azure Data Lake Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Azure Data Factory, Azure Data Lake Storage, and other Azure data services
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Stay current with industry trends and advancements in Azure data services.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum of 5+ years experience in data engineering roles, with a strong focus on building and maintaining data pipelines and infrastructure
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor’s degree in Computer Science, Engineering, or related field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8990581'
+  url: https://builtin.com/job/senior-data-engineer/8990581
+  scraped_date: '2026-12-05'
+  raw_file: 8990581_Health_E_Commerce_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:09:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d3c7af9c7952596e3e1a9b1588ded9ece47044fcefa61c99b748e664f254e6ec
+  extracted_at: '2026-12-05T12:19:52Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Spark' mapped to 'Spark'

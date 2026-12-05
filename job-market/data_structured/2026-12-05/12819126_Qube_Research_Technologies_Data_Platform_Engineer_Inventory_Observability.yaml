@@ -1,0 +1,183 @@
+company:
+  name: Qube Research & Technologies
+  focus: Global quantitative and systematic investment manager
+position:
+  title: Data Platform Engineer – Inventory & Observability
+  role_type: data_engineering
+  role_evidence:
+  - As QRT’s infrastructure estate grows, maintaining accurate data on its resources, ownership and performance is increasingly important. In this hands-on role,
+  - you will build and operate the data foundations underpinning our infrastructure inventory and observability capabilities. The focus extends beyond dashboard
+  - '- Take ownership of systems end-to-end, and adapt the platform as scale, requirements and underlying technologies change.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable inventory and observability data platform view
+  consumer: Infrastructure, security, engineering and observability teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design and build data models for infrastructure and operational data, defining canonical representations for resources, ownership, capacity and utilisation.'
+  - tag: ingestion_and_integration
+    evidence: '- Integrate inventory, configuration, security and observability data from multiple systems into a coherent, queryable view.'
+  - tag: quality_and_reliability
+    evidence: '- Automate data processing, validation and delivery, and build the tooling to detect data-quality, freshness and performance issues before consumers do.'
+  - tag: governance_and_security
+    evidence: '- Keep key counts and metrics consistent across different consumers, and make data lineage, ownership and limitations explicit.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with SQL-based analytical platforms, dbt, object storage and data catalogues.'
+  duties:
+  - action: design and build
+    object: infrastructure and operational data models
+    evidence: '- Design and build data models for infrastructure and operational data, defining canonical representations for resources, ownership, capacity and utilisation.'
+  - action: integrate
+    object: inventory, configuration, security and observability data
+    evidence: '- Integrate inventory, configuration, security and observability data from multiple systems into a coherent, queryable view.'
+  - action: ensure
+    object: consistent metrics and data lineage
+    evidence: '- Keep key counts and metrics consistent across different consumers, and make data lineage, ownership and limitations explicit.'
+  - action: automate
+    object: data processing, validation and delivery
+    evidence: '- Automate data processing, validation and delivery, and build the tooling to detect data-quality, freshness and performance issues before consumers do.'
+  - action: detect
+    object: data-quality and freshness issues
+    evidence: '- Automate data processing, validation and delivery, and build the tooling to detect data-quality, freshness and performance issues before consumers do.'
+  - action: resolve
+    object: production data and performance issues
+    evidence: '- Investigate and resolve data-quality, freshness and performance issues, solving root causes rather than symptoms.'
+  - action: onboard
+    object: new data sources with other teams
+    evidence: '- Collaborate closely with infrastructure, security, engineering and observability teams to onboard new sources and improve the accuracy of the platform view.'
+  - action: own
+    object: platform systems end-to-end
+    evidence: '- Take ownership of systems end-to-end, and adapt the platform as scale, requirements and underlying technologies change.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and dimensional or analytical data modelling experience, including the design of schemas that are maintainable, performant and easy for consumers'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python software engineering experience, including the design of maintainable, tested production applications and scalable ETL/ELT pipelines.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong Python software engineering experience, including the design of maintainable, tested production applications and scalable ETL/ELT pipelines.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong Python software engineering experience, including the design of maintainable, tested production applications and scalable ETL/ELT pipelines.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and dimensional or analytical data modelling experience, including the design of schemas that are maintainable, performant and easy for consumers'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Keep key counts and metrics consistent across different consumers, and make data lineage, ownership and limitations explicit.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Automate data processing, validation and delivery, and build the tooling to detect data-quality, freshness and performance issues before consumers do.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL-based analytical platforms, dbt, object storage and data catalogues.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL-based analytical platforms, dbt, object storage and data catalogues.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services and cloud SDKs.'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Linux, containers and GitLab CI/CD.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Linux, containers and GitLab CI/CD.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Linux, containers and GitLab CI/CD.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Linux, containers and GitLab CI/CD.'
+      alternative_group: null
+  - name: Superset
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Superset or comparable BI and data-exploration tools.'
+      alternative_group: null
+  - name: Knowledge graphs
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with knowledge graphs, ontologies and taxonomies, and their application to modelling heterogeneous operational data.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12819126'
+  url: https://builtin.com/job/data-platform-engineer-inventory-observability/12819126
+  scraped_date: '2026-12-05'
+  raw_file: 12819126_Qube_Research_Technologies_Data_Platform_Engineer_Inventory_Observability.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T02:15:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9a8f91671c708a24ccba5108d5fa81a125ce4aad21a93db887c041d8996555b1
+  extracted_at: '2026-12-05T13:22:23Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

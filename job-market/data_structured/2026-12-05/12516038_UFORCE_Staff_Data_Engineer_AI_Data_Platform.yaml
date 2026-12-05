@@ -1,0 +1,109 @@
+company:
+  name: UFORCE
+  focus: Defence technology building uncrewed vessels, robotics, aircraft and autonomy software
+position:
+  title: Staff Data Engineer (AI Data Platform)
+  role_type: data_engineering
+  role_evidence:
+  - The Staff Data Engineer (AI Data Platform) will design, build and operate the data platform that makes UFORCE’s operational data usable for AI model training
+  - data discoverable, governed and reproducible. You will work hands-on across architecture, pipelines, data quality and platform operations, while helping other
+  - Design and deliver a data platform for ingesting, storing, discovering and preparing heterogeneous data for approved analytics and ML workflows.
+  - Build reliable batch and streaming pipelines for priority data sources, with validation, schema evolution, retries, backfills, replay and appropriate handling
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform making operational data usable for AI training and validation
+  consumer: ML teams, product and engineering partner teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You will connect diverse data sources—from high-frequency telemetry and time series to imagery, video, documents and structured records—and make the resulting
+  - tag: streaming
+    evidence: Build reliable batch and streaming pipelines for priority data sources, with validation, schema evolution, retries, backfills, replay and appropriate handling
+  - tag: quality_and_reliability
+    evidence: Build data-quality checks for issues such as missing data, corruption, duplication and temporal misalignment. Work with ML partners to surface coverage,
+  - tag: governance_and_security
+    evidence: Make data rights, classification, retention, permitted use and access restrictions visible and actionable.
+  - tag: ai_ml_data
+    evidence: Enable reproducible training and evaluation datasets, including source and transformation versions, labels, filters and split definitions.
+  - tag: self_service_platform
+    evidence: Establish data contracts, metadata, interfaces and ownership boundaries that make data easier to find, understand and use across teams.
+  duties:
+  - action: design and build
+    object: data platform for analytics and ML
+    evidence: Design and deliver a data platform for ingesting, storing, discovering and preparing heterogeneous data for approved analytics and ML workflows.
+  - action: build
+    object: batch and streaming pipelines
+    evidence: Build reliable batch and streaming pipelines for priority data sources, with validation, schema evolution, retries, backfills, replay and appropriate handling
+  - action: preserve
+    object: data provenance and context
+    evidence: Preserve the context needed to understand and trace data, including timestamps, source identity, format versions and provenance where available.
+  - action: establish
+    object: data contracts and metadata
+    evidence: Establish data contracts, metadata, interfaces and ownership boundaries that make data easier to find, understand and use across teams.
+  - action: enable
+    object: reproducible training and evaluation datasets
+    evidence: Enable reproducible training and evaluation datasets, including source and transformation versions, labels, filters and split definitions.
+  - action: build
+    object: data-quality checks
+    evidence: Build data-quality checks for issues such as missing data, corruption, duplication and temporal misalignment. Work with ML partners to surface coverage,
+  - action: operate
+    object: data workflow monitoring
+    evidence: Instrument and operate data workflows with clear visibility into health, freshness, quality, throughput and cost. Document failure handling, recovery and
+  - action: apply
+    object: access controls and encryption
+    evidence: Apply appropriate access controls, encryption, auditability and data-handling practices in partnership with security and other stakeholders.
+  - action: mentor
+    object: engineers across teams
+    evidence: Lead technical decisions across teams, communicate trade-offs and risks, mentor engineers, and deliver reusable components in small, reviewable increments.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands-on engineering — strong Python and SQL skills, or equivalent, with experience in testing, code review and production-quality software.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands-on engineering — strong Python and SQL skills, or equivalent, with experience in testing, code review and production-quality software.
+      alternative_group: alt1
+  seniority:
+    level: staff
+    evidence: This is a staff-level individual contributor role for someone who combines strong engineering judgment with a practical approach to delivery. You will partner
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in data engineering, software engineering or a related field.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12516038'
+  url: https://builtin.com/job/staff-data-engineer-ai-data-platform/12516038
+  scraped_date: '2026-12-05'
+  raw_file: 12516038_UFORCE_Staff_Data_Engineer_AI_Data_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T17:00:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fe29931353a905e8a69c6f85b2e33073a19eb3a0d5b4e097e9ca60ccc6899eaf
+  extracted_at: '2026-12-05T13:18:23Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

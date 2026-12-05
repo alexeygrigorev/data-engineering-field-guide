@@ -1,0 +1,203 @@
+company:
+  name: Numeric
+  focus: Accounting automation and financial data platform for finance teams
+position:
+  title: Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - The Data Infrastructure team builds the financial data plane that makes that possible — the lakehouse that ingests raw data from ERPs, banks, payment processors, and customer warehouses
+  - Every engineer on the team owns a slice of the architecture end to end.
+  - Have built or operated data pipelines / lakehouse / warehouse systems in production
+  family: data_delivery
+  support_activity: null
+  primary_output: Lakehouse ingesting and transforming financial data into typed canonical tables
+  consumer: accounting module engineers, reporting team, AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: incremental, watermark-based extraction from API sources (NetSuite, Stripe, Brex, Ramp, HubSpot…)
+  - tag: warehousing_and_lakehouse
+    evidence: 'Data Lakehouse schema management: a single declare → codegen → apply pipeline'
+  - tag: quality_and_reliability
+    evidence: 'Data correctness & observability: completeness checks rooted in platform data, ingestion health'
+  - tag: governance_and_security
+    evidence: 'Data Security: Scoping queries, building ACLs'
+  - tag: operational_data_serving
+    evidence: serves it to our accounting modules, reporting engine, and AI agents
+  - tag: ai_ml_data
+    evidence: accountants and AI agents finally have enough context to work together
+  duties:
+  - action: build
+    object: incremental API and file ingestion
+    evidence: 'Ingestion at scale: incremental, watermark-based extraction from API sources'
+  - action: enforce
+    object: data contracts and schemas
+    evidence: enforce schemas at the boundary and make datasets discoverable
+  - action: manage
+    object: lakehouse schema pipeline
+    evidence: a single declare → codegen → apply pipeline so schema intent is codified
+  - action: build
+    object: query ACLs and data security
+    evidence: Scoping queries, building ACLs, and ensuring that we never, ever compromise our customer’s trust
+  - action: decouple
+    object: event-driven batch processing
+    evidence: decouple event processing from downstream failures
+  - action: implement
+    object: correctness and observability checks
+    evidence: completeness checks rooted in platform data, ingestion health, two-phase re-ingest
+  - action: optimize
+    object: reporting query patterns
+    evidence: the query patterns and materializations that let reporting drill from a board-level P&L to a single transaction
+  - action: replicate
+    object: Postgres to ClickHouse data
+    evidence: Postgres → ClickHouse replication
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and a working understanding of columnar stores, partitioning, and query performance.
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong general-purpose programming (we’re primarily TypeScript, with Python mixed in).
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong general-purpose programming (we’re primarily TypeScript, with Python mixed in).
+      alternative_group: null
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with a modern transformation / orchestration stack (SQLMesh, dbt, Dagster, Airflow, or similar).
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with a modern transformation / orchestration stack (SQLMesh, dbt, Dagster, Airflow, or similar).
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with a modern transformation / orchestration stack (SQLMesh, dbt, Dagster, Airflow, or similar).
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with a modern transformation / orchestration stack (SQLMesh, dbt, Dagster, Airflow, or similar).
+      alternative_group: alt2
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration systems like Temporal or Inngest
+      alternative_group: alt3
+  - name: Inngest
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration systems like Temporal or Inngest
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: ClickHouse, Iceberg, or Athena experience.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Postgres → ClickHouse replication
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: ClickHouse, Iceberg, or Athena experience.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: Amazon Athena
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: ClickHouse, Iceberg, or Athena experience.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Have built or operated data pipelines / lakehouse / warehouse systems in production and have opinions about ETLs, idempotency, watermarks, and backfills.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of software engineering experience, with meaningful time on data-intensive systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11174141'
+  url: https://builtin.com/job/software-engineer-data-platform/11174141
+  scraped_date: '2026-12-05'
+  raw_file: 11174141_Numeric_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-14'
+  valid_through: '2026-10-14T23:26:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f69fc2c77ea25aa6de72308dffb3fcaaf608251a8a2cc57f05dc48b89cd23976
+  extracted_at: '2026-12-05T12:46:23Z'
+  attempts: 1

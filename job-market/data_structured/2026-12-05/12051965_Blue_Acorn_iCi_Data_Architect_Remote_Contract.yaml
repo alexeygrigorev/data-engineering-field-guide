@@ -1,0 +1,165 @@
+company:
+  name: Blue Acorn iCi
+  focus: Digital marketing and customer experience consulting services
+position:
+  title: Data Architect (Remote, Contract)
+  role_type: data_engineering
+  role_evidence:
+  - The Data Architect leads the design and delivery of secure, scalable data architectures
+  - The role defines data strategy, data models, SQL-based solutions, and governance practices
+  - Design batch and streaming ingestion for online and offline data in AEP, partnering with data engineers on ETL/ELT collection and extraction pipelines.
+  - Plan and drive large-scale data migration, transformation, and modernization
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Customer data architectures, models, and AEP integration and migration solutions
+  consumer: Clients' marketing and customer experience teams and implementing data engineers
+  tags:
+  - tag: client_implementation
+    evidence: guides implementation of Adobe Experience Platform (AEP) capabilities
+  - tag: ingestion_and_integration
+    evidence: Design batch and streaming ingestion for online and offline data in AEP, partnering with data engineers on ETL/ELT collection and extraction pipelines.
+  - tag: modeling_and_metrics
+    evidence: develop conceptual, logical, and physical data models for multi-solution delivery
+  - tag: migration
+    evidence: Plan and drive large-scale data migration, transformation, and modernization
+  - tag: governance_and_security
+    evidence: Apply standards and frameworks for data quality, master data management, data services, governance, modeling, security, and privacy.
+  - tag: streaming
+    evidence: Build Adobe platform data lake and real-time customer profile foundations
+  duties:
+  - action: design
+    object: enterprise data architectures
+    evidence: Design secure, scalable data solutions across Adobe products and cloud platforms
+  - action: lead
+    object: customer data discovery
+    evidence: Lead customer data discovery, assessing source systems, business processes, data movement, granularity, relationships, and formats.
+  - action: develop
+    object: conceptual, logical, and physical data models
+    evidence: Unify sales, CRM, analytics, and other customer data; develop conceptual, logical, and physical data models for multi-solution delivery.
+  - action: design
+    object: batch and streaming ingestion pipelines
+    evidence: Design batch and streaming ingestion for online and offline data in AEP, partnering with data engineers on ETL/ELT collection and extraction pipelines.
+  - action: build
+    object: AEP data lake and profile foundations
+    evidence: Build Adobe platform data lake and real-time customer profile foundations to support ingestion and activation.
+  - action: automate
+    object: implementation and configuration activities
+    evidence: Use REST APIs, Postman, and scripting to automate implementation and configuration activities.
+  - action: drive
+    object: large-scale data migration
+    evidence: Plan and drive large-scale data migration, transformation, and modernization while protecting data quality, integrity, and compliance.
+  - action: apply
+    object: governance and security standards
+    evidence: Address applicable regulatory and sensitive-data requirements, including PII, PCI, HIPAA, and GDPR considerations.
+  - action: optimize
+    object: query performance and model design
+    evidence: Optimize query performance and model design across platforms, following technical guidelines and product constraints.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL development skills, including functions, transformations, arrays, joins, stored procedures, and data analysis.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with Python or Bash scripting and planning or executing large-scale data migrations.
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with Python or Bash scripting and planning or executing large-scale data migrations.
+      alternative_group: alt1
+  - name: Adobe Experience Platform (AEP)
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on use or administration of Adobe Experience Platform (AEP), including available AI tools.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: partnering with data engineers on ETL/ELT collection and extraction pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: partnering with data engineers on ETL/ELT collection and extraction pipelines
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Use REST APIs, Postman, and scripting to automate implementation and configuration activities.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 10+ years of experience in data architecture, data modeling, SQL, and customer-facing work.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Apply standards and frameworks for data quality, master data management, data services, governance, modeling, security, and privacy.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: The role also supports performance optimization, large-scale data migration, data quality, security, and regulatory compliance.
+      alternative_group: null
+  - name: Real-Time Customer Data Platform (RTCDP)
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Real-Time Customer Data Platform (RTCDP) certification.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: specific_skill
+    subject: data architecture, data modeling, SQL
+    requirement: required
+    evidence: 10+ years of experience in data architecture, data modeling, SQL, and customer-facing work.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Degree in Computer Science, Information Systems, Data Science, or a related field, or equivalent experience.
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12051965'
+  url: https://builtin.com/job/data-architect-remote-contract/12051965
+  scraped_date: '2026-12-05'
+  raw_file: 12051965_Blue_Acorn_iCi_Data_Architect_Remote_Contract.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T23:52:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 558d0213a0b4c1288e75e80479c0ebf7ab6125a33e8618c634d3d90354164f87
+  extracted_at: '2026-12-05T13:05:15Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

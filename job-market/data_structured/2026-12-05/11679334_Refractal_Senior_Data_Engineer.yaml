@@ -1,0 +1,142 @@
+company:
+  name: Refractal
+  focus: AI security infrastructure for detecting autonomous AI threats
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll build Refractal's data foundation, including the evidence store that customers' auditors rely on, the analytics behind compliance reporting and the
+  - Build the streaming and batch layer that turns ingested activity and detections into queryable data, working with our integrations engineers on schemas.
+  - Build training and evaluation datasets with our data scientists and security engineers.
+  family: data_delivery
+  support_activity: null
+  primary_output: Evidence store, compliance analytics datasets, and training data pipelines
+  consumer: customers' auditors, compliance and detection colleagues, data scientists and models
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design the data model for our append-only, cryptographically signed evidence store.
+  - tag: streaming
+    evidence: Build the streaming and batch layer that turns ingested activity and detections into queryable data, working with our integrations engineers on schemas.
+  - tag: quality_and_reliability
+    evidence: Own data quality, retention, residency and deletion controls for regulated customers.
+  - tag: ai_ml_data
+    evidence: Build training and evaluation datasets with our data scientists and security engineers.
+  - tag: governance_and_security
+    evidence: Own data quality, retention, residency and deletion controls for regulated customers.
+  duties:
+  - action: design
+    object: append-only signed evidence store data model
+    evidence: Design the data model for our append-only, cryptographically signed evidence store.
+  - action: build
+    object: streaming and batch layer for queryable data
+    evidence: Build the streaming and batch layer that turns ingested activity and detections into queryable data, working with our integrations engineers on schemas.
+  - action: own
+    object: data quality, retention, residency and deletion controls
+    evidence: Own data quality, retention, residency and deletion controls for regulated customers.
+  - action: build
+    object: training and evaluation datasets
+    evidence: Build training and evaluation datasets with our data scientists and security engineers.
+  - action: enable
+    object: compliance reporting from data
+    evidence: Make compliance reporting against the EU AI Act, NIST AI RMF and ISO/IEC 42001 quick to produce from our data.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with Postgres plus a warehouse or analytics store such as BigQuery or ClickHouse.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with Postgres plus a warehouse or analytics store such as BigQuery or ClickHouse.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with Postgres plus a warehouse or analytics store such as BigQuery or ClickHouse.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with Postgres plus a warehouse or analytics store such as BigQuery or ClickHouse.
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL, with Postgres plus a warehouse or analytics store such as BigQuery or ClickHouse.
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with streaming (Kafka, Pub/Sub or similar) and orchestration (Airflow, Dagster or similar).
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with streaming (Kafka, Pub/Sub or similar) and orchestration (Airflow, Dagster or similar).
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with streaming (Kafka, Pub/Sub or similar) and orchestration (Airflow, Dagster or similar).
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data modelling for audit trails, lineage and multi-tenant isolation.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Data modelling for audit trails, lineage and multi-tenant isolation.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 6+ years in data engineering, owning production pipelines.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11679334'
+  url: https://builtin.com/job/senior-data-engineer/11679334
+  scraped_date: '2026-12-05'
+  raw_file: 11679334_Refractal_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-14'
+  valid_through: '2026-11-13T16:24:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0fcf2254d91357d86a7c4c293a3f8b156a9d194907ef8c31de3b8807b2551a50
+  extracted_at: '2026-12-05T12:58:47Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

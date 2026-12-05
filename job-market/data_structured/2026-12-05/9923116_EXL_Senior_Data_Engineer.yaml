@@ -1,0 +1,178 @@
+company:
+  name: EXL
+  focus: Analytics and AI consulting services firm serving client engagements
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The role requires shipping production-grade data pipelines that feed real-time customer event data into machine learning workflows.
+  - Design and operate event-driven data pipelines using Kafka consumers and Flink jobs to process high-volume customer events (clicks, purchases, returns) in near-real time.
+  family: data_delivery
+  support_activity: null
+  primary_output: Real-time event data pipelines and model-ready feature data
+  consumer: ML engineers and data scientists
+  tags:
+  - tag: streaming
+    evidence: Design and operate event-driven data pipelines using Kafka consumers and Flink jobs to process high-volume customer events
+  - tag: warehousing_and_lakehouse
+    evidence: Build and optimize large-scale data transformations on Google Cloud Platform — BigQuery SQL, query performance tuning, and partitioning strategy at scale.
+  - tag: ingestion_and_integration
+    evidence: from streaming ingestion through event store design to model-ready feature delivery
+  - tag: ai_ml_data
+    evidence: Partner with ML engineers, platform engineers, and data scientists to deliver clean, performant, model-ready data products.
+  - tag: quality_and_reliability
+    evidence: Build, deploy, and maintain ML pipeline components on Kubeflow Pipelines (KFP) and Vertex AI; package and deploy services with Docker.
+  duties:
+  - action: design and operate
+    object: event-driven streaming pipelines
+    evidence: Design and operate event-driven data pipelines using Kafka consumers and Flink jobs to process high-volume customer events (clicks, purchases, returns) in near-real time.
+  - action: build and optimize
+    object: BigQuery data transformations
+    evidence: Build and optimize large-scale data transformations on Google Cloud Platform — BigQuery SQL, query performance tuning, and partitioning strategy at scale.
+  - action: develop
+    object: Python data engineering workloads
+    evidence: Develop Python data engineering workloads using Polars or Pandas at scale, with rigorous attention to Parquet partitioning, join performance on large datasets, and memory efficiency.
+  - action: build and deploy
+    object: ML pipeline components
+    evidence: Build, deploy, and maintain ML pipeline components on Kubeflow Pipelines (KFP) and Vertex AI; package and deploy services with Docker.
+  - action: design
+    object: event store architecture
+    evidence: 'Design event store architecture: partitioning by customer, time-ordered event assembly across heterogeneous sources, and schema management for mixed event types.'
+  - action: partner with
+    object: ML and platform teams
+    evidence: Partner with ML engineers, platform engineers, and data scientists to deliver clean, performant, model-ready data products.
+  - action: document
+    object: architecture decisions and standards
+    evidence: Document architecture decisions and contribute to engineering standards across the platform team.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL on BigQuery (or an equivalent cloud warehouse)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Python Data Engineering: Hands-on with Polars or Pandas at scale'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Streaming: Production experience with Kafka consumers and Flink stream processing'
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Streaming: Production experience with Kafka consumers and Flink stream processing'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL on BigQuery (or an equivalent cloud warehouse), with demonstrated query optimization
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Build and optimize large-scale data transformations on Google Cloud Platform
+      alternative_group: null
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on with Polars or Pandas at scale
+      alternative_group: alt1
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on with Polars or Pandas at scale
+      alternative_group: alt1
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: deep working knowledge of Parquet partitioning and performance on large joins
+      alternative_group: null
+  - name: Kubeflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and deploying components on Kubeflow Pipelines (KFP) and/or Vertex AI Pipelines
+      alternative_group: alt2
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and deploying components on Kubeflow Pipelines (KFP) and/or Vertex AI Pipelines
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: working proficiency with Docker
+      alternative_group: null
+  - name: Confluent
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Exposure to schema registry tooling (e.g., Confluent)
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Iceberg, or Delta Lake.
+      alternative_group: alt3
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Iceberg, or Delta Lake.
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: 12
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 6–12 years of experience in data engineering, platform engineering, or a closely related discipline.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '9923116'
+  url: https://builtin.com/job/senior-data-engineer/9923116
+  scraped_date: '2026-12-05'
+  raw_file: 9923116_EXL_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-05'
+  valid_through: '2026-11-04T12:46:21+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 31fa0116e0a85756f3a225fd9db6c90fafbd1f09062dbd413512e09b3cc5676b
+  extracted_at: '2026-12-05T12:25:53Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

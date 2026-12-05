@@ -1,0 +1,147 @@
+company:
+  name: Vanquis
+  focus: Bank providing consumer credit and financial services
+position:
+  title: Data Engineering Manager
+  role_type: data_engineering
+  role_evidence:
+  - As Data Engineering Manager, you will lead and develop Lead Data Engineers and oversee multiple squads delivering data products across Vanquis. You will combine
+  - This is a role for someone who wants more than delivery ownership. You will shape how a significant data platform evolves, influence decisions across Technology
+  - Shape how Snowflake operates at scale, including architecture, access, observability and warehouse strategy.
+  - Our Snowflake platform supports important regulatory, commercial and strategic outcomes. This role exists to turn that investment into a scalable, controlled
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A scalable, governed Snowflake data platform and engineering standards
+  consumer: Squads delivering data products, analytics, regulatory and commercial stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Shape how Snowflake operates at scale, including architecture, access, observability and warehouse strategy.
+  - tag: modeling_and_metrics
+    evidence: Set and evolve Data Vault 2.0 modelling and engineering standards.
+  - tag: governance_and_security
+    evidence: Embed controls for access, masking, classification, environments and audit evidence.
+  - tag: quality_and_reliability
+    evidence: Monitoring, service readiness and evidence-led improvement
+  duties:
+  - action: lead
+    object: lead data engineers and squads
+    evidence: Lead and develop Lead Data Engineers and the squads around them.
+  - action: set
+    object: Data Vault 2.0 modelling and engineering standards
+    evidence: Set and evolve Data Vault 2.0 modelling and engineering standards.
+  - action: shape
+    object: Snowflake platform architecture and operations
+    evidence: Shape how Snowflake operates at scale, including architecture, access, observability and warehouse strategy.
+  - action: strengthen
+    object: cost governance and consumption insight
+    evidence: Strengthen cost governance, consumption insight and attribution.
+  - action: embed
+    object: access, masking and audit controls
+    evidence: Embed controls for access, masking, classification, environments and audit evidence.
+  - action: coordinate
+    object: portfolio plans, dependencies and service handovers
+    evidence: Coordinate portfolio plans, dependencies, risks and service handovers across internal and partner teams.
+  - action: champion
+    object: automation, CI/CD and infrastructure as code
+    evidence: Champion automation, CI/CD and infrastructure as code.
+  - action: influence
+    object: architecture and senior stakeholders
+    evidence: Influence architecture, governance and senior stakeholders through informed challenge.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep Snowflake expertise at scale, covering platform architecture, role-based access control, operations, observability, warehouse strategy and cost'
+      alternative_group: null
+    - context: team_stack
+      evidence: Snowflake multi-account architecture
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong Data Vault 2.0 knowledge, with evidence of shaping, applying or owning modelling standards.'
+      alternative_group: null
+  - name: Coalesce
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with Coalesce, dbt or another metadata-driven transformation platform.'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with Coalesce, dbt or another metadata-driven transformation platform.'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Coalesce, dbt or comparable tooling
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Champion automation, CI/CD and infrastructure as code.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Git, CI/CD, infrastructure as code, automation and controlled release
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: Git, CI/CD, infrastructure as code, automation and controlled release
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: Monitoring, service readiness and evidence-led improvement
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Embed controls for access, masking, classification, environments and audit evidence.
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Data Engineering Manager
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11644480'
+  url: https://builtin.com/job/data-engineering-manager/11644480
+  scraped_date: '2026-12-05'
+  raw_file: 11644480_Vanquis_Data_Engineering_Manager.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T01:24:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Bradford, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 54f33fa8c6f96af3d0041c8d5218fce0e69cc06a56445689b715b2c5106e58eb
+  extracted_at: '2026-12-05T12:57:29Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

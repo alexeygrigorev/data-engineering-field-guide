@@ -1,0 +1,249 @@
+company:
+  name: Paul Hastings
+  focus: international law firm serving financial institutions and Fortune Global 500 companies
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer is responsible for designing, building and maintaining modern data pipelines and data integration solutions in the Azure Cloud.
+  - This role enables enterprise analytics by delivering clean, timely and well-structured data to platforms such as Power BI.
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data pipelines and ELT frameworks delivering structured data for analytics
+  consumer: BI teams, analysts and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop ELT frameworks for ingesting and transforming structured and semi-structured data from on-prem and cloud sources – including cloud based API’s;
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on expertise with PySpark and Databricks notebooks, including Delta Lake workflows;
+  - tag: modeling_and_metrics
+    evidence: Collaborate with BI teams to support Power BI datasets and ensure optimal data model performance;
+  - tag: quality_and_reliability
+    evidence: Ensure pipeline performance, reliability and observability using tools like Azure Monitor and Log Analytics;
+  - tag: governance_and_security
+    evidence: Understanding of data security and privacy best practices in Azure (RBAC, managed identities, encryption);
+  duties:
+  - action: build
+    object: scalable data pipelines in Databricks
+    evidence: Design, build and manage scalable data pipelines using Azure Databricks;
+  - action: develop
+    object: ELT frameworks for diverse sources
+    evidence: Develop ELT frameworks for ingesting and transforming structured and semi-structured data from on-prem and cloud sources – including cloud based API’s;
+  - action: implement
+    object: DevOps CI/CD pipelines
+    evidence: Implement robust DevOps pipelines for code versioning, testing, deployment and monitoring using Azure DevOps;
+  - action: ensure
+    object: pipeline reliability and observability
+    evidence: Ensure pipeline performance, reliability and observability using tools like Azure Monitor and Log Analytics;
+  - action: support
+    object: Power BI datasets and data models
+    evidence: Collaborate with BI teams to support Power BI datasets and ensure optimal data model performance;
+  - action: automate
+    object: environment setup as infrastructure-as-code
+    evidence: Automate environment setup, configuration and permissions using infrastructure-as-code where possible;
+  - action: write
+    object: modular, testable code
+    evidence: Write modular, testable code in SQL, Python or PySpark and manage version control with Git;
+  - action: support
+    object: production operations and tuning
+    evidence: Support production operations, root cause analysis and performance tuning;
+  - action: maintain
+    object: technical documentation
+    evidence: Maintain technical documentation for pipelines, data mappings and deployment processes;
+  - action: mentor
+    object: junior data engineers
+    evidence: Mentor junior data engineers and promote best practices in CI/CD, version control, and release management.
+  skills:
+  - name: Azure Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced proficiency in Azure Databricks;
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, build and manage scalable data pipelines using Azure Databricks;
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on expertise with PySpark and Databricks notebooks, including Delta Lake workflows;
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and ELT experience; familiarity with schema design (e.g., star, snowflake, denormalized);
+      alternative_group: null
+    - context: responsibility
+      evidence: Develop ELT frameworks for ingesting and transforming structured and semi-structured data from on-prem and cloud sources – including cloud based API’s;
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building and managing CI/CD pipelines in Azure DevOps for data solutions;
+      alternative_group: null
+    - context: responsibility
+      evidence: Implement robust DevOps pipelines for code versioning, testing, deployment and monitoring using Azure DevOps;
+      alternative_group: null
+  - name: Azure Monitor
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure pipeline performance, reliability and observability using tools like Azure Monitor and Log Analytics;
+      alternative_group: null
+  - name: Log Analytics
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure pipeline performance, reliability and observability using tools like Azure Monitor and Log Analytics;
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Collaborate with BI teams to support Power BI datasets and ensure optimal data model performance;
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Power BI dataflows, datasets and refresh configuration (preferred);
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and ELT experience; familiarity with schema design (e.g., star, snowflake, denormalized);
+      alternative_group: null
+    - context: responsibility
+      evidence: Write modular, testable code in SQL, Python or PySpark and manage version control with Git;
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Write modular, testable code in SQL, Python or PySpark and manage version control with Git;
+      alternative_group: alt1
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on expertise with PySpark and Databricks notebooks, including Delta Lake workflows;
+      alternative_group: null
+    - context: responsibility
+      evidence: Write modular, testable code in SQL, Python or PySpark and manage version control with Git;
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Familiarity with Git, branching strategies and repository management within Azure Repos;
+      alternative_group: null
+    - context: responsibility
+      evidence: Write modular, testable code in SQL, Python or PySpark and manage version control with Git;
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building and managing CI/CD pipelines in Azure DevOps for data solutions;
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Proven experience working with structured and semi-structured data (Parquet, JSON, Avro);
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data cataloging and governance tools (e.g., Microsoft Purview) a plus;
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and ELT experience; familiarity with schema design (e.g., star, snowflake, denormalized);
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Understanding of data security and privacy best practices in Azure (RBAC, managed identities, encryption);
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure pipeline performance, reliability and observability using tools like Azure Monitor and Log Analytics;
+      alternative_group: null
+  - name: JIRA
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with Agile tools such as Azure Boards or JIRA.
+      alternative_group: alt2
+  - name: Azure Boards
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with Agile tools such as Azure Boards or JIRA.
+      alternative_group: alt2
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 7+ years of data engineering or BI development experience;
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Microsoft Azure Cloud
+    requirement: required
+    evidence: 3+ years building data solutions in Microsoft Azure Cloud;
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Azure DevOps
+    requirement: required
+    evidence: 2+ years using Azure DevOps for automated builds, releases and pipeline orchestration;
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in Computer Science, Engineering or related field (required);
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11329231'
+  url: https://builtin.com/job/senior-data-engineer/11329231
+  scraped_date: '2026-12-05'
+  raw_file: 11329231_Paul_Hastings_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-23'
+  valid_through: '2026-10-23T14:19:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Houston, Texas, USA
+  - Dallas, Texas, USA
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  - Boston, Massachusetts, USA
+  - Los Angeles, California, USA
+  - San Francisco, California, USA
+  - Washington, District of Columbia, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cfc9089eed5a1611b53a9bb694f4b481a0084562f7f2c1de04d44df7f6113bb2
+  extracted_at: '2026-12-05T12:51:17Z'
+  attempts: 3

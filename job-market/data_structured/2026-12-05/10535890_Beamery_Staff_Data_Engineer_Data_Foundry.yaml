@@ -1,0 +1,229 @@
+company:
+  name: Beamery
+  focus: Talent lifecycle management platform built on jobs, skills and tasks data
+position:
+  title: Staff Data Engineer, Data Foundry
+  role_type: data_engineering
+  role_evidence:
+  - We're hiring a Staff Data Engineer to build our data engineering practice
+  - Automate how data flows through Beamery. Design and build composable, orchestrated pipelines, with tests and clear ownership, for every source we rely on
+  - You'll set the technical direction, do much of the early building yourself, and grow the team around it
+  family: mixed
+  support_activity: null
+  primary_output: Governed, orchestrated data pipelines and semantic layer for workforce data
+  consumer: data scientists, analysts, product teams, AI agents, customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: taking customer data from arrival to production in its target environment
+  - tag: modeling_and_metrics
+    evidence: how it's modelled across raw, refined and production layers
+  - tag: warehousing_and_lakehouse
+    evidence: on cloud storage and warehouses, and knowing when each design choice is right
+  - tag: streaming
+    evidence: Production experience running orchestrated pipelines (Prefect, Airflow, Dagster or similar), batch and streaming
+  - tag: quality_and_reliability
+    evidence: change detection, lineage, versioning, and regression testing against golden datasets
+  - tag: governance_and_security
+    evidence: Data quality, lineage, access control, retention and auditability across a multi-tenant platform
+  - tag: ai_ml_data
+    evidence: the training and evaluation datasets for our own models
+  - tag: self_service_platform
+    evidence: Set the standards others follow, grow the data engineers we have, and hire more
+  - tag: ai_assisted_coding
+    evidence: You specify, agents build, and tests, evals and review prove it
+  duties:
+  - action: build
+    object: orchestrated data pipelines
+    evidence: Design and build composable, orchestrated pipelines, with tests and clear ownership, for every source we rely on
+  - action: design
+    object: safe reprocessing mechanisms
+    evidence: 'You''ll design for safe reprocessing: change detection, lineage, versioning, and regression testing against golden datasets'
+  - action: establish
+    object: single source of truth for workforce data
+    evidence: Define where core workforce data lives, how it's modelled across raw, refined and production layers
+  - action: build
+    object: semantic layer and metadata catalog
+    evidence: You'll build the semantic layer and metadata catalog they rely on, and expose data to agents safely through tools and APIs (e.g. MCP)
+  - action: implement
+    object: data governance
+    evidence: Data quality, lineage, access control, retention and auditability across a multi-tenant platform
+  - action: replatform
+    object: customer-facing reporting
+    evidence: Replatform reporting. Bring our customer-facing reporting onto the same governed, reliable platform.
+  - action: grow
+    object: data engineering practice and team
+    evidence: Set the standards others follow, grow the data engineers we have, and hire more
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: though your Python and SQL are strong enough to drop into
+      alternative_group: null
+    - context: team_stack
+      evidence: Python for pipelines and data science; TypeScript/Node.js for the product back end
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: though your Python and SQL are strong enough to drop into
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python for pipelines and data science; TypeScript/Node.js for the product back end
+      alternative_group: alt1
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python for pipelines and data science; TypeScript/Node.js for the product back end
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience running orchestrated pipelines (Prefect, Airflow, Dagster or similar)
+      alternative_group: alt2
+    - context: team_stack
+      evidence: Prefect for current pipeline orchestration
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience running orchestrated pipelines (Prefect, Airflow, Dagster or similar)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience running orchestrated pipelines (Prefect, Airflow, Dagster or similar)
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: dbt for reporting transformations
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: We're on Google Cloud and prefer managed services over running our own
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Google Cloud: Cloud Storage, BigQuery, Kubernetes (GKE)'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Google Cloud: Cloud Storage, BigQuery, Kubernetes (GKE)'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Google Cloud: Cloud Storage, BigQuery, Kubernetes (GKE)'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'You design for correctness: idempotency, change data capture, backfills and reprocessing, lineage and versioning'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Governance and data quality: contracts, testing, observability, and privacy and regulatory requirements'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: idempotency, change data capture, backfills and reprocessing, lineage and versioning
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: how it's modelled across raw, refined and production layers
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: Segment for event collection
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: expose data to agents safely through tools and APIs (e.g. MCP)
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: We're hiring a Staff Data Engineer to build our data engineering practice
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10535890'
+  url: https://builtin.com/job/staff-data-engineer/10535890
+  scraped_date: '2026-12-05'
+  raw_file: 10535890_Beamery_Staff_Data_Engineer_Data_Foundry.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-05'
+  valid_through: '2026-09-04T17:01:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 02f8a08452b71605f88e085188b7f9ce9ed97033b89974234a4e3ef16405f8cb
+  extracted_at: '2026-12-05T12:35:00Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

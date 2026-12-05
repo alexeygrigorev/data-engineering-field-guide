@@ -1,0 +1,161 @@
+company:
+  name: Northbeam
+  focus: marketing intelligence and attribution platform for eCommerce brands
+position:
+  title: Senior Software Engineer, Data Systems (Python)
+  role_type: data_engineering
+  role_evidence:
+  - Design and implement scalable, high-performance data pipelines to ingest and transform data from a variety of sources
+  - Build and maintain APIs that enable flexible, secure, and tenant-aware data integrations with external systems
+  - Collaborate with data engineering, infrastructure, and product teams to create an integration platform
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: scalable data pipelines and tenant-aware integration APIs
+  consumer: product engineers, business leaders, eCommerce brand customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and implement scalable, high-performance data pipelines to ingest and transform data from a variety of sources
+  - tag: quality_and_reliability
+    evidence: Implement observability, monitoring, and alerting to track data freshness, failures, and performance issues
+  - tag: operational_data_serving
+    evidence: Build and maintain APIs that enable flexible, secure, and tenant-aware data integrations with external systems
+  - tag: streaming
+    evidence: Work with event-driven and batch processing architectures, ensuring data freshness and consistency at scale
+  - tag: governance_and_security
+    evidence: handling diverse authentication mechanisms (OAuth, API keys, etc.)
+  duties:
+  - action: build
+    object: scalable ingestion and transformation pipelines
+    evidence: Design and implement scalable, high-performance data pipelines to ingest and transform data from a variety of sources
+  - action: build
+    object: tenant-aware integration APIs
+    evidence: Build and maintain APIs that enable flexible, secure, and tenant-aware data integrations with external systems
+  - action: maintain
+    object: event-driven and batch architectures
+    evidence: Work with event-driven and batch processing architectures, ensuring data freshness and consistency at scale
+  - action: design
+    object: API and integration patterns
+    evidence: Drive clean API design and integration patterns that support both real-time and batch ingestion
+  - action: implement
+    object: monitoring and alerting
+    evidence: Implement observability, monitoring, and alerting to track data freshness, failures, and performance issues
+  - action: optimize
+    object: data flows and transformations
+    evidence: Optimize data flows and transformations, balancing cost, efficiency, and rapid development cycles
+  - action: create
+    object: extensible integration platform
+    evidence: Collaborate with data engineering, infrastructure, and product teams to create an integration platform that is flexible, extensible, and easy to onboard new sources
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL and BigQuery
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL and BigQuery
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years of experience in data engineering, software engineering, or integration engineering, with a focus on ETL, APIs, and data pipeline orchestration
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API-based ETL, handling REST, GraphQL, Webhooks
+      alternative_group: null
+  - name: GraphQL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API-based ETL, handling REST, GraphQL, Webhooks
+      alternative_group: null
+  - name: Webhooks
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with API-based ETL, handling REST, GraphQL, Webhooks
+      alternative_group: null
+  - name: OAuth
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience implementing authentication flows
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with orchestration frameworks (e.g., Airflow) to manage and monitor complex data workflows.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with containerization (Docker, Kubernetes) to deploy and scale workloads.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with containerization (Docker, Kubernetes) to deploy and scale workloads.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement observability, monitoring, and alerting to track data freshness, failures, and performance issues
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Systems (Python)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering, software engineering, or integration engineering, with a focus on ETL, APIs, and data pipeline orchestration
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9655733'
+  url: https://builtin.com/job/senior-software-engineer-data-systems-python/9655733
+  scraped_date: '2026-12-05'
+  raw_file: 9655733_Northbeam_Senior_Software_Engineer_Data_Systems_Python.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:16:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8e58c711bde9ae6899205082fcb958cc4d82fc02496d03aecabb157464f3d4aa
+  extracted_at: '2026-12-05T12:23:46Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

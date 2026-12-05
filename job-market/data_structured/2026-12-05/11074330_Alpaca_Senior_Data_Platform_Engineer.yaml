@@ -1,0 +1,224 @@
+company:
+  name: Alpaca
+  focus: Brokerage infrastructure and APIs for stocks, crypto, and financial institutions
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and operate core data platform infrastructure, including distributed query engines, lakehouse storage, orchestration, and streaming pipelines.
+  - The Data Platform team builds and operates the shared infrastructure that powers how data is stored, moved, and consumed across Alpaca.
+  - As part of a small team, you'll contribute across multiple initiatives, own projects from design through production
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared data platform infrastructure for storing, moving, and serving data
+  consumer: Internal teams including AI, Data Science, and product, plus external stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: distributed query engines, lakehouse storage, orchestration, and streaming pipelines
+  - tag: streaming
+    evidence: Develop real-time data processing, analytics, and alerting capabilities for operational and product use cases.
+  - tag: governance_and_security
+    evidence: Evolve our data catalog, governance, and access controls so data is discoverable and properly governed.
+  - tag: quality_and_reliability
+    evidence: Own platform reliability through observability, on-call participation, and operational improvements
+  - tag: ai_ml_data
+    evidence: Partner with AI and Data Science teams on the platform foundations for agentic workflows, evaluations, and ML lifecycle tooling.
+  - tag: self_service_platform
+    evidence: the shared infrastructure that powers how data is stored, moved, and consumed across Alpaca
+  duties:
+  - action: build
+    object: core data platform infrastructure
+    evidence: Design, build, and operate core data platform infrastructure, including distributed query engines, lakehouse storage, orchestration, and streaming pipelines.
+  - action: contribute to
+    object: regional platform deployments
+    evidence: Contribute to regional platform deployments, building scalable and repeatable infrastructure using Kubernetes and infrastructure-as-code.
+  - action: develop
+    object: real-time processing and alerting
+    evidence: Develop real-time data processing, analytics, and alerting capabilities for operational and product use cases.
+  - action: partner with
+    object: AI and Data Science teams
+    evidence: Partner with AI and Data Science teams on the platform foundations for agentic workflows, evaluations, and ML lifecycle tooling.
+  - action: evolve
+    object: data catalog and governance
+    evidence: Evolve our data catalog, governance, and access controls so data is discoverable and properly governed.
+  - action: own
+    object: platform reliability
+    evidence: Own platform reliability through observability, on-call participation, and operational improvements while collaborating with cross-functional teams.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with experience building reliable pipelines, services, or platform tooling.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with experience building reliable pipelines, services, or platform tooling.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience operating cloud infrastructure using Kubernetes, infrastructure-as-code, and deployment automation.
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed query engines such as Trino, Presto, or Spark, and open table formats such as Apache Iceberg.
+      alternative_group: alt1
+  - name: Presto
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed query engines such as Trino, Presto, or Spark, and open table formats such as Apache Iceberg.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed query engines such as Trino, Presto, or Spark, and open table formats such as Apache Iceberg.
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed query engines such as Trino, Presto, or Spark, and open table formats such as Apache Iceberg.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming and real-time data infrastructure such as Kafka, Redpanda, Flink, or Debezium.
+      alternative_group: alt2
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming and real-time data infrastructure such as Kafka, Redpanda, Flink, or Debezium.
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming and real-time data infrastructure such as Kafka, Redpanda, Flink, or Debezium.
+      alternative_group: alt2
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming and real-time data infrastructure such as Kafka, Redpanda, Flink, or Debezium.
+      alternative_group: alt2
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience supporting ML infrastructure using technologies such as MLflow, Vertex AI, or similar platforms.
+      alternative_group: alt3
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience supporting ML infrastructure using technologies such as MLflow, Vertex AI, or similar platforms.
+      alternative_group: alt3
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time analytics engines such as ClickHouse, Pinot, or Druid.
+      alternative_group: alt4
+  - name: Pinot
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time analytics engines such as ClickHouse, Pinot, or Druid.
+      alternative_group: alt4
+  - name: Druid
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with real-time analytics engines such as ClickHouse, Pinot, or Druid.
+      alternative_group: alt4
+  - name: MCP servers
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI and agent infrastructure, including MCP servers, retrieval systems, agent observability, or LLM evaluation.
+      alternative_group: null
+  - name: LLM evaluation
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI and agent infrastructure, including MCP servers, retrieval systems, agent observability, or LLM evaluation.
+      alternative_group: null
+  - name: Infrastructure-as-code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience operating cloud infrastructure using Kubernetes, infrastructure-as-code, and deployment automation.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Own platform reliability through observability, on-call participation, and operational improvements
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Evolve our data catalog, governance, and access controls so data is discoverable and properly governed.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data infrastructure, platform engineering, or software engineering, with demonstrated end-to-end ownership of production systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11074330'
+  url: https://builtin.com/job/senior-data-engineer/11074330
+  scraped_date: '2026-12-05'
+  raw_file: 11074330_Alpaca_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T10:58:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - CHL
+  - PER
+  - USA
+  - GUY
+  - BRA
+  - ECU
+  - MEX
+  - URY
+  - COL
+  - SUR
+  - BOL
+  - PRY
+  - ARG
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a94769bfb143f65a49c2132d9b9efe17bd38471b15750e4fc356748b1b6c3100
+  extracted_at: '2026-12-05T12:44:00Z'
+  attempts: 1

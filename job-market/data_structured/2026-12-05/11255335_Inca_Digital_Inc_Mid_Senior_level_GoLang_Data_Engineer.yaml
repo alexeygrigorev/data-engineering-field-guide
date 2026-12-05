@@ -1,0 +1,187 @@
+company:
+  name: Inca Digital, Inc.
+  focus: digital-asset analytics and illicit-finance intelligence for financial institutions and regulators
+position:
+  title: Mid/Senior-level GoLang Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and operate end-to-end batch and incremental ETL/ELT pipelines, turning raw data into production-grade APIs, dashboards, and automated alerts.
+  - 'High-throughput data acquisition from diverse sources: relational databases, third-party and vendor APIs, flat files, blockchain nodes and indexers'
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL/ELT pipelines and production data APIs and alerts
+  consumer: investigations team, data scientists, clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'High-throughput data acquisition from diverse sources: relational databases, third-party and vendor APIs, flat files, blockchain nodes and indexers'
+  - tag: ai_ml_data
+    evidence: Develop NLP pipelines working with unstructured and semi-structured text data
+  - tag: quality_and_reliability
+    evidence: 'Support improving system data quality and system maintenance: versioning, validation, lineage, reconciliation, and freshness monitoring'
+  - tag: operational_data_serving
+    evidence: turning raw data into production-grade APIs, dashboards, and automated alerts
+  - tag: streaming
+    evidence: Experience with messaging systems such as Kafka/RabbitMQ/SQS/etc
+  duties:
+  - action: build
+    object: batch and incremental ETL/ELT pipelines
+    evidence: Design, build, and operate end-to-end batch and incremental ETL/ELT pipelines
+  - action: acquire
+    object: data from diverse sources
+    evidence: 'High-throughput data acquisition from diverse sources: relational databases, third-party and vendor APIs, flat files, blockchain nodes and indexers, and social and web text at scale.'
+  - action: develop
+    object: NLP text pipelines
+    evidence: Develop NLP pipelines working with unstructured and semi-structured text data — entity and claim extraction, classification, deduplication, and enrichment feeding downstream risk models.
+  - action: deliver
+    object: production APIs, dashboards, alerts
+    evidence: turning raw data into production-grade APIs, dashboards, and automated alerts.
+  - action: support
+    object: data quality and system maintenance
+    evidence: 'Support improving system data quality and system maintenance: versioning, validation, lineage, reconciliation, and freshness monitoring.'
+  - action: contribute
+    object: technical design and architecture
+    evidence: Contribute to technical design and architecture in a written, argued design process.
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years of professional experience developing backend services with Golang
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with REST APIs and/or gRPC
+      alternative_group: alt1
+  - name: gRPC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with REST APIs and/or gRPC
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working in AWS environments
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with messaging systems such as Kafka/RabbitMQ/SQS/etc
+      alternative_group: alt2
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with messaging systems such as Kafka/RabbitMQ/SQS/etc
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with SQL databases such as PostgreSQL
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with SQL databases such as PostgreSQL
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with NoSQL databases such as MongoDB/Redis/DynamoDB
+      alternative_group: alt3
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with NoSQL databases such as MongoDB/Redis/DynamoDB
+      alternative_group: alt3
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with NoSQL databases such as MongoDB/Redis/DynamoDB
+      alternative_group: alt3
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Git, and CI/CD
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Git, and CI/CD
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with Docker, Git, and CI/CD
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Kubernetes
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with observability tooling and practices
+      alternative_group: null
+  seniority:
+    level: mid
+    evidence: Mid/Senior-level GoLang Data Engineer
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Go
+    requirement: required
+    evidence: 3+ years of professional experience developing backend services with Golang
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11255335'
+  url: https://builtin.com/job/mid-senior-level-golang-data-engineer/11255335
+  scraped_date: '2026-12-05'
+  raw_file: 11255335_Inca_Digital_Inc_Mid_Senior_level_GoLang_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-18'
+  valid_through: '2026-10-18T16:39:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 82f5146676e69a7768fc180dfa478b2a8b9df8eca3d7288281d7c468706fa4e0
+  extracted_at: '2026-12-05T12:48:36Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

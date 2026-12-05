@@ -1,0 +1,106 @@
+company:
+  name: Patlytics
+  focus: AI-native patent lifecycle platform for IP legal work
+position:
+  title: Data Engineering Lead
+  role_type: data_engineering
+  role_evidence:
+  - Own the design, build, and operation of our data warehouse and transformation layer, from schema design through performance and cost
+  - Build the ingestion pipelines that feed it, and own their reliability
+  - Design and own the data models behind usage metering and billing
+  family: data_delivery
+  support_activity: null
+  primary_output: Company data warehouse, ingestion pipelines, billing metering models, and reporting
+  consumer: Leadership, product, GTM teams, and the billing system
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Own the design, build, and operation of our data warehouse and transformation layer
+  - tag: ingestion_and_integration
+    evidence: Build the ingestion pipelines that feed it, and own their reliability
+  - tag: modeling_and_metrics
+    evidence: Design and own the data models behind usage metering and billing
+  - tag: quality_and_reliability
+    evidence: Set the standards for data quality, testing, documentation, and monitoring
+  duties:
+  - action: own
+    object: data warehouse and transformation layer
+    evidence: Own the design, build, and operation of our data warehouse and transformation layer, from schema design through performance and cost
+  - action: build
+    object: ingestion pipelines
+    evidence: Build the ingestion pipelines that feed it, and own their reliability
+  - action: design
+    object: usage metering and billing data models
+    evidence: Design and own the data models behind usage metering and billing
+  - action: maintain
+    object: BI and reporting
+    evidence: Stand up and maintain BI and reporting so leadership, product and GTM can answer their own questions
+  - action: set
+    object: data quality and testing standards
+    evidence: Set the standards for data quality, testing, documentation, and monitoring
+  - action: define
+    object: instrumentation and business data models
+    evidence: Work directly with CTO on what we instrument and why, and turn vague business questions into models that actually answer them
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Snowflake, dbt, Redshift, or comparable stacks
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Snowflake, dbt, Redshift, or comparable stacks
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Snowflake, dbt, Redshift, or comparable stacks
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong production experience in Python, alongside advanced SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong production experience in Python, alongside advanced SQL
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Data Engineering Lead
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10904773'
+  url: https://builtin.com/job/data-engineering-lead/10904773
+  scraped_date: '2026-12-05'
+  raw_file: 10904773_Patlytics_Data_Engineering_Lead.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-08-28'
+  valid_through: '2026-09-27T05:38:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 81a22a75956274320b0e9905590308333237688e131a3fdfcc1dce008c69faff
+  extracted_at: '2026-12-05T12:40:55Z'
+  attempts: 1

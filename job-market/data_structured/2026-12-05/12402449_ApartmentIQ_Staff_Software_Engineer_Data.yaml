@@ -1,0 +1,224 @@
+company:
+  name: ApartmentIQ
+  focus: Martech and data SaaS products for multifamily PropTech
+position:
+  title: Staff Software Engineer - Data
+  role_type: data_engineering
+  role_evidence:
+  - We're hiring a staff engineer to be the technical lead for that path, end to end. The first version of the ingestion pipeline was built to prove the system
+  - '- Own a system that sets rents. Demand models, renewal probability, price elasticity, compliance scoring - you''ll own the pipeline that produces them and be'
+  - '- Build the orchestration layer. Ingestion, inference, and the downstream daily jobs need to run in the right order, gate on their inputs being ready, and'
+  - '- Prove the numbers are right. Build out the observability and alerting across the data architecture - pipeline health, data freshness, and recommendation drift'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data ingestion and pricing pipeline producing rent recommendations
+  consumer: Customers making daily multifamily pricing decisions
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Solve a genuinely hard data problem. Property management systems are walled gardens with inconsistent APIs and no shared identity model. Getting clean,'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data & SQL Depth: Fluent in analytical SQL and data modeling - you''ve built and debugged multi-stage warehouse pipelines (ours run on Redshift) and reconciled'
+  - tag: quality_and_reliability
+    evidence: '- Prove the numbers are right. Build out the observability and alerting across the data architecture - pipeline health, data freshness, and recommendation drift'
+  - tag: ai_ml_data
+    evidence: '- Own a system that sets rents. Demand models, renewal probability, price elasticity, compliance scoring - you''ll own the pipeline that produces them and be'
+  - tag: ai_assisted_coding
+    evidence: '- Set the bar on AI-assisted engineering. A large and growing share of what we merge is AI-assisted. We want someone with strong opinions about how to do that'
+  duties:
+  - action: own
+    object: pricing data pipeline
+    evidence: '- Own a system that sets rents. Demand models, renewal probability, price elasticity, compliance scoring - you''ll own the pipeline that produces them and be'
+  - action: rebuild
+    object: private data ingestion system
+    evidence: 'served its purpose, and we''re ready to build the real version: a new private data ingestion system designed from the start for the correctness and reliability'
+  - action: build
+    object: orchestration layer
+    evidence: '- Build the orchestration layer. Ingestion, inference, and the downstream daily jobs need to run in the right order, gate on their inputs being ready, and'
+  - action: provision
+    object: infrastructure in Terraform
+    evidence: '- Build the infrastructure you depend on. Every database, queue, and role is in Terraform, and you''ll write it. No ticket to another team to get a table'
+  - action: build
+    object: observability and alerting
+    evidence: '- Prove the numbers are right. Build out the observability and alerting across the data architecture - pipeline health, data freshness, and recommendation drift'
+  - action: reconcile
+    object: messy property management system data
+    evidence: reconciled lease and charge data out of them is the core technical challenge of this role, and we're rebuilding it from scratch right now.
+  - action: maintain
+    object: production ML models serving
+    evidence: '- ML in Production: You''ve kept models serving correctly over time - versioning, dependency drift, feature plumbing, explainability. You don''t need to have'
+  - action: enforce
+    object: AI-assisted engineering standards
+    evidence: '- Set the bar on AI-assisted engineering. A large and growing share of what we merge is AI-assisted. We want someone with strong opinions about how to do that'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python Depth: Strong Python in a serverless or service context - AWS Lambda, container images, dependency and runtime management, multi-stage job'
+      alternative_group: null
+  - name: Ruby
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Ruby on Rails: You can own changes across a large Rails codebase, even if it''s not where you''ve spent the most time.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Data & SQL Depth: Fluent in analytical SQL and data modeling - you''ve built and debugged multi-stage warehouse pipelines (ours run on Redshift) and reconciled'
+      alternative_group: null
+  - name: Golang
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Golang experience'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data & SQL Depth: Fluent in analytical SQL and data modeling - you''ve built and debugged multi-stage warehouse pipelines (ours run on Redshift) and reconciled'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as Code: Hands-on Terraform. You''ve stood up a production data store yourself, including the IAM, encryption, networking, and alarms around it.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Python Depth: Strong Python in a serverless or service context - AWS Lambda, container images, dependency and runtime management, multi-stage job'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Data & SQL Depth: Fluent in analytical SQL and data modeling - you''ve built and debugged multi-stage warehouse pipelines (ours run on Redshift) and reconciled'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: Aurora/RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- OpenSearch index management and tuning'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: EventBridge
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Cloud Native: Deep AWS across Lambda, S3, SQS, Kinesis, EventBridge, DynamoDB, Aurora/RDS, Redshift, and IAM.'
+      alternative_group: null
+  - name: Playwright
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Web scraping at scale (Playwright or similar)'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Prove the numbers are right. Build out the observability and alerting across the data architecture - pipeline health, data freshness, and recommendation drift'
+      alternative_group: null
+  - name: xgboost
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- xgboost, scikit-learn, or SHAP'
+      alternative_group: null
+  - name: scikit-learn
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- xgboost, scikit-learn, or SHAP'
+      alternative_group: null
+  - name: SHAP
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- xgboost, scikit-learn, or SHAP'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: '- Python Depth: Strong Python in a serverless or service context - AWS Lambda, container images, dependency and runtime management, multi-stage job'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer - Data
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- Proven Track Record: 8+ years building and operating production systems, with real ownership of something significant.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12402449'
+  url: https://builtin.com/job/staff-software-engineer-data/12402449
+  scraped_date: '2026-12-05'
+  raw_file: 12402449_ApartmentIQ_Staff_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-21'
+  valid_through: '2026-12-21T16:32:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8a9967f8ea6e84acad47673bd8af03cba936c68fbe05ebb1f1092c6121d66de0
+  extracted_at: '2026-12-05T13:18:40Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

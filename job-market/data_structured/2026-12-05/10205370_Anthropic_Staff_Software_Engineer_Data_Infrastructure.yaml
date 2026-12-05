@@ -1,0 +1,262 @@
+company:
+  name: Anthropic
+  focus: Builds safe, reliable, interpretable AI systems
+position:
+  title: Staff+ Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain data pipelines and warehouses powering business-critical reporting.
+  - Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+  - Architect disaster recovery, backup, and replication systems for petabyte-scale data.
+  family: mixed
+  support_activity: null
+  primary_output: Reliable data pipelines, warehouses, and data infrastructure systems
+  consumer: Data scientists, analysts, business stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Build and maintain data pipelines and warehouses powering business-critical reporting.
+  - tag: governance_and_security
+    evidence: Build infrastructure for permission management, audit logging, and compliance requirements.
+  - tag: self_service_platform
+    evidence: Optimize query performance, manage costs, and enable self-service analytics across the organization.
+  - tag: quality_and_reliability
+    evidence: Own the reliability of systems processing revenue, usage, and business metrics.
+  - tag: ingestion_and_integration
+    evidence: Ensure data integrity, accuracy, and availability for complex financial systems, including third party revenue ingestion pipelines
+  duties:
+  - action: design
+    object: access control systems
+    evidence: Design and implement robust access control systems ensuring only authorized users can access sensitive data.
+  - action: build
+    object: permission and audit infrastructure
+    evidence: Build infrastructure for permission management, audit logging, and compliance requirements.
+  - action: build
+    object: financial data pipelines and warehouses
+    evidence: Build and maintain data pipelines and warehouses powering business-critical reporting.
+  - action: own
+    object: revenue and metrics system reliability
+    evidence: Own the reliability of systems processing revenue, usage, and business metrics.
+  - action: architect
+    object: disaster recovery and backup systems
+    evidence: Architect disaster recovery, backup, and replication systems for petabyte-scale data.
+  - action: scale
+    object: data processing infrastructure
+    evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+  - action: optimize
+    object: query performance and costs
+    evidence: Optimize query performance, manage costs, and enable self-service analytics across the organization.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in programming languages like Python, Go, Java, or similar
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Languages: Python, Go, SQL'
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in programming languages like Python, Go, Java, or similar
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Languages: Python, Go, SQL'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in programming languages like Python, Go, Java, or similar
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Python, Go, SQL'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure-as-code (Terraform, Pulumi) and cloud platforms (GCP, AWS)
+      alternative_group: alt2
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes, GCP, AWS'
+      alternative_group: null
+  - name: Pulumi
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure-as-code (Terraform, Pulumi) and cloud platforms (GCP, AWS)
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure-as-code (Terraform, Pulumi) and cloud platforms (GCP, AWS)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes, GCP, AWS'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure-as-code (Terraform, Pulumi) and cloud platforms (GCP, AWS)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes, GCP, AWS'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Kubernetes, containerization, and cloud-native architectures
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes, GCP, AWS'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: BigTable
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: Cloud Composer
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Data: BigQuery, BigTable, Airflow, Cloud Composer, dbt, Spark, Segment, Fivetran'
+      alternative_group: null
+  - name: GCS
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Ensure high availability and durability of data stored in cloud object storage (GCS, S3).
+      alternative_group: alt4
+    - context: team_stack
+      evidence: 'Storage: GCS, S3'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Ensure high availability and durability of data stored in cloud object storage (GCS, S3).
+      alternative_group: alt4
+    - context: team_stack
+      evidence: 'Storage: GCS, S3'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Background in data warehousing, ETL/ELT pipelines, or analytics infrastructure
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Background in data warehousing, ETL/ELT pipelines, or analytics infrastructure
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff+ Software Engineer, Data Infrastructure
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: Have 10+ years (not including internships or co-ops) of experience in a Software Engineer role, building data infrastructure, storage systems, or related distributed systems
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: Have 3+ years (not including internships or co-ops) of experience leading large scale, complex projects or teams as an engineer or tech lead
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: 'Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10205370'
+  url: https://builtin.com/job/staff-software-engineer-data-infrastructure/10205370
+  scraped_date: '2026-12-05'
+  raw_file: 10205370_Anthropic_Staff_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T00:11:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Seattle, Washington, USA
+  - San Francisco, California, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d1eb361971335ec8eb0fb487402b3c744194388309edf591fd90344ea5bd3cdc
+  extracted_at: '2026-12-05T12:29:27Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

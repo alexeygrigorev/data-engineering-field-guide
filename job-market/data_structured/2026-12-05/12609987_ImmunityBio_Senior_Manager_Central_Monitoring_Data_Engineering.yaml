@@ -1,0 +1,186 @@
+company:
+  name: ImmunityBio
+  focus: null
+position:
+  title: Senior Manager, Central Monitoring Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Manager, Central Monitoring Data Engineering will be responsible for designing, developing, implementing, and maintaining scalable clinical data
+  - '- Build robust SQL- and Python-based transformation processes that convert raw clinical datasets into standardized, analysis-ready data models suitable for'
+  - '- Design and maintain automated data pipelines integrating Veeva EDC, DQS, CTMS, external laboratories, eCOA/ePRO, IRT/RTSM, safety, imaging, and other relevant'
+  - '- Develop and maintain data delivery processes for approved centralized monitoring platforms, ensuring compatibility with required data formats, mappings,'
+  family: data_delivery
+  support_activity: null
+  primary_output: Automated pipelines and analysis-ready clinical trial datasets for centralized monitoring
+  consumer: central monitoring statisticians, biostatistics, clinical operations, quality teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design and maintain automated data pipelines integrating Veeva EDC, DQS, CTMS, external laboratories, eCOA/ePRO, IRT/RTSM, safety, imaging, and other relevant'
+  - tag: modeling_and_metrics
+    evidence: '- Build robust SQL- and Python-based transformation processes that convert raw clinical datasets into standardized, analysis-ready data models suitable for'
+  - tag: quality_and_reliability
+    evidence: '- Establish automated quality checks, source-to-target reconciliation, data lineage, traceability, and controlled transformation processes consistent with'
+  - tag: ai_ml_data
+    evidence: development, QTL monitoring, centralized statistical monitoring, and proactive clinical risk identification across ImmunityBio's clinical portfolio.
+  duties:
+  - action: design and maintain
+    object: clinical data pipelines from Veeva and vendor sources
+    evidence: '- Design and maintain automated data pipelines integrating Veeva EDC, DQS, CTMS, external laboratories, eCOA/ePRO, IRT/RTSM, safety, imaging, and other relevant'
+  - action: develop
+    object: standardized metadata mapping frameworks
+    evidence: '- Develop standardized mapping frameworks that harmonize study, site, subject, visit, event, and operational metadata across disparate clinical systems.'
+  - action: build
+    object: SQL and Python transformation processes
+    evidence: '- Build robust SQL- and Python-based transformation processes that convert raw clinical datasets into standardized, analysis-ready data models suitable for'
+  - action: partner
+    object: statistical programmers on KRI-ready datasets
+    evidence: '- Partner with Central Monitoring Statistical Programmers to define data requirements, establish reusable KRI-ready datasets, support calculation'
+  - action: maintain
+    object: data delivery processes for monitoring platforms
+    evidence: '- Develop and maintain data delivery processes for approved centralized monitoring platforms, ensuring compatibility with required data formats, mappings,'
+  - action: establish
+    object: automated quality checks, reconciliation, and lineage
+    evidence: '- Establish automated quality checks, source-to-target reconciliation, data lineage, traceability, and controlled transformation processes consistent with'
+  - action: build and manage
+    object: the Central Monitoring data engineering team
+    evidence: '- Build the Central Monitoring data engineering team in partnership with the Associate Director and manage the day-to-day activities of the team to include the'
+  - action: support
+    object: scalable clinical data engineering infrastructure
+    evidence: '- Support the Head of Central Monitoring in establishing a scalable and sustainable clinical data engineering infrastructure that enables consistent KRI'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced hands-on SQL and Python programming expertise required.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build robust SQL- and Python-based transformation processes that convert raw clinical datasets into standardized, analysis-ready data models suitable for'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced hands-on SQL and Python programming expertise required.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build robust SQL- and Python-based transformation processes that convert raw clinical datasets into standardized, analysis-ready data models suitable for'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 7+ years of relevant experience in clinical data engineering, integration, ETL/ELT development, or clinical data systems required.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 7+ years of relevant experience in clinical data engineering, integration, ETL/ELT development, or clinical data systems required.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing automated data quality checks, reconciliation, and data lineage required.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience implementing automated data quality checks, reconciliation, and data lineage required.'
+      alternative_group: null
+  - name: Veeva EDC
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Veeva EDC, Veeva DQS, and Veeva CTMS is preferred.'
+      alternative_group: null
+  - name: Veeva DQS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Veeva EDC, Veeva DQS, and Veeva CTMS is preferred.'
+      alternative_group: null
+  - name: Veeva CTMS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Veeva EDC, Veeva DQS, and Veeva CTMS is preferred.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud-based data engineering platforms such as Snowflake, Databricks, AWS, or Azure is preferred.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud-based data engineering platforms such as Snowflake, Databricks, AWS, or Azure is preferred.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud-based data engineering platforms such as Snowflake, Databricks, AWS, or Azure is preferred.'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud-based data engineering platforms such as Snowflake, Databricks, AWS, or Azure is preferred.'
+      alternative_group: alt1
+  - name: SAS
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SAS or R is preferred.'
+      alternative_group: alt2
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SAS or R is preferred.'
+      alternative_group: alt2
+  seniority:
+    level: manager
+    evidence: clinical data vendors while building a data engineering team to manage. This Senior Manager, will play a critical role and manage the team responsible for
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of relevant experience in clinical data engineering, integration, ETL/ELT development, or clinical data systems required.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s in Computer Science, Data Engineering, Bioinformatics, Information Systems, Statistics, or a related field required (Master’s degree preferred).'
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '12609987'
+  url: https://builtin.com/job/senior-manager-central-monitoring-data-engineering/12609987
+  scraped_date: '2026-12-05'
+  raw_file: 12609987_ImmunityBio_Senior_Manager_Central_Monitoring_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T20:05:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4c0592b6529a2f24d5b188e67da5af694eb7b790c8326044400ffd718d8a8e0d
+  extracted_at: '2026-12-05T13:19:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

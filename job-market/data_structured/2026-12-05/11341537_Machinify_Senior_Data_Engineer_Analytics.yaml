@@ -1,0 +1,218 @@
+company:
+  name: Machinify
+  focus: Healthcare payment intelligence platform for health plans
+position:
+  title: Senior Data Engineer - Analytics
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Data Engineer (Analytics) you own the layer where messy operational data becomes a number a business leader will act on. You’ll sit with the people
+  - '- Model noisy healthcare operational data into certified dimensional models across our Databricks bronze → silver → gold architecture in dbt and SQL. Our'
+  - '- Own metric definitions. One measure, one definition, one place, documented so a non-engineer can read it. Today a single operating metric can be re-derived in'
+  - '- Own orchestration for what you build. dbt Cloud job design, Airflow DAGs, scheduling, dependency ordering, dependable incremental runs.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Certified dimensional models, governed metric definitions, and Power BI reporting
+  consumer: Finance, operations, client-facing teams and business leaders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Model noisy healthcare operational data into certified dimensional models across our Databricks bronze → silver → gold architecture in dbt and SQL. Our'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Model noisy healthcare operational data into certified dimensional models across our Databricks bronze → silver → gold architecture in dbt and SQL. Our'
+  - tag: quality_and_reliability
+    evidence: '- Own observability for your models. Freshness and latency detection, statistical anomaly detection, and value-drift monitoring, plus the data tests, regression'
+  - tag: ai_assisted_coding
+    evidence: '- Working alongside AI coding agents and reviewing what they produce against a contract you wrote.'
+  duties:
+  - action: run discovery
+    object: business stakeholder requirements
+    evidence: '- Run discovery with business stakeholders. Find the real need behind the request and turn it into acceptance criteria you can build against.'
+  - action: model
+    object: healthcare operational data into dimensional models
+    evidence: '- Model noisy healthcare operational data into certified dimensional models across our Databricks bronze → silver → gold architecture in dbt and SQL. Our'
+  - action: own
+    object: governed metric definitions
+    evidence: '- Own metric definitions. One measure, one definition, one place, documented so a non-engineer can read it. Today a single operating metric can be re-derived in'
+  - action: build
+    object: Power BI semantic models and dashboards
+    evidence: '- Build and own the visualization layer. Power BI semantic models, dashboards, and paginated reports, including refresh health and semantic-model currency. We'
+  - action: own
+    object: model observability and data tests
+    evidence: '- Own observability for your models. Freshness and latency detection, statistical anomaly detection, and value-drift monitoring, plus the data tests, regression'
+  - action: own
+    object: dbt and Airflow orchestration
+    evidence: '- Own orchestration for what you build. dbt Cloud job design, Airflow DAGs, scheduling, dependency ordering, dependable incremental runs.'
+  - action: write
+    object: design docs and model documentation
+    evidence: '- Write it down. Design documents, model documentation, a CI-enforced knowledge base, and business-readable handoff packets, so whoever inherits your work'
+  - action: automate
+    object: recurring AI-assisted workflows
+    evidence: '- Automate the recurring work. We codify repeating work into repeatable, testable, AI-assisted workflows instead of checklists in someone’s notes. You should be'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong dimensional modeling instincts. You spot a grain mismatch in someone else’s model before you run it.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Model noisy healthcare operational data into certified dimensional models across our Databricks bronze → silver → gold architecture in dbt and SQL. Our'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Production dbt: models, tests, macros, exposures, documentation, and CI. You have opinions about project structure and can defend them.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own orchestration for what you build. dbt Cloud job design, Airflow DAGs, scheduling, dependency ordering, dependable incremental runs.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong dimensional modeling instincts. You spot a grain mismatch in someone else’s model before you run it.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on with a cloud lakehouse or warehouse. Databricks and Spark SQL preferred; Snowflake, BigQuery, or Redshift transfer well.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on with a cloud lakehouse or warehouse. Databricks and Spark SQL preferred; Snowflake, BigQuery, or Redshift transfer well.'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on with a cloud lakehouse or warehouse. Databricks and Spark SQL preferred; Snowflake, BigQuery, or Redshift transfer well.'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on with a cloud lakehouse or warehouse. Databricks and Spark SQL preferred; Snowflake, BigQuery, or Redshift transfer well.'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on with a cloud lakehouse or warehouse. Databricks and Spark SQL preferred; Snowflake, BigQuery, or Redshift transfer well.'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Real visualization talent. You’ve owned a BI semantic layer and the reports on top of it, not just the tables underneath. Power BI and DAX strongly preferred;'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and own the visualization layer. Power BI semantic models, dashboards, and paginated reports, including refresh health and semantic-model currency. We'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Looker/LookML, Tableau, MetricFlow, or Cube are credible substitutes. Bring dashboards you designed and be ready to say what you left out.
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Looker/LookML, Tableau, MetricFlow, or Cube are credible substitutes. Bring dashboards you designed and be ready to say what you left out.
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Own orchestration for what you build. dbt Cloud job design, Airflow DAGs, scheduling, dependency ordering, dependable incremental runs.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python where it’s genuinely the right tool (API calls, file parsing, statistics, report generation), and the judgment to reach for SQL where it isn’t.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git and pull-request discipline as normal practice rather than overhead.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git and pull-request discipline as normal practice rather than overhead.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Data contracts, schema enforcement, or ODCS-style governance; quality gating in CI.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own observability for your models. Freshness and latency detection, statistical anomaly detection, and value-drift monitoring, plus the data tests, regression'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Data contracts, schema enforcement, or ODCS-style governance; quality gating in CI.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Databricks Unity Catalog, lineage, and cost/DBU accountability.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Data contracts, schema enforcement, or ODCS-style governance; quality gating in CI.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer - Analytics
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 6+ years across analytics engineering, BI engineering, data engineering, or business analysis, with production ownership of the models and metrics you built.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11341537'
+  url: https://builtin.com/job/senior-data-engineer-analytics/11341537
+  scraped_date: '2026-12-05'
+  raw_file: 11341537_Machinify_Senior_Data_Engineer_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T23:32:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c837baf8bed7812b7fdeefc5dd1050a88544b5ccd86f9c4a75cd010c0183ab49
+  extracted_at: '2026-12-05T12:55:22Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

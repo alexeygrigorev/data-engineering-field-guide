@@ -1,0 +1,105 @@
+company:
+  name: Oddball
+  focus: Software for the federal space, here Medicare claims data modernization
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a Senior Data Engineer to join our CMS team, building and reconciling the data pipelines that move Medicare claims data between legacy systems
+  - '- Design and build pipelines that move claims and beneficiary data between legacy sources and the new platform'
+  - '- Set patterns for data mapping, transformation, and reconciliation'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Pipelines moving Medicare claims data from legacy systems to a modern platform
+  consumer: CMS team and downstream users of the modern claims platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design and build pipelines that move claims and beneficiary data between legacy sources and the new platform'
+  - tag: migration
+    evidence: We’re looking for a Senior Data Engineer to join our CMS team, building and reconciling the data pipelines that move Medicare claims data between legacy systems
+  - tag: quality_and_reliability
+    evidence: '- Build data quality checks and monitoring into every pipeline'
+  duties:
+  - action: design and build
+    object: claims data pipelines between legacy and new platform
+    evidence: '- Design and build pipelines that move claims and beneficiary data between legacy sources and the new platform'
+  - action: set patterns for
+    object: data mapping, transformation and reconciliation
+    evidence: '- Set patterns for data mapping, transformation, and reconciliation'
+  - action: verify
+    object: source-target completeness and accuracy
+    evidence: '- Confirm source and target data match in completeness and accuracy'
+  - action: build
+    object: data quality checks and monitoring
+    evidence: '- Build data quality checks and monitoring into every pipeline'
+  - action: troubleshoot
+    object: pipeline and performance problems
+    evidence: '- Troubleshoot hard pipeline and performance problems'
+  - action: mentor
+    object: mid and junior data engineers
+    evidence: '- Mentor mid and junior data engineers and review their work'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Strong experience building production data pipelines in cloud environments, ideally AWS'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design and build pipelines that move claims and beneficiary data between legacy sources and the new platform'
+      alternative_group: null
+  - name: X12 837/835 claims formats
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with X12 837/835 claims formats is a plus'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor''s Degree'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12406098'
+  url: https://builtin.com/job/senior-data-engineer/12406098
+  scraped_date: '2026-12-05'
+  raw_file: 12406098_Oddball_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-22'
+  valid_through: '2026-12-22T10:10:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e6dd9f65ec0efe925c793f6219524f26280d442e9eed544bf2ede80d8c81266a
+  extracted_at: '2026-12-05T13:15:29Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

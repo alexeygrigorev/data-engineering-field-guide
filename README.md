@@ -1,6 +1,6 @@
 # Data Engineering Field Guide
 
-I found 324 data engineering ads with an end date on or after December 5, 2026. Python and SQL each appeared as a requirement in 186 of them. The ads came from New York, London, Berlin and Amsterdam.
+I pulled job ads from Built In in New York, London, Berlin and Amsterdam on December 5, 2026. After removing copies and short descriptions, I had 1,216 ads to work with. Of the 486 with a listed end date that day or later, 408 were for data engineering work. SQL was a standalone requirement in 279 of them.
 
 ## The Data Engineer Role
 

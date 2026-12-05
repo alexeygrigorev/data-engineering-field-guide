@@ -1,0 +1,186 @@
+company:
+  name: Microsoft
+  focus: Software and cloud services company
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Data platform engineering: Design, build and maintain scalable, reliable data pipelines and data models'
+  - Lead the move of existing data assets from Synapse to Fabric, owning roadmap and cutover execution
+  - Own data quality, monitoring, alerting and production support for critical datasets
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, data models and semantic models powering Power BI reporting for sales and finance
+  consumer: Finance, business stakeholders and leaders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build and maintain scalable, reliable data pipelines and data models with Microsoft Fabric
+  - tag: modeling_and_metrics
+    evidence: Design semantic models and write efficient DAX measures and queries
+  - tag: warehousing_and_lakehouse
+    evidence: Microsoft Fabric, Azure Synapse, Azure Data Lake and related Azure data services
+  - tag: quality_and_reliability
+    evidence: Own data quality, monitoring, alerting and production support for critical datasets
+  - tag: migration
+    evidence: Lead the move of existing data assets from Synapse to Fabric
+  - tag: governance_and_security
+    evidence: Deliver solutions across Azure Government and Microsoft Corp environments while meeting security, compliance, and data-handling
+  - tag: ai_ml_data
+    evidence: Apply practical AI, Copilot, and automation to simplify data processes
+  duties:
+  - action: build and maintain
+    object: data pipelines and data models
+    evidence: Design, build and maintain scalable, reliable data pipelines and data models with Microsoft Fabric, Azure Synapse, Azure Data Lake
+  - action: lead
+    object: Synapse to Fabric migration
+    evidence: Lead the move of existing data assets from Synapse to Fabric, owning roadmap and cutover execution
+  - action: design
+    object: semantic models and DAX measures
+    evidence: Design semantic models and write efficient DAX measures and queries that power intuitive Power BI dashboards
+  - action: implement
+    object: billing and consumption business logic
+    evidence: Implement and validate business logic for billing, consumption, support, and allocations
+  - action: own
+    object: data quality and production support
+    evidence: Own data quality, monitoring, alerting and production support for critical datasets, and drive issues to root cause
+  - action: gather
+    object: business requirements and UAT
+    evidence: Work with business stakeholders to gather requirements, support UAT, resolve findings and get sign-off
+  - action: apply
+    object: AI and automation to data processes
+    evidence: Apply practical AI, Copilot, and automation to simplify data processes, reduce manual effort
+  - action: deliver
+    object: secure Azure Government solutions
+    evidence: Deliver solutions across Azure Government and Microsoft Corp environments while meeting security, compliance, and data-handling
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: using SQL and Python/PySpark
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with SQL and building production data pipelines
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: using SQL and Python/PySpark
+      alternative_group: null
+    - context: preferred
+      evidence: Proficiency in Python or PySpark
+      alternative_group: alt1
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: using SQL and Python/PySpark
+      alternative_group: null
+    - context: preferred
+      evidence: Proficiency in Python or PySpark
+      alternative_group: alt2
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: with Microsoft Fabric, Azure Synapse, Azure Data Lake
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines, Notebooks)
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: with Microsoft Fabric, Azure Synapse, Azure Data Lake
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Azure Synapse (SQL pools, Spark pools, pipelines)
+      alternative_group: null
+  - name: Azure Data Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: with Microsoft Fabric, Azure Synapse, Azure Data Lake
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Deliver solutions across Azure Government and Microsoft Corp environments
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: that power intuitive Power BI dashboards
+      alternative_group: null
+  - name: DAX
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: write efficient DAX measures and queries
+      alternative_group: null
+    - context: preferred
+      evidence: DAX skills, including writing and optimizing measures and queries for Power BI semantic models
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience in business analytics, data science, software development, data modeling, or data engineering
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with CI/CD, source control and DevOps practices for data solutions
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Master's Degree in Computer Science, Math, Software Engineering, Computer Engineering, or related field AND 3+ years experience in business analytics, data
+  - min_years: 4
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Bachelor's Degree in Computer Science, Math, Software Engineering, Computer Engineering, or related field AND 4+ years experience in business analytics
+  education:
+    degree: master
+    requirement: required
+    experience_accepted_instead: true
+    evidence: related field AND 4+ years experience in business analytics, data science, software development, data modeling, or data engineering OR equivalent experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12490906'
+  url: https://builtin.com/job/senior-data-engineer/12490906
+  scraped_date: '2026-12-05'
+  raw_file: 12490906_Microsoft_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T04:32:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  - Redmond, Washington, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1c7cf1124005d42c2b36cf7385d6bd33c50fffeb56fc43f3b885583099ce1beb
+  extracted_at: '2026-12-05T13:18:10Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

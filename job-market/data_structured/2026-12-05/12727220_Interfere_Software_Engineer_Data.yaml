@@ -1,0 +1,139 @@
+company:
+  name: Interfere
+  focus: Product-quality platform detecting user-facing failures in real time
+position:
+  title: Software Engineer, Data
+  role_type: data_engineering
+  role_evidence:
+  - You'll own the data backbone of Interfere. Every signal the product reasons about (events, traces, logs, runtime behavior, code, session data) flows through
+  - fast, and affordable at scale. That's your job. You'll work close to the AI/ML and product teams, designing the pipelines, schemas, and storage everything else
+  - High-throughput ingestion that handles billions of product events without dropping data, slowing down, or melting the infra bill
+  - Real-time stream processing for detection and diagnosis, where the work has to be correct and low-latency at the same time
+  family: shared_data_platform
+  support_activity: null
+  primary_output: High-throughput ingestion, stream processing, storage and retrieval infrastructure powering the product
+  consumer: AI/ML and product teams, agents and models, engineers, PMs
+  tags:
+  - tag: ingestion_and_integration
+    evidence: High-throughput ingestion that handles billions of product events without dropping data, slowing down, or melting the infra bill
+  - tag: streaming
+    evidence: Real-time stream processing for detection and diagnosis, where the work has to be correct and low-latency at the same time
+  - tag: warehousing_and_lakehouse
+    evidence: Storage and query systems (ClickHouse; columnar, time-series, vector, whatever the problem calls for) that stay fast as customer data grows by orders of
+  - tag: modeling_and_metrics
+    evidence: Schema, taxonomy, and data-quality systems that hold up as event shapes evolve and new product surfaces appear
+  - tag: quality_and_reliability
+    evidence: The cost, observability, and reliability layer for our own data systems, because observability for our customers starts with observability of ourselves
+  - tag: ai_ml_data
+    evidence: The indexing and retrieval infrastructure that lets agents and models find the right context at the moment they need it
+  duties:
+  - action: build
+    object: high-throughput event ingestion
+    evidence: High-throughput ingestion that handles billions of product events without dropping data, slowing down, or melting the infra bill
+  - action: build
+    object: real-time stream processing
+    evidence: Real-time stream processing for detection and diagnosis, where the work has to be correct and low-latency at the same time
+  - action: build
+    object: storage and query systems
+    evidence: Storage and query systems (ClickHouse; columnar, time-series, vector, whatever the problem calls for) that stay fast as customer data grows by orders of
+  - action: build
+    object: indexing and retrieval infrastructure
+    evidence: The indexing and retrieval infrastructure that lets agents and models find the right context at the moment they need it
+  - action: design
+    object: schemas, taxonomies and data-quality systems
+    evidence: Schema, taxonomy, and data-quality systems that hold up as event shapes evolve and new product surfaces appear
+  - action: build
+    object: cost and observability layer
+    evidence: The cost, observability, and reliability layer for our own data systems, because observability for our customers starts with observability of ourselves
+  - action: make
+    object: early architectural decisions
+    evidence: 'sits on, and making the early architectural decisions the next ten engineers will inherit. Concretely, this looks like building:'
+  skills:
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Storage and query systems (ClickHouse; columnar, time-series, vector, whatever the problem calls for) that stay fast as customer data grows by orders of
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Deep experience with high-throughput streaming or stream-processing systems (Kafka, Flink, Kinesis, Materialize)
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Deep experience with high-throughput streaming or stream-processing systems (Kafka, Flink, Kinesis, Materialize)
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Fluent in Go, Rust, Python, TypeScript, or whichever tool the throughput actually demands. We hire for how you reason about data systems, not for a specific
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Fluent in Go, Rust, Python, TypeScript, or whichever tool the throughput actually demands. We hire for how you reason about data systems, not for a specific
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Fluent in Go, Rust, Python, TypeScript, or whichever tool the throughput actually demands. We hire for how you reason about data systems, not for a specific
+      alternative_group: alt3
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Fluent in Go, Rust, Python, TypeScript, or whichever tool the throughput actually demands. We hire for how you reason about data systems, not for a specific
+      alternative_group: alt4
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Schema, taxonomy, and data-quality systems that hold up as event shapes evolve and new product surfaces appear
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: The cost, observability, and reliability layer for our own data systems, because observability for our customers starts with observability of ourselves
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12727220'
+  url: https://builtin.com/job/software-engineer-data/12727220
+  scraped_date: '2026-12-05'
+  raw_file: 12727220_Interfere_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T01:42:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2a8280961c335e17f31605d905b825665664cf392a42a6d1e7ad92735d63da10
+  extracted_at: '2026-12-05T13:21:15Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

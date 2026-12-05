@@ -1,0 +1,262 @@
+company:
+  name: WellBe Senior Medical
+  focus: healthcare and health plan services for seniors
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and develop ELT pipelines and transformations for publication of scalable warehouse integrations to be used for higher level analytics.
+  - Develop and implement data models to support analytical solutions, ensuring scalability, efficiency, and accuracy.
+  - You will supervise a team of Data Engineers, Data Integration Specialists and Data Analysts to build scalable, robust analytics systems
+  family: data_delivery
+  support_activity: null
+  primary_output: ELT pipelines, warehouse data models, and analytics systems for business insights
+  consumer: data scientists, business analysts, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Experience building API data ingestion pipeline using Python in cloud service required.
+  - tag: modeling_and_metrics
+    evidence: Develop and implement data models to support analytical solutions, ensuring scalability, efficiency, and accuracy.
+  - tag: warehousing_and_lakehouse
+    evidence: Monitor usage and performance of warehouse resources and implement creative solutions for improving performance and reducing costs
+  - tag: quality_and_reliability
+    evidence: Implement processes to monitor and improve data quality through regular data cleansing, validation, and enrichment activities.
+  - tag: governance_and_security
+    evidence: Experience implementing best practices for data governance and ensuring data security and compliance.
+  - tag: ai_ml_data
+    evidence: Work closely with data scientists, business analysts, and stakeholders to understand business requirements and translate them into analytical solutions.
+  duties:
+  - action: develop
+    object: ELT pipelines and warehouse transformations
+    evidence: Design and develop ELT pipelines and transformations for publication of scalable warehouse integrations to be used for higher level analytics.
+  - action: implement
+    object: data models for analytics
+    evidence: Develop and implement data models to support analytical solutions, ensuring scalability, efficiency, and accuracy.
+  - action: build
+    object: API ingestion pipelines
+    evidence: Experience building API data ingestion pipeline using Python in cloud service required.
+  - action: monitor
+    object: warehouse performance and costs
+    evidence: Monitor usage and performance of warehouse resources and implement creative solutions for improving performance and reducing costs of said resources
+  - action: improve
+    object: data quality processes
+    evidence: Implement processes to monitor and improve data quality through regular data cleansing, validation, and enrichment activities.
+  - action: evaluate
+    object: data integration technologies
+    evidence: Evaluate and implement data integration technologies and tools to ensure seamless data flow and interoperability.
+  - action: create
+    object: data quality framework
+    evidence: Work closely with analytics teams to define data requirements and create a data quality framework that supports advanced analytics, reporting, and visualization.
+  - action: lead
+    object: team of data professionals
+    evidence: Lead and mentor a team of data professionals, providing guidance, performance evaluations, and professional development opportunities.
+  - action: define
+    object: data pipeline strategy
+    evidence: Collaborate with senior management to define and execute the company's data pipeline strategy, aligning it with business objectives and ensuring data governance principles are followed.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Fluency in SQL, DBT and Snowflake.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience building API data ingestion pipeline using Python in cloud service required.
+      alternative_group: null
+    - context: preferred
+      evidence: Some development experience in at least one scripting language (Python, R, etc.) is a plus.
+      alternative_group: alt1
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Some development experience in at least one scripting language (Python, R, etc.) is a plus.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Snowflake data processing with Tasks and Procedures, DBT and GIT experience required.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Snowflake data processing with Tasks and Procedures, DBT and GIT experience required.
+      alternative_group: null
+  - name: Snowpipe
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in using data processing frameworks (e.g., Snowpipe, Fivetran), databases (e.g. Snowflake, MSSQL) and GCP cloud.
+      alternative_group: null
+  - name: MSSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency in using data processing frameworks (e.g., Snowpipe, Fivetran), databases (e.g. Snowflake, MSSQL) and GCP cloud.
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proficiency in using data processing frameworks (e.g., Snowpipe, Fivetran), databases (e.g. Snowflake, MSSQL) and GCP cloud.
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: alt2
+  - name: Talend
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: alt2
+  - name: DataFlow
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: alt2
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: alt2
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building pipelines in Azure Data Factory required.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design and develop ELT pipelines and transformations for publication of scalable warehouse integrations
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in using data processing frameworks (e.g., Snowpipe, Fivetran), databases (e.g. Snowflake, MSSQL) and GCP cloud.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building pipelines in Azure Data Factory required.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with ETL tool such as SSIS, Talend, DataFlow, or AWS Glue required.
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Snowflake data processing with Tasks and Procedures, DBT and GIT experience required.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with CI/CD Terraform or DevOps required.
+      alternative_group: alt3
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with CI/CD Terraform or DevOps required.
+      alternative_group: alt3
+  - name: DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with CI/CD Terraform or DevOps required.
+      alternative_group: alt3
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Experience implementing best practices for data governance and ensuring data security and compliance.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement processes to monitor and improve data quality through regular data cleansing, validation, and enrichment activities.
+      alternative_group: null
+  - name: machine learning
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Knowledge of machine learning concepts and algorithms is a plus.
+      alternative_group: null
+  - name: visual analytics tools
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of Enterprise Reporting and Analysis tools, SQL, and visual analytic applications.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in data and analytic engineering, with a track record of progressively increasing responsibilities.
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: health care and health plan data analysis
+    requirement: preferred
+    evidence: 3 years of experience in health care and health plan data analysis experience preferred.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's or advanced degree in Computer Science, Information Management, Data Science, or a related field. Master's degree preferred.
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11100330'
+  url: https://builtin.com/job/senior-data-engineer/11100330
+  scraped_date: '2026-12-05'
+  raw_file: 11100330_WellBe_Senior_Medical_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-10'
+  valid_through: '2026-10-10T10:58:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 16cbc4601ee03282f92a3ccfdc84cb7db677ad758d96eb09a98867d8ede32cfa
+  extracted_at: '2026-12-05T12:45:23Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

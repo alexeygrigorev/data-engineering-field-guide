@@ -1,0 +1,173 @@
+company:
+  name: Talkspace
+  focus: Online therapy and mental health telehealth services
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - lead the design and development of scalable, high-performance data architectures and models for both batch and streaming data processing
+  - Own, enhance, and evolve critical datasets, including high-leverage streaming and batch data pipelines
+  - Develop and maintain MLOps pipelines that automate the deployment, monitoring, and management of machine learning models in production.
+  family: data_delivery
+  support_activity: null
+  primary_output: Batch and streaming data pipelines, warehouse models, and MLOps pipelines
+  consumer: Data science team and cross-functional business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Oversee complex data extraction, transformation, and loading (ETL/ELT) processes from diverse sources
+  - tag: modeling_and_metrics
+    evidence: strong expertise in data warehouse design and dimensional modeling
+  - tag: warehousing_and_lakehouse
+    evidence: Proven experience in designing, building, and optimizing data warehouses (Redshift)
+  - tag: streaming
+    evidence: support both batch and streaming data processing
+  - tag: ai_ml_data
+    evidence: Develop and maintain MLOps pipelines that automate the deployment, monitoring, and management of machine learning models
+  - tag: quality_and_reliability
+    evidence: Spearhead the administration, tuning, and optimization of database systems to ensure robust performance, reliability, and scalability
+  duties:
+  - action: lead design of
+    object: batch and streaming data architectures and models
+    evidence: Lead the design, development, and maintenance of scalable and high-performance data architectures and models that support both batch and streaming data processing.
+  - action: define and drive
+    object: data engineering roadmap
+    evidence: Define and drive the execution of a strategic Data Engineering Roadmap that unlocks the full potential of the organization's data assets
+  - action: own and evolve
+    object: critical datasets and pipelines
+    evidence: Own, enhance, and evolve critical datasets, including high-leverage streaming and batch data pipelines
+  - action: oversee
+    object: ETL/ELT processes
+    evidence: Oversee complex data extraction, transformation, and loading (ETL/ELT) processes from diverse sources
+  - action: optimize
+    object: database systems
+    evidence: Spearhead the administration, tuning, and optimization of database systems to ensure robust performance, reliability, and scalability
+  - action: improve
+    object: data engineering workflows
+    evidence: Lead efforts to identify inefficiencies and potential areas for optimization in current data engineering processes, workflows, and technologies.
+  - action: build
+    object: MLOps pipelines
+    evidence: Develop and maintain MLOps pipelines that automate the deployment, monitoring, and management of machine learning models in production.
+  - action: manage
+    object: Looker reporting and visualization tools
+    evidence: Demonstrated experience in managing Google Looker.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: manipulating and managing large datasets using Python, AWS, and SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: manipulating and managing large datasets using Python, AWS, and SQL
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: manipulating and managing large datasets using Python, AWS, and SQL
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proven experience in designing, building, and optimizing data warehouses (Redshift)
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: strong expertise in data warehouse design and dimensional modeling
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Extensive experience with ETL/ELT processes and tools
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Extensive experience with ETL/ELT processes and tools
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: particularly Airflow and DBT, for orchestrating complex data pipelines
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with Circle CI / Airflow or similar tools.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: particularly Airflow and DBT, for orchestrating complex data pipelines
+      alternative_group: null
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in Infrastructure as Code tool AWS CDK for managing cloud infrastructure and automating deployments.
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Demonstrated experience in managing Google Looker.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Circle CI / Airflow or similar tools.
+      alternative_group: alt1
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain MLOps pipelines that automate the deployment, monitoring, and management of machine learning models in production.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: 6
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4-6 years of experience in data engineering or related roles
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: BA/BS in Computer Science, Data Engineering, or a related field, or equivalent professional experience. Advanced degree preferred.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8795607'
+  url: https://builtin.com/job/senior-data-engineer/8795607
+  scraped_date: '2026-12-05'
+  raw_file: 8795607_Talkspace_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T00:19:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 31605b6e4a40f58329f7d85e7d4c7aa18879b7d3bd7ef1ee2a8c8cd0e14fef8b
+  extracted_at: '2026-12-05T12:19:11Z'
+  attempts: 1

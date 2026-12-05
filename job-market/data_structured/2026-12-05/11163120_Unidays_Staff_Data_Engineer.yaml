@@ -1,0 +1,210 @@
+company:
+  name: Unidays
+  focus: global student verification platform connecting brands with students
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the technical design and implementation approach for data pipelines, warehouse models, and transformations
+  - Act as the day-to-day technical owner of the data warehouse (BAU)
+  - Lead technical input into the data warehouse rebuild and future evolution
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable data pipelines, warehouse models and data platform standards
+  consumer: analytics, reporting and data science teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Act as the day-to-day technical owner of the data warehouse (BAU)
+  - tag: modeling_and_metrics
+    evidence: Define and evolve data modelling standards (e.g. star schema, incremental models, partitioning strategies)
+  - tag: quality_and_reliability
+    evidence: Lead implementation of data quality checks and monitoring frameworks
+  - tag: ai_ml_data
+    evidence: Data Science / ML
+  - tag: governance_and_security
+    evidence: Knowledge of data governance, lineage, and quality monitoring practices.
+  duties:
+  - action: own
+    object: technical design of pipelines and warehouse models
+    evidence: Own the technical design and implementation approach for data pipelines, warehouse models, and transformations
+  - action: define
+    object: data modelling standards
+    evidence: Define and evolve data modelling standards (e.g. star schema, incremental models, partitioning strategies)
+  - action: own
+    object: day-to-day data warehouse operations
+    evidence: Act as the day-to-day technical owner of the data warehouse (BAU)
+  - action: review
+    object: team technical designs and code
+    evidence: Review and approve technical designs and code across the team
+  - action: lead
+    object: data quality checks and monitoring frameworks
+    evidence: Lead implementation of data quality checks and monitoring frameworks
+  - action: support
+    object: root cause analysis of data incidents
+    evidence: Support root cause analysis and resolution of data incidents
+  - action: mentor
+    object: engineers and senior engineers
+    evidence: Provide hands-on technical guidance to engineers and senior engineers
+  - action: translate
+    object: business requirements into engineering solutions
+    evidence: Translate business and analytical requirements into scalable engineering solutions
+  - action: lead
+    object: data warehouse rebuild technical input
+    evidence: Lead technical input into the data warehouse rebuild and future evolution
+  - action: enforce
+    object: engineering standards and CI/CD practices
+    evidence: Define and enforce engineering standards, patterns, and reusable components
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL and modern ELT tools (e.g. dbt or equivalent)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL and modern ELT tools (e.g. dbt or equivalent)
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep expertise in SQL and modern ELT tools (e.g. dbt or equivalent)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Talend Data Integration (or similar ETL platform)
+      alternative_group: alt1
+  - name: Talend
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Talend Data Integration (or similar ETL platform)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Experience working with cloud data platforms (AWS preferred: Redshift, S3, Athena, etc.)'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Experience working with cloud data platforms (AWS preferred: Redshift, S3, Athena, etc.)'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: 'Experience working with cloud data platforms (AWS preferred: Redshift, S3, Athena, etc.)'
+      alternative_group: null
+  - name: Amazon Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Experience working with cloud data platforms (AWS preferred: Redshift, S3, Athena, etc.)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience implementing CI/CD and version-controlled workflows
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong experience with Linux and or Unix command line including Bash/Shell scripting
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Knowledge and experience of Airflow, Fivetran and Google Big Query
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Knowledge and experience of Airflow, Fivetran and Google Big Query
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Knowledge and experience of Airflow, Fivetran and Google Big Query
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with data quality, lineage, and monitoring practices
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Knowledge of data governance, lineage, and quality monitoring practices.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Detail: SQL, dbt, Python, orchestration, CI/CD.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Define and evolve data modelling standards (e.g. star schema, incremental models, partitioning strategies)
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Tableau Desktop/Server (or similar reporting system)
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Drive improvements in performance, reliability, and observability
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: BSc Computer Science (or equivalent)
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11163120'
+  url: https://builtin.com/job/lead-data-engineer/11163120
+  scraped_date: '2026-12-05'
+  raw_file: 11163120_Unidays_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-14'
+  valid_through: '2026-10-14T16:35:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c08fe52d29c0f9f4d2e9f8e88813fb087bd38b649e4e437d6f650a9acd910bc2
+  extracted_at: '2026-12-05T12:45:56Z'
+  attempts: 1

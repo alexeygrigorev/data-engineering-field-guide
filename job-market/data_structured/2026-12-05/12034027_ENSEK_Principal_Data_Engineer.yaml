@@ -1,0 +1,166 @@
+company:
+  name: ENSEK
+  focus: Cloud-native SaaS software for energy retailers
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the technical vision, architecture and roadmap for ENSEK's data ecosystem, supporting our domain-driven architecture and ongoing platform decomposition.
+  - Shape ENSEK's self-service data platform by creating golden paths that simplify adoption across engineering teams.
+  - Define and implement standards for CI/CD, data quality, observability, lineage, metadata management and cost attribution.
+  - Provide hands-on technical leadership on the most complex engineering challenges.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Self-service data platform, standards and architecture for the data ecosystem
+  consumer: Domain engineering teams, internal decision makers, customers and partners
+  tags:
+  - tag: self_service_platform
+    evidence: Shape ENSEK's self-service data platform by creating golden paths that simplify adoption across engineering teams.
+  - tag: governance_and_security
+    evidence: Establish standards for event-driven data architectures, schema governance, data lifecycle management and data product ownership.
+  - tag: quality_and_reliability
+    evidence: Define and implement standards for CI/CD, data quality, observability, lineage, metadata management and cost attribution.
+  - tag: streaming
+    evidence: Establish standards for event-driven data architectures, schema governance, data lifecycle management and data product ownership.
+  - tag: warehousing_and_lakehouse
+    evidence: Design secure and scalable mechanisms for sharing data with customers and partners through APIs, event streams, open table formats and emerging AI-driven access
+  - tag: ai_ml_data
+    evidence: enabling domain teams to take ownership of trustworthy, discoverable, and governed data products that power internal decision making, customer-facing solutions,
+  duties:
+  - action: own
+    object: data ecosystem architecture and roadmap
+    evidence: Own the technical vision, architecture and roadmap for ENSEK's data ecosystem, supporting our domain-driven architecture and ongoing platform decomposition.
+  - action: lead
+    object: data mesh adoption
+    evidence: Lead the introduction of a pragmatic data mesh approach, enabling teams to produce, govern and consume data products consistently across the organisation.
+  - action: define
+    object: event-driven and schema governance standards
+    evidence: Establish standards for event-driven data architectures, schema governance, data lifecycle management and data product ownership.
+  - action: build
+    object: self-service platform golden paths
+    evidence: Shape ENSEK's self-service data platform by creating golden paths that simplify adoption across engineering teams.
+  - action: set
+    object: CI/CD, data quality and observability standards
+    evidence: Define and implement standards for CI/CD, data quality, observability, lineage, metadata management and cost attribution.
+  - action: design
+    object: secure external data sharing mechanisms
+    evidence: Design secure and scalable mechanisms for sharing data with customers and partners through APIs, event streams, open table formats and emerging AI-driven access
+  - action: mentor
+    object: staff and senior engineers
+    evidence: Mentor and develop Staff and Senior Engineers while helping to grow a strong data engineering community of practice across ENSEK.
+  - action: author
+    object: architecture decision records
+    evidence: Drive key architectural decisions through technical leadership and Architecture Decision Records (ADRs).
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong software engineering fundamentals, including programming, distributed systems and SQL.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Deep expertise designing and operating modern data platforms and lakehouse architectures on a major cloud provider, ideally AWS.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience with event-driven architectures, event streaming platforms and schema governance technologies such as Kafka, Kinesis, Schema Registry and
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience with event-driven architectures, event streaming platforms and schema governance technologies such as Kafka, Kinesis, Schema Registry and
+      alternative_group: alt1
+  - name: Schema Registry
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience with event-driven architectures, event streaming platforms and schema governance technologies such as Kafka, Kinesis, Schema Registry and
+      alternative_group: alt1
+  - name: Avro
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: Avro.
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: Experience sharing data externally through open and portable technologies such as Apache Iceberg or similar open table formats.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define and implement standards for CI/CD, data quality, observability, lineage, metadata management and cost attribution.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong knowledge of data contracts, metadata management, cataloguing, data lineage and data quality frameworks.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong knowledge of data contracts, metadata management, cataloguing, data lineage and data quality frameworks.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong knowledge of data contracts, metadata management, cataloguing, data lineage and data quality frameworks.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define and implement standards for CI/CD, data quality, observability, lineage, metadata management and cost attribution.
+      alternative_group: null
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with MLOps and AI-driven product development.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Experience operating at Principal Engineer, Staff Engineer or equivalent technical leadership level.
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12034027'
+  url: https://builtin.com/job/principal-data-engineer/12034027
+  scraped_date: '2026-12-05'
+  raw_file: 12034027_ENSEK_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T16:07:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a79760ac6bdce156fe743fc00e1461110ba316a019d67eea5f2947910df2d450
+  extracted_at: '2026-12-05T13:07:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,150 @@
+company:
+  name: Link Logistics
+  focus: last-mile logistics warehouse real estate operator
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build ETL/ELT workflows that ingest, normalize, and enrich large-scale internal and third-party datasets
+  - you'll design the pipelines that bring disparate real estate data to life
+  - Develop and maintain APIs and services that expose ML outputs and structured data to front-end applications
+  family: data_delivery
+  support_activity: null
+  primary_output: ML-powered analytics pipelines, knowledge graph retrieval systems, and backend APIs
+  consumer: investment analysts and asset managers
+  tags:
+  - tag: ai_ml_data
+    evidence: Build retrieval pipelines (RAG, hybrid search, structured queries) that give LLMs accurate, contextually rich grounding
+  - tag: ingestion_and_integration
+    evidence: Build ETL/ELT workflows that ingest, normalize, and enrich large-scale internal and third-party datasets
+  - tag: quality_and_reliability
+    evidence: Every dataset should have a clear owner, update cadence, and quality SLA
+  - tag: operational_data_serving
+    evidence: Develop and maintain APIs and services that expose ML outputs and structured data to front-end applications
+  duties:
+  - action: design
+    object: knowledge graph data structures
+    evidence: Design graph-based data structures encoding relationships across markets, assets, tenants, and transactions
+  - action: build
+    object: RAG and hybrid search retrieval pipelines
+    evidence: Build retrieval pipelines (RAG, hybrid search, structured queries) that give LLMs accurate, contextually rich grounding
+  - action: develop
+    object: agentic LLM workflows
+    evidence: Develop rule-based and agentic LLM workflows that automate investment analytical tasks
+  - action: build
+    object: ETL/ELT data pipelines
+    evidence: Build ETL/ELT workflows that ingest, normalize, and enrich large-scale internal and third-party datasets
+  - action: own
+    object: prompt engineering and eval frameworks
+    evidence: Own prompt engineering, eval frameworks, and production reliability
+  - action: build
+    object: data lineage and provenance systems
+    evidence: lineage tracking from source to insight, confidence scoring on derived outputs
+  - action: maintain
+    object: backend APIs and services
+    evidence: Develop and maintain APIs and services that expose ML outputs and structured data to front-end applications
+  - action: collaborate
+    object: with investment and asset management teams
+    evidence: Work directly with investment and asset management teams to understand analytical needs and iterate quickly
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python skills; comfortable owning backend services and APIs end-to-end
+      alternative_group: null
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with knowledge graphs or graph databases (Neo4j or similar)
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficiency building data pipelines at scale (Spark, Databricks, or equivalent)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency building data pipelines at scale (Spark, Databricks, or equivalent)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build ETL/ELT workflows that ingest, normalize, and enrich large-scale internal and third-party datasets
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build ETL/ELT workflows that ingest, normalize, and enrich large-scale internal and third-party datasets
+      alternative_group: null
+  - name: REST APIs
+    group: other
+    mentions:
+    - context: required
+      evidence: Strong Python skills; comfortable owning backend services and APIs end-to-end
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: lineage tracking from source to insight, confidence scoring on derived outputs
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Every dataset should have a clear owner, update cadence, and quality SLA
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Hands-on experience shipping LLM-powered applications in production — RAG pipelines, prompt engineering, eval frameworks
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: ML engineering, backend engineering
+    requirement: required
+    evidence: 4+ years in ML engineering, backend engineering, or a role spanning both
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10759352'
+  url: https://builtin.com/job/data-engineer/10759352
+  scraped_date: '2026-12-05'
+  raw_file: 10759352_Link_Logistics_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T22:04:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e54d59309d01cb80e22b7765cb5bc4a2e27689741133dd51149ebf303fe1f800
+  extracted_at: '2026-12-05T12:38:55Z'
+  attempts: 3
+  normalization_notes:
+  - discarded fields outside the schema

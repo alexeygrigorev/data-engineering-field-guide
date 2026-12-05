@@ -1,0 +1,132 @@
+company:
+  name: Wealth
+  focus: Estate planning software platform for wealth management firms
+position:
+  title: Sr Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - dedicated Senior Data Engineer to own it.
+  - This is a true ownership role. You'll take responsibility for our AWS data infrastructure, our dbt project, our Redshift warehouse, and the pipelines and
+  - The data platform end to end. Our pipelines, Airflow environment, dbt, and Redshift warehouse are yours to design, operate, and improve.
+  - The path from messy source to clean warehouse. You'll bring data in from many sources, clean it, model it, and make it easy for others to use.
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Company data platform: pipelines, dbt models, and warehouse'
+  consumer: internal analysts, engineers, and executive stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: The path from messy source to clean warehouse. You'll bring data in from many sources, clean it, model it, and make it easy for others to use.
+  - tag: modeling_and_metrics
+    evidence: The path from messy source to clean warehouse. You'll bring data in from many sources, clean it, model it, and make it easy for others to use.
+  - tag: warehousing_and_lakehouse
+    evidence: This is a true ownership role. You'll take responsibility for our AWS data infrastructure, our dbt project, our Redshift warehouse, and the pipelines and
+  - tag: quality_and_reliability
+    evidence: Reliability and trust in the data. When a pipeline breaks or a number looks wrong, you're the person who finds the cause and makes sure it doesn't happen again.
+  - tag: ai_ml_data
+    evidence: Experience with document processing or AI/ML data pipelines
+  duties:
+  - action: own
+    object: data platform end to end
+    evidence: The data platform end to end. Our pipelines, Airflow environment, dbt, and Redshift warehouse are yours to design, operate, and improve.
+  - action: build
+    object: pipelines from sources to warehouse
+    evidence: The path from messy source to clean warehouse. You'll bring data in from many sources, clean it, model it, and make it easy for others to use.
+  - action: maintain
+    object: Airflow orchestration environment
+    evidence: The data platform end to end. Our pipelines, Airflow environment, dbt, and Redshift warehouse are yours to design, operate, and improve.
+  - action: operate
+    object: dbt project and Redshift warehouse
+    evidence: This is a true ownership role. You'll take responsibility for our AWS data infrastructure, our dbt project, our Redshift warehouse, and the pipelines and
+  - action: diagnose
+    object: pipeline failures and data issues
+    evidence: Reliability and trust in the data. When a pipeline breaks or a number looks wrong, you're the person who finds the cause and makes sure it doesn't happen again.
+  - action: decide
+    object: warehouse and data architecture choices
+    evidence: Our data architecture decisions. You'll weigh in on warehouse design, scalability, and cost, and write down why we chose what we chose.
+  - action: coordinate
+    object: upstream product data model changes
+    evidence: The bridge with Platform. You'll stay ahead of upstream data model changes and make sure data and analytics have a voice in major engineering decisions.
+  - action: migrate
+    object: pipelines onto Airflow
+    evidence: that answers it. We're in the middle of moving onto Airflow, so you'll help carry that through.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with Python used for data processing and pipeline work
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with Python used for data processing and pipeline work
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with dbt and with orchestrating production pipelines (Airflow or similar)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with dbt and with orchestrating production pipelines (Airflow or similar)
+      alternative_group: null
+    - context: preferred
+      evidence: Experience moving pipelines onto Airflow or a similar orchestrator
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of AWS and a cloud data warehouse (we use Redshift)
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Working knowledge of AWS and a cloud data warehouse (we use Redshift)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 4+ years in data engineering, analytics engineering, or a closely related role, including at least 2 years at a company operating at meaningful scale
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years in data engineering, analytics engineering, or a closely related role, including at least 2 years at a company operating at meaningful scale
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12186103'
+  url: https://builtin.com/job/sr-data-engineer/12186103
+  scraped_date: '2026-12-05'
+  raw_file: 12186103_Wealth_Sr_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T01:07:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - South Hams, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4dfe370658810d92a13311bf5027c66cbc336bb481b3b1519424b4aa5dc1598d
+  extracted_at: '2026-12-05T13:08:26Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

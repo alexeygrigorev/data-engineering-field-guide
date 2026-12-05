@@ -1,0 +1,165 @@
+company:
+  name: Copper River Family of Companies
+  focus: Government services and technology solutions supporting defense and federal missions
+position:
+  title: RICE Object Developer/Oracle Database Administrator (System Programmer)
+  role_type: data_engineering
+  role_evidence:
+  - The successful candidate will develop, modify, and maintain Reports, Interfaces, Conversions, and Extensions (RICE) objects while also performing Oracle
+  - '- Configure, administer, and maintain Oracle database environments supporting development, test, staging, and production systems.'
+  - '- Manage database imports, exports, migrations, and data transformation efforts.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: RICE objects and administered Oracle databases for the CAV AF system
+  consumer: Air Force logistics operations and government stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Support interface development and integration activities involving Oracle databases and external systems.'
+  - tag: migration
+    evidence: '- Manage database imports, exports, migrations, and data transformation efforts.'
+  - tag: modeling_and_metrics
+    evidence: '- Design and maintain logical and physical data models supporting application enhancements and business requirements.'
+  - tag: governance_and_security
+    evidence: '- Implement and maintain database security controls, user account administration, role-based access controls, and auditing mechanisms.'
+  - tag: quality_and_reliability
+    evidence: '- Monitor database performance and conduct tuning activities to optimize system efficiency and reliability.'
+  duties:
+  - action: develop
+    object: RICE objects
+    evidence: '- Develop and modify RICE objects to implement system updates, enhancements, interfaces, reports, and fixes.'
+  - action: maintain
+    object: legacy application code
+    evidence: '- Maintain, update, and enhance legacy system application code, software, and release documentation.'
+  - action: optimize
+    object: Oracle database objects
+    evidence: '- Develop, maintain, and optimize Oracle database objects including tables, views, indexes, stored procedures, packages, triggers, and PL/SQL code.'
+  - action: design
+    object: logical and physical data models
+    evidence: '- Design and maintain logical and physical data models supporting application enhancements and business requirements.'
+  - action: administer
+    object: Oracle database environments
+    evidence: '- Configure, administer, and maintain Oracle database environments supporting development, test, staging, and production systems.'
+  - action: tune
+    object: database performance
+    evidence: '- Monitor database performance and conduct tuning activities to optimize system efficiency and reliability.'
+  - action: support
+    object: database backup and recovery
+    evidence: '- Coordinate and support database backup, recovery, and disaster recovery activities.'
+  - action: manage
+    object: database migrations and data transformation
+    evidence: '- Manage database imports, exports, migrations, and data transformation efforts.'
+  - action: implement
+    object: database security controls
+    evidence: '- Implement and maintain database security controls, user account administration, role-based access controls, and auditing mechanisms.'
+  - action: support
+    object: interface and integration development
+    evidence: '- Support interface development and integration activities involving Oracle databases and external systems.'
+  skills:
+  - name: Oracle PL/SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Oracle PL/SQL, Forms, Reports, Workflow, Packages, Procedures, and Triggers'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL, PL/SQL, and database scripting'
+      alternative_group: null
+  - name: Oracle Database
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Oracle Database 12c, 19c, or newer versions'
+      alternative_group: null
+  - name: Oracle E-Business Suite
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience supporting Oracle E-Business Suite (EBS) environments'
+      alternative_group: null
+  - name: RMAN
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Oracle backup and recovery methodologies including RMAN and Oracle Data Guard.'
+      alternative_group: null
+  - name: Oracle Data Guard
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Oracle backup and recovery methodologies including RMAN and Oracle Data Guard.'
+      alternative_group: null
+  - name: Oracle Enterprise Manager
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with Oracle Enterprise Manager (OEM) and database monitoring tools'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with ETL processes, database replication, and enterprise data migrations'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience developing and maintaining logical and physical data models'
+      alternative_group: null
+  - name: CI/CD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Agile, DevSecOps, or CI/CD methodologies'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Maintain database integrity, availability, and security in accordance with government requirements.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Oracle application development and RICE object development
+    requirement: required
+    evidence: '- 3+ years of software development experience with a focus on Oracle application development and RICE object development'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Equivalent combination of education, technical certifications, and relevant experience may be considered'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12382908'
+  url: https://builtin.com/job/rice-object-developer-oracle-database-administrator-system-programmer/12382908
+  scraped_date: '2026-12-05'
+  raw_file: 12382908_Copper_River_Family_of_Companies_RICE_Object_Developer_Oracle_Database_Administrator_System_Programme.yaml
+  role_class: adjacent
+  title_rule: A4-database-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T22:13:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 728c6ffbd4655a8588c465094e61084e9d3c1685b61dcd80b5473bf9e20ca532
+  extracted_at: '2026-12-05T13:15:04Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

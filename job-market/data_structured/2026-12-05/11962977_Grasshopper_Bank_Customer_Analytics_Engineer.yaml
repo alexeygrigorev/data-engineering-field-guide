@@ -1,0 +1,172 @@
+company:
+  name: Grasshopper Bank
+  focus: Digital bank serving small businesses, startups and investors
+position:
+  title: Customer Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - In this high-impact role, you will move beyond standard descriptive reporting to build the foundational data models, pipelines, and semantic layers that explain
+  - '- Customer 360 & C-MDM Modeling: Design, build, and optimize scalable dimensional models (Kimball methodology) and One Big Table (OBT) datasets in Google'
+  - '- Scalable ELT Pipelines: Design, deploy, and maintain resilient ELT/ETL pipelines (using SQL, Python, and orchestration tools) to ingest, clean, and enrich raw'
+  - '- Downstream Marketing & Activation Sync: Engineer reliable pipelines and reverse-ETL workflows that sync enriched customer traits, behavioral events, and'
+  family: data_delivery
+  support_activity: null
+  primary_output: Customer 360 data models, ELT pipelines, and Tableau analytics
+  consumer: executives, marketing, product, business line leaders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Customer 360 & C-MDM Modeling: Design, build, and optimize scalable dimensional models (Kimball methodology) and One Big Table (OBT) datasets in Google'
+  - tag: warehousing_and_lakehouse
+    evidence: modeling complex customer event streams, digital touchpoints, and transaction histories into analytics-ready models in Google BigQuery, powering executive
+  - tag: ingestion_and_integration
+    evidence: '- Scalable ELT Pipelines: Design, deploy, and maintain resilient ELT/ETL pipelines (using SQL, Python, and orchestration tools) to ingest, clean, and enrich raw'
+  - tag: quality_and_reliability
+    evidence: '- Data Quality & Observability: Implement automated testing, anomaly detection, and schema validation across customer data pipelines to guarantee platform'
+  - tag: governance_and_security
+    evidence: '- Data Stewardship & Literacy: Champion data governance best practices, document customer data lineages and KPI definitions in the Data Steward Playbook, and'
+  - tag: ai_ml_data
+    evidence: '- Downstream Marketing & Activation Sync: Engineer reliable pipelines and reverse-ETL workflows that sync enriched customer traits, behavioral events, and'
+  duties:
+  - action: design
+    object: Customer 360 dimensional models
+    evidence: '- Customer 360 & C-MDM Modeling: Design, build, and optimize scalable dimensional models (Kimball methodology) and One Big Table (OBT) datasets in Google'
+  - action: establish
+    object: identity resolution and attribution models
+    evidence: '- Identity Resolution, Governance & Attribution: Establish robust customer identity mapping and multi-touch marketing attribution models across diverse'
+  - action: build
+    object: ELT/ETL pipelines
+    evidence: '- Scalable ELT Pipelines: Design, deploy, and maintain resilient ELT/ETL pipelines (using SQL, Python, and orchestration tools) to ingest, clean, and enrich raw'
+  - action: engineer
+    object: reverse-ETL marketing activation syncs
+    evidence: '- Downstream Marketing & Activation Sync: Engineer reliable pipelines and reverse-ETL workflows that sync enriched customer traits, behavioral events, and'
+  - action: implement
+    object: automated data quality tests and alerting
+    evidence: '- Data Quality & Observability: Implement automated testing, anomaly detection, and schema validation across customer data pipelines to guarantee platform'
+  - action: maintain
+    object: Tableau dashboards
+    evidence: '- Customer Journey & Cohort Dashboards: Design and maintain intuitive, executive-ready Tableau dashboards focusing on customer acquisition funnels, retention'
+  - action: tune
+    object: BigQuery queries and Tableau extracts
+    evidence: '- Performance Optimization: Continuously monitor and tune BigQuery queries and Tableau extracts to ensure rapid workbook performance and cost-efficient query'
+  - action: document
+    object: data lineages and KPI definitions
+    evidence: '- Data Stewardship & Literacy: Champion data governance best practices, document customer data lineages and KPI definitions in the Data Steward Playbook, and'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL & BigQuery: Expert-level SQL skills, including advanced analytical window functions, complex CTEs, array/struct unnesting, and performance tuning'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python & Pipeline Engineering: Demonstrated experience using Python for data transformation, API integrations, and workflow automation. Experience scheduling'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: within cloud data warehouses (Google BigQuery strongly preferred).
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: experience with dbt for modeling transformations and lineage is a strong plus).
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Dimensional & Event Data Modeling: Strong experience with dimensional modeling, star schemas, and structuring behavioral/event-based data models (hands-on'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: and orchestrating DAGs using tools like Apache Airflow or Google Cloud Composer is preferred.
+      alternative_group: alt1
+  - name: Google Cloud Composer
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: and orchestrating DAGs using tools like Apache Airflow or Google Cloud Composer is preferred.
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Tableau Expertise: Deep proficiency in Tableau Desktop and Tableau Server/Cloud, including Level of Detail (LOD) expressions, parameters, and thoughtful'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Scalable ELT Pipelines: Design, deploy, and maintain resilient ELT/ETL pipelines (using SQL, Python, and orchestration tools) to ingest, clean, and enrich raw'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: customer interaction data, API payloads, and core snapshot tables.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Data Quality & Observability: Implement automated testing, anomaly detection, and schema validation across customer data pipelines to guarantee platform'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: platforms, while championing master data management (C-MDM) principles, data quality, and governance across all customer data pipelines.
+      alternative_group: null
+  - name: Braze
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: engagement tiers directly into marketing automation platforms (e.g., Braze) and CRM systems to power automated lifecycle campaigns.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 4
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Experience: 2–4+ years of hands-on experience in a hybrid data role such as Analytics Engineer, Customer Data Engineer, BI Developer, or Marketing Data'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Education: Bachelor’s degree in Computer Science, Information Systems, Data Analytics, Mathematics, Engineering, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11962977'
+  url: https://builtin.com/job/customer-analytics-engineer/11962977
+  scraped_date: '2026-12-05'
+  raw_file: 11962977_Grasshopper_Bank_Customer_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T15:00:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 08797d103397334e573febfe73d74c60811e22c5e4b9fbb76deb9e611df88c6e
+  extracted_at: '2026-12-05T13:05:13Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

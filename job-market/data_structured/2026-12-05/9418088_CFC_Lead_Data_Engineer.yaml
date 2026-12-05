@@ -1,0 +1,126 @@
+company:
+  name: CFC
+  focus: Specialist insurance provider, market leader in automated cyber insurance
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - create pipelines to take data between different layers in the platform
+  - Ensuring the technical infrastructure is in place and appropriate to support managing the data platform and associated activities such as pipelines
+  - Providing governance and consultancy to users of the data platform and data related questions
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A shared internal data platform with pipelines, standards and governance
+  consumer: Multiple stakeholder and user communities across the business
+  tags:
+  - tag: ingestion_and_integration
+    evidence: create pipelines to take data between different layers in the platform
+  - tag: modeling_and_metrics
+    evidence: Experience analyzing, cleaning, migrating and modeling data
+  - tag: governance_and_security
+    evidence: Providing governance and consultancy to users of the data platform and data related questions
+  - tag: quality_and_reliability
+    evidence: Creating standards and patterns to ensure that future development adhere to a high-quality fit for purpose framework
+  - tag: migration
+    evidence: Experience analyzing, cleaning, migrating and modeling data
+  duties:
+  - action: build
+    object: pipelines between platform layers
+    evidence: Working with multiple stakeholder communities to understand our data needs and create pipelines to take data between different layers in the platform
+  - action: ensure
+    object: supporting technical infrastructure
+    evidence: Ensuring the technical infrastructure is in place and appropriate to support managing the data platform and associated activities such as pipelines
+  - action: define
+    object: development standards and patterns
+    evidence: Creating standards and patterns to ensure that future development adhere to a high-quality fit for purpose framework
+  - action: define
+    object: data features and capabilities
+    evidence: Defining features and capabilities to move the dial on data usage within the insurance industry
+  - action: provide
+    object: governance and consultancy to platform users
+    evidence: Providing governance and consultancy to users of the data platform and data related questions
+  - action: analyze
+    object: and clean, migrate and model data
+    evidence: Experience analyzing, cleaning, migrating and modeling data
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Knowledge of Python and Spark
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Knowledge of Python and Spark
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL knowledge
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience using Azure or another cloud provider (AWS, GCP)
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience using Azure or another cloud provider (AWS, GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience using Azure or another cloud provider (AWS, GCP)
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience analyzing, cleaning, migrating and modeling data
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years working in a Data Engineering role
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9418088'
+  url: https://builtin.com/job/lead-data-engineer/9418088
+  scraped_date: '2026-12-05'
+  raw_file: 9418088_CFC_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-18'
+  valid_through: '2026-09-17T00:17:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4555841a1cc24cf07b23e76785466dd86d97bb6d36ca57b3f3ff99fe74ee7d93
+  extracted_at: '2026-12-05T12:21:55Z'
+  attempts: 1

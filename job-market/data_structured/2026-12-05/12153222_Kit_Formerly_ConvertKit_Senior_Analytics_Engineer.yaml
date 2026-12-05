@@ -1,0 +1,188 @@
+company:
+  name: Kit (Formerly ConvertKit)
+  focus: Email marketing platform for creators to grow audiences and sell digital products
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Senior Analytics Engineer
+  - our creators scale. Kit is growing, so we're looking for a Senior Analytics Engineer to own Kit's sales and commerce data from end to end.
+  - 'Your primary focus will be Sales: the dbt models that turn our CRM data into trusted pipeline, deal, and funnel metrics, and the Omni dashboards our sales'
+  - 'First Six Months: Ship and maintain well-tested, documented dbt models for core sales metrics, such as pipeline, deal velocity, stage conversion, win rates, and'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted dbt sales and commerce data models, semantic layer metrics, and dashboards
+  consumer: Sales, RevOps, and Product teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'First Six Months: Ship and maintain well-tested, documented dbt models for core sales metrics, such as pipeline, deal velocity, stage conversion, win rates, and'
+  - tag: warehousing_and_lakehouse
+    evidence: Advanced SQL. You reason carefully about grain, joins, and window functions, and you write queries that are readable and performant on a cloud warehouse.
+  - tag: quality_and_reliability
+    evidence: Deep dbt experience. You build modular, tested, documented dbt projects, and you're comfortable with incremental models, snapshots, macros, CI, and scheduled
+  - tag: ai_ml_data
+    evidence: MCP connections to AI tools. That means your models, metric definitions, and documentation need to be clear and correct enough for an AI agent to use them
+  - tag: ai_assisted_coding
+    evidence: AI-assisted development. You use AI code editors and agents (such as Cursor, Claude Code, Codex, or similar) every day, and you validate their output with
+  - tag: governance_and_security
+    evidence: the sales-led funnel. Expose those metrics through the Omni semantic layer, working within the team's governance standards. Rebuild or refresh the core sales
+  duties:
+  - action: build
+    object: dbt models for sales metrics
+    evidence: 'First Six Months: Ship and maintain well-tested, documented dbt models for core sales metrics, such as pipeline, deal velocity, stage conversion, win rates, and'
+  - action: expose
+    object: metrics via Omni semantic layer
+    evidence: the sales-led funnel. Expose those metrics through the Omni semantic layer, working within the team's governance standards. Rebuild or refresh the core sales
+  - action: maintain
+    object: sales dashboards
+    evidence: dashboards so pipeline reviews and forecasting conversations run on numbers that don't need manual reconciliation. Resolve competing sales metric definitions by
+  - action: model
+    object: creator commerce data
+    evidence: writing down the options and tradeoffs, aligning with Sales and RevOps, and documenting the outcome. Model creator-level commerce data, such as products sold,
+  - action: resolve
+    object: competing metric definitions
+    evidence: dashboards so pipeline reviews and forecasting conversations run on numbers that don't need manual reconciliation. Resolve competing sales metric definitions by
+  - action: write
+    object: semantic layer documentation for AI tools
+    evidence: revenue earned through Kit, and conversion, in partnership with data engineering. Write semantic layer descriptions, metric definitions, and documentation that
+  - action: review
+    object: teammates' pull requests
+    evidence: Agree with RevOps and Sales on the most important questions they need answered. Review teammates' pull requests and contribute to our shared SQL, dbt, and
+  - action: audit
+    object: current sales reporting
+    evidence: day-to-day ownership of the sales models and Omni dashboards that teammates have been covering. Audit current sales reporting and list where definitions differ
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL. You reason carefully about grain, joins, and window functions, and you write queries that are readable and performant on a cloud warehouse.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep dbt experience. You build modular, tested, documented dbt projects, and you're comfortable with incremental models, snapshots, macros, CI, and scheduled
+      alternative_group: null
+    - context: team_stack
+      evidence: 'partners. Get set up in our core tools: dbt Cloud, GitHub, Amazon Redshift, Omni, HubSpot, Linear, Hightouch and Slack. Set up your AI-assisted development'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data modeling for sales and GTM. You can model deals, pipeline stages and their history, ownership changes, and funnel conversion into clean, reusable
+      alternative_group: null
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: BI and semantic layer experience. You can build dashboards and semantic models in Omni, Looker, or a similar BI tool, and you design metric definitions that
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'partners. Get set up in our core tools: dbt Cloud, GitHub, Amazon Redshift, Omni, HubSpot, Linear, Hightouch and Slack. Set up your AI-assisted development'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: BI and semantic layer experience. You can build dashboards and semantic models in Omni, Looker, or a similar BI tool, and you design metric definitions that
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'partners. Get set up in our core tools: dbt Cloud, GitHub, Amazon Redshift, Omni, HubSpot, Linear, Hightouch and Slack. Set up your AI-assisted development'
+      alternative_group: null
+    - context: preferred
+      evidence: 'Nice to have: Redshift performance tuning (sort and distribution keys), Python for scripting or API pulls, reverse ETL, and experience with product event,'
+      alternative_group: null
+  - name: HubSpot
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: CRM data fluency. You know how sales data behaves in a CRM, including stage changes, backdated edits, and custom properties. HubSpot is preferred, but other CRM
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'partners. Get set up in our core tools: dbt Cloud, GitHub, Amazon Redshift, Omni, HubSpot, Linear, Hightouch and Slack. Set up your AI-assisted development'
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: experience (e.g. Salesforce) applies just as well. We care most that you recognize common CRM patterns.
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Redshift performance tuning (sort and distribution keys), Python for scripting or API pulls, reverse ETL, and experience with product event,'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Git-based workflows. You keep pull requests small and well described, and you give thoughtful code review.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Deep dbt experience. You build modular, tested, documented dbt projects, and you're comfortable with incremental models, snapshots, macros, CI, and scheduled
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: AI-assisted development. You use AI code editors and agents (such as Cursor, Claude Code, Codex, or similar) every day, and you validate their output with
+      alternative_group: null
+  - name: Hightouch
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'partners. Get set up in our core tools: dbt Cloud, GitHub, Amazon Redshift, Omni, HubSpot, Linear, Hightouch and Slack. Set up your AI-assisted development'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Around 7 or more years in analytics engineering or data engineering where you personally shipped production data models.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12153222'
+  url: https://builtin.com/job/senior-analytics-engineer/12153222
+  scraped_date: '2026-12-05'
+  raw_file: 12153222_Kit_Formerly_ConvertKit_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T02:33:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 54d44fdcd1587fda02e5087124246f57ce9eb1426f292acd74a8383bbb7f61a7
+  extracted_at: '2026-12-05T13:08:23Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  - skill name 'dbt Cloud' mapped to 'dbt'
+  - duplicate skill entry 'dbt' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

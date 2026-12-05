@@ -1,0 +1,170 @@
+company:
+  name: GenLogs
+  focus: Truck intelligence and freight analytics using sensor networks
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain ETL/ELT pipelines using Python and SQL.
+  - Create and optimize dbt models, tests, and incremental logic.
+  - Build feature pipelines to support ML workflows.
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL/ELT and feature pipelines serving analytics and ML workflows
+  consumer: analytics, ML teams, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop ingestion workflows with AWS Firehose, S3, and related services.
+  - tag: modeling_and_metrics
+    evidence: Create and optimize dbt models, tests, and incremental logic.
+  - tag: warehousing_and_lakehouse
+    evidence: Tune Snowflake queries and warehouse usage for cost and performance.
+  - tag: quality_and_reliability
+    evidence: Maintain high data quality, data integrity, and pipeline SLA commitments.
+  - tag: ai_ml_data
+    evidence: Build feature pipelines to support ML workflows.
+  duties:
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Build and maintain ETL/ELT pipelines using Python and SQL.
+  - action: develop
+    object: ingestion workflows
+    evidence: Develop ingestion workflows with AWS Firehose, S3, and related services.
+  - action: create
+    object: dbt models
+    evidence: Create and optimize dbt models, tests, and incremental logic.
+  - action: tune
+    object: Snowflake queries and warehouses
+    evidence: Tune Snowflake queries and warehouse usage for cost and performance.
+  - action: operate
+    object: Airflow DAGs
+    evidence: Operate and improve Airflow DAGs for reliable execution and monitoring.
+  - action: maintain
+    object: data quality and SLAs
+    evidence: Maintain high data quality, data integrity, and pipeline SLA commitments.
+  - action: build
+    object: ML feature pipelines
+    evidence: Build feature pipelines to support ML workflows.
+  - action: support
+    object: model deployment and retraining
+    evidence: Support model deployment, monitoring, and automated retraining.
+  - action: add
+    object: data validation checks
+    evidence: Add data validation and quality checks across ML and analytics pipelines.
+  - action: lead
+    object: data engineering best practices
+    evidence: Lead data engineering best practices and influence architectural decisions.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, AWS Firehose/S3, Airflow, and dbt.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, AWS Firehose/S3, Airflow, and dbt.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, AWS Firehose/S3, Airflow, and dbt.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, AWS Firehose/S3, Airflow, and dbt.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, AWS Firehose/S3, Airflow, and dbt.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using Python and SQL.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using Python and SQL.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Maintain high data quality, data integrity, and pipeline SLA commitments.
+      alternative_group: null
+  - name: Geospatial data
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with geospatial data (e.g., spatial joins, geometry processing, or geospatial libraries).
+      alternative_group: null
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with ML or MLOps pipelines.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering or software engineering.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9076153'
+  url: https://builtin.com/job/senior-data-engineer/9076153
+  scraped_date: '2026-12-05'
+  raw_file: 9076153_GenLogs_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:15:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0fb09fabc8b77db6beea7d6ff5837fb344b8eff227e42fa9b0005ed920a042b5
+  extracted_at: '2026-12-05T12:20:07Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

@@ -1,0 +1,158 @@
+company:
+  name: Minerva Group, LLC
+  focus: AI agents automating marketing workflows for brands
+position:
+  title: Backend Engineer, Data
+  role_type: data_engineering
+  role_evidence:
+  - Own how first-party data performs in the app. Any field a brand connects can be sorted, filtered and charted without a live warehouse query. You decide what
+  - Own the in-app agent's query tool, built on the semantic views our data platform team publishes. You own the path from a marketer's question to the right rows.
+  - Extend the pipelines. You mostly build on what the data team produces. When a feature needs a table that doesn't exist, you write the model or pipeline step
+  - 'First 90 days: new scores and first-party tables reach the app through a repeatable system you built.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Serving layer making warehouse data fast and queryable inside the product
+  consumer: Marketers using the app and product engineering teammates
+  tags:
+  - tag: operational_data_serving
+    evidence: Own how first-party data performs in the app. Any field a brand connects can be sorted, filtered and charted without a live warehouse query. You decide what
+  - tag: ai_ml_data
+    evidence: Own how our models reach marketers. Propensity, LTV, churn and product-fit scores on the person, segment and product pages, with full distributions instead of a
+  - tag: modeling_and_metrics
+    evidence: Own dynamic segments. Segments that update as new data lands, with stats ready for activation.
+  - tag: warehousing_and_lakehouse
+    evidence: Production experience with a cloud data warehouse. Snowflake preferred.
+  duties:
+  - action: own
+    object: in-app serving of first-party data
+    evidence: Own how first-party data performs in the app. Any field a brand connects can be sorted, filtered and charted without a live warehouse query. You decide what
+  - action: expose
+    object: propensity and LTV scores in product pages
+    evidence: Own how our models reach marketers. Propensity, LTV, churn and product-fit scores on the person, segment and product pages, with full distributions instead of a
+  - action: build
+    object: dynamic segments with fresh stats
+    evidence: Own dynamic segments. Segments that update as new data lands, with stats ready for activation.
+  - action: own
+    object: agent query tool over semantic views
+    evidence: Own the in-app agent's query tool, built on the semantic views our data platform team publishes. You own the path from a marketer's question to the right rows.
+  - action: design
+    object: Postgres-to-client sync path
+    evidence: Own the product side of the sync. What gets precomputed, and the path from Postgres to the synced client. Each hop costs money and time, and you choose on
+  - action: extend
+    object: data team pipelines and models
+    evidence: Extend the pipelines. You mostly build on what the data team produces. When a feature needs a table that doesn't exist, you write the model or pipeline step
+  - action: ship
+    object: features end to end across stack
+    evidence: Ship end to end. One feature can mean a Python Lambda, a Zero schema change and a TanStack Start page. You ship all three.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with a cloud data warehouse. Snowflake preferred.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Data: Snowflake, including semantic views and Cortex.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Production TypeScript, and backend services shipped on AWS: Lambda or similar.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Backend: Python on AWS Lambda.'
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Production TypeScript, and backend services shipped on AWS: Lambda or similar.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Production TypeScript, and backend services shipped on AWS: Lambda or similar.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Sync: Zero on Postgres, schema in Drizzle. The app reads from a live-synced local copy of the data instead of request-response endpoints.'
+      alternative_group: null
+  - name: Drizzle
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Sync: Zero on Postgres, schema in Drizzle. The app reads from a live-synced local copy of the data instead of request-response endpoints.'
+      alternative_group: null
+  - name: Zero
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Sync: Zero on Postgres, schema in Drizzle. The app reads from a live-synced local copy of the data instead of request-response endpoints.'
+      alternative_group: null
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'AI: Mastra for agents, Temporal for long-running work.'
+      alternative_group: null
+  - name: Mastra
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: 'AI: Mastra for agents, Temporal for long-running work.'
+      alternative_group: null
+  - name: React
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'App: TypeScript, TanStack Start, React 19, Tailwind and Base UI, on Vite and Bun.'
+      alternative_group: null
+  - name: TanStack Start
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'App: TypeScript, TanStack Start, React 19, Tailwind and Base UI, on Vite and Bun.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is an IC or senior IC seat on product engineering, working day to day with data engineering and data science. Your counterpart on the warehouse side is our
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11847707'
+  url: https://builtin.com/job/backend-engineer-data/11847707
+  scraped_date: '2026-12-05'
+  raw_file: 11847707_Minerva_Group_LLC_Backend_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T19:26:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 958404ed057eca813fd761ee619339cf629017a0cf2f91207d5f3041a3e88eac
+  extracted_at: '2026-12-05T13:01:37Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

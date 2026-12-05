@@ -1,0 +1,145 @@
+company:
+  name: The Amatriot Group
+  focus: Government IT services supporting enterprise applications for DHS
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer supports the development, deployment, and operation of enterprise data pipelines connecting Azure, Microsoft 365, and other enterprise data
+  - '- Build, test, deploy, and maintain ETL/ELT pipelines connecting Azure, Microsoft 365, and enterprise data sources.'
+  - '- Deliver reliable datasets supporting enterprise applications, reporting, and analytics.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable enterprise ETL/ELT data pipelines and datasets
+  consumer: application, reporting, and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build, test, deploy, and maintain ETL/ELT pipelines connecting Azure, Microsoft 365, and enterprise data sources.'
+  - tag: modeling_and_metrics
+    evidence: '- Develop data transformations supporting application, analytics, and reporting requirements.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Optimize SQL queries, schemas, and pipeline performance.'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks and validation processes.'
+  - tag: governance_and_security
+    evidence: '- Apply appropriate handling practices for sensitive data in accordance with DHS controls.'
+  duties:
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: '- Build, test, deploy, and maintain ETL/ELT pipelines connecting Azure, Microsoft 365, and enterprise data sources.'
+  - action: develop
+    object: data transformations
+    evidence: '- Develop data transformations supporting application, analytics, and reporting requirements.'
+  - action: optimize
+    object: SQL queries and schemas
+    evidence: '- Optimize SQL queries, schemas, and pipeline performance.'
+  - action: implement
+    object: data quality checks
+    evidence: '- Implement data quality checks and validation processes.'
+  - action: monitor
+    object: data pipelines
+    evidence: '- Monitor data pipelines and identify operational issues.'
+  - action: troubleshoot
+    object: pipeline failures
+    evidence: '- Troubleshoot pipeline failures and data-processing problems.'
+  - action: deliver
+    object: reliable datasets
+    evidence: '- Deliver reliable datasets supporting enterprise applications, reporting, and analytics.'
+  - action: maintain
+    object: data mappings and documentation
+    evidence: '- Maintain data mappings and operational documentation.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and data-processing skills. [Required]'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience developing and supporting ETL/ELT pipelines. [Required]'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience developing and supporting ETL/ELT pipelines. [Required]'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Knowledge of Azure data services. [Required]'
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Scripting experience supporting data engineering and automation activities. [Required]'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Partner with data architects, application teams, and Power BI developers.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Apply version control and automated deployment practices to support repeatable data pipeline releases.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality checks and validation processes.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Apply version control and automated deployment practices to support repeatable data pipeline releases.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Minimum 5 years of directly relevant professional experience. [Required]'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Six additional years of relevant professional experience in lieu of a degree. [Required]'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12296461'
+  url: https://builtin.com/job/data-engineer/12296461
+  scraped_date: '2026-12-05'
+  raw_file: 12296461_The_Amatriot_Group_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T20:30:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 630844f40b5e4c42c6e2238b4a11eebab2f0789ab99e64c46d4b5cc4cc7f3e27
+  extracted_at: '2026-12-05T13:12:27Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

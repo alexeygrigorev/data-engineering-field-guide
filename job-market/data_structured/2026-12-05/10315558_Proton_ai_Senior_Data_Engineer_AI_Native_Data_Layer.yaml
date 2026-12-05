@@ -1,0 +1,175 @@
+company:
+  name: Proton.ai
+  focus: AI platform for wholesale distribution
+position:
+  title: Senior Data Engineer (AI-Native) — Data Layer
+  role_type: data_engineering
+  role_evidence:
+  - 'Own the Data Layer end to end: ingestion from file-, event-, and API-based sources; the medallion-style model (raw → refined → curated); and the serving layer that powers the product and the AI brain.'
+  - Build and operate the ingestion and transformation pipelines that power the Data Layer, using a modern orchestration framework and cloud data warehouse.
+  - Model data across medallion layers so it's trustworthy, queryable, and stable for downstream teams and the AI.
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Unified data layer: ingestion, medallion models, and serving powering products and AI'
+  consumer: product teams, AI systems, downstream engineers, and the whole company
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Ingest and reconcile large, messy, real-world data across many source types and shapes — batch files, streaming events, and APIs.
+  - tag: modeling_and_metrics
+    evidence: Model data across medallion layers so it's trustworthy, queryable, and stable for downstream teams and the AI.
+  - tag: warehousing_and_lakehouse
+    evidence: Medallion or lakehouse architecture experience on large, multi-source data.
+  - tag: streaming
+    evidence: Streaming / event ingestion at scale.
+  - tag: quality_and_reliability
+    evidence: Build the systems that make data trustworthy — validation, reconciliation, lineage, backfills, idempotent and incremental loads
+  - tag: ai_ml_data
+    evidence: Building data systems that feed AI/ML or agentic products — serving/feature layers, retrieval, or data contracts for model inputs.
+  - tag: ai_assisted_coding
+    evidence: 'Operate AI coding agents (Claude Code and similar) at a high level: scope work, structure context, run agents in parallel where it makes sense, and ship reviewed, production-quality output.'
+  - tag: client_implementation
+    evidence: Experience integrating enterprise sources such as ERP (Epicor Eclipse, Prophet 21) or ecommerce systems, and reconciling messy transactional data.
+  duties:
+  - action: own
+    object: data layer architecture and pipelines end to end
+    evidence: 'Own the Data Layer end to end: ingestion from file-, event-, and API-based sources; the medallion-style model (raw → refined → curated); and the serving layer that powers the product and the AI brain.'
+  - action: build
+    object: ingestion and transformation pipelines
+    evidence: Build and operate the ingestion and transformation pipelines that power the Data Layer, using a modern orchestration framework and cloud data warehouse.
+  - action: ingest
+    object: messy multi-source data
+    evidence: Ingest and reconcile large, messy, real-world data across many source types and shapes — batch files, streaming events, and APIs.
+  - action: model
+    object: data across medallion layers
+    evidence: Model data across medallion layers so it's trustworthy, queryable, and stable for downstream teams and the AI.
+  - action: operate
+    object: AI coding agents
+    evidence: 'Operate AI coding agents (Claude Code and similar) at a high level: scope work, structure context, run agents in parallel where it makes sense, and ship reviewed, production-quality output.'
+  - action: build
+    object: data trust systems like validation and lineage
+    evidence: Build the systems that make data trustworthy — validation, reconciliation, lineage, backfills, idempotent and incremental loads
+  - action: define
+    object: data contracts with partner teams
+    evidence: Partner with backend, AI, and product engineers (and occasionally customers' IT teams) to define the data contracts they build on.
+  - action: evolve
+    object: data layer architecture and tooling
+    evidence: Help take the Data Layer to the next level — better architecture, better tooling, more scale, more sources — and have a real say in what that looks like.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming and SQL skills. You build efficient pipelines, schemas, and queries
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on orchestration experience, building reliable ingestion/ELT pipelines against messy upstream sources.
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Daily, hands-on use of agentic dev tools (Claude Code, Cursor agent mode, Codex, or equivalent) to ship real work.
+      alternative_group: alt1
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Daily, hands-on use of agentic dev tools (Claude Code, Cursor agent mode, Codex, or equivalent) to ship real work.
+      alternative_group: alt1
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Daily, hands-on use of agentic dev tools (Claude Code, Cursor agent mode, Codex, or equivalent) to ship real work.
+      alternative_group: alt1
+  - name: Epicor Eclipse
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience integrating enterprise sources such as ERP (Epicor Eclipse, Prophet 21) or ecommerce systems
+      alternative_group: alt2
+  - name: Prophet 21
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience integrating enterprise sources such as ERP (Epicor Eclipse, Prophet 21) or ecommerce systems
+      alternative_group: alt2
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (AI-Native) — Data Layer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years hands-on as a data engineer with real, demonstrable production ownership — pipelines and data models serving real users at scale.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10315558'
+  url: https://builtin.com/job/senior-data-engineer-ai-native-data-layer/10315558
+  scraped_date: '2026-12-05'
+  raw_file: 10315558_Proton_ai_Senior_Data_Engineer_AI_Native_Data_Layer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-20'
+  valid_through: '2026-11-19T18:08:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GRC
+  - NOR
+  - CHL
+  - PER
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - GUY
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - BRA
+  - ECU
+  - ISL
+  - URY
+  - COL
+  - ROU
+  - SUR
+  - BOL
+  - LUX
+  - PRY
+  - CHE
+  - NLD
+  - ARG
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9bc568b05b18edb6dc75c9ff783be6788a6aab32d1f92b1889c7cea259aa9d25
+  extracted_at: '2026-12-05T12:30:49Z'
+  attempts: 1

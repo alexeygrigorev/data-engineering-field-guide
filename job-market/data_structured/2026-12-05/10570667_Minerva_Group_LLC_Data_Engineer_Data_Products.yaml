@@ -1,0 +1,259 @@
+company:
+  name: Minerva Group, LLC
+  focus: AI agents that automate marketing workflows for enterprise customers
+position:
+  title: Data Engineer, Data Products
+  role_type: data_engineering
+  role_evidence:
+  - Own one or more complex consumer-data domains end-to-end, becoming the person responsible for both understanding the data and advancing the products built from it.
+  - Build and operate the ingestion and transformation pipelines required to bring your work into production, including validation, observability, backfills and recovery.
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted consumer-data attributes and production data products powering Minerva's applications, agents and models
+  consumer: Product engineers, AI agents, ML models, APIs and customer deliveries
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and operate the ingestion and transformation pipelines required to bring your work into production
+  - tag: modeling_and_metrics
+    evidence: Design and build durable domain models, derived attributes and entity relationships
+  - tag: quality_and_reliability
+    evidence: Define quality checks, provenance and guardrails that distinguish reliable signal from convenient but misleading data
+  - tag: ai_ml_data
+    evidence: productionize your work so it can be consumed reliably by Minerva's applications, agents, APIs and ML models
+  - tag: ai_assisted_coding
+    evidence: Effective use of AI coding tools such as Claude Code, Cursor or OpenCode as a force multiplier
+  duties:
+  - action: own
+    object: consumer-data domains end-to-end
+    evidence: Own one or more complex consumer-data domains end-to-end, becoming the person responsible for both understanding the data and advancing the products built from it.
+  - action: investigate
+    object: large messy unfamiliar datasets
+    evidence: Investigate large, messy and unfamiliar datasets. Establish their grain, keys, relationships, coverage, failure modes and fitness for different product use cases.
+  - action: design
+    object: domain models and derived attributes
+    evidence: Design and build durable domain models, derived attributes and entity relationships
+  - action: build
+    object: ingestion and transformation pipelines
+    evidence: Build and operate the ingestion and transformation pipelines required to bring your work into production, including validation, observability, backfills and recovery.
+  - action: evaluate
+    object: new data sources
+    evidence: identify and evaluate new sources, determine how they can improve our consumer graph and find clever ways to extract signal from imperfect inputs
+  - action: define
+    object: quality checks and provenance
+    evidence: Define quality checks, provenance and guardrails that distinguish reliable signal from convenient but misleading data.
+  - action: partner
+    object: with cross-functional teams on data products
+    evidence: Partner with data scientists, platform engineers, product engineers and customer-facing teams to turn open-ended business or product questions into scalable data products.
+  - action: apply
+    object: LLMs and embeddings to data work
+    evidence: Use LLMs, embeddings and modern AI development tools where they materially improve data standardization, classification, enrichment or engineering velocity.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Highly proficient in Python and SQL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Highly proficient in Python and SQL.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Dagster for orchestration
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with orchestration tools such as Dagster, Airflow or Prefect
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration tools such as Dagster, Airflow or Prefect
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration tools such as Dagster, Airflow or Prefect
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: dbt-core within Dagster as a primary data-transformation surface
+      alternative_group: null
+    - context: preferred
+      evidence: transformation tools such as dbt or SQLMesh
+      alternative_group: alt2
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: transformation tools such as dbt or SQLMesh
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Snowflake for analytical workloads
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with analytical databases such as Snowflake, Redshift or BigQuery
+      alternative_group: alt3
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with analytical databases such as Snowflake, Redshift or BigQuery
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with analytical databases such as Snowflake, Redshift or BigQuery
+      alternative_group: alt3
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Postgres, Elasticsearch and other product-facing systems
+      alternative_group: null
+    - context: preferred
+      evidence: familiarity with transactional databases such as Postgres or MySQL
+      alternative_group: alt4
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: familiarity with transactional databases such as Postgres or MySQL
+      alternative_group: alt4
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Postgres, Elasticsearch and other product-facing systems
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Spark, Iceberg, Trino and AWS Glue for lakehouse workloads
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with lakehouse or distributed-processing systems such as Spark, Iceberg, Trino or AWS Glue
+      alternative_group: alt5
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: Spark, Iceberg, Trino and AWS Glue for lakehouse workloads
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with lakehouse or distributed-processing systems such as Spark, Iceberg, Trino or AWS Glue
+      alternative_group: alt5
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Spark, Iceberg, Trino and AWS Glue for lakehouse workloads
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with lakehouse or distributed-processing systems such as Spark, Iceberg, Trino or AWS Glue
+      alternative_group: alt5
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Spark, Iceberg, Trino and AWS Glue for lakehouse workloads
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with lakehouse or distributed-processing systems such as Spark, Iceberg, Trino or AWS Glue
+      alternative_group: alt5
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with AWS or another major cloud platform.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong intuition for data cleaning, ingestion and data modeling.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define quality checks, provenance and guardrails that distinguish reliable signal from convenient but misleading data.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: including validation, observability, backfills and recovery
+      alternative_group: null
+  - name: Feature Engineering
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Exposure to ML eng/ops, applied ML or feature engineering.
+      alternative_group: null
+  - name: AI coding tools
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Effective use of AI coding tools such as Claude Code, Cursor or OpenCode as a force multiplier.
+      alternative_group: null
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Use LLMs, embeddings and modern AI development tools where they materially improve data standardization, classification, enrichment or engineering velocity.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 2-5+ years working as a data engineer, software engineer or applied data scientist in a data-heavy context.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10570667'
+  url: https://builtin.com/job/data-engineer-data-products/10570667
+  scraped_date: '2026-12-05'
+  raw_file: 10570667_Minerva_Group_LLC_Data_Engineer_Data_Products.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-06'
+  valid_through: '2026-09-05T23:15:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a2cfcb0582f6e3cfd67241ad641d91fef01de7dddf6025f1800968f5f00c73f8
+  extracted_at: '2026-12-05T12:35:37Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

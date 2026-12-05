@@ -1,0 +1,236 @@
+company:
+  name: UBDS Digital
+  focus: consultancy for cloud, cyber security, AI and digital transformation
+position:
+  title: Data Operations Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This is a hands-on engineering role focused on building and maintaining scalable data pipelines, integrating data sources and ensuring the reliability, security
+  - '- Develop, maintain and optimise data pipelines and integration workflows within AWS.'
+  - '- Build and support automated data ingestion, transformation and processing solutions.'
+  family: data_delivery
+  support_activity: null
+  primary_output: scalable AWS data pipelines and integrated data solutions
+  consumer: analytics, reporting and digital transformation teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and support automated data ingestion, transformation and processing solutions.'
+  - tag: quality_and_reliability
+    evidence: '- Monitor data pipelines, investigate failures and resolve performance or reliability issues.'
+  - tag: governance_and_security
+    evidence: '- Support data quality, validation and appropriate data governance controls.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Work with data storage solutions, including relational databases and cloud-based data lakes.'
+  duties:
+  - action: develop
+    object: data pipelines in AWS
+    evidence: '- Develop, maintain and optimise data pipelines and integration workflows within AWS.'
+  - action: build
+    object: automated ingestion and transformation solutions
+    evidence: '- Build and support automated data ingestion, transformation and processing solutions.'
+  - action: maintain
+    object: ETL/ELT processes
+    evidence: '- Develop and maintain ETL/ELT processes to integrate structured and unstructured data.'
+  - action: develop
+    object: processing and automation with Python and SQL
+    evidence: '- Use Python and SQL to develop data processing, transformation and automation solutions.'
+  - action: monitor
+    object: pipeline failures and performance issues
+    evidence: '- Monitor data pipelines, investigate failures and resolve performance or reliability issues.'
+  - action: support
+    object: data quality and governance controls
+    evidence: '- Support data quality, validation and appropriate data governance controls.'
+  - action: maintain
+    object: CI/CD deployments and version control
+    evidence: '- Develop and maintain automated deployments using CI/CD pipelines and version control.'
+  - action: produce
+    object: technical documentation and operational handover
+    evidence: '- Produce clear technical documentation and support operational handover.'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience developing and supporting data solutions within AWS.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Work with AWS data services, including S3, Glue, Lambda and associated technologies.'
+      alternative_group: alt1
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Work with AWS data services, including S3, Glue, Lambda and associated technologies.'
+      alternative_group: alt1
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Work with AWS data services, including S3, Glue, Lambda and associated technologies.'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong working knowledge of Python and SQL.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong working knowledge of Python and SQL.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience designing, building and maintaining ETL/ELT pipelines.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with Git, CI/CD pipelines and modern software engineering practices.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with Git, CI/CD pipelines and modern software engineering practices.'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- AWS Redshift, Athena, EMR or Kinesis.'
+      alternative_group: alt2
+  - name: Amazon Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- AWS Redshift, Athena, EMR or Kinesis.'
+      alternative_group: alt2
+  - name: Amazon EMR
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- AWS Redshift, Athena, EMR or Kinesis.'
+      alternative_group: alt2
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- AWS Redshift, Athena, EMR or Kinesis.'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Apache Spark or PySpark for distributed data processing.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Apache Spark or PySpark for distributed data processing.'
+      alternative_group: null
+  - name: AWS Step Functions
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- AWS Step Functions or other workflow orchestration technologies.'
+      alternative_group: alt2
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform, CloudFormation or other Infrastructure as Code tooling.'
+      alternative_group: alt2
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform, CloudFormation or other Infrastructure as Code tooling.'
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- GitHub Actions, GitLab CI/CD or AWS CodePipeline.'
+      alternative_group: alt3
+  - name: GitLab CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- GitHub Actions, GitLab CI/CD or AWS CodePipeline.'
+      alternative_group: alt3
+  - name: AWS CodePipeline
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- GitHub Actions, GitLab CI/CD or AWS CodePipeline.'
+      alternative_group: alt3
+  - name: Amazon CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Cloud monitoring and observability using Amazon CloudWatch or similar.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Data modelling, metadata management and data lineage.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Data modelling, metadata management and data lineage.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Good understanding of data quality, validation and pipeline monitoring.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12291139'
+  url: https://builtin.com/job/data-operations-engineer/12291139
+  scraped_date: '2026-12-05'
+  raw_file: 12291139_UBDS_Digital_Data_Operations_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T16:15:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Manchester, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dca58db14875c88d4573847e20e4c676cb0a25e59df07db9257b2f021b3ab669
+  extracted_at: '2026-12-05T13:12:35Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,205 @@
+company:
+  name: WorkOS
+  focus: Developer tools and APIs for enterprise authentication, identity, and access control
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We're hiring a Data Engineer to own and evolve the systems that move, transform, protect, and serve data across our internal warehouse.
+  - you will be the DRI for the platform and its core data models
+  - 'The team owns WorkOS''s internal data platform end to end: ingestion, orchestration, the Snowflake warehouse, dbt transformations, governance and access controls.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Internal data platform, warehouse models, and governed data feeds
+  consumer: Internal business teams, engineering, and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Own the reliability, freshness, and scaling of the ingestion and orchestration pipelines that land source data in Snowflake
+  - tag: modeling_and_metrics
+    evidence: Design, build, and scale the core dbt models (Bronze, Silver, Gold) for billing and usage, CRM, product events, and GTM funnel reporting
+  - tag: warehousing_and_lakehouse
+    evidence: Own Snowflake RBAC, dynamic masking, and PII classification for humans, agents, and service accounts
+  - tag: quality_and_reliability
+    evidence: diagnose and resolve data quality and freshness issues at source, not just downstream
+  - tag: governance_and_security
+    evidence: Own Snowflake RBAC, dynamic masking, and PII classification
+  - tag: ai_ml_data
+    evidence: Extend the semantic views, context, and evaluations that let agents answer business questions accurately
+  - tag: ai_assisted_coding
+    evidence: Comfortable using LLMs and coding agents as part of your day-to-day development workflow
+  - tag: operational_data_serving
+    evidence: Own the reverse-ETL layer and the runbooks that deliver warehouse data to Salesforce, Slack, and internal agents
+  duties:
+  - action: own
+    object: ingestion and orchestration pipelines
+    evidence: Own the reliability, freshness, and scaling of the ingestion and orchestration pipelines that land source data in Snowflake
+  - action: build
+    object: dbt Bronze/Silver/Gold models
+    evidence: Design, build, and scale the core dbt models (Bronze, Silver, Gold) for billing and usage, CRM, product events, and GTM funnel reporting
+  - action: define
+    object: metrics with business teams
+    evidence: Partner with Product, Finance, RevOps, and GTM to define metrics and codify them in the warehouse
+  - action: administer
+    object: warehouse access governance
+    evidence: Own Snowflake RBAC, dynamic masking, and PII classification for humans, agents, and service accounts
+  - action: deliver
+    object: reverse-ETL syncs to business tools
+    evidence: Own the reverse-ETL layer and the runbooks that deliver warehouse data to Salesforce, Slack, and internal agents
+  - action: extend
+    object: semantic views for AI agents
+    evidence: Extend the semantic views, context, and evaluations that let agents answer business questions accurately
+  - action: advance
+    object: CI/CD review gates
+    evidence: Build and advance the CI/CD review gates in the data-platform monorepo, including the automated review that agent-authored pull requests pass through
+  - action: operate
+    object: data platform infrastructure
+    evidence: 'Own the infrastructure the data platform runs on: the compute, deployments, secrets and access patterns, and environments behind ingestion and orchestration'
+  - action: manage
+    object: cloud resources as code
+    evidence: Running self-hosted data services on Kubernetes and managing their AWS resources (IAM, storage, secrets) as code with Terraform
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster
+      alternative_group: null
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster
+      alternative_group: alt1
+    - context: responsibility
+      evidence: consolidating end-to-end pipeline deployment and orchestration in Prefect
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; disciplined engineering practices (tests, docs, reviews, CI/CD)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; disciplined engineering practices (tests, docs, reviews, CI/CD)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Standardizing how Postgres and SaaS sources are ingested
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Managing Snowflake RBAC, resource management, and masking policies as code with Terraform
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Running self-hosted data services on Kubernetes and managing their AWS resources
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Running self-hosted data services on Kubernetes and managing their AWS resources (IAM, storage, secrets) as code with Terraform
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: managing their AWS resources (IAM, storage, secrets) as code with Terraform
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python; disciplined engineering practices (tests, docs, reviews, CI/CD)
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong data modeling judgment and an understanding of schema evolution
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience running data systems in production: monitoring, alerting, debugging, incident response habits'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep experience with Snowflake, dbt, and an orchestrator such as Prefect, Airflow, or Dagster, and with ingesting data from production databases and SaaS sources
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Experience with warehouse access governance: RBAC, masking policies, and PII handling'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years (or equivalent) building and operating production data platforms, including the transformation layer
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11317428'
+  url: https://builtin.com/job/data-engineer/11317428
+  scraped_date: '2026-12-05'
+  raw_file: 11317428_WorkOS_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-06'
+  valid_through: '2026-11-05T20:29:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6cc3c5050021a75ab0fb0c4ac192692f66eea81ddbe445c46e491bd4347e780b
+  extracted_at: '2026-12-05T12:50:32Z'
+  attempts: 1

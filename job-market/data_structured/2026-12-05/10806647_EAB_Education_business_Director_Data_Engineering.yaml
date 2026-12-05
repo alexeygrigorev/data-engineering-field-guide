@@ -1,0 +1,133 @@
+company:
+  name: EAB - Education business
+  focus: Research, technology, and consulting solutions for education institutions
+position:
+  title: Director, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - The Director of Data Engineering for Navigate360 leads the team responsible for implementing Navigate360 data integrations across partner campuses.
+  - ensures the team delivers reliable integrations that create value in practice
+  - Guide solution design for integrations, data mapping, validation, reconciliation, and data quality across all Navigate implementations.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Data integrations implemented for partner campuses
+  consumer: Partner campuses (education institutions) using Navigate products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: implementing Navigate360 data integrations across partner campuses
+  - tag: quality_and_reliability
+    evidence: Experience ensuring data integrity through standard rules, procedures, testing, validation, and quality controls
+  - tag: client_implementation
+    evidence: Experience delivering data integration, warehousing, or analytics solutions in partner-facing or customer implementation environments
+  - tag: warehousing_and_lakehouse
+    evidence: Practical knowledge of data warehouse design, scalable data pipelines, integrations across platforms, and complex stored procedures
+  duties:
+  - action: lead
+    object: team of data engineers
+    evidence: Lead, coach, and develop a team of data engineers implementing Navigate modules for partner campuses
+  - action: own
+    object: implementation approach for Navigate products
+    evidence: Own the implementation approach for Navigate Student Success and help define scalable delivery practices
+  - action: establish
+    object: repeatable implementation processes and quality controls
+    evidence: Establish repeatable processes, playbooks, and quality controls that enable the team to deliver high-quality data integrations consistently at scale
+  - action: unblock
+    object: partner and technical challenges
+    evidence: Unblock partner-facing and technical challenges throughout implementation projects
+  - action: guide
+    object: integration solution design and data mapping
+    evidence: Guide solution design for integrations, data mapping, validation, reconciliation, and data quality across all Navigate implementations
+  - action: oversee
+    object: delivery planning and project health
+    evidence: Oversee delivery planning, capacity, and project health across the team
+  - action: partner
+    object: product team on integration issues
+    evidence: Partner with Product on data-integration issues, requirements, and product enhancements
+  - action: review
+    object: code and design
+    evidence: Foster a culture of technical excellence through mentoring, thoughtful code and design review, documentation
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 8+ years of database programming experience, including advanced SQL
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 2+ years of Python programming experience for relational data management, including commonly used data-management libraries
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Deep understanding of how data flows across systems, including ETL pipelines, data mapping, validation, and reconciliation
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience ensuring data integrity through standard rules, procedures, testing, validation, and quality controls
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Practical knowledge of data warehouse design, scalable data pipelines, integrations across platforms, and complex stored procedures
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: database programming including advanced SQL
+    requirement: required
+    evidence: 8+ years of database programming experience, including advanced SQL
+  - min_years: 3
+    max_years: 4
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 3-4+ years leading, managing, or serving as a team lead for data engineering teams
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: 2+ years of Python programming experience for relational data management, including commonly used data-management libraries
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in a related field or equivalent work experience
+  management: manages_people
+  customer_facing: customer_facing
+meta:
+  job_id: '10806647'
+  url: https://builtin.com/job/director-data-engineering/10806647
+  scraped_date: '2026-12-05'
+  raw_file: 10806647_EAB_Education_business_Director_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T12:36:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - Richmond, Virginia, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 84a17739a906c2b59bc2eaa813e58ffc98d0a077542ac6918990727a3684cf46
+  extracted_at: '2026-12-05T12:40:28Z'
+  attempts: 1
+  normalization_notes:
+  - seniority manager not supported by its excerpt or the title; reset to unknown

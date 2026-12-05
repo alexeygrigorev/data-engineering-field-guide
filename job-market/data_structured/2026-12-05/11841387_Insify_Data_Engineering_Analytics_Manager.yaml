@@ -1,0 +1,137 @@
+company:
+  name: Insify
+  focus: AI-powered SME insurance provider expanding across Europe
+position:
+  title: Data Engineering & Analytics Manager
+  role_type: data_engineering
+  role_evidence:
+  - 'You would lead our Data & Analytics team of 3-4 engineers end to end: ingestion, the warehouse and its models, the metric layer, and the analysis and reporting'
+  - 'Leading a team of 3-4 data engineers and analysts end to end: what it builds, how it runs in production, and who you hire and grow to get there'
+  family: data_delivery
+  support_activity: null
+  primary_output: Warehouse, data models and metric layer serving internal teams
+  consumer: Growth, carrier reporting, finance and actuarial teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: ingestion, the warehouse and its models, the metric layer, and the analysis and reporting
+  - tag: modeling_and_metrics
+    evidence: you review a new data model before it ships
+  - tag: warehousing_and_lakehouse
+    evidence: You can open the warehouse and read the models
+  - tag: quality_and_reliability
+    evidence: data contracts with product teams, testing in CI, alerts that get resolved
+  - tag: governance_and_security
+    evidence: Databricks with Unity Catalog
+  - tag: ai_ml_data
+    evidence: 'Our mission: become the European leader in AI-powered SME insurance.'
+  duties:
+  - action: lead
+    object: team of data engineers and analysts
+    evidence: 'Leading a team of 3-4 data engineers and analysts end to end: what it builds, how it runs in production, and who you hire and grow to get there'
+  - action: run
+    object: discovery with internal stakeholders
+    evidence: 'Running discovery with the teams we serve: understanding what they need from data, and bringing the platform and datasets that enable them'
+  - action: own
+    object: prioritization trade-offs across teams
+    evidence: 'Owning the trade-offs between Growth, carrier reporting, finance and actuarial: deciding what the team works on'
+  - action: scale
+    object: data platform
+    evidence: 'Making the platform scale: a new country, carrier or product should mean configuration and reused models'
+  - action: automate
+    object: recurring manual work
+    evidence: recurring manual work, like carrier reporting and cash reconciliation, should turn into automation
+  - action: establish
+    object: engineering practices and data contracts
+    evidence: data contracts with product teams, testing in CI, alerts that get resolved, a way to try changes before they hit production
+  - action: review
+    object: team's data models
+    evidence: you review a new data model before it ships
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks, dbt and event tracking (Snowplow or similar)
+      alternative_group: null
+    - context: team_stack
+      evidence: Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks, dbt and event tracking (Snowplow or similar)
+      alternative_group: null
+    - context: team_stack
+      evidence: Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+      alternative_group: null
+  - name: Snowplow
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with Databricks, dbt and event tracking (Snowplow or similar)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: data contracts with product teams, testing in CI, alerts that get resolved
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: you model data in code, with version control, tests and CI
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Data Engineering & Analytics Manager
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11841387'
+  url: https://builtin.com/job/data-engineering-analytics-manager/11841387
+  scraped_date: '2026-12-05'
+  raw_file: 11841387_Insify_Data_Engineering_Analytics_Manager.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T15:19:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5116f76794326051b4c28ec14e047246d1be08eaa99fabc4fa659b4fe147cb75
+  extracted_at: '2026-12-05T13:01:50Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

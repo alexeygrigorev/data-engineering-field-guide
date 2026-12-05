@@ -1,0 +1,154 @@
+company:
+  name: Moxxi Digital
+  focus: Performance marketing platform for incubating and scaling digital businesses
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain dbt models in the warehouse, with tests, in version control, shipped to production.
+  - Own marketplace reporting across publishers, advertisers, and verticals, and make sure the numbers the business runs on are correct.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models and reporting behind marketplace and product analytics
+  consumer: Account managers, yield, product, and business operators
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build and maintain dbt models in the warehouse, with tests, in version control, shipped to production.
+  - tag: quality_and_reliability
+    evidence: 'Own data quality: reconciliation across sources, and validation that catches problems before consumers do.'
+  - tag: ai_ml_data
+    evidence: Apply LLMs to analytics workflows, including context engineering and evaluation, in partnership with the Analytics Lead.
+  - tag: warehousing_and_lakehouse
+    evidence: Experience with a cloud data warehouse (BigQuery preferred, Snowflake or Redshift acceptable).
+  - tag: self_service_platform
+    evidence: Build self-service reporting so routine questions stop routing through the analytics team.
+  duties:
+  - action: own
+    object: marketplace reporting
+    evidence: Own marketplace reporting across publishers, advertisers, and verticals, and make sure the numbers the business runs on are correct.
+  - action: build
+    object: dbt models in the warehouse
+    evidence: Build and maintain dbt models in the warehouse, with tests, in version control, shipped to production.
+  - action: investigate
+    object: data anomalies
+    evidence: 'Investigate anomalies end to end: what moved, why it moved, and what we should do about it.'
+  - action: apply
+    object: LLMs to analytics workflows
+    evidence: Apply LLMs to analytics workflows, including context engineering and evaluation, in partnership with the Analytics Lead.
+  - action: define
+    object: success metrics and event tracking
+    evidence: 'Measure product work: define success metrics for new features and journey changes, specify the events needed to track them, and report back on whether the change did what we expected.'
+  - action: partner
+    object: KPI definitions with operators
+    evidence: Partner with operators to define KPIs so the business argues about decisions rather than about whose number is right.
+  - action: build
+    object: self-service reporting
+    evidence: Build self-service reporting so routine questions stop routing through the analytics team.
+  - action: own
+    object: data quality and reconciliation
+    evidence: 'Own data quality: reconciliation across sources, and validation that catches problems before consumers do.'
+  - action: support
+    object: experimentation and measurement design
+    evidence: Support experimentation and measurement design as we roll out platform and product changes.
+  skills:
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Production experience with dbt: you have owned models, written tests, worked in Git, and shipped.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL and working proficiency in Python.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL and working proficiency in Python.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Production experience with dbt: you have owned models, written tests, worked in Git, and shipped.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with a cloud data warehouse (BigQuery preferred, Snowflake or Redshift acceptable).
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with a cloud data warehouse (BigQuery preferred, Snowflake or Redshift acceptable).
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with a cloud data warehouse (BigQuery preferred, Snowflake or Redshift acceptable).
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Practical experience with data quality work: reconciliation across sources, and validating your own output.'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with monitoring and observability tooling such as Datadog or Grafana.
+      alternative_group: alt2
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with monitoring and observability tooling such as Datadog or Grafana.
+      alternative_group: alt2
+  seniority:
+    level: mid
+    evidence: 'Level: Mid-level, 3 to 5 years experience'
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3 to 5 years of experience in analytics, analytics engineering, or data science.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11232451'
+  url: https://builtin.com/job/analytics-engineer/11232451
+  scraped_date: '2026-12-05'
+  raw_file: 11232451_Moxxi_Digital_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-17'
+  valid_through: '2026-10-17T16:37:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d89d7afe8c656b7aedbb148e1a44e81cf335f2daf475939e822e2fd0a9b157ff
+  extracted_at: '2026-12-05T12:47:26Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

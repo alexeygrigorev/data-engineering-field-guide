@@ -1,0 +1,212 @@
+company:
+  name: Hunter Industries
+  focus: irrigation, lighting, and dispensing technology manufacturer
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Hunter Industries is seeking a Senior Data Engineer who designs, develops, and maintains enterprise data systems and pipelines that enable the organization to
+  - '- Designs, develops, and optimizes data pipelines and workflows for ingestion, transformation, and delivery of data across enterprise platforms.'
+  - '- Integrates structured and semi-structured data from diverse sources—Oracle Fusion (ERP/EPM), on-premises databases, and cloud applications (APIs, external'
+  - '- Proven experience developing and maintaining enterprise-scale data solutions on Snowflake, with Power BI as the primary reporting and semantic layer.'
+  family: data_delivery
+  support_activity: null
+  primary_output: enterprise data pipelines and governed Snowflake data platform solutions
+  consumer: analysts, data scientists, business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Integrates structured and semi-structured data from diverse sources—Oracle Fusion (ERP/EPM), on-premises databases, and cloud applications (APIs, external'
+  - tag: modeling_and_metrics
+    evidence: '- Proven experience developing and maintaining enterprise-scale data solutions on Snowflake, with Power BI as the primary reporting and semantic layer.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Expertise in building and optimizing scalable data pipelines and architectures on Snowflake, using ELT/ETL orchestration tools such as Azure Data Factory, and'
+  - tag: quality_and_reliability
+    evidence: '- Applies data cleansing, validation, enrichment, and quality controls to ensure accuracy, consistency, and trust in enterprise data.'
+  - tag: governance_and_security
+    evidence: '- Implements governance, security, and compliance practices in alignment with enterprise standards.'
+  - tag: ai_ml_data
+    evidence: analytics, reporting, and advanced use cases such as AI and machine learning. The Senior Data Engineer acts as a bridge between business needs and technology
+  - tag: migration
+    evidence: '- Demonstrated experience migrating data from legacy and enterprise source systems to modern cloud data platforms, including source-to-target mapping, data'
+  duties:
+  - action: design
+    object: data pipelines
+    evidence: '- Designs, develops, and optimizes data pipelines and workflows for ingestion, transformation, and delivery of data across enterprise platforms.'
+  - action: integrate
+    object: diverse enterprise data sources
+    evidence: '- Integrates structured and semi-structured data from diverse sources—Oracle Fusion (ERP/EPM), on-premises databases, and cloud applications (APIs, external'
+  - action: apply
+    object: data quality controls
+    evidence: '- Applies data cleansing, validation, enrichment, and quality controls to ensure accuracy, consistency, and trust in enterprise data.'
+  - action: monitor
+    object: pipeline performance and cost
+    evidence: '- Monitors and tunes pipelines and storage solutions for scalability, performance, and cost-effectiveness.'
+  - action: implement
+    object: governance and security practices
+    evidence: '- Implements governance, security, and compliance practices in alignment with enterprise standards.'
+  - action: collaborate
+    object: analytics and AI/ML solutions
+    evidence: '- Collaborates with architects, analysts, and data scientists to deliver solutions that support Power BI analytics, reporting, AI/ML, and self-service use'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Mentors junior engineers and contributes to knowledge sharing across the Data & Analytics team.'
+  - action: migrate
+    object: legacy source system data
+    evidence: '- Experience planning and executing source system migrations, including source-to-target mapping, historical data conversion, validation and reconciliation, and'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proven experience developing and maintaining enterprise-scale data solutions on Snowflake, with Power BI as the primary reporting and semantic layer.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Expertise in building and optimizing scalable data pipelines and architectures on Snowflake, using ELT/ETL orchestration tools such as Azure Data Factory, and'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Proven experience developing and maintaining enterprise-scale data solutions on Snowflake, with Power BI as the primary reporting and semantic layer.'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Expertise in building and optimizing scalable data pipelines and architectures on Snowflake, using ELT/ETL orchestration tools such as Azure Data Factory, and'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Proficiency in SQL and Python, with strong experience in Snowflake SQL, dbt for transformation, and pipeline orchestration tools such as Azure Data Factory or'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Airflow.
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python, with strong experience in Snowflake SQL, dbt for transformation, and pipeline orchestration tools such as Azure Data Factory or'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python, with strong experience in Snowflake SQL, dbt for transformation, and pipeline orchestration tools such as Azure Data Factory or'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python, with strong experience in Snowflake SQL, dbt for transformation, and pipeline orchestration tools such as Azure Data Factory or'
+      alternative_group: null
+  - name: Oracle Fusion
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience integrating data from Oracle Fusion (ERP/EPM) and other on-premises and cloud applications. Experience working with business stakeholders and'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of relational databases and enterprise source systems, including Oracle Fusion (ERP/EPM) and SQL Server.'
+      alternative_group: null
+  - name: OCI Object Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: cloud object storage (e.g., OCI Object Storage, Azure Blob).
+      alternative_group: alt3
+  - name: Azure Blob
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: cloud object storage (e.g., OCI Object Storage, Azure Blob).
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: cloud object storage (e.g., OCI Object Storage, Azure Blob).
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Expertise in building and optimizing scalable data pipelines and architectures on Snowflake, using ELT/ETL orchestration tools such as Azure Data Factory, and'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Expertise in building and optimizing scalable data pipelines and architectures on Snowflake, using ELT/ETL orchestration tools such as Azure Data Factory, and'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data governance and security frameworks, including metadata, lineage, role-based access controls, and privacy-by-design, applied within'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data governance and security frameworks, including metadata, lineage, role-based access controls, and privacy-by-design, applied within'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: mentioned
+      evidence: '- Strategic mindset with curiosity for emerging technologies, particularly AI and ML applications in data engineering, including Snowflake Cortex and Power BI'
+      alternative_group: null
+  - name: Power BI Copilot
+    group: ai_and_ml
+    mentions:
+    - context: mentioned
+      evidence: '- Strategic mindset with curiosity for emerging technologies, particularly AI and ML applications in data engineering, including Snowflake Cortex and Power BI'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimum five years’ experience in data engineering, data integration, and optimization.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in Computer Science, Data Science, Software Engineering, or related quantitative field required.'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12024011'
+  url: https://builtin.com/job/senior-data-engineer/12024011
+  scraped_date: '2026-12-05'
+  raw_file: 12024011_Hunter_Industries_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T01:23:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 195505ec8a1dc1322eca6d53240a38b73e644fc5e5671cd1eaf1b84ab6b42b8d
+  extracted_at: '2026-12-05T13:04:40Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

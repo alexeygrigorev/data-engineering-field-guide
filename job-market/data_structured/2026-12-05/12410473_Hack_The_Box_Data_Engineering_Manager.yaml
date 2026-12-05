@@ -1,0 +1,240 @@
+company:
+  name: Hack The Box
+  focus: Cybersecurity training platform with gamified hacking labs and simulations
+position:
+  title: Data Engineering Manager
+  role_type: data_engineering
+  role_evidence:
+  - Data Engineering Manager
+  - In your first 6 months, you'll step into the day-to-day leadership of a 5 person data engineering squad, help drive our Snowflake-to-BigQuery migration across
+  - reliably feeds HTB's AI/ML and Analytics workloads.
+  - Infrastructure, Product Engineering, and Analytics Engineers who rely on your team's pipelines and data availability to build downstream models and products.
+  family: mixed
+  support_activity: null
+  primary_output: Reliable GCP data platform, pipelines, and completed warehouse migration feeding analytics and AI/ML
+  consumer: Analytics engineers, BI, AI/ML teams and downstream product teams
+  tags:
+  - tag: migration
+    evidence: '- Execute the consolidation onto our GCP-native architecture (BigQuery, Pub/Sub, Dataflow, Bigtable), completing the migration off legacy warehouses and CDC'
+  - tag: streaming
+    evidence: You'll lead a focused squad of 5 Data Engineers building and operating streaming and batch pipelines (Pub/Sub, Dataflow, Kafka, Airflow) and maintaining our
+  - tag: warehousing_and_lakehouse
+    evidence: BigQuery/Bigtable core platform. You will report to the Director of Platform and work closely alongside the Analytics Engineering, BI, and AI/ML infrastructure
+  - tag: governance_and_security
+    evidence: '- Implement practical data governance across engineering teams: enforce schema contracts, compatibility tiers, and CI/CD quality gates between upstream'
+  - tag: quality_and_reliability
+    evidence: '- Maintain strong operational discipline: monitor SLOs for data freshness and pipeline reliability, track BigQuery compute/storage costs (FinOps), lead incident'
+  - tag: ai_ml_data
+    evidence: '- Collaborate closely with the AI/ML team to ensure low-latency, reliable data ingestion for feature stores, model training, and AI product telemetry'
+  - tag: ingestion_and_integration
+    evidence: '- Execute the consolidation onto our GCP-native architecture (BigQuery, Pub/Sub, Dataflow, Bigtable), completing the migration off legacy warehouses and CDC'
+  duties:
+  - action: manage
+    object: squad of 5 data engineers
+    evidence: '- Manage, mentor, and grow a squad of 5 data engineers, running 1:1s, sprint ceremonies, code/architecture reviews, and hiring to fill key skill gaps'
+  - action: own
+    object: data engineering roadmap delivery
+    evidence: '- Own the sprint-to-sprint delivery of the data engineering roadmap: break down quarterly goals into executable tasks, manage dependencies, and keep delivery'
+  - action: complete
+    object: GCP consolidation and warehouse migration
+    evidence: '- Execute the consolidation onto our GCP-native architecture (BigQuery, Pub/Sub, Dataflow, Bigtable), completing the migration off legacy warehouses and CDC'
+  - action: implement
+    object: data governance and schema contracts
+    evidence: '- Implement practical data governance across engineering teams: enforce schema contracts, compatibility tiers, and CI/CD quality gates between upstream'
+  - action: monitor
+    object: pipeline SLOs, costs and incident response
+    evidence: '- Maintain strong operational discipline: monitor SLOs for data freshness and pipeline reliability, track BigQuery compute/storage costs (FinOps), lead incident'
+  - action: ensure
+    object: low-latency ingestion for feature stores and model training
+    evidence: '- Collaborate closely with the AI/ML team to ensure low-latency, reliable data ingestion for feature stores, model training, and AI product telemetry'
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Proven track record building and operating a modern cloud data platform — ideally GCP (BigQuery, Pub/Sub, Dataflow); strong experience with another major'
+      alternative_group: null
+    - context: responsibility
+      evidence: 'execution and technical maturity: rolling out data contracts with upstream service teams, optimizing our GCP infrastructure, and ensuring our data platform'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Proven track record building and operating a modern cloud data platform — ideally GCP (BigQuery, Pub/Sub, Dataflow); strong experience with another major'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: In your first 6 months, you'll step into the day-to-day leadership of a 5 person data engineering squad, help drive our Snowflake-to-BigQuery migration across
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: '- Streaming & messaging: Kafka (Aiven), Pub/Sub with Avro schemas and schema registry (Karapace)'
+      alternative_group: null
+  - name: Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Proven track record building and operating a modern cloud data platform — ideally GCP (BigQuery, Pub/Sub, Dataflow); strong experience with another major'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Bigtable
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Vertex AI Feature Store
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: '- Google Cloud Platform: BigQuery, Pub/Sub, Dataflow (Apache Beam), Bigtable, Vertex AI Feature Store'
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Distributed processing: Apache Flink / Spark'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Distributed processing: Apache Flink / Spark'
+      alternative_group: alt2
+  - name: Avro
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: alt3
+    - context: team_stack
+      evidence: '- Streaming & messaging: Kafka (Aiven), Pub/Sub with Avro schemas and schema registry (Karapace)'
+      alternative_group: null
+  - name: Protobuf
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Orchestration & transformation: Airflow, Python, SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Orchestration & transformation: Airflow, Python, SQL'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on fluency with streaming and batch architectures: Kafka or Pub/Sub, schema management (Avro/Protobuf, schema registries), Python, and SQL'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Execute the consolidation onto our GCP-native architecture (BigQuery, Pub/Sub, Dataflow, Bigtable), completing the migration off legacy warehouses and CDC'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement practical data governance across engineering teams: enforce schema contracts, compatibility tiers, and CI/CD quality gates between upstream'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience implementing data quality and governance practices that engineers actually adopt: schema validation, CI/CD gates, lineage, and alerting'
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Bonus XP: exposure to ML/AI data infrastructure (feature stores, model telemetry), cybersecurity or gaming/community-driven products, ClickHouse'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Data Engineering Manager
+  experience:
+  - min_years: 5
+    max_years: 7
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5–7+ years in data engineering, including 1–3+ years directly managing or tech-leading a squad of 3+ data engineers in a product or SaaS environment'
+  - min_years: 1
+    max_years: 3
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 5–7+ years in data engineering, including 1–3+ years directly managing or tech-leading a squad of 3+ data engineers in a product or SaaS environment'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12410473'
+  url: https://builtin.com/job/data-engineering-manager/12410473
+  scraped_date: '2026-12-05'
+  raw_file: 12410473_Hack_The_Box_Data_Engineering_Manager.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T12:31:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GRC
+  - POL
+  - DEU
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0609f8955ff90aaff2716878778df43fa565dcbf069a11ec36453ec5fe87dfb4
+  extracted_at: '2026-12-05T13:16:13Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,160 @@
+company:
+  name: Solvd, Inc.
+  focus: AI-native consulting and technology services firm
+position:
+  title: Senior Data Engineer — Retrieval & RAG Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'We are looking for a Senior / Staff Data Engineer to build what the Agent Assist provider calls: the Bedrock Knowledge Base configuration, the OpenSearch'
+  - Serverless collection, the versioned retrieval API, and the quality dashboard. You’ll own the retrieval workstream end to end, paired with the ingestion
+  - 'This role carries the most technical risk in the engagement — entitlement filtering is a severity-one commitment. The mission: ship a retrieval API that returns'
+  family: data_delivery
+  support_activity: null
+  primary_output: Versioned entitlement-aware retrieval API and RAG knowledge base for a client
+  consumer: Contact center Agent Assist product and client platform owners
+  tags:
+  - tag: ai_ml_data
+    evidence: Stand up the Bedrock Knowledge Base and OpenSearch Serverless vector collection in the client’s account from infrastructure code, with the embedding model,
+  - tag: ingestion_and_integration
+    evidence: Stand up the Bedrock Knowledge Base and OpenSearch Serverless vector collection in the client’s account from infrastructure code, with the embedding model,
+  - tag: quality_and_reliability
+    evidence: Build the quality dashboard — relevance, grounding, and citation scores trended per run; permission test results; freshness lag per source; API latency and
+  - tag: client_implementation
+    evidence: Pair with client platform owners in weeks 9–10 and hand over on the transition readiness checklist.
+  - tag: operational_data_serving
+    evidence: Build the retrieval API on API Gateway and Lambda per the Integration Blueprint — versioned paths, authentication for the Agent Assist provider, per-client rate
+  duties:
+  - action: provision
+    object: Bedrock Knowledge Base and OpenSearch vector collection
+    evidence: Stand up the Bedrock Knowledge Base and OpenSearch Serverless vector collection in the client’s account from infrastructure code, with the embedding model,
+  - action: implement
+    object: hybrid vector and keyword retrieval with metadata filters
+    evidence: Implement hybrid retrieval — vector plus keyword — with metadata filtering by taxonomy, source, status, and review date; tune top-k, score thresholds, and
+  - action: build
+    object: versioned authenticated retrieval API
+    evidence: Build the retrieval API on API Gateway and Lambda per the Integration Blueprint — versioned paths, authentication for the Agent Assist provider, per-client rate
+  - action: enforce
+    object: query-time entitlement filtering
+    evidence: Enforce entitlement at query time by filtering on permission metadata the ingestion pipeline captures — no restricted passage is ever returned to an unentitled
+  - action: build
+    object: quality and operations dashboard
+    evidence: Build the quality dashboard — relevance, grounding, and citation scores trended per run; permission test results; freshness lag per source; API latency and
+  - action: support
+    object: contact center pilot tuning
+    evidence: Support the contact center pilot in weeks 7–9 — capture retrieval misses, tune, and re-run the suite before each change ships.
+  - action: write
+    object: retrieval and API runbooks
+    evidence: Write the retrieval and API runbooks including model change, re-embedding, and index rebuild procedures with cost implications.
+  - action: handover
+    object: transition to client platform owners
+    evidence: Pair with client platform owners in weeks 9–10 and hand over on the transition readiness checklist.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python, with experience shipping Lambda-based APIs behind API Gateway including auth, versioning, and throttling.
+      alternative_group: null
+  - name: Amazon Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Hands-on with Amazon Bedrock — Knowledge Bases, Retrieve and RetrieveAndGenerate APIs, embedding models — and Amazon OpenSearch Serverless vector search
+      alternative_group: null
+  - name: OpenSearch Serverless
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on with Amazon Bedrock — Knowledge Bases, Retrieve and RetrieveAndGenerate APIs, embedding models — and Amazon OpenSearch Serverless vector search
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Python, with experience shipping Lambda-based APIs behind API Gateway including auth, versioning, and throttling.
+      alternative_group: null
+  - name: API Gateway
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Python, with experience shipping Lambda-based APIs behind API Gateway including auth, versioning, and throttling.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code with Terraform or AWS CDK and CI for deployment into a client-owned account.
+      alternative_group: alt1
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code with Terraform or AWS CDK and CI for deployment into a client-owned account.
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Infrastructure-as-code with Terraform or AWS CDK and CI for deployment into a client-owned account.
+      alternative_group: null
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience building operational dashboards in CloudWatch or an equivalent tool.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: AWS Certified Generative AI Developer Professional or AWS Certified Machine Learning Engineer Associate.
+      alternative_group: null
+  - name: RAG evaluation
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with RAG evaluation frameworks and metrics — faithfulness, context precision and recall, citation accuracy.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'We are looking for a Senior / Staff Data Engineer to build what the Agent Assist provider calls: the Bedrock Knowledge Base configuration, the OpenSearch'
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years as a software or ML engineer, with at least one RAG or enterprise search system delivered to production and measured with an evaluation suite — not
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12230281'
+  url: https://builtin.com/job/senior-data-engineer-retrieval-rag-platform/12230281
+  scraped_date: '2026-12-05'
+  raw_file: 12230281_Solvd_Inc_Senior_Data_Engineer_Retrieval_RAG_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:49:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - POL
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 826d7931fb80b22f4912b2b2108cb2fdc4429fe7bcc41a9ed5cde22156097ab4
+  extracted_at: '2026-12-05T13:10:00Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

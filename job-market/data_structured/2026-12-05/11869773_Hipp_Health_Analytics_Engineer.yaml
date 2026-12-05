@@ -1,0 +1,187 @@
+company:
+  name: Hipp Health
+  focus: AI-native healthcare platform for provider clinical, billing, and revenue operations
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - our entire data platform underlying our ML and AI efforts. They will also ideate, create, and refine the data modeling that our clients rely on every day to
+  - 'Data Pipelines: Experience with building and maintaining data warehouses for ETL, operational analyses, stakeholder reporting, etc.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Analytics data platform, warehouse models, and BI dashboards
+  consumer: Clients, Product Managers, Data Scientists, internal stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: 'Data Pipelines: Experience with building and maintaining data warehouses for ETL, operational analyses, stakeholder reporting, etc.'
+  - tag: modeling_and_metrics
+    evidence: our entire data platform underlying our ML and AI efforts. They will also ideate, create, and refine the data modeling that our clients rely on every day to
+  - tag: quality_and_reliability
+    evidence: Monitor data quality and integrity, ensuring accuracy and reliability of reports.
+  - tag: ai_ml_data
+    evidence: our entire data platform underlying our ML and AI efforts. They will also ideate, create, and refine the data modeling that our clients rely on every day to
+  duties:
+  - action: evolve
+    object: analytics data platform
+    evidence: Drive the continued evolution and optimization of our analytics data platform.
+  - action: build
+    object: dashboards and reports
+    evidence: Develop, maintain, and manage dynamic dashboards and reports using data visualization tools.
+  - action: write
+    object: complex SQL queries
+    evidence: Write complex SQL queries to extract, manipulate, and analyze data from various sources.
+  - action: architect
+    object: scalable schemas
+    evidence: person will collaborate with Product Managers and Data Scientists to architect scalable schemas and maintain high standards for warehouse integrity and
+  - action: monitor
+    object: data quality and integrity
+    evidence: Monitor data quality and integrity, ensuring accuracy and reliability of reports.
+  - action: analyze
+    object: usage and product analytics
+    evidence: 'Product analytics: understand, analyze usage and use insights to drive data-driven product strategy'
+  - action: translate
+    object: business requirements into specs
+    evidence: Collaborate with cross-functional teams to understand business requirements and translate them into technical specifications.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'SQL Expertise: Advanced skill in writing complex SQL queries for data extraction and analysis, especially in the context of DBT projects.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Data Pipelines: Experience with building and maintaining data warehouses for ETL, operational analyses, stakeholder reporting, etc.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Data Engineering: Experience with orchestration layer (e.g., Airflow, Prefect), data governance, OLAP database, schema design, query optimization'
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Data Engineering: Experience with orchestration layer (e.g., Airflow, Prefect), data governance, OLAP database, schema design, query optimization'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'SQL Expertise: Advanced skill in writing complex SQL queries for data extraction and analysis, especially in the context of DBT projects.'
+      alternative_group: null
+    - context: preferred
+      evidence: Deep experience with DBT
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Proficiency with Git workflows (branching, pull requests, code reviews) to manage data transformation code.
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Data Visualization: Proven expertise in a major BI tool (e.g., Omni, Tableau, Power BI, Looker) for creating compelling reports and dashboards.'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Data Visualization: Proven expertise in a major BI tool (e.g., Omni, Tableau, Power BI, Looker) for creating compelling reports and dashboards.'
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Data Visualization: Proven expertise in a major BI tool (e.g., Omni, Tableau, Power BI, Looker) for creating compelling reports and dashboards.'
+      alternative_group: alt2
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'Data Visualization: Proven expertise in a major BI tool (e.g., Omni, Tableau, Power BI, Looker) for creating compelling reports and dashboards.'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with software development best practices (CI/CD, unit testing, documentation, modular coding).
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with a programming language outside of SQL or SAS, especially Python or R
+      alternative_group: alt3
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with a programming language outside of SQL or SAS, especially Python or R
+      alternative_group: alt3
+  - name: SAS
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with a programming language outside of SQL or SAS, especially Python or R
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Data Engineering: Experience with orchestration layer (e.g., Airflow, Prefect), data governance, OLAP database, schema design, query optimization'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Data Engineering: Experience with orchestration layer (e.g., Airflow, Prefect), data governance, OLAP database, schema design, query optimization'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Minimum of 3+ years of professional experience in Analytics Engineering, Data Engineering, or Data Analytics, with a focus on building production-ready data
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11869773'
+  url: https://builtin.com/job/analytics-engineer/11869773
+  scraped_date: '2026-12-05'
+  raw_file: 11869773_Hipp_Health_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T10:27:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6b0854ee6f7d144c703b227fa8e6d278fb728e2ecec97b19c6145fbc8edb90e0
+  extracted_at: '2026-12-05T13:01:46Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

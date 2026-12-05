@@ -1,0 +1,186 @@
+company:
+  name: Vantage Group Holdings Ltd.
+  focus: specialty re/insurance through subsidiaries in Bermuda and the U.S.
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - At Vantage, the Senior Data Engineer is mainly responsible for ingesting and transforming replicated source data into data products that are easily consumed by
+  - the Reporting team and other downstream users. The role requires an expertise in Data Modeling and Data Pipeline development within an Analytical,
+  - column-oriented data warehouse. This role reports to our VP, Data Engineering & ETL Lead and is a remote or hybrid opportunity, however, we are flexible in
+  - '- Translate requirements and data mapping documents into a technical design.'
+  family: data_delivery
+  support_activity: null
+  primary_output: data products ingested and transformed from replicated source data
+  consumer: Reporting team and other downstream users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: At Vantage, the Senior Data Engineer is mainly responsible for ingesting and transforming replicated source data into data products that are easily consumed by
+  - tag: modeling_and_metrics
+    evidence: '- Expertise in data modeling using append-only replication methods to produce point-in-time data marts.'
+  - tag: warehousing_and_lakehouse
+    evidence: the Reporting team and other downstream users. The role requires an expertise in Data Modeling and Data Pipeline development within an Analytical,
+  - tag: quality_and_reliability
+    evidence: '- Debug and troubleshoot issues found during testing or production.'
+  duties:
+  - action: translate
+    object: requirements into technical design
+    evidence: '- Translate requirements and data mapping documents into a technical design.'
+  - action: develop
+    object: SQL transformations in dbt
+    evidence: '- SQL development using dbt.'
+  - action: build
+    object: pipelines in Dagster
+    evidence: '- Pipeline development using dagster.'
+  - action: debug
+    object: testing and production issues
+    evidence: '- Debug and troubleshoot issues found during testing or production.'
+  - action: identify
+    object: records produced from SQL bugs
+    evidence: '- Talent for identifying the specific records that are produced from SQL bugs.'
+  - action: communicate
+    object: project status and blockers
+    evidence: '- Communicate project status, issues, and blockers with the team.'
+  - action: improve
+    object: continuous improvement opportunities
+    evidence: '- Contribute to continuous improvement by identifying and addressing opportunities.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in Python and SQL.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in Python and SQL.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- SQL development using dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong familiarity with dbt and dagster/airflow required.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Pipeline development using dagster.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong familiarity with dbt and dagster/airflow required.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Strong familiarity with dbt and dagster/airflow required.'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Minimum of 5 years of experience in ELT development within a Data Warehouse required.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Minimum of 5 years working with Dimensional Data Modeling, such as Kimball, Data Vault, or Medallion Architecture.'
+      alternative_group: alt2
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Minimum of 5 years working with Dimensional Data Modeling, such as Kimball, Data Vault, or Medallion Architecture.'
+      alternative_group: alt2
+  - name: Medallion Architecture
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Minimum of 5 years working with Dimensional Data Modeling, such as Kimball, Data Vault, or Medallion Architecture.'
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Good working knowledge of distributed data and Kubernetes.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Strong familiarity with git and CI best practices.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong familiarity with git and CI best practices.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: the Reporting team and other downstream users. The role requires an expertise in Data Modeling and Data Pipeline development within an Analytical,
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: ELT development within a Data Warehouse
+    requirement: required
+    evidence: '- Minimum of 5 years of experience in ELT development within a Data Warehouse required.'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Dimensional Data Modeling
+    requirement: required
+    evidence: '- Minimum of 5 years working with Dimensional Data Modeling, such as Kimball, Data Vault, or Medallion Architecture.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in computer science or equivalent required or equivalent professional experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12760630'
+  url: https://builtin.com/job/senior-data-engineer/12760630
+  scraped_date: '2026-12-05'
+  raw_file: 12760630_Vantage_Group_Holdings_Ltd_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T03:40:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  - Atlanta, Georgia, USA
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  - Boston, Massachusetts, USA
+  - Norwalk, Connecticut, USA
+  - West Hartford, Connecticut, USA
+  - Washington, District of Columbia, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c3ef42c2df4aeade0e559da2e390632019d47db323a2819df4921de77869ccf0
+  extracted_at: '2026-12-05T13:22:25Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

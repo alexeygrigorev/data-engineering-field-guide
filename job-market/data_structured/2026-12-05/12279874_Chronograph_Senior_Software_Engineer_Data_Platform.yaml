@@ -1,0 +1,188 @@
+company:
+  name: Chronograph
+  focus: Analytics and data management software for private capital funds
+position:
+  title: Senior Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and own resilient integrations and ingestion pipelines that bring third-party financial data (market prices, public metrics, private'
+  - '- Build and scale our internal data lakehouse and the agent-facing MCP interface on top of it, with governance designed in from the start: layered access,'
+  - '- Evolve our client-facing GraphQL API and Snowflake data warehousing offering, including versioning, change management, usage monitoring, and expansion to new'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: 'Shared data platform: ingestion pipelines, APIs, lakehouse, and agent data infrastructure'
+  consumer: product engineering teams, client-facing teams, data consumers, AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and own resilient integrations and ingestion pipelines that bring third-party financial data (market prices, public metrics, private'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Evolve our client-facing GraphQL API and Snowflake data warehousing offering, including versioning, change management, usage monitoring, and expansion to new'
+  - tag: governance_and_security
+    evidence: '- Build and scale our internal data lakehouse and the agent-facing MCP interface on top of it, with governance designed in from the start: layered access,'
+  - tag: quality_and_reliability
+    evidence: '- Drive improvements in observability, testing, and operational practices so pipelines and APIs fail loudly, recover cleanly, and stay maintainable as data'
+  - tag: operational_data_serving
+    evidence: '- Evolve our client-facing GraphQL API and Snowflake data warehousing offering, including versioning, change management, usage monitoring, and expansion to new'
+  - tag: ai_ml_data
+    evidence: The team is also building the foundation for how AI agents work with company data at Chronograph. It owns the full stack, from an internal data lake built for
+  - tag: self_service_platform
+    evidence: '- A platform mindset: you build for other engineers and consumers, think in contracts and interfaces, and care about governance and security'
+  duties:
+  - action: build
+    object: third-party financial data ingestion pipelines
+    evidence: '- Design, build, and own resilient integrations and ingestion pipelines that bring third-party financial data (market prices, public metrics, private'
+  - action: evolve
+    object: client-facing GraphQL API and Snowflake warehousing offering
+    evidence: '- Evolve our client-facing GraphQL API and Snowflake data warehousing offering, including versioning, change management, usage monitoring, and expansion to new'
+  - action: build
+    object: internal data lakehouse and MCP agent interface
+    evidence: '- Build and scale our internal data lakehouse and the agent-facing MCP interface on top of it, with governance designed in from the start: layered access,'
+  - action: strengthen
+    object: row-level security and sandbox refresh capabilities
+    evidence: '- Strengthen core platform capabilities such as row-level security and client-controlled sandbox refreshes, partnering with DevOps and Infrastructure where'
+  - action: collaborate
+    object: data contracts with internal teams
+    evidence: '- Collaborate with product engineering, client solutions, and data consumers across the company to define clear data contracts and remove bottlenecks in how'
+  - action: improve
+    object: observability, testing and operational practices
+    evidence: '- Drive improvements in observability, testing, and operational practices so pipelines and APIs fail loudly, recover cleanly, and stay maintainable as data'
+  - action: mentor
+    object: teammates through reviews and roadmap shaping
+    evidence: '- Mentor teammates through design reviews, code reviews, and knowledge sharing, and help shape the Data Platform roadmap'
+  skills:
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep experience building and operating API integrations and ELT/ETL pipelines, including handling schema drift, retries, idempotency, and data quality'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep experience building and operating API integrations and ELT/ETL pipelines, including handling schema drift, retries, idempotency, and data quality'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong PostgreSQL skills, including schema design, query performance, and security patterns such as row-level security'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in TypeScript/Node.js; experience with Ruby on Rails is a plus'
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in TypeScript/Node.js; experience with Ruby on Rails is a plus'
+      alternative_group: null
+  - name: Ruby on Rails
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in TypeScript/Node.js; experience with Ruby on Rails is a plus'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience designing and maintaining client-facing APIs, ideally GraphQL'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS (Lambda, S3, IAM) and cloud data warehouses such as Snowflake'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS (Lambda, S3, IAM) and cloud data warehouses such as Snowflake'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS (Lambda, S3, IAM) and cloud data warehouses such as Snowflake'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data tooling such as dbt, dlt, Apache Iceberg, or DuckDB'
+      alternative_group: null
+  - name: dlt
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data tooling such as dbt, dlt, Apache Iceberg, or DuckDB'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data tooling such as dbt, dlt, Apache Iceberg, or DuckDB'
+      alternative_group: null
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with modern data tooling such as dbt, dlt, Apache Iceberg, or DuckDB'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Deep experience building and operating API integrations and ELT/ETL pipelines, including handling schema drift, retries, idempotency, and data quality'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Build and scale our internal data lakehouse and the agent-facing MCP interface on top of it, with governance designed in from the start: layered access,'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Platform
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- Three to five (3–5) years of professional backend software engineering experience, with a track record of owning production systems end to end'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12279874'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/12279874
+  scraped_date: '2026-12-05'
+  raw_file: 12279874_Chronograph_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T22:31:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 13b5061e73b57346060c7b410e76123ad5aafd10f4cb0493b90ff06ba3767490
+  extracted_at: '2026-12-05T13:11:46Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

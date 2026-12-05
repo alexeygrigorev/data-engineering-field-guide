@@ -1,0 +1,248 @@
+company:
+  name: Internet Society
+  focus: supports and promotes the development of the Internet as global infrastructure
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer is responsible for building, maintaining, operating, and optimizing the Internet Society’s modern data platform, with a primary focus on
+  - Microsoft Fabric, Power BI, and related database technologies. Reporting to the Senior Director, Data & Analytics, this role develops scalable data pipelines,
+  - lakehouse and warehouse solutions, semantic models, integrations, and trusted datasets that support reporting, analytics, governance, and AI-ready
+  family: data_delivery
+  support_activity: null
+  primary_output: data platform pipelines, lakehouse solutions, semantic models and trusted datasets
+  consumer: analysts, business stakeholders and teams across the organization
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop and maintain reliable ETL/ELT pipelines that ingest, transform, validate, and publish data from enterprise systems, SaaS platforms, APIs, files, and'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, test, deploy, and operate data engineering solutions in Microsoft Fabric, including Lakehouse, Warehouse, OneLake, Data Factory pipelines, SQL'
+  - tag: modeling_and_metrics
+    evidence: '- Build and optimize Power BI semantic models, datasets, measures, dataflows, and reports in partnership with analysts and business stakeholders.'
+  - tag: quality_and_reliability
+    evidence: '- Apply data quality, observability, testing, reconciliation, lineage, and monitoring practices to ensure data products are accurate, reliable, secure, and'
+  - tag: governance_and_security
+    evidence: '- Support secure platform operations by following established standards for access controls, workspace management, source control, deployment, documentation,'
+  - tag: ai_ml_data
+    evidence: '- Implement lakehouse, data warehouse, medallion architecture, and dimensional modelling patterns that enable trusted reporting, analytics, and AI-ready data'
+  duties:
+  - action: build
+    object: data engineering solutions in Microsoft Fabric
+    evidence: '- Design, build, test, deploy, and operate data engineering solutions in Microsoft Fabric, including Lakehouse, Warehouse, OneLake, Data Factory pipelines, SQL'
+  - action: develop
+    object: ETL/ELT pipelines
+    evidence: '- Develop and maintain reliable ETL/ELT pipelines that ingest, transform, validate, and publish data from enterprise systems, SaaS platforms, APIs, files, and'
+  - action: implement
+    object: lakehouse and dimensional modelling patterns
+    evidence: '- Implement lakehouse, data warehouse, medallion architecture, and dimensional modelling patterns that enable trusted reporting, analytics, and AI-ready data'
+  - action: build
+    object: Power BI semantic models and reports
+    evidence: '- Build and optimize Power BI semantic models, datasets, measures, dataflows, and reports in partnership with analysts and business stakeholders.'
+  - action: develop
+    object: database solutions
+    evidence: '- Develop, tune, and maintain database solutions using related technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Delta Lake,'
+  - action: apply
+    object: data quality and observability practices
+    evidence: '- Apply data quality, observability, testing, reconciliation, lineage, and monitoring practices to ensure data products are accurate, reliable, secure, and'
+  - action: contribute
+    object: data governance and analytics strategy
+    evidence: '- Contribute hands-on technical expertise to the development of the Internet Society’s data governance, management, integration, and analytics strategy.'
+  - action: automate
+    object: manual reporting and data delivery
+    evidence: '- Automate manual reporting and data delivery processes using Microsoft Fabric, Power BI, Power Automate, PowerShell, Python, SQL, and platform-native'
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- The ideal candidate will have 5-7 years of progressive hands-on data engineering experience, including strong proficiency in the following areas:'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, test, deploy, and operate data engineering solutions in Microsoft Fabric, including Lakehouse, Warehouse, OneLake, Data Factory pipelines, SQL'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- The ideal candidate will have 5-7 years of progressive hands-on data engineering experience, including strong proficiency in the following areas:'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and optimize Power BI semantic models, datasets, measures, dataflows, and reports in partnership with analysts and business stakeholders.'
+      alternative_group: null
+  - name: Azure SQL Database
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop, tune, and maintain database solutions using related technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Delta Lake,'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Microsoft Fabric, including Lakehouse, Warehouse, OneLake, Data Factory, notebooks, Spark, SQL analytics endpoints, Direct Lake, semantic models, deployment'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python 3.x for data engineering, including common libraries such as Pandas, Requests, SQLAlchemy, Pytest, and related tools for API integration, automation,'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: KQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Spark SQL, T-SQL, KQL, and other fit-for-purpose relational, lakehouse, and analytical data stores.
+      alternative_group: null
+  - name: Spark SQL
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Database and query technologies including Azure SQL Database, SQL Server, Fabric Warehouse, PostgreSQL, Spark SQL, T-SQL, Delta Lake, and relational/data'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- ETL/ELT design, orchestration, scheduling, monitoring, and troubleshooting across batch, incremental, API-based, file-based, relational, and analytical data'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- ETL/ELT design, orchestration, scheduling, monitoring, and troubleshooting across batch, incremental, API-based, file-based, relational, and analytical data'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Modern data architecture concepts including lakehouse, data lake, data warehouse, medallion architecture, dimensional modelling, star schema, 3NF, semantic'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality, testing, reconciliation, metadata, lineage, documentation, observability, and operational monitoring practices.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data quality, testing, reconciliation, metadata, lineage, documentation, observability, and operational monitoring practices.'
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Microsoft Purview and related governance capabilities, including cataloguing, classification, lineage, access control concepts, compliance support, and data'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Version control and release management using Git, GitHub or GitLab, deployment pipelines, code review, documentation, and environment promotion practices.'
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Automation using PowerShell, Power Automate, Python, SQL, and platform-native scheduling or orchestration tools.'
+      alternative_group: null
+  - name: Power Automate
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Automation using PowerShell, Power Automate, Python, SQL, and platform-native scheduling or orchestration tools.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud and infrastructure fundamentals, including Azure data services, object storage, Linux-based environments, Docker, and secure integration patterns.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud and infrastructure fundamentals, including Azure data services, object storage, Linux-based environments, Docker, and secure integration patterns.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain reliable ETL/ELT pipelines that ingest, transform, validate, and publish data from enterprise systems, SaaS platforms, APIs, files, and'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: 7
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- The ideal candidate will have 5-7 years of progressive hands-on data engineering experience, including strong proficiency in the following areas:'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12283460'
+  url: https://builtin.com/job/data-engineer/12283460
+  scraped_date: '2026-12-05'
+  raw_file: 12283460_Internet_Society_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T02:41:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - City of London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4b1e857e2f9bca79163c6529e271afb069099350e65907743000ee23453ebb84
+  extracted_at: '2026-12-05T13:12:28Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

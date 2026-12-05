@@ -1,0 +1,251 @@
+company:
+  name: InductiveHealth
+  focus: SaaS disease surveillance solutions for public health agencies
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will contribute to the design and implementation of next-generation pipelines, ensure data reliability and compliance, and partner with integration teams on
+  - • Design and operate secure, high-performance data pipelines for real-time and batch public health data flows.
+  - • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+  - the migration from legacy systems.
+  family: data_delivery
+  support_activity: null
+  primary_output: Real-time and batch public health data pipelines on cloud platforms
+  consumer: public health agencies, data science and product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+  - tag: warehousing_and_lakehouse
+    evidence: • Fine-tune data lakes and ensure smooth data exchange across systems.
+  - tag: streaming
+    evidence: • Design and operate secure, high-performance data pipelines for real-time and batch public health data flows.
+  - tag: quality_and_reliability
+    evidence: • Troubleshoot production issues to maintain stable and performant pipelines.
+  - tag: governance_and_security
+    evidence: • Architect and implement scalable solutions that move sensitive health data reliably and meet strict security and compliance standards.
+  - tag: migration
+    evidence: • Collaborate with interoperability, product, and data science teams to migrate legacy pipelines to modern architectures.
+  - tag: ai_ml_data
+    evidence: As part of a collaborative, agile team, you'll work closely with data architects, integration engineers, data scientists, and product stakeholders to deliver
+  duties:
+  - action: design and operate
+    object: real-time and batch data pipelines
+    evidence: • Design and operate secure, high-performance data pipelines for real-time and batch public health data flows.
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+  - action: maintain
+    object: CI/CD pipelines for data flows
+    evidence: • Build and maintain CI/CD pipelines for NiFi flows, Python, and SQL using GitHub and GitHub Actions, including flow versioning through NiFi Registry and
+  - action: deploy
+    object: pipelines on Azure and AWS
+    evidence: • Deploy and operate data pipelines on Azure and AWS, partnering with DevOps/SRE to integrate them into existing cloud infrastructure and tooling.
+  - action: migrate
+    object: legacy pipelines to modern architectures
+    evidence: • Collaborate with interoperability, product, and data science teams to migrate legacy pipelines to modern architectures.
+  - action: fine-tune
+    object: data lakes
+    evidence: • Fine-tune data lakes and ensure smooth data exchange across systems.
+  - action: define
+    object: monitoring and alerting strategies
+    evidence: • Define monitoring and alerting strategies (e.g., Grafana dashboards and alerts) and create runbooks to support operational teams.
+  - action: troubleshoot
+    object: production pipeline issues
+    evidence: • Troubleshoot production issues to maintain stable and performant pipelines.
+  skills:
+  - name: NiFi
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: • Build and optimize ETL/ELT pipelines using NiFi, Kafka, Python, and SQL.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Hands-on expertise with NiFi, Kafka, Python, and SQL, including designing, operating, and optimizing ETL/ELT pipelines in the cloud.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Hands-on expertise with NiFi, Kafka, Python, and SQL, including designing, operating, and optimizing ETL/ELT pipelines in the cloud.
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Build and maintain CI/CD pipelines for NiFi flows, Python, and SQL using GitHub and GitHub Actions, including flow versioning through NiFi Registry and
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '• Apply CI/CD best practices: pull request reviews, branch protection, automated testing and validation, parameterized environment configuration, and versioned'
+      alternative_group: null
+  - name: NiFi Registry
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Build and maintain CI/CD pipelines for NiFi flows, Python, and SQL using GitHub and GitHub Actions, including flow versioning through NiFi Registry and
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Hands-on experience deploying and operating data pipelines in Azure or AWS, including secure handling of sensitive data (IAM/RBAC, encryption, secrets
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Hands-on experience deploying and operating data pipelines in Azure or AWS, including secure handling of sensitive data (IAM/RBAC, encryption, secrets
+      alternative_group: alt1
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience using or integrating with OpenSearch/Elasticsearch.
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience using or integrating with OpenSearch/Elasticsearch.
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: • Define monitoring and alerting strategies (e.g., Grafana dashboards and alerts) and create runbooks to support operational teams.
+      alternative_group: null
+    - context: preferred
+      evidence: • Experience with monitoring and observability for data pipelines using Grafana (plus cloud-native tools such as Azure Monitor or CloudWatch).
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: • Experience with healthcare data standards such as HL7 v2.x, FHIR, and terminologies like LOINC, CVX, SNOMED, and ICD-10.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: • Experience with healthcare data standards such as HL7 v2.x, FHIR, and terminologies like LOINC, CVX, SNOMED, and ICD-10.
+      alternative_group: null
+  - name: Mirth
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with integration engines (e.g., Rhapsody, Mirth) and containerized deployments (e.g., Docker, Kubernetes).
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with integration engines (e.g., Rhapsody, Mirth) and containerized deployments (e.g., Docker, Kubernetes).
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with integration engines (e.g., Rhapsody, Mirth) and containerized deployments (e.g., Docker, Kubernetes).
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Experience with infrastructure as code (Terraform, Bicep, or CloudFormation) and automated deployment of NiFi or Kafka environments.
+      alternative_group: alt2
+  - name: Bicep
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Experience with infrastructure as code (Terraform, Bicep, or CloudFormation) and automated deployment of NiFi or Kafka environments.
+      alternative_group: alt2
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Experience with infrastructure as code (Terraform, Bicep, or CloudFormation) and automated deployment of NiFi or Kafka environments.
+      alternative_group: alt2
+  - name: Azure Monitor
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: • Experience with monitoring and observability for data pipelines using Grafana (plus cloud-native tools such as Azure Monitor or CloudWatch).
+      alternative_group: alt3
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: • Experience with monitoring and observability for data pipelines using Grafana (plus cloud-native tools such as Azure Monitor or CloudWatch).
+      alternative_group: alt3
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: • 3+ years of experience implementing enterprise-grade data pipelines, or 7+ years of related professional experience (e.g., software, data, or integration
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: • 3+ years of experience implementing enterprise-grade data pipelines, or 7+ years of related professional experience (e.g., software, data, or integration
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: • Bachelor's degree in Computer Science, Data Engineering, Information Systems, or a related field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11987694'
+  url: https://builtin.com/job/data-engineer/11987694
+  scraped_date: '2026-12-05'
+  raw_file: 11987694_InductiveHealth_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T15:23:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 10c4baa8c510f7207daaaaedf3e2a738d8a4369286ed5a16bd91d10a115ecc56
+  extracted_at: '2026-12-05T13:04:25Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

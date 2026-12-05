@@ -1,0 +1,167 @@
+company:
+  name: Allstate
+  focus: Insurance and protection services company
+position:
+  title: Managing Engineer - Data Security Engineering
+  role_type: other
+  role_evidence:
+  - Build and lead a high-performing team accountable for engineering data security products and controls.
+  - Guide the engineering of capabilities across DLP Policy, Data Intelligence, or Data Access, including policy automation, data discovery and classification, and access controls.
+  - This role has supervisory responsibilities and serves as the first level manager for a team of engineers.
+  family: null
+  support_activity: null
+  primary_output: Data security products and controls protecting sensitive data
+  consumer: enterprise teams using cloud platforms and data services
+  tags:
+  - tag: governance_and_security
+    evidence: Deep technical knowledge of data protection, including DLP, data discovery and classification, information protection, data access controls, and data governance.
+  - tag: quality_and_reliability
+    evidence: Automate control lifecycle activities, including validation, configuration drift detection, reporting, alert enrichment, and operational health checks.
+  - tag: ai_ml_data
+    evidence: Guide the engineering of capabilities across DLP Policy, Data Intelligence, or Data Access, including policy automation, data discovery and classification, and access controls.
+  duties:
+  - action: lead
+    object: data security engineering team
+    evidence: Build and lead a high-performing team accountable for engineering data security products and controls.
+  - action: set
+    object: technical direction and architecture
+    evidence: Set technical direction and drive execution across architecture, design, implementation, deployment, and production support.
+  - action: engineer
+    object: DLP, data discovery and access controls
+    evidence: Guide the engineering of capabilities across DLP Policy, Data Intelligence, or Data Access, including policy automation, data discovery and classification, and access controls.
+  - action: develop
+    object: policy-as-code workflows and reusable controls
+    evidence: Develop and advance policy-as-code workflows, reusable control patterns, detection logic, platform integrations, and automated testing and deployment.
+  - action: automate
+    object: control lifecycle operations
+    evidence: Automate control lifecycle activities, including validation, configuration drift detection, reporting, alert enrichment, and operational health checks.
+  - action: own
+    object: product reliability and adoption
+    evidence: Own the reliability, effectiveness, adoption, and continuous improvement of the team’s products and controls.
+  - action: translate
+    object: security requirements into solutions
+    evidence: Translate complex data security requirements into scalable technical solutions and measurable outcomes.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong scripting and automation proficiency using Python, PowerShell, REST APIs, Terraform, YAML, JSON, or comparable technologies.
+      alternative_group: alt1
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong scripting and automation proficiency using Python, PowerShell, REST APIs, Terraform, YAML, JSON, or comparable technologies.
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong scripting and automation proficiency using Python, PowerShell, REST APIs, Terraform, YAML, JSON, or comparable technologies.
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong scripting and automation proficiency using Python, PowerShell, REST APIs, Terraform, YAML, JSON, or comparable technologies.
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Proven ability to build version-controlled security solutions using policy as code, automated delivery pipelines, APIs, and reusable components.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Deep technical knowledge of data protection, including DLP, data discovery and classification, information protection, data access controls, and data governance.
+      alternative_group: null
+  - name: Data Loss Prevention (DLP)
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Deep technical knowledge of data protection, including DLP, data discovery and classification, information protection, data access controls, and data governance.
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Microsoft Purview and other enterprise platforms supporting DLP, data discovery and classification, information protection, or data access governance.
+      alternative_group: null
+  - name: SaaS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Comprehensive understanding of cloud, SaaS, CASB, and enterprise data protection architectures.
+      alternative_group: null
+  - name: Software as a Service (SaaS)
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Comprehensive understanding of cloud, SaaS, CASB, and enterprise data protection architectures.
+      alternative_group: null
+  - name: SIEM
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Knowledge of integrating data security capabilities with identity, cloud, SIEM, SOAR, workflow, and enterprise data platforms through APIs and event-driven architectures.
+      alternative_group: null
+  - name: SOAR
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Knowledge of integrating data security capabilities with identity, cloud, SIEM, SOAR, workflow, and enterprise data platforms through APIs and event-driven architectures.
+      alternative_group: null
+  - name: Cloud Security
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Comprehensive understanding of cloud, SaaS, CASB, and enterprise data protection architectures.
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: This role has supervisory responsibilities and serves as the first level manager for a team of engineers.
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional software, data, or security engineering experience, including ownership of production systems and technical products.
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 2+ years of experience leading engineers while remaining actively engaged in technical design, code reviews, and complex engineering work.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11221816'
+  url: https://builtin.com/job/managing-engineer-data-security-engineering/11221816
+  scraped_date: '2026-12-05'
+  raw_file: 11221816_Allstate_Managing_Engineer_Data_Security_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-17'
+  valid_through: '2026-10-17T05:19:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d53427e0b22973ffe1b03c051e47d0589b4480e7ff698c66b918f3d1a1d73332
+  extracted_at: '2026-12-05T12:49:48Z'
+  attempts: 2

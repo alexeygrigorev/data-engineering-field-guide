@@ -1,0 +1,187 @@
+company:
+  name: Twilio
+  focus: Communications platform serving businesses and developers worldwide
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This position is needed to advance the consistency & quality of our R&D analytics data layer and accelerate the development velocity of analysts. Our Data
+  - '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+  - '- 4-5 years of professional experience in analytics engineering, data engineering, or a related discipline'
+  family: data_delivery
+  support_activity: null
+  primary_output: R&D analytics data layer with governed metrics for trusted reporting
+  consumer: R&D analysts, Data Science & Analytics team, Product & Engineering stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+  - tag: quality_and_reliability
+    evidence: '- Develop and maintain automated data reconciliation and quality checks to proactively identify and resolve discrepancies, ensuring accuracy and consistency of'
+  - tag: governance_and_security
+    evidence: data lineage
+  duties:
+  - action: design and implement
+    object: analytics data layer
+    evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+  - action: define and document
+    object: metric definitions and lineage
+    evidence: data lineage
+  - action: develop and maintain
+    object: automated data reconciliation and quality checks
+    evidence: '- Develop and maintain automated data reconciliation and quality checks to proactively identify and resolve discrepancies, ensuring accuracy and consistency of'
+  - action: lead investigations
+    object: data anomalies and root cause analysis
+    evidence: '- Lead investigations into complex data anomalies, conduct root cause analysis, and communicate findings and solutions effectively to both technical and'
+  - action: mentor
+    object: data science and analytics team members
+    evidence: '- Mentor and guide members of the data science and analytics team, establishing and enforcing best practices around data modeling, testing, documentation, and'
+  - action: codify
+    object: critical business metrics with stakeholders
+    evidence: '- Demonstrated ability to partner with cross-functional stakeholders to codify, document, and reconcile critical business metrics, ensuring company-wide data'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong expertise in SQL and hands-on experience designing data models and orchestrating data pipelines using AWS Glue or similar technologies'
+      alternative_group: null
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong expertise in SQL and hands-on experience designing data models and orchestrating data pipelines using AWS Glue or similar technologies'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+      alternative_group: alt1
+  - name: Presto
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: alt2
+  - name: LookML
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Design and implement a formal analytics data layer using AWS Glue, Athena / Presto, and LookML'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: alt3
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: null
+  - name: Hive
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python; distributed computing technologies like Hive, Presto, and Spark; and dashboarding tools like Looker or Tableau'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Proven track record of implementing robust data quality and testing frameworks, including expertise with dbt tests, CI/CD, and data observability'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Proven track record of implementing robust data quality and testing frameworks, including expertise with dbt tests, CI/CD, and data observability'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain automated data reconciliation and quality checks to proactively identify and resolve discrepancies, ensuring accuracy and consistency of'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: data lineage
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong expertise in SQL and hands-on experience designing data models and orchestrating data pipelines using AWS Glue or similar technologies'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Join the team as Twilio’s next Sr. Analytics Engineer, R&D.
+  experience:
+  - min_years: 4
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 4-5 years of professional experience in analytics engineering, data engineering, or a related discipline'
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: preferred
+    evidence: '- 5+ years of professional experience in analytics engineering, data engineering, business intelligence, or a related discipline–ideally in a B2B SaaS'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12113557'
+  url: https://builtin.com/job/senior-analytics-engineer/12113557
+  scraped_date: '2026-12-05'
+  raw_file: 12113557_Twilio_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T00:33:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c9978c87e08d3e6e4c69a31aa9041fd8928778aae2bd766c182d7133daecfb56
+  extracted_at: '2026-12-05T13:09:24Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

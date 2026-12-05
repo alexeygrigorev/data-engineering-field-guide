@@ -2,8 +2,36 @@
 
 A data engineer makes data usable by other people and programs. Analysts, product teams, other engineers and AI applications depend on it. They need data that arrives on time, has clear definitions and can be recovered after a failure.
 
-This page describes the work as employers write it. It uses 324 Built In postings in New York, London, Berlin and Amsterdam. Their listed end date was December 5, 2026 or later, which doesn't confirm that an employer is still hiring. The sample skews toward New York and toward employers that post on Built In. The [job market data](../job-market/README.md) page has the details.
+## Data Engineering and Its Neighbors
 
+For each ad, I looked at what the employer wanted the person to build, run or help other people do. Built In gave 486 of the 1,216 ads an end date of December 5, 2026 or later. An employer may close a vacancy before the date it lists. [Job market data](../job-market/README.md)
+
+| Primary role | All descriptions | End date December 5 or later |
+|---|---:|---:|
+| Data engineering | 1,031 | 408 |
+| Data engineering support | 69 | 31 |
+| Other work | 105 | 45 |
+| Unclear | 11 | 2 |
+
+Among the postings within their listed dates, 88 of the 121 ads with adjacent titles described data engineering duties. Of the 365 ads with core titles, 320 described data engineering duties. The remaining 45 covered support, other work or an unclear primary responsibility.
+
+I counted people who build production data systems and managers who are accountable for building them. Support covers work such as keeping an existing system reliable, putting governance rules into practice or helping teams roll out a tool. Business analysis, product management and general infrastructure sit in the other group. Some ads are too vague about the work to place.
+
+| Data engineering family | All descriptions | End date December 5 or later |
+|---|---:|---:|
+| Data delivery | 646 | 256 |
+| Shared data platform | 237 | 92 |
+| Integration and migration | 75 | 34 |
+| Mixed | 57 | 22 |
+| Unspecified | 16 | 4 |
+
+A delivery role builds data a team or product uses. A junior engineer at Daintta helps ingest and model data and tests the result under supervision. [Daintta](https://builtin.com/job/data-engineer-analyst/12138830)
+
+A platform role builds services other data teams use. Spotify's engineer builds catalog and lineage services for publishing and finding datasets. [Spotify](https://builtin.com/job/backend-engineer-ii-data-platform/11402070)
+
+An integration or migration role owns a specific rollout through production. Machinify's engineer moves legacy payer logic into production pipelines and reconciles the results before handoff. [Machinify](https://builtin.com/job/staff-data-engineer-core-migrations/10017738)
+
+Streaming and AI/ML data are tags that can occur in any family. A posting can carry several tags. [Role counts](../analysis/current/output/2026-12-05/llm_roles.json) · [Job index](../job-market/data_structured/2026-12-05/index.csv)
 
 ## The Work in Postings
 
@@ -29,9 +57,9 @@ These four come from the December 5 snapshot:
 
 The [industry overview](03-landscape.md) has more examples from postings that an earlier study read by hand.
 
-## Responsibilities by Frequency
+## Keyword Counts for Responsibilities
 
-I matched keyword groups against each posting's responsibilities section, or against the whole description when the posting has no such section. These are keyword-match counts, not a reading of every duty. A posting can match many groups, so the shares overlap and don't add up to 100%. The denominator is 324 postings.
+The original title-based analysis counted 324 individual-contributor postings within their listed dates. I matched keyword groups against each posting's responsibilities section, or against the whole description when the posting has no such section. These are keyword-match counts, not a reading of every duty. A posting can match many groups, so the shares overlap and don't add up to 100%. The denominator is 324 postings.
 
 - Data quality, testing and monitoring: 271 postings (83.6%)
 - Cloud infrastructure and platform engineering: 268 (82.7%)

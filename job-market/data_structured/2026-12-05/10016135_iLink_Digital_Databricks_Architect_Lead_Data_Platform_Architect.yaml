@@ -1,0 +1,263 @@
+company:
+  name: iLink Digital
+  focus: Technology services and consulting firm
+position:
+  title: Databricks Architect (Lead Data Platform Architect)
+  role_type: data_engineering
+  role_evidence:
+  - Define and implement end-to-end Databricks Lakehouse architecture.
+  - This role will drive architecture strategy, platform standardization, and enterprise data modernization initiatives
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise Databricks Lakehouse platform architecture and reusable data engineering standards
+  consumer: Data engineers, data scientists, and enterprise teams building on the platform
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Define and implement end-to-end Databricks Lakehouse architecture.
+  - tag: modeling_and_metrics
+    evidence: Data modeling (star schema, data vault, dimensional models)
+  - tag: ingestion_and_integration
+    evidence: 'Architect robust data ingestion frameworks:'
+  - tag: streaming
+    evidence: Streaming (Kafka, Event Hub)
+  - tag: governance_and_security
+    evidence: Data lineage, cataloging, metadata management
+  - tag: quality_and_reliability
+    evidence: 'Optimize workloads for:'
+  - tag: self_service_platform
+    evidence: 'Define reusable patterns for:'
+  - tag: ai_ml_data
+    evidence: ML pipelines and AI platforms
+  duties:
+  - action: define
+    object: Databricks Lakehouse architecture
+    evidence: Define and implement end-to-end Databricks Lakehouse architecture.
+  - action: establish
+    object: medallion architecture standard
+    evidence: Establish medallion architecture (Bronze, Silver, Gold layers) as a standard.
+  - action: define
+    object: platform standards for workspace, clusters, and storage
+    evidence: Workspace design & cluster strategy
+  - action: architect
+    object: batch and streaming ingestion frameworks
+    evidence: 'Architect robust data ingestion frameworks:'
+  - action: define
+    object: reusable ETL/ELT and modeling patterns
+    evidence: 'Define reusable patterns for:'
+  - action: guide
+    object: Spark/PySpark optimization practices
+    evidence: Guide engineering teams on best practices in Spark/PySpark optimization.
+  - action: optimize
+    object: workload performance and cost
+    evidence: Implement cost governance strategies (auto-scaling, job clusters, spot instances).
+  - action: architect
+    object: governance and access control frameworks
+    evidence: Fine-grained access control (RBAC/ABAC)
+  - action: integrate
+    object: Databricks with sources, BI tools, and ML platforms
+    evidence: 'Integrate Databricks with:'
+  - action: mentor
+    object: engineering teams on emerging patterns
+    evidence: 'Mentor teams on emerging patterns:'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Databricks (must-have)
+      alternative_group: null
+    - context: responsibility
+      evidence: Define and implement end-to-end Databricks Lakehouse architecture.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Apache Spark / PySpark / SQL
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Apache Spark / PySpark / SQL
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Apache Spark / PySpark / SQL
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 'Strong expertise in:'
+      alternative_group: null
+    - context: responsibility
+      evidence: Data storage (Delta Lake)
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Azure (preferred), AWS, or GCP
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Azure (preferred), AWS, or GCP
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Azure (preferred), AWS, or GCP
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: ETL/ELT pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: ETL/ELT pipelines
+      alternative_group: null
+  - name: ADF
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Batch (ADF, Airflow)
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Batch (ADF, Airflow)
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Streaming (Kafka, Event Hub)
+      alternative_group: alt4
+  - name: Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Streaming (Kafka, Event Hub)
+      alternative_group: alt4
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Unity Catalog
+      alternative_group: null
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: MLflow
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Data modeling (star schema, data vault, dimensional models)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Architect enterprise-grade governance frameworks:'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Data lineage, cataloging, metadata management
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: BI tools (Power BI, Tableau)
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: BI tools (Power BI, Tableau)
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Data sources (ERP, CRM, APIs, IoT)
+      alternative_group: null
+  - name: DataOps
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: DataOps / MLOps
+      alternative_group: null
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: DataOps / MLOps
+      alternative_group: null
+  - name: Data Mesh
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Data Mesh
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Databricks Architect (Lead Data Platform Architect)
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 12+ years of experience in data engineering, architecture, or platform design.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Databricks
+    requirement: required
+    evidence: '5+ years of hands-on experience with:'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10016135'
+  url: https://builtin.com/job/databricks-architect-lead-data-platform-architect/10016135
+  scraped_date: '2026-12-05'
+  raw_file: 10016135_iLink_Digital_Databricks_Architect_Lead_Data_Platform_Architect.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T00:17:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 11339138d1d552eec8e6d6829081292022d6700380fc0aeaedcae337c5d1b352
+  extracted_at: '2026-12-05T12:27:31Z'
+  attempts: 4

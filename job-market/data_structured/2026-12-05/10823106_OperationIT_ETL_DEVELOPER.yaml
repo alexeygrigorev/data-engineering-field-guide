@@ -1,0 +1,167 @@
+company:
+  name: OperationIT
+  focus: IT staffing and consulting firm placing developers at client sites
+position:
+  title: ETL DEVELOPER
+  role_type: data_engineering
+  role_evidence:
+  - Provide expertise in many areas of data management including but not limited to data warehousing
+  - Responsible for designing, developing, and maintaining data warehouse and analytics architecture
+  - Design and implement ETL procedures for intake of data from both internal and outside sources
+  family: data_delivery
+  support_activity: null
+  primary_output: Data warehouse, ETL processes and OLAP structures for reporting
+  consumer: business analysts, internal and third-party clients, reporting teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and implement ETL procedures for intake of data from both internal and outside sources
+  - tag: warehousing_and_lakehouse
+    evidence: Responsible for designing, developing, and maintaining data warehouse and analytics architecture
+  - tag: modeling_and_metrics
+    evidence: Perform the design and extension of data marts, meta data, and data models
+  - tag: quality_and_reliability
+    evidence: Carry out monitoring, tuning, and database performance analysis
+  - tag: governance_and_security
+    evidence: data access security, data availability standards and methods
+  - tag: migration
+    evidence: Consolidate and optimize available data warehouse infrastructure
+  duties:
+  - action: design and develop
+    object: data warehouse and analytics architecture
+    evidence: Responsible for designing, developing, and maintaining data warehouse and analytics architecture to meet an enterprise’s business analysis and reporting needs.
+  - action: implement
+    object: ETL procedures
+    evidence: Design and implement ETL procedures for intake of data from both internal and outside sources; as well as ensure data is verified and quality is checked
+  - action: build
+    object: OLAP fact and dimension tables
+    evidence: OLAP database structures including fact and dimension tables, and process flow procedures, based on end-user requirements
+  - action: extend
+    object: data marts and data models
+    evidence: Perform the design and extension of data marts, meta data, and data models
+  - action: optimize
+    object: database performance
+    evidence: Carry out monitoring, tuning, and database performance analysis
+  - action: support
+    object: production ETL and universes
+    evidence: Provides production support for existing ETL and universes
+  - action: maintain
+    object: warehouse code in version control
+    evidence: Ensure all data warehouse architecture codes are maintained in a version control system.
+  - action: collaborate
+    object: with business and technology stakeholders
+    evidence: Collaborate with business and technology stakeholders in ensuring data warehouse architecture development and utilization
+  skills:
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Minimum 2 years experience using Oracle
+      alternative_group: null
+    - context: responsibility
+      evidence: employing PL/SQL, SQL, Oracle EE database
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Oracle PL/SQL skills. Must be able to read and write, and optimize SQL
+      alternative_group: null
+  - name: Oracle PL/SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Oracle PL/SQL skills
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Minimum 3 years Data Warehousing/ETL experience
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Demonstrated knowledge of database concepts of data modeling and mapping including normalization, dimensionality, referential integrity, indexes, keys
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: star and snowflake schemas, master data and metadata
+      alternative_group: null
+  - name: SAP BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Design and implement ETL processes and data architecture to ensure proper functioning of analytics in SAP BI
+      alternative_group: null
+  - name: MS Excel
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience working with transactional databases, MS Excel, Web Services, and various other formats as data sources
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity working with source control tools, GIT preferred
+      alternative_group: null
+  - name: .NET
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Knowledge of .NET (a plus)
+      alternative_group: null
+  - name: OLAP
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Ability to provide support for OLAP reporting applications by designing and implementing ETL processes
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum 3 years Data Warehousing/ETL experience
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Oracle
+    requirement: required
+    evidence: Minimum 2 years experience using Oracle
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's degree (B.S.) in computer science or related field plus required experience
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10823106'
+  url: https://builtin.com/job/etl-developer/10823106
+  scraped_date: '2026-12-05'
+  raw_file: 10823106_OperationIT_ETL_DEVELOPER.yaml
+  role_class: core
+  title_rule: C4-etl-bigdata
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T12:52:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Roslyn, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0d1dce4b9190a0593339fd629eae2c61356929338b3f6949df0492b67d2cef30
+  extracted_at: '2026-12-05T12:40:47Z'
+  attempts: 3

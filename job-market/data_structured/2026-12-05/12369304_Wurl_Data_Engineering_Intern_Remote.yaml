@@ -1,0 +1,114 @@
+company:
+  name: Wurl
+  focus: Streaming TV technology and ad tech solutions
+position:
+  title: Data Engineering Intern (Remote)
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a Data Engineering Intern to assist in enhancing the quality and reliability of our data collection platform. This role will provide hands-on
+  - '- Work with the data team to analyze, streamline, automate, and improve ETL processes, including ingestion of new data sources. In particular, you’ll focus on'
+  - improving the automation of our data-related channel-launch processes.
+  family: data_delivery
+  support_activity: null
+  primary_output: Validated and automated ETL processes with data-consistency monitoring
+  consumer: data team
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Work with the data team to analyze, streamline, automate, and improve ETL processes, including ingestion of new data sources. In particular, you’ll focus on'
+  - tag: quality_and_reliability
+    evidence: '- Review and validate ETL processes for completeness and data consistency.'
+  - tag: migration
+    evidence: '- Improve our data-consistency validation processes by migrating legacy and semi-manual validation processes to our new framework.'
+  duties:
+  - action: validate
+    object: ETL processes
+    evidence: '- Review and validate ETL processes for completeness and data consistency.'
+  - action: improve
+    object: data-consistency validation processes
+    evidence: '- Improve our data-consistency validation processes by migrating legacy and semi-manual validation processes to our new framework.'
+  - action: develop
+    object: monitoring and alerting systems
+    evidence: '- Assist in developing monitoring and alerting systems for data consistency and configuration integrity.'
+  - action: automate
+    object: ETL processes and new data source ingestion
+    evidence: '- Work with the data team to analyze, streamline, automate, and improve ETL processes, including ingestion of new data sources. In particular, you’ll focus on'
+  - action: document
+    object: ETL, validation and alerting procedures
+    evidence: '- Contribute to internal documentation and knowledge bases related to ETL, validation, and alerting procedures.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Familiarity with SQL and Python.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Familiarity with SQL and Python.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Understanding of basic cloud concepts (AWS preferred).'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with ETL creation'
+      alternative_group: null
+  seniority:
+    level: intern
+    evidence: Data Engineering Intern (Remote)
+  experience:
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: AWS
+    requirement: required
+    evidence: '- Proven experience with industry-grade database solutions and with AWS (1+ years)'
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: database solutions
+    requirement: required
+    evidence: '- Proven experience with industry-grade database solutions and with AWS (1+ years)'
+  - min_years: 1
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 1+ years of relevant past internships'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Currently pursuing or recently completed a Bachelor’s or Master’s degree in Computer Science, Data Science, or related field. GPA of 3.5 or more'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12369304'
+  url: https://builtin.com/job/data-engineering-intern-remote/12369304
+  scraped_date: '2026-12-05'
+  raw_file: 12369304_Wurl_Data_Engineering_Intern_Remote.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T12:42:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: INTERN
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c968f05715814d13213b15041ea9cf4b97f9bd83acdb92e618be15d8cddec7ab
+  extracted_at: '2026-12-05T13:14:50Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

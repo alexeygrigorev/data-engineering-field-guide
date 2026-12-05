@@ -1,0 +1,132 @@
+company:
+  name: CentralSquare Technologies
+  focus: Public sector software for agencies in North America
+position:
+  title: Senior Data Conversion Engineer - Remote
+  role_type: data_engineering
+  role_evidence:
+  - This role is responsible for extracting and transforming data from our client's legacy database systems and loading that data into their new CentralSquare
+  - software system. This role works with direct supervision and works closely with our clients to effectively shape the data into a structure they can trust moving
+  - '- Perform tests and execute the final data conversion at the time of system go-live.'
+  - '- Obtain data from customer legacy system(s) and determine how best to translate it into the destination system.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Converted client data migrated into the new CentralSquare software system
+  consumer: Clients using CentralSquare products
+  tags:
+  - tag: migration
+    evidence: '- Obtain data from customer legacy system(s) and determine how best to translate it into the destination system.'
+  - tag: client_implementation
+    evidence: '- Perform tests and execute the final data conversion at the time of system go-live.'
+  - tag: quality_and_reliability
+    evidence: '- Analyze long-running conversion processes and tune for optimum performance.'
+  duties:
+  - action: write
+    object: SQL queries and ETL processes
+    evidence: '- Write, modify, and troubleshoot complex SQL queries and ETL (Extract, Transform, Load) processes.'
+  - action: extract
+    object: legacy customer data for translation to destination system
+    evidence: '- Obtain data from customer legacy system(s) and determine how best to translate it into the destination system.'
+  - action: review
+    object: converted data and troubleshoot functional issues
+    evidence: '- Review and present converted data in target application, troubleshoot functional issues, understand modifications needed, and verify results of modifications.'
+  - action: tune
+    object: long-running conversion processes
+    evidence: '- Analyze long-running conversion processes and tune for optimum performance.'
+  - action: execute
+    object: final data conversion at go-live
+    evidence: '- Perform tests and execute the final data conversion at the time of system go-live.'
+  - action: estimate
+    object: project scope from legacy data analysis
+    evidence: '- Analyze data on legacy systems to estimate project scope and length.'
+  - action: mentor
+    object: junior team members
+    evidence: '- Mentor and train other members of the team.'
+  - action: document
+    object: data conversion processes
+    evidence: '- Create and maintain documentation for data conversion processes.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL skills.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Write, modify, and troubleshoot complex SQL queries and ETL (Extract, Transform, Load) processes.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 5+ years of relevant technical experience. 1-2 years of ETL experience.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Demonstrate ETL and CentralSquare schema subject matter expertise.'
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Salesforce (Certinia) end user experience preferred.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Azure DevOps (End User) preferred.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- AWS (Power User) preferred.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: forward using their CentralSquare products in a way that works best for them. As a senior role, this person will also have the additional responsibilities of
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: ETL
+    requirement: required
+    evidence: '- 5+ years of relevant technical experience. 1-2 years of ETL experience.'
+  - min_years: 1
+    max_years: 2
+    scope: specific_skill
+    subject: ETL
+    requirement: required
+    evidence: '- 5+ years of relevant technical experience. 1-2 years of ETL experience.'
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Associate or bachelor’s degree in a technology-related field or related experience.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12456870'
+  url: https://builtin.com/job/senior-data-conversion-engineer-remote/12456870
+  scraped_date: '2026-12-05'
+  raw_file: 12456870_CentralSquare_Technologies_Senior_Data_Conversion_Engineer_Remote.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T03:00:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 403812589b5db7594a2e1bbe6fe8a5115cb967e8829b9115492b4002011ad17e
+  extracted_at: '2026-12-05T13:17:22Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,170 @@
+company:
+  name: Tenna
+  focus: connected equipment platform for construction equipment fleet operations
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Designs and develops data pipelines, integrations, and platform features with performance and scalability in mind.
+  - Builds and maintains data APIs and ingestion systems that can handle complex, high-volume data efficiently.
+  - Owns organizational-wide data architecture, defining standards, patterns, and designs that our teams will implement.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Organization-wide data architecture, standards, and data pipelines and ingestion systems
+  consumer: internal engineering teams building products on the data platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Builds and maintains data APIs and ingestion systems that can handle complex, high-volume data efficiently.
+  - tag: streaming
+    evidence: Designs the IoT data ingestion and distribution architecture to support data from a significantly expanding device fleet, including replayability, aggregation, and real-time distribution patterns.
+  - tag: ai_ml_data
+    evidence: design and support data infrastructure for AI/ML initiatives, including model training pipelines, feature stores, and inference data flows.
+  - tag: quality_and_reliability
+    evidence: Partners with teams to define data quality standards, automated data validation patterns, and testing strategies for data pipelines.
+  - tag: modeling_and_metrics
+    evidence: Owns the data architecture strategy across the platform, including database design patterns, data API standards, and data flow architecture.
+  duties:
+  - action: own
+    object: organization-wide data architecture standards
+    evidence: Owns organizational-wide data architecture, defining standards, patterns, and designs that our teams will implement.
+  - action: review
+    object: data designs across teams
+    evidence: Reviews data-related designs and implementations across teams for architectural consistency, performance, and scalability.
+  - action: build
+    object: data pipelines and integrations
+    evidence: Designs and develops data pipelines, integrations, and platform features with performance and scalability in mind.
+  - action: build
+    object: data APIs and ingestion systems
+    evidence: Builds and maintains data APIs and ingestion systems that can handle complex, high-volume data efficiently.
+  - action: design
+    object: IoT ingestion and real-time distribution architecture
+    evidence: Designs the IoT data ingestion and distribution architecture to support data from a significantly expanding device fleet, including replayability, aggregation, and real-time distribution patterns.
+  - action: define
+    object: data quality and testing standards
+    evidence: Partners with teams to define data quality standards, automated data validation patterns, and testing strategies for data pipelines.
+  - action: support
+    object: AI/ML data infrastructure
+    evidence: design and support data infrastructure for AI/ML initiatives, including model training pipelines, feature stores, and inference data flows.
+  - action: evaluate
+    object: new data technologies
+    evidence: Tests, evaluates, and recommends technologies to improve our overall data infrastructure.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Substantial experience with SQL; experience with NoSQL is a plus.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with Python for data engineering workflows; experience with Node.js is a plus.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed data processing frameworks such as Apache Spark or Apache Flink is a plus.
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with distributed data processing frameworks such as Apache Spark or Apache Flink is a plus.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with data orchestration tools such as Apache Airflow or similar is a plus.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with containerized application deployments, especially using Docker, is highly preferred.
+      alternative_group: null
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with message queueing architectures, especially RabbitMQ, is preferred.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Amazon Web Services, especially S3, RDS, DMS, and VPC; experience with Redshift or EMR is a plus.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with Amazon Web Services, especially S3, RDS, DMS, and VPC
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: experience with Redshift or EMR is a plus.
+      alternative_group: alt2
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: experience with Redshift or EMR is a plus.
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: intimately familiar with the fundamentals of computer science, data architecture, and distributed systems.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 12+ years of professional data engineering or software development experience
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 2+ years’ experience providing architectural direction and design oversight to engineering teams
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor of Science in Computer Science, Data Engineering, or equivalent experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8985631'
+  url: https://builtin.com/job/principal-data-engineer/8985631
+  scraped_date: '2026-12-05'
+  raw_file: 8985631_Tenna_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:11:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2db67bad97fb50916238be75223fe49c19a9bf3ebb721f861b2c933481b31ac9
+  extracted_at: '2026-12-05T12:20:23Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

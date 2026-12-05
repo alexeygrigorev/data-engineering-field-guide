@@ -1,0 +1,250 @@
+company:
+  name: Murmuration
+  focus: civic engagement technology and data for organizing partners
+position:
+  title: Staff Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - build reusable and opinionated infrastructure as code to remove friction and increase the capability for all engineers
+  - 'Build paved roads for database infrastructure in the cloud: IAC is plug and play with minimal effort and has best practices built in'
+  - Create re-usable IAC (infrastructure as code) to manage database resources
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable database infrastructure, paved roads, and datastore standards for engineering teams
+  consumer: internal engineering teams building data-driven products
+  tags:
+  - tag: self_service_platform
+    evidence: 'Build paved roads for database infrastructure in the cloud: IAC is plug and play with minimal effort and has best practices built in'
+  - tag: governance_and_security
+    evidence: Secure the databases including provisioning human and system users via automation
+  - tag: quality_and_reliability
+    evidence: Ensure operational monitoring is integrated with application and end-to-end data flow monitoring
+  - tag: ai_assisted_coding
+    evidence: Experience with using AI as a daily assistant
+  duties:
+  - action: build
+    object: reusable database infrastructure as code
+    evidence: Create re-usable IAC (infrastructure as code) to manage database resources
+  - action: secure
+    object: database users and access via automation
+    evidence: Secure the databases including provisioning human and system users via automation
+  - action: optimize
+    object: database runtimes and data store sizing
+    evidence: Optimize database runtimes.
+  - action: advise
+    object: data store selection for applications
+    evidence: Review what data store is best suited for an application
+  - action: guide
+    object: data schema modeling for teams
+    evidence: Help teams model their data schemas
+  - action: establish
+    object: data schema and access standards
+    evidence: Establish best practices for data schemas, data sharing, data access layers
+  - action: design
+    object: backup and recovery schemes
+    evidence: Designing, implementing, and testing logical and physical database backup and recovery schemes
+  - action: mentor
+    object: senior engineers and emerging leads
+    evidence: Mentor senior engineers and help emerging technical leads build the judgment, ownership, and skills to grow
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert level ability to write fluent SQL and No-SQL, design schemas, and define migrations and optimize read and write performance
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: operating experience with Mongo, DynamoDb, PostgreSQL, and Snowflake
+      alternative_group: alt1
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: operating experience with Mongo, DynamoDb, PostgreSQL, and Snowflake
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: operating experience with Mongo, DynamoDb, PostgreSQL, and Snowflake
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: operating experience with Mongo, DynamoDb, PostgreSQL, and Snowflake
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience working with transformation tools such as dbt
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: CDC) tools such as Kafka source connectors, Database Migration Services (DMS), or AirByte
+      alternative_group: alt2
+  - name: AWS DMS
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: CDC) tools such as Kafka source connectors, Database Migration Services (DMS), or AirByte
+      alternative_group: alt2
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: CDC) tools such as Kafka source connectors, Database Migration Services (DMS), or AirByte
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: data pipeline orchestration tools such as Dagster or Airflow
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: data pipeline orchestration tools such as Dagster or Airflow
+      alternative_group: alt3
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming data pipelines such as Flink
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: production experience with AWS, including services for compute, storage, and observability
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with IAC tooling such as CDK, SAM, Serverless Framework, or Terraform
+      alternative_group: alt4
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with IAC tooling such as CDK, SAM, Serverless Framework, or Terraform
+      alternative_group: alt4
+  - name: AWS SAM
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with IAC tooling such as CDK, SAM, Serverless Framework, or Terraform
+      alternative_group: alt4
+  - name: Serverless Framework
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency with IAC tooling such as CDK, SAM, Serverless Framework, or Terraform
+      alternative_group: alt4
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: deployment pipelines such as Git Hub Actions or Bit Bucket Pipelines
+      alternative_group: alt5
+  - name: Bitbucket Pipelines
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: deployment pipelines such as Git Hub Actions or Bit Bucket Pipelines
+      alternative_group: alt5
+  - name: CloudWatch
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging, metrics, and tracing using tools such as CloudWatch, Datadog, New Relic, Prometheus, or Grafana
+      alternative_group: alt6
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging, metrics, and tracing using tools such as CloudWatch, Datadog, New Relic, Prometheus, or Grafana
+      alternative_group: alt6
+  - name: New Relic
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging, metrics, and tracing using tools such as CloudWatch, Datadog, New Relic, Prometheus, or Grafana
+      alternative_group: alt6
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging, metrics, and tracing using tools such as CloudWatch, Datadog, New Relic, Prometheus, or Grafana
+      alternative_group: alt6
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging, metrics, and tracing using tools such as CloudWatch, Datadog, New Relic, Prometheus, or Grafana
+      alternative_group: alt6
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with data replication and change data capture (CDC) tools
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep data design skills including No-SQL collections and indexing, relational normalization, and data warehousing facts and dimensions
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Direct experience with observability tooling: logging, metrics, and tracing'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Platform Engineer
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of professional software engineering experience with demonstrated data specialization
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10987995'
+  url: https://builtin.com/job/staff-data-platform-engineer/10987995
+  scraped_date: '2026-12-05'
+  raw_file: 10987995_Murmuration_Staff_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-02'
+  valid_through: '2026-10-02T20:27:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1026a2d1f253c20ee51195a0f1a7344a27cb9e90213567a2a61188ff5a5dd060
+  extracted_at: '2026-12-05T12:44:18Z'
+  attempts: 2

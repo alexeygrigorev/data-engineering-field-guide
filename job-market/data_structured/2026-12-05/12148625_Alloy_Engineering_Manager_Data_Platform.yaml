@@ -1,0 +1,138 @@
+company:
+  name: Alloy
+  focus: AI-powered identity and fraud prevention platform for financial institutions
+position:
+  title: Engineering Manager, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'You''ll manage the Data Platform team: hire for it, grow the people on it and set its direction. This is a player-coach role. Roughly half your time goes to'
+  - '- Own the data platform end to end: ingestion and change data capture, the Snowflake warehouse, dbt and the semantic layer, and the tooling that internal and'
+  - '- Ship native warehouse data sharing into customers'' own environments, including the schema contracts customers will build on for years'
+  family: mixed
+  support_activity: null
+  primary_output: 'The data platform: ingestion, warehouse, dbt models, semantic layer, and customer data sharing'
+  consumer: Internal analytics teams, product teams, and customers building on shared warehouse data
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own the data platform end to end: ingestion and change data capture, the Snowflake warehouse, dbt and the semantic layer, and the tooling that internal and'
+  - tag: modeling_and_metrics
+    evidence: growing investment in our semantic layer.
+  - tag: warehousing_and_lakehouse
+    evidence: '- Own the data platform end to end: ingestion and change data capture, the Snowflake warehouse, dbt and the semantic layer, and the tooling that internal and'
+  - tag: governance_and_security
+    evidence: '- Design how sensitive customer data is handled across analytics and BI, so teams get the answers they need and customer data stays protected'
+  - tag: client_implementation
+    evidence: '- Ship native warehouse data sharing into customers'' own environments, including the schema contracts customers will build on for years'
+  - tag: quality_and_reliability
+    evidence: '- Set the team''s technical standard for modeling, testing, documentation and code review, and meet it in your own code'
+  duties:
+  - action: lead
+    object: team of two engineers
+    evidence: '- Lead a team of two engineers. Set clear direction, run one-on-ones and performance reviews, give direct feedback and coach each person toward work that'
+  - action: hire
+    object: engineers as team grows
+    evidence: '- Hire as the team grows. Define the roles, run the interview loops and decide who joins'
+  - action: own
+    object: data platform end to end
+    evidence: '- Own the data platform end to end: ingestion and change data capture, the Snowflake warehouse, dbt and the semantic layer, and the tooling that internal and'
+  - action: ship
+    object: native warehouse data sharing to customers
+    evidence: '- Ship native warehouse data sharing into customers'' own environments, including the schema contracts customers will build on for years'
+  - action: design
+    object: sensitive data handling across analytics and BI
+    evidence: '- Design how sensitive customer data is handled across analytics and BI, so teams get the answers they need and customer data stays protected'
+  - action: set
+    object: standards for modeling, testing, documentation and review
+    evidence: '- Set the team''s technical standard for modeling, testing, documentation and code review, and meet it in your own code'
+  - action: collaborate
+    object: with Product and Compliance on data exposure
+    evidence: '- Work with Product, Compliance and other engineering teams to decide what data we expose, to whom and under what constraints. Make the platform good enough'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep analytics engineering and data systems experience. Strong SQL, dbt and a cloud data warehouse (Snowflake preferred), with real depth in data modeling:'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep analytics engineering and data systems experience. Strong SQL, dbt and a cloud data warehouse (Snowflake preferred), with real depth in data modeling:'
+      alternative_group: null
+    - context: team_stack
+      evidence: internally and to customers. We work at the intersection of data engineering and analytical depth, with a stack built around dbt, Snowflake, and Artie, and a
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep analytics engineering and data systems experience. Strong SQL, dbt and a cloud data warehouse (Snowflake preferred), with real depth in data modeling:'
+      alternative_group: null
+    - context: team_stack
+      evidence: internally and to customers. We work at the intersection of data engineering and analytical depth, with a stack built around dbt, Snowflake, and Artie, and a
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with native warehouse data delivery, such as Snowflake Data Sharing or Marketplace'
+      alternative_group: alt1
+  - name: Artie
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience owning architecture from ingestion through the warehouse to delivery, including ingestion and change data capture tools (Artie or similar) and how'
+      alternative_group: null
+    - context: team_stack
+      evidence: internally and to customers. We work at the intersection of data engineering and analytical depth, with a stack built around dbt, Snowflake, and Artie, and a
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience owning architecture from ingestion through the warehouse to delivery, including ingestion and change data capture tools (Artie or similar) and how'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep analytics engineering and data systems experience. Strong SQL, dbt and a cloud data warehouse (Snowflake preferred), with real depth in data modeling:'
+      alternative_group: null
+  - name: Snowflake Data Sharing
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with native warehouse data delivery, such as Snowflake Data Sharing or Marketplace'
+      alternative_group: alt1
+  seniority:
+    level: manager
+    evidence: 'You''ll manage the Data Platform team: hire for it, grow the people on it and set its direction. This is a player-coach role. Roughly half your time goes to'
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12148625'
+  url: https://builtin.com/job/engineering-manager-data-platform/12148625
+  scraped_date: '2026-12-05'
+  raw_file: 12148625_Alloy_Engineering_Manager_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T00:25:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e2a84f4f56d66af5ce04f6e4d22513d325a5a6dc43107299ed81bfc3226b534f
+  extracted_at: '2026-12-05T13:10:10Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

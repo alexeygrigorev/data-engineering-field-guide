@@ -1,0 +1,159 @@
+company:
+  name: Elastic
+  focus: Search AI platform company providing search, security, and observability solutions
+position:
+  title: Analytics Engineer, HR Analytics
+  role_type: data_engineering
+  role_evidence:
+  - This is a hands-on build role that will develop and maintain HR's data pipelines on our GCP/BigQuery/dbt data model, with an AI-powered analytics layer on top.
+  - '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+  - '- Automate recurring recruiting reports to eliminate manual data wrangling.'
+  family: data_delivery
+  support_activity: null
+  primary_output: HR data pipelines, dbt models, and self-service analytics on BigQuery
+  consumer: HR stakeholders and senior leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: lifecycle (Workday, Greenhouse, Qualtrics, ServiceNow), so we can trace how hiring decisions affect long-term engagement and retention.
+  - tag: modeling_and_metrics
+    evidence: Core platform infrastructure is provisioned centrally; you'll help configure HR-specific pipelines and dbt modeling work on top of it, in partnership with our
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+  - tag: quality_and_reliability
+    evidence: '- Monitor recruiting data for anomalies and build validation checks to establish one version of the truth across systems.'
+  - tag: governance_and_security
+    evidence: '- Implement data governance practices (access controls, validation, documentation) in line with team standards for sensitive HR and compensation data.'
+  - tag: ai_ml_data
+    evidence: '- Support and enhance the AI-powered analytics user experience.'
+  duties:
+  - action: build and maintain
+    object: HR data pipelines in BigQuery/dbt
+    evidence: '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+  - action: link
+    object: HR data across systems (Workday, Greenhouse, Qualtrics, ServiceNow)
+    evidence: lifecycle (Workday, Greenhouse, Qualtrics, ServiceNow), so we can trace how hiring decisions affect long-term engagement and retention.
+  - action: enhance
+    object: AI-powered analytics user experience
+    evidence: '- Support and enhance the AI-powered analytics user experience.'
+  - action: develop
+    object: self-service dashboards
+    evidence: '- Develop scalable, self-service dashboards that reduce time spent on reactive, one-off data requests.'
+  - action: implement
+    object: data governance practices for sensitive HR data
+    evidence: '- Implement data governance practices (access controls, validation, documentation) in line with team standards for sensitive HR and compensation data.'
+  - action: automate
+    object: recurring recruiting reports
+    evidence: '- Automate recurring recruiting reports to eliminate manual data wrangling.'
+  - action: monitor
+    object: recruiting data anomalies and validation checks
+    evidence: '- Monitor recruiting data for anomalies and build validation checks to establish one version of the truth across systems.'
+  - action: translate
+    object: talent data into hiring insights
+    evidence: '- Translate talent data into insights that identify pipeline bottlenecks, improve candidate experience, and improve hiring efficiency.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- 2+ years of hands-on experience building and maintaining data pipelines in Google Cloud Platform (GCP).'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Demonstrated ability to build custom dashboards and data visualizations using standard BI platforms (e.g., Looker, Tableau) or code-based environments (e.g.,'
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Demonstrated ability to build custom dashboards and data visualizations using standard BI platforms (e.g., Looker, Tableau) or code-based environments (e.g.,'
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Direct experience extracting and modeling data from at least one major HRIS or ATS platform (e.g., Workday, Greenhouse) via its reporting or API layer.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines in BigQuery/dbt, on infrastructure provisioned by the central data platform team, that link HR data across the employee'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data governance practices (access controls, validation, documentation) in line with team standards for sensitive HR and compensation data.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Monitor recruiting data for anomalies and build validation checks to establish one version of the truth across systems.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of hands-on experience building and maintaining data pipelines in Google Cloud Platform (GCP).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11509496'
+  url: https://builtin.com/job/analytics-engineer-hr-analytics/11509496
+  scraped_date: '2026-12-05'
+  raw_file: 11509496_Elastic_Analytics_Engineer_HR_Analytics.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-12'
+  valid_through: '2026-11-11T16:38:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 29c8585269c7dca38b4a51b2e14199bc8d0122eacdf1dc424421175a01578ee8
+  extracted_at: '2026-12-05T12:55:30Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

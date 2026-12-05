@@ -1,0 +1,126 @@
+company:
+  name: CreateFuture
+  focus: consultancy delivering data engineering for client engagements
+position:
+  title: Data Engineer - iGaming
+  role_type: data_engineering
+  role_evidence:
+  - Hands-on delivery engineers working under the Architect to execute data migrations.
+  - Responsible for building and fixing data pipelines, resolving technical debt, and getting platforms to a stable, production-ready state.
+  - Design, build, and optimise data pipelines on the AWS stack
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated and stabilised client data pipelines on AWS
+  consumer: client engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and optimise data pipelines on the AWS stack
+  - tag: warehousing_and_lakehouse
+    evidence: Familiarity with Lakehouse patterns and architecture
+  - tag: migration
+    evidence: Identify and resolve existing technical debt in migrations
+  - tag: client_implementation
+    evidence: Work collaboratively with client engineering teams to transfer knowledge
+  duties:
+  - action: design and build
+    object: AWS data pipelines
+    evidence: Design, build, and optimise data pipelines on the AWS stack
+  - action: resolve
+    object: technical debt in migrations
+    evidence: Identify and resolve existing technical debt in migrations
+  - action: transfer
+    object: knowledge to client teams
+    evidence: Work collaboratively with client engineering teams to transfer knowledge
+  - action: stabilise
+    object: data platforms
+    evidence: Contribute to stabilising platforms and hitting delivery milestones
+  - action: support
+    object: target state architecture
+    evidence: Support the Architect in defining and implementing the target state
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Experience with the AWS data stack: S3, Glue, Redshift, Lake Formation'
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, build, and optimise data pipelines on the AWS stack
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: 'Experience with the AWS data stack: S3, Glue, Redshift, Lake Formation'
+      alternative_group: null
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 'Experience with the AWS data stack: S3, Glue, Redshift, Lake Formation'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Experience with the AWS data stack: S3, Glue, Redshift, Lake Formation'
+      alternative_group: null
+  - name: Lake Formation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: 'Experience with the AWS data stack: S3, Glue, Redshift, Lake Formation'
+      alternative_group: null
+  - name: Data Lakehouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Lakehouse patterns and architecture
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10095715'
+  url: https://builtin.com/job/data-engineer-igaming/10095715
+  scraped_date: '2026-12-05'
+  raw_file: 10095715_CreateFuture_Data_Engineer_iGaming.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-03'
+  valid_through: '2026-09-02T00:06:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 193eca0c1a5856f4091ab5a76bf6b671b5f25cb0f3f4da4681c4368d6f17770d
+  extracted_at: '2026-12-05T12:27:25Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

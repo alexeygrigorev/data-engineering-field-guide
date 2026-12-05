@@ -1,0 +1,178 @@
+company:
+  name: Palantir Technologies
+  focus: Builds software platforms for data-driven decisions and operations
+position:
+  title: Data Engineer - Talent Acquisition Operations
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Engineer, you will help to build and maintain the data foundations, reporting workflows, and automations that support Recruiting and Hiring
+  - '- Build, maintain, and improve datasets and pipelines supporting Recruiting'
+  - This role is well suited for someone who can move fluidly between building a pipeline, debugging an integration, creating a dashboard, documenting an operating
+  family: data_delivery
+  support_activity: null
+  primary_output: Recruiting datasets, pipelines, dashboards and operational automations
+  consumer: Recruiting and Hiring Operations teams, recruiters, business leaders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Integrate data from systems such as Lever, Workday, Foundry, and other recruiting systems'
+  - tag: modeling_and_metrics
+    evidence: '- Develop reporting datasets and dashboards for recruiting performance, candidate pipelines, recruiting programs, and operational audits'
+  - tag: quality_and_reliability
+    evidence: '- Monitor pipelines for stability, suggest and implement efficiency initiatives'
+  - tag: governance_and_security
+    evidence: '- Design data access and reporting solutions that respect confidentiality, role-based permissions, and regional or organizational access boundaries'
+  - tag: migration
+    evidence: '- Partner with central Data and platform teams on warehouse connections, schema changes, API behavior, and source-system migrations'
+  duties:
+  - action: build and maintain
+    object: recruiting datasets and pipelines
+    evidence: '- Build, maintain, and improve datasets and pipelines supporting Recruiting'
+  - action: integrate
+    object: recruiting system data sources
+    evidence: '- Integrate data from systems such as Lever, Workday, Foundry, and other recruiting systems'
+  - action: develop
+    object: reporting datasets and dashboards
+    evidence: '- Develop reporting datasets and dashboards for recruiting performance, candidate pipelines, recruiting programs, and operational audits'
+  - action: evaluate
+    object: existing integrations for latency improvements
+    evidence: '- Evaluate existing data integrations for opportunities to reduce latency and implement necessary changes'
+  - action: support
+    object: integrations with internal tools and writeback
+    evidence: '- Support integrations between recruiting systems and internal tools including writeback of data updates'
+  - action: design
+    object: access and reporting solutions with permissions
+    evidence: '- Design data access and reporting solutions that respect confidentiality, role-based permissions, and regional or organizational access boundaries'
+  - action: create
+    object: documentation for sensitive workflows
+    evidence: '- Create clear documentation for sensitive workflows and ensure that operational users understand the limitations of the data'
+  - action: monitor
+    object: pipeline stability and efficiency
+    evidence: '- Monitor pipelines for stability, suggest and implement efficiency initiatives'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in Python and data manipulation to answer complex questions. Experience with pySpark, pandas, or polars is a plus.'
+      alternative_group: null
+  - name: pySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python and data manipulation to answer complex questions. Experience with pySpark, pandas, or polars is a plus.'
+      alternative_group: alt1
+  - name: pandas
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python and data manipulation to answer complex questions. Experience with pySpark, pandas, or polars is a plus.'
+      alternative_group: alt1
+  - name: polars
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Expertise in Python and data manipulation to answer complex questions. Experience with pySpark, pandas, or polars is a plus.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience working with relational or structured data.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Fluency in TypeScript, or another general-purpose programming language'
+      alternative_group: alt2
+  - name: Palantir Foundry
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Foundry, Contour, or comparable data and analytics platforms'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Integrate data from systems such as Lever, Workday, Foundry, and other recruiting systems'
+      alternative_group: null
+  - name: Lever
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Background working with Recruiting, HR, People, CRM, ATS, or other operational data; Lever experience preferred'
+      alternative_group: null
+  - name: Workday
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Integrate data from systems such as Lever, Workday, Foundry, and other recruiting systems'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proficiency integrating APIs, data warehouses, and SaaS systems'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Ability to create reusable data models, testing frameworks, and data quality checks'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Ability to create reusable data models, testing frameworks, and data quality checks'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of data governance, privacy, retention, access controls, and compliance-related workflows'
+      alternative_group: null
+  - name: Contour
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Foundry, Contour, or comparable data and analytics platforms'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 1
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 1+ years of experience in a data analytical role'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Degree in Data Science, Finance, Math, Engineering, Computer Science, Economics, Business or other quantitative fields'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11564703'
+  url: https://builtin.com/job/data-engineer-talent-acquisition-operations/11564703
+  scraped_date: '2026-12-05'
+  raw_file: 11564703_Palantir_Technologies_Data_Engineer_Talent_Acquisition_Operations.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T01:32:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1c742172b9c8eca36fca1919aeb7c6b7a4a06a65b022409b18db11991676dc36
+  extracted_at: '2026-12-05T12:56:13Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

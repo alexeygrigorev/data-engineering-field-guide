@@ -1,0 +1,199 @@
+company:
+  name: Anthropic
+  focus: AI research company building safe, reliable AI systems
+position:
+  title: Recruiting Analytics Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - building and maintaining the data infrastructure that powers our recruiting analytics capabilities
+  - Build and maintain ETL/ELT pipelines using dbt and Google BigQuery to integrate data from our HRIS (Workday), ATS (Greenhouse), and internal tools
+  - Design scalable data architectures and build dimensional models that transform raw HR data into trusted, reusable datasets
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Recruiting analytics data platform: pipelines, models, and trusted datasets'
+  consumer: recruiting analytics team, data scientists, business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery to integrate data from our HRIS (Workday), ATS (Greenhouse), and internal tools
+  - tag: modeling_and_metrics
+    evidence: Build data products that standardize key metrics like offer accept rate, time to fill, and headcount movement
+  - tag: warehousing_and_lakehouse
+    evidence: Refactor and optimize our existing BigQuery tables to create a scalable data foundation
+  - tag: quality_and_reliability
+    evidence: Automate data quality checks and validation across all pipelines
+  - tag: governance_and_security
+    evidence: Ensure appropriate data access controls including row and column-level security for sensitive candidate data
+  - tag: self_service_platform
+    evidence: Develop semantic layers and comprehensive documentation that make complex recruiting data accessible to non-technical users
+  duties:
+  - action: optimize
+    object: BigQuery tables
+    evidence: Refactor and optimize our existing BigQuery tables to create a scalable data foundation
+  - action: build
+    object: dimensional models
+    evidence: Design scalable data architectures and build dimensional models that transform raw HR data into trusted, reusable datasets
+  - action: implement
+    object: data governance
+    evidence: Implement data governance including documentation, lineage tracking, quality monitoring, and proactive alerting systems
+  - action: ensure
+    object: data access controls
+    evidence: Ensure appropriate data access controls including row and column-level security for sensitive candidate data
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery to integrate data from our HRIS (Workday), ATS (Greenhouse), and internal tools
+  - action: create
+    object: real-time and batch data flows
+    evidence: Create reliable data flows that handle both real-time needs and batch processing requirements
+  - action: design
+    object: fault-tolerant pipelines
+    evidence: Design fault-tolerant data pipelines with proper error handling and monitoring to ensure data freshness
+  - action: automate
+    object: data quality checks
+    evidence: Automate data quality checks and validation across all pipelines
+  - action: develop
+    object: semantic layers
+    evidence: Develop semantic layers and comprehensive documentation that make complex recruiting data accessible to non-technical users
+  - action: build
+    object: standardized metrics data products
+    evidence: Build data products that standardize key metrics like offer accept rate, time to fill, and headcount movement
+  skills:
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Are an expert in BigQuery including optimization and partitioning
+      alternative_group: null
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Are proficient in SQL, Python, and modern tools like dbt and Fivetran
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Are proficient in SQL, Python, and modern tools like dbt and Fivetran
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Are proficient in SQL, Python, and modern tools like dbt and Fivetran
+      alternative_group: null
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Are proficient in SQL, Python, and modern tools like dbt and Fivetran
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT pipelines using dbt and Google BigQuery
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Have built dimensional models and understand slowly changing dimensions
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Automate data quality checks and validation across all pipelines
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Implement data governance including documentation, lineage tracking, quality monitoring, and proactive alerting systems
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Implement data governance including documentation, lineage tracking, quality monitoring, and proactive alerting systems
+      alternative_group: null
+  - name: Greenhouse
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: integrate data from our HRIS (Workday), ATS (Greenhouse), and internal tools
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with ATS platforms (Greenhouse, Lever) and their data structures
+      alternative_group: null
+  - name: Workday
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: integrate data from our HRIS (Workday), ATS (Greenhouse), and internal tools
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Have implemented data security and privacy controls in cloud warehouses
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Have built dimensional models and understand slowly changing dimensions
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: Have 5+ years in data engineering
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree or an equivalent combination of education, training, and/or experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11175265'
+  url: https://builtin.com/job/recruiting-analytics-data-engineer/11175265
+  scraped_date: '2026-12-05'
+  raw_file: 11175265_Anthropic_Recruiting_Analytics_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-15'
+  valid_through: '2026-10-15T02:16:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Seattle, Washington, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5f6be9f967e7e3f62d38bd22fd6b6e0efa70be674b273462f8f7ed4dee7dd43e
+  extracted_at: '2026-12-05T12:46:11Z'
+  attempts: 1

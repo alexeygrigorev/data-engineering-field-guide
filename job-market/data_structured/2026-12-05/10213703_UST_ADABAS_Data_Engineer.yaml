@@ -1,0 +1,167 @@
+company:
+  name: UST
+  focus: null
+position:
+  title: ADABAS Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Perform data migration, conversion, and integration activities between ADABAS and modern data platforms.
+  - Design, develop, and maintain ADABAS database structures and related data solutions.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: ADABAS database solutions, migrations, and integrations to modern platforms
+  consumer: business applications, application developers, modernization teams
+  tags:
+  - tag: migration
+    evidence: Experience with ADABAS modernization and migration projects.
+  - tag: ingestion_and_integration
+    evidence: Experience with data modeling, ETL processes, and data integration techniques.
+  - tag: modeling_and_metrics
+    evidence: Analyze business and technical requirements and translate them into database designs and data models.
+  - tag: quality_and_reliability
+    evidence: Monitor database performance and implement tuning strategies to improve efficiency and reliability.
+  - tag: governance_and_security
+    evidence: Understanding of data governance, security, and compliance requirements.
+  duties:
+  - action: design
+    object: ADABAS database structures and data solutions
+    evidence: Design, develop, and maintain ADABAS database structures and related data solutions.
+  - action: model
+    object: database designs from business requirements
+    evidence: Analyze business and technical requirements and translate them into database designs and data models.
+  - action: develop
+    object: queries, utilities, and extraction processes
+    evidence: Develop and optimize ADABAS queries, utilities, and data extraction processes.
+  - action: migrate
+    object: ADABAS data to modern platforms
+    evidence: Perform data migration, conversion, and integration activities between ADABAS and modern data platforms.
+  - action: tune
+    object: database performance
+    evidence: Monitor database performance and implement tuning strategies to improve efficiency and reliability.
+  - action: maintain
+    object: integrity, backup, recovery, and security procedures
+    evidence: Ensure data integrity, backup, recovery, and security procedures are maintained.
+  - action: troubleshoot
+    object: database incidents and bottlenecks
+    evidence: Troubleshoot and resolve database-related issues, incidents, and performance bottlenecks.
+  - action: support
+    object: modernization with APIs, cloud, and warehousing
+    evidence: Support modernization efforts involving API integration, cloud migration, and data warehousing initiatives.
+  skills:
+  - name: ADABAS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong experience with ADABAS Database Administration and Development.
+      alternative_group: null
+  - name: Natural
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Software AG Natural programming.
+      alternative_group: null
+  - name: COBOL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Knowledge of Mainframe technologies including z/OS, JCL, TSO/ISPF, and COBOL.
+      alternative_group: null
+  - name: JCL
+    group: other
+    mentions:
+    - context: required
+      evidence: Knowledge of Mainframe technologies including z/OS, JCL, TSO/ISPF, and COBOL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and relational database knowledge.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with data modeling, ETL processes, and data integration techniques.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with data modeling, ETL processes, and data integration techniques.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Understanding of data governance, security, and compliance requirements.
+      alternative_group: null
+  - name: z/OS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of Mainframe technologies including z/OS, JCL, TSO/ISPF, and COBOL.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of cloud platforms such as Azure, AWS, or Google Cloud.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of cloud platforms such as Azure, AWS, or Google Cloud.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of cloud platforms such as Azure, AWS, or Google Cloud.
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with REST APIs, microservices, and enterprise integration tools.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: ADABAS/Natural
+    requirement: preferred
+    evidence: 5+ years of ADABAS/Natural development or database engineering experience preferred.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's degree in Computer Science, Information Technology, Engineering, or related field.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10213703'
+  url: https://builtin.com/job/adabas-data-engineer/10213703
+  scraped_date: '2026-12-05'
+  raw_file: 10213703_UST_ADABAS_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-11'
+  valid_through: '2026-09-10T00:03:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fd4777abf0e32fd95131d7895091de3108292a3a4c7f820ab106462d281548af
+  extracted_at: '2026-12-05T12:30:26Z'
+  attempts: 2

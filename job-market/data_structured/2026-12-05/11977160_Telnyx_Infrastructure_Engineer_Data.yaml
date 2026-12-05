@@ -1,0 +1,194 @@
+company:
+  name: Telnyx
+  focus: Global connectivity and communications API platform provider
+position:
+  title: Infrastructure Engineer, Data
+  role_type: other
+  role_evidence:
+  - '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+  - '- Lead the migration of existing database services from VMs to Kubernetes, ensuring minimal downtime and seamless transitions.'
+  - '- Support disaster recovery, backup strategies, and performance tuning for on-premise database systems.'
+  family: null
+  support_activity: null
+  primary_output: Highly available database and messaging infrastructure platforms
+  consumer: internal engineering teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Implement and manage observability, logging, and alerting systems.'
+  - tag: operational_data_serving
+    evidence: '- Collaborate with engineering to identify and resolve pain points in managing large-scale, high-availability database infrastructure.'
+  duties:
+  - action: deploy
+    object: database infrastructure solutions
+    evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+  - action: resolve
+    object: database infrastructure pain points
+    evidence: '- Collaborate with engineering to identify and resolve pain points in managing large-scale, high-availability database infrastructure.'
+  - action: lead
+    object: VM to Kubernetes migration
+    evidence: '- Lead the migration of existing database services from VMs to Kubernetes, ensuring minimal downtime and seamless transitions.'
+  - action: support
+    object: disaster recovery and backups
+    evidence: '- Support disaster recovery, backup strategies, and performance tuning for on-premise database systems.'
+  - action: manage
+    object: observability and alerting systems
+    evidence: '- Implement and manage observability, logging, and alerting systems.'
+  skills:
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Expertise in at least one deployment and orchestration technology (Kubernetes, Ansible, or Terraform), with a focus on deploying and managing stateful'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: virtualized environments and Kubernetes clusters.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Expertise in at least one deployment and orchestration technology (Kubernetes, Ansible, or Terraform), with a focus on deploying and managing stateful'
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Skills in scripting languages such as Bash, Python, or similar, to automate workflows and manage infrastructure.'
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Skills in scripting languages such as Bash, Python, or similar, to automate workflows and manage infrastructure.'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience managing at least one relational databases like PostgreSQL or MySQL'
+      alternative_group: alt3
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience managing at least one relational databases like PostgreSQL or MySQL'
+      alternative_group: alt3
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with non-relational databases such as Cassandra, OpenSearch, or other distributed data stores.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming and messaging platforms like Kafka or RabbitMQ, including scaling and monitoring in a distributed setup.'
+      alternative_group: alt4
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with streaming and messaging platforms like Kafka or RabbitMQ, including scaling and monitoring in a distributed setup.'
+      alternative_group: alt4
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, develop, and deploy scalable solutions for managing databases like PostgreSQL, MySQL, Cassandra, Kafka, RabbitMQ, Redis, and others, both in'
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in observability tools like Prometheus, Grafana, ELK stack, or others to ensure system performance and reliability.'
+      alternative_group: alt5
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in observability tools like Prometheus, Grafana, ELK stack, or others to ensure system performance and reliability.'
+      alternative_group: alt5
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Expertise in at least one deployment and orchestration technology (Kubernetes, Ansible, or Terraform), with a focus on deploying and managing stateful'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: private backbone network with cross-connects to major cloud providers like AWS, Azure, GCP, and IBM Cloud to build a cloud-agnostic, highly available platform.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: private backbone network with cross-connects to major cloud providers like AWS, Azure, GCP, and IBM Cloud to build a cloud-agnostic, highly available platform.
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: private backbone network with cross-connects to major cloud providers like AWS, Azure, GCP, and IBM Cloud to build a cloud-agnostic, highly available platform.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: infrastructure operations
+    requirement: required
+    evidence: '- 3+ years of professional experience in infrastructure operations, especially in Linux-based systems.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11977160'
+  url: https://builtin.com/job/infrastructure-engineer-data/11977160
+  scraped_date: '2026-12-05'
+  raw_file: 11977160_Telnyx_Infrastructure_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T23:24:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Dublin, Dublin, IRL
+  - London, England, GBR
+  - Warsaw, Mazowieckie, POL
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 06128e468334509bbd29de566be3f1f0b0a59fc1037a901a1a10d98870d05d20
+  extracted_at: '2026-12-05T13:04:44Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

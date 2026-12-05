@@ -1,0 +1,152 @@
+company:
+  name: PwC
+  focus: Professional services firm including tax and assurance services
+position:
+  title: Tax Innovation - Data Engineer - Senior Associate
+  role_type: data_engineering
+  role_evidence:
+  - '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+  - '- Designing scalable data architectures for tax service delivery, translating client requirements into data lake and warehouse designs that support efficient'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Tax data pipelines, lake/warehouse models and integrations for client engagements
+  consumer: Tax professionals, engagement teams and client stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+  - tag: modeling_and_metrics
+    evidence: '- Modeling datasets in Snowflake and database management systems, applying dimensional modeling and snowflake schemas to support analysis and efficient'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Designing scalable data architectures for tax service delivery, translating client requirements into data lake and warehouse designs that support efficient'
+  - tag: quality_and_reliability
+    evidence: '- Validating data quality and transformation results while applying anonymization and database security controls to sensitive information during ingestion,'
+  - tag: governance_and_security
+    evidence: '- Validating data quality and transformation results while applying anonymization and database security controls to sensitive information during ingestion,'
+  - tag: client_implementation
+    evidence: '- Managing assigned engineering workstreams through iterative delivery, breaking down ambiguous requirements and aligning implementation choices with client'
+  duties:
+  - action: design
+    object: data lake and warehouse architectures
+    evidence: '- Designing scalable data architectures for tax service delivery, translating client requirements into data lake and warehouse designs that support efficient'
+  - action: develop
+    object: pipelines in ADF and Databricks
+    evidence: '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+  - action: model
+    object: Snowflake datasets with dimensional models
+    evidence: '- Modeling datasets in Snowflake and database management systems, applying dimensional modeling and snowflake schemas to support analysis and efficient'
+  - action: validate
+    object: data quality and security controls
+    evidence: '- Validating data quality and transformation results while applying anonymization and database security controls to sensitive information during ingestion,'
+  - action: tune
+    object: pipeline and query performance
+    evidence: '- Tuning pipeline performance and optimizing queries across Databricks and Snowflake, resolving processing bottlenecks as data volumes and workload requirements'
+  - action: manage
+    object: assigned engineering workstreams
+    evidence: '- Managing assigned engineering workstreams through iterative delivery, breaking down ambiguous requirements and aligning implementation choices with client'
+  - action: mentor
+    object: junior colleagues via design reviews
+    evidence: '- Guiding junior colleagues through design reviews and feedback, explaining technical tradeoffs to tax and client stakeholders, and incorporating their input'
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Leveraging Azure Data Factory and Microsoft Azure Databricks for data transformation'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Developing data pipelines with Azure Data Factory and Azure Databricks, integrating and transforming data from multiple sources for tax reporting and'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Leveraging Azure Data Factory and Microsoft Azure Databricks for data transformation'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Modeling datasets in Snowflake and database management systems, applying dimensional modeling and snowflake schemas to support analysis and efficient'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Modeling datasets in Snowflake and database management systems, applying dimensional modeling and snowflake schemas to support analysis and efficient'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Modeling data warehouses using dimensional modeling and Snowflake schemas'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Validating data quality and transformation results while applying anonymization and database security controls to sensitive information during ingestion,'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Tuning queries and validating data quality across data lakes and warehouses'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Applying data anonymization and database security practices to tax data workflows'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Designing data pipelines and integration workflows for technology-driven tax service delivery'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Tax Innovation - Data Engineer - Senior Associate
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: '- At least 3 years of experience'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- At least a Bachelor''s degree'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12909313'
+  url: https://builtin.com/job/tax-innovation-data-engineer-senior-associate/12909313
+  scraped_date: '2026-12-05'
+  raw_file: 12909313_PwC_Tax_Innovation_Data_Engineer_Senior_Associate.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T04:08:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Dallas, Texas, USA
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  - Washington, District of Columbia, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5e123ad21de504ec97c73417da637d1a36ad514be3041df802c91488f737f336
+  extracted_at: '2026-12-05T13:23:45Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,189 @@
+company:
+  name: Candid
+  focus: Nonprofit providing data and insights about the social sector
+position:
+  title: Senior Data Pipeline Engineer
+  role_type: data_engineering
+  role_evidence:
+  - development, and delivery of Candid's data pipelines. This role blends deep SQL and ETL engineering expertise with hands-on experience across modern cloud data
+  - platform technologies to design, build, and tune pipelines that move data reliably from source systems into Candid's data warehouse and lakehouse.
+  - services) that move data reliably from source systems into Candid's warehouse and lakehouse.
+  - '- 5+ years of experience in database engineering, data engineering, or ETL development, with demonstrated ownership of production data pipelines.'
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL/ELT pipelines delivering data into Candid's warehouse and lakehouse
+  consumer: internal teams relying on Candid's social sector data products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: services) that move data reliably from source systems into Candid's warehouse and lakehouse.
+  - tag: warehousing_and_lakehouse
+    evidence: platform technologies to design, build, and tune pipelines that move data reliably from source systems into Candid's data warehouse and lakehouse.
+  - tag: quality_and_reliability
+    evidence: '- Data quality & incident resolution: Monitor data quality end-to-end and investigate production pipeline issues at the root cause, documenting findings and'
+  - tag: modeling_and_metrics
+    evidence: '- Source onboarding & schema coordination: Scope and onboard new external and regulatory data sources end-to-end, and contribute to schema and architecture'
+  duties:
+  - action: build
+    object: ETL/ELT pipeline services
+    evidence: services) that move data reliably from source systems into Candid's warehouse and lakehouse.
+  - action: support
+    object: cloud data platform components
+    evidence: '- Cloud platform & performance: Support Candid''s evolving cloud data platform, including Iceberg ingestion and transformation pipelines, DynamoDB, and query'
+  - action: monitor
+    object: end-to-end data quality
+    evidence: '- Data quality & incident resolution: Monitor data quality end-to-end and investigate production pipeline issues at the root cause, documenting findings and'
+  - action: resolve
+    object: production pipeline incidents
+    evidence: driving fixes through to reprocessing.
+  - action: onboard
+    object: new external data sources
+    evidence: '- Source onboarding & schema coordination: Scope and onboard new external and regulatory data sources end-to-end, and contribute to schema and architecture'
+  - action: contribute
+    object: schema and architecture decisions
+    evidence: '- Source onboarding & schema coordination: Scope and onboard new external and regulatory data sources end-to-end, and contribute to schema and architecture'
+  - action: maintain
+    object: SOPs and technical documentation
+    evidence: '- Documentation, mentorship & process: Maintain SOP and technical documentation, mentor and review the work of Associate-level engineers, and participate in the'
+  - action: mentor
+    object: associate-level engineers
+    evidence: '- Documentation, mentorship & process: Maintain SOP and technical documentation, mentor and review the work of Associate-level engineers, and participate in the'
+  - action: provide
+    object: escalation-level pipeline support
+    evidence: '- Partnership & support: Partner with the Data Operations Manager on architecture and roadmap decisions, and provide escalation-level support for'
+  skills:
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level Transact-SQL skills (stored procedures, views, indexing) and hands-on C#/.NET development experience.'
+      alternative_group: null
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level Transact-SQL skills (stored procedures, views, indexing) and hands-on C#/.NET development experience.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: development, and delivery of Candid's data pipelines. This role blends deep SQL and ETL engineering expertise with hands-on experience across modern cloud data
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience in database engineering, data engineering, or ETL development, with demonstrated ownership of production data pipelines.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: services) that move data reliably from source systems into Candid's warehouse and lakehouse.
+      alternative_group: null
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proven experience architecting ETL processes with SSIS; experience with orchestration platforms such as Apache Airflow preferred.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Proven experience architecting ETL processes with SSIS; experience with orchestration platforms such as Apache Airflow preferred.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: alt1
+  - name: Starburst
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS and open table formats (Apache Iceberg, Parquet); AWS Lambda, DynamoDB, and Trino/Starburst a plus.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with source control, CI/CD, and release/deployment processes across Dev/QA/Prod environments.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong data quality and root-cause troubleshooting skills, with experience resolving production data incidents.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Position: Senior Data Pipeline Engineer'
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in database engineering, data engineering, or ETL development, with demonstrated ownership of production data pipelines.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12170775'
+  url: https://builtin.com/job/senior-data-pipeline-engineer/12170775
+  scraped_date: '2026-12-05'
+  raw_file: 12170775_Candid_Senior_Data_Pipeline_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T01:05:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3c9c09cfc3b615e7236ac453234178e7b6ce72c6d8dffe822d40eb3d6a19ecae
+  extracted_at: '2026-12-05T13:10:43Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,124 @@
+company:
+  name: Qube Research & Technologies
+  focus: Global quantitative and systematic investment manager
+position:
+  title: Quantitative Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Extract, clean and aggregate data from a wide range of raw sources and formats using QRT’s data framework
+  - Manage the full process of onboarding new datasets, from initial assessment through to production
+  - Develop robust data extraction processes with a strong focus on correctness and data quality
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable financial datasets and extraction pipelines for research and trading
+  consumer: Quantitative Researchers and Traders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Extract, clean and aggregate data from a wide range of raw sources and formats using QRT’s data framework
+  - tag: quality_and_reliability
+    evidence: Investigate and resolve data issues to reduce the time required to make new datasets available to users
+  - tag: modeling_and_metrics
+    evidence: Collaborate with Quantitative Researchers and Traders to design datasets that support systematic strategies
+  duties:
+  - action: design
+    object: datasets for trading strategies
+    evidence: Collaborate with Quantitative Researchers and Traders to design datasets that support systematic strategies and discretionary trading decisions
+  - action: extract
+    object: raw data from varied sources
+    evidence: Extract, clean and aggregate data from a wide range of raw sources and formats using QRT’s data framework
+  - action: manage
+    object: new dataset onboarding
+    evidence: Manage the full process of onboarding new datasets, from initial assessment through to production
+  - action: resolve
+    object: data issues
+    evidence: Investigate and resolve data issues to reduce the time required to make new datasets available to users
+  - action: develop
+    object: data extraction processes
+    evidence: Develop robust data extraction processes with a strong focus on correctness and data quality
+  - action: improve
+    object: onboarding tools and approaches
+    evidence: Explore and implement new approaches to data extraction that improve the tools available for onboarding complex datasets
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced Python development skills, including experience with libraries such as Pandas, Polars and NumPy
+      alternative_group: null
+  - name: Pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: including experience with libraries such as Pandas, Polars and NumPy
+      alternative_group: alt1
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: including experience with libraries such as Pandas, Polars and NumPy
+      alternative_group: alt1
+  - name: NumPy
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: including experience with libraries such as Pandas, Polars and NumPy
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience working with SQL and relational databases
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience working with SQL and relational databases
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Develop robust data extraction processes with a strong focus on correctness and data quality
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience in Data Engineering or a similar role working with financial data
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10981035'
+  url: https://builtin.com/job/quantitative-data-engineer/10981035
+  scraped_date: '2026-12-05'
+  raw_file: 10981035_Qube_Research_Technologies_Quantitative_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-02'
+  valid_through: '2026-10-02T15:18:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6775cb163173b8d3fb3df20a1cd3a6d0f441eeec658ea4b8ccc6bc7d2223f386
+  extracted_at: '2026-12-05T12:42:39Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

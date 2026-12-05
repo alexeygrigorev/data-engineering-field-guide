@@ -1,0 +1,198 @@
+company:
+  name: Elder Research
+  focus: Data analytics and data science consulting, here serving IRS fraud and compliance missions
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and deploy robust, repeatable, and automated data pipelines using Python and SQL to transform raw data into analytics and ML-ready datasets
+  - Build and maintain secure, scalable data pipelines and end-to-end systems, including operation within air-gapped or restricted government environments
+  - Support the full engineering lifecycle, from concept and design through deployment, monitoring, and ongoing support
+  family: data_delivery
+  support_activity: null
+  primary_output: Automated data and ML pipelines producing analytics-ready datasets for IRS fraud and compliance analytics
+  consumer: IRS stakeholders, data scientists, and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Engineer solutions that integrate diverse data types, including transactional, financial, and textual data, to support compliance and fraud analytics
+  - tag: warehousing_and_lakehouse
+    evidence: Engineer data pipelines that support fraud detection, compliance analytics, and predictive risk modeling across structured and unstructured data sources in Databricks
+  - tag: ai_ml_data
+    evidence: Develop and maintain end-to-end machine learning data workflows across on-premises and cloud environments
+  - tag: quality_and_reliability
+    evidence: Modernize and optimize data and ML workflows by implementing best practices for scalability, reliability, maintainability, and security
+  - tag: client_implementation
+    evidence: Partner closely with data scientists, analysts, product managers, and government stakeholders to align data engineering solutions with IRS mission objectives
+  duties:
+  - action: build
+    object: automated data pipelines
+    evidence: Design, build, and deploy robust, repeatable, and automated data pipelines using Python and SQL to transform raw data into analytics and ML-ready datasets
+  - action: maintain
+    object: end-to-end systems
+    evidence: Build and maintain secure, scalable data pipelines and end-to-end systems, including operation within air-gapped or restricted government environments
+  - action: develop
+    object: ML data workflows
+    evidence: Develop and maintain end-to-end machine learning data workflows across on-premises and cloud environments, integrating backend systems with analytics platforms and user-facing applications
+  - action: integrate
+    object: diverse data types
+    evidence: Engineer solutions that integrate diverse data types, including transactional, financial, and textual data, to support compliance and fraud analytics
+  - action: troubleshoot
+    object: data and system issues
+    evidence: Troubleshoot and resolve complex data and system issues across cross-functional and mission-critical environments with minimal supervision
+  - action: write
+    object: reusable documented code
+    evidence: Write, test, and refine reusable, well-documented code in Python, SQL, Java, and other languages using collaborative development practices
+  - action: translate
+    object: stakeholder requirements into designs
+    evidence: translate client and stakeholder requirements into clear, actionable technical designs and implementation plans
+  - action: deploy
+    object: analytics applications and dashboards
+    evidence: Collaborate with data scientists and stakeholders to deploy analytics applications, dashboards, and decision-support tools
+  - action: produce
+    object: technical documentation and briefings
+    evidence: Produce technical documentation and deliver briefings or presentations to technical and non-technical audiences
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 2–7+ years of experience in data science, analytics, or a related technical field, with prior programming experience, preferably in Python
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, build, and deploy robust, repeatable, and automated data pipelines using Python and SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Write, test, and refine reusable, well-documented code in Python, SQL, Java, and other languages
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Write, test, and refine reusable, well-documented code in Python, SQL, Java, and other languages
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: across structured and unstructured data sources in Databricks
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with platforms and technologies such as Databricks and AWS, including prior Databricks experience in Unity Catalog, PySpark, Spark SQL, and Jobs
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: including prior Databricks experience in Unity Catalog, PySpark, Spark SQL, and Jobs
+      alternative_group: null
+  - name: Spark SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: including prior Databricks experience in Unity Catalog, PySpark, Spark SQL, and Jobs
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: including prior Databricks experience in Unity Catalog, PySpark, Spark SQL, and Jobs
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with platforms and technologies such as Databricks and AWS
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with version control systems (Git, SVN, Mercurial) and collaborative programming practices
+      alternative_group: alt1
+  - name: SVN
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with version control systems (Git, SVN, Mercurial) and collaborative programming practices
+      alternative_group: alt1
+  - name: Mercurial
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with version control systems (Git, SVN, Mercurial) and collaborative programming practices
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: including use of bash and command-line tools
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with business intelligence and data visualization tools (Power BI, Tableau)
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with business intelligence and data visualization tools (Power BI, Tableau)
+      alternative_group: alt2
+  - name: CRISP-DM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: understanding of the data analytics lifecycle (e.g., CRISP-DM)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: contributing effectively within agile, fast-paced development environments supporting iterative delivery and continuous improvement
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 7
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 2–7+ years of experience in data science, analytics, or a related technical field, with prior programming experience, preferably in Python
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor of Science degree in a relevant field such as statistics, computer science, economics, mathematics, analytics, data science, data engineering, business, or social sciences
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10665464'
+  url: https://builtin.com/job/data-engineer/10665464
+  scraped_date: '2026-12-05'
+  raw_file: 10665464_Elder_Research_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-13'
+  valid_through: '2026-09-12T17:14:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3c66667d04bde7b603944022c6db90842cd83c4af693fe0bab45f36ab1332d7e
+  extracted_at: '2026-12-05T12:37:34Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

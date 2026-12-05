@@ -1,0 +1,241 @@
+company:
+  name: Smarkets
+  focus: Betting and prediction markets exchange platform
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Data Engineering: development and maintenance of ETL pipelines, services and APIs, and data-related infrastructure like Redshift or BigQuery;'
+  - Developing and maintaining our Data ETL pipelines, some of which are real-time. The pipelines are fundamental to helping teams and stakeholders understand and
+  - Developing and maintaining Flask services and Postgres databases within the Data team to provide access to data or manage certain business entities relevant to
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines, data warehouse health, and data-serving Flask services
+  consumer: internal teams, stakeholders, other engineering teams, and users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Developing and maintaining our Data ETL pipelines, some of which are real-time. The pipelines are fundamental to helping teams and stakeholders understand and
+  - tag: warehousing_and_lakehouse
+    evidence: 'Ensuring our data lake is kept in a healthy state, particularly our data warehouses: Redshift and Bigquery;'
+  - tag: operational_data_serving
+    evidence: Developing and maintaining Flask services and Postgres databases within the Data team to provide access to data or manage certain business entities relevant to
+  - tag: ai_ml_data
+    evidence: important business quantities. In particular maintain and improve our existing recommender service that provides users with suggestions on new sport
+  - tag: streaming
+    evidence: Developing and maintaining our Data ETL pipelines, some of which are real-time. The pipelines are fundamental to helping teams and stakeholders understand and
+  duties:
+  - action: develop
+    object: ETL pipelines including real-time ones
+    evidence: Developing and maintaining our Data ETL pipelines, some of which are real-time. The pipelines are fundamental to helping teams and stakeholders understand and
+  - action: maintain
+    object: data warehouses Redshift and BigQuery
+    evidence: 'Ensuring our data lake is kept in a healthy state, particularly our data warehouses: Redshift and Bigquery;'
+  - action: build
+    object: Flask services and Postgres databases for data access
+    evidence: Developing and maintaining Flask services and Postgres databases within the Data team to provide access to data or manage certain business entities relevant to
+  - action: assist
+    object: teams with automated reporting pipelines
+    evidence: Assisting the different teams in the company with reporting, especially when it comes to automated reporting pipelines.
+  - action: train
+    object: ML models for segmentation and anomaly detection
+    evidence: Doing data exploration and training & deploying ML models used to perform different kinds of user segmentation, detect operational anomalies or estimate
+  - action: improve
+    object: recommender service for sport competitions
+    evidence: important business quantities. In particular maintain and improve our existing recommender service that provides users with suggestions on new sport
+  - action: deploy
+    object: API versions to Kubernetes
+    evidence: Develop a new endpoint to a Flask API, add unit tests, and deploy the new version of the API into our production Kubernetes cluster;
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You have an understanding of developing ETL pipelines using Python frameworks such as luigi or airflow;
+      alternative_group: null
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: You have an understanding of developing ETL pipelines using Python frameworks such as luigi or airflow;
+      alternative_group: alt1
+  - name: luigi
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: You have an understanding of developing ETL pipelines using Python frameworks such as luigi or airflow;
+      alternative_group: alt1
+  - name: Flask
+    group: other
+    mentions:
+    - context: required
+      evidence: You have experience with the development of Python-based REST APIs / services and their integration with databases (e.g. Postgres);
+      alternative_group: null
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have experience with the development of Python-based REST APIs / services and their integration with databases (e.g. Postgres);
+      alternative_group: null
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You have experience with the development of Python-based REST APIs / services and their integration with databases (e.g. Postgres);
+      alternative_group: null
+  - name: Pandas
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You are familiar with the key tools of the Python data science stack, e.g. Pandas, Numpy and scikit-learn;
+      alternative_group: null
+  - name: NumPy
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You are familiar with the key tools of the Python data science stack, e.g. Pandas, Numpy and scikit-learn;
+      alternative_group: null
+  - name: scikit-learn
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You are familiar with the key tools of the Python data science stack, e.g. Pandas, Numpy and scikit-learn;
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Ensuring our data lake is kept in a healthy state, particularly our data warehouses: Redshift and Bigquery;'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+    - context: responsibility
+      evidence: 'Ensuring our data lake is kept in a healthy state, particularly our data warehouses: Redshift and Bigquery;'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Jenkins
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Elastic Search
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Kibana
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Lightdash
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: Our current technology stack primarily includes Linux, Docker, Kubernetes, Jenkins, Kafka, Python, Flask/FastAPI, Postgres, AWS Redshift, dbt, Google Bigquery,
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: You have a bachelor’s in Computer Science, Math or equivalent field, or possess relevant experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12139084'
+  url: https://builtin.com/job/data-engineer/12139084
+  scraped_date: '2026-12-05'
+  raw_file: 12139084_Smarkets_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-09'
+  valid_through: '2026-12-09T17:51:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6fd896aa417ad922bb1ad5bc83305dc0da9695a3a5b80a7cbdcb98e57a4d05d4
+  extracted_at: '2026-12-05T13:07:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

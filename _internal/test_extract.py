@@ -140,6 +140,34 @@ def test_good_reply_validates():
     assert out["seniority"]["level"] == "senior"
 
 
+def test_named_option_keeps_its_context_when_an_alternative_is_stated():
+    reply = good_reply()
+    del reply["skills"][2]
+    out = check(reply)
+    assert out["skills"][1]["mentions"][0]["alternative_group"] == "alt1"
+
+
+@pytest.mark.parametrize("evidence,minimum,maximum", [
+    ("1. Four years of experience in data engineering", 4, None),
+    ("Two to five years of experience in data engineering", 2, 5),
+    ("Ten or more years of software engineering experience", 10, None),
+])
+def test_spelled_out_years_are_valid(evidence, minimum, maximum):
+    reply = good_reply()
+    reply["experience"][0].update(min_years=minimum, max_years=maximum, evidence=evidence)
+    out = sch.validate_reply(reply, TITLE, TEXT + "\n" + evidence)
+    assert out["experience"][0]["min_years"] == minimum
+    assert out["experience"][0]["max_years"] == maximum
+
+
+def test_months_in_the_excerpt_can_be_recorded_as_years():
+    reply = good_reply()
+    evidence = "18 or more months at a small company"
+    reply["experience"][0].update(min_years=1.5, evidence=evidence)
+    out = sch.validate_reply(reply, TITLE, TEXT + "\n" + evidence)
+    assert out["experience"][0]["min_years"] == 1.5
+
+
 @pytest.mark.parametrize("mutate,message", [
     (lambda r: r.update(role_type="engineer"), "role_type"),
     (lambda r: r.update(family=None), "family is required"),
@@ -149,7 +177,7 @@ def test_good_reply_validates():
     (lambda r: r.update(role_evidence=["We build the data platform.\n- Build and own"]), "one line"),
     (lambda r: r.update(role_evidence=["x" * 300]), "keep it under"),
     (lambda r: r["skills"][2].update(name="python"), "listed twice"),
-    (lambda r: r["skills"][1]["mentions"][0].update(alternative_group=None), "alt1 has only one skill"),
+    (lambda r: r["skills"][3]["mentions"][0].update(alternative_group="alt2"), "alt2 has only one skill"),
     (lambda r: r["skills"][3]["mentions"][0].update(context="optional"), "context"),
     (lambda r: r["skills"][0]["mentions"].append(copy.deepcopy(r["skills"][0]["mentions"][0])), "appears twice"),
     (lambda r: r["experience"][0].update(min_years=7), "does not appear"),
@@ -397,3 +425,13 @@ def test_excerpt_alignment_keeps_the_source_spelling():
     reply = {"role_evidence": ["you will build Python pipelines", "you will manage the team"]}
     cleaned, _ = ex.clean_reply_shape(reply, "", "You will build Python pipelines for customers.")
     assert cleaned["role_evidence"] == ["You will build Python pipelines", "you will manage the team"]
+
+
+def test_numbered_evidence_resolves_to_the_posting():
+    from numbered_evidence import excerpts, rewrite_evidence
+
+    text = "Build and test Python pipelines.\n\nWork with product teams.•Review data quality."
+    reply = {"role_evidence": ["L1"], "duties": [{"evidence": "L2"}, {"evidence": "L99"}]}
+    rewrite_evidence(reply, excerpts(text))
+    assert reply["role_evidence"] == ["Build and test Python pipelines."]
+    assert reply["duties"] == [{"evidence": "Work with product teams."}, {"evidence": None}]

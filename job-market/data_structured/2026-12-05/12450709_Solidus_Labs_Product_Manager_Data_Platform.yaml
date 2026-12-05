@@ -1,0 +1,130 @@
+company:
+  name: Solidus Labs
+  focus: Market integrity and compliance technology for financial institutions and regulators
+position:
+  title: Product Manager, Data Platform
+  role_type: other
+  role_evidence:
+  - Your customers are the Product Managers and Engineering teams who build on this platform, and your job is to make them faster. You will be the single owner for
+  - '- Own the vision and roadmap for shared data capabilities, including client data ingestion, schema normalization, market data, and data quality.'
+  - '- Define data contracts, schema standards, and quality checks that every product line can rely on.'
+  - '- Prioritize platform investments against product needs and client onboarding timelines, and explain the tradeoffs clearly.'
+  family: null
+  support_activity: null
+  primary_output: Roadmap and prioritization for a shared data platform serving internal product and engineering teams
+  consumer: internal product managers and engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own the vision and roadmap for shared data capabilities, including client data ingestion, schema normalization, market data, and data quality.'
+  - tag: quality_and_reliability
+    evidence: '- Define data contracts, schema standards, and quality checks that every product line can rely on.'
+  - tag: streaming
+    evidence: '- Partner with Engineering on architecture decisions, such as how we ingest, store, and process data, and when to use batch or streaming approaches.'
+  duties:
+  - action: own
+    object: shared data platform roadmap
+    evidence: '- Own the vision and roadmap for shared data capabilities, including client data ingestion, schema normalization, market data, and data quality.'
+  - action: partner on
+    object: data architecture decisions
+    evidence: '- Partner with Engineering on architecture decisions, such as how we ingest, store, and process data, and when to use batch or streaming approaches.'
+  - action: plan for
+    object: event volume scaling and cost
+    evidence: '- Plan for scale as event volumes grow, balancing latency, reliability, and infrastructure cost.'
+  - action: define
+    object: data contracts and quality checks
+    evidence: '- Define data contracts, schema standards, and quality checks that every product line can rely on.'
+  - action: prioritize
+    object: cross-product data requests
+    evidence: '- Act as the single owner for cross-product data requests, so product PMs can focus on their clients instead of negotiating data work.'
+  - action: track
+    object: platform health metrics
+    evidence: '- Track and improve platform health metrics, such as data latency, completeness, and time to onboard a new client.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on comfort with SQL and data pipelines. You can read a schema, query data yourself, and hold your own in technical design discussions.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, including AWS Batch.'
+      alternative_group: null
+  - name: AWS Batch
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, including AWS Batch.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming and analytical data technologies such as Kafka, ClickHouse, Snowflake, or Airflow.'
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming and analytical data technologies such as Kafka, ClickHouse, Snowflake, or Airflow.'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming and analytical data technologies such as Kafka, ClickHouse, Snowflake, or Airflow.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming and analytical data technologies such as Kafka, ClickHouse, Snowflake, or Airflow.'
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: 5
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: '- 4 to 5 years of total professional experience, including 2 to 3 years in a product management role.'
+  - min_years: 2
+    max_years: 3
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 4 to 5 years of total professional experience, including 2 to 3 years in a product management role.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12450709'
+  url: https://builtin.com/job/product-manager-data-platform/12450709
+  scraped_date: '2026-12-05'
+  raw_file: 12450709_Solidus_Labs_Product_Manager_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T22:15:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: db0064651073f08b65d61eddbec6d3ccaa329f04dea62fe9617e4b9c4f88e26c
+  extracted_at: '2026-12-05T13:19:21Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

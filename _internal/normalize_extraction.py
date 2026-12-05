@@ -5,9 +5,8 @@ import re
 from collections import defaultdict
 from itertools import count
 
-from extract_schema import MAX_EVIDENCE_CHARS, REPLY_KEYS, TAGS
+from extract_schema import MAX_EVIDENCE_CHARS, OPTION_WORDS, REPLY_KEYS, TAGS
 
-POSSIBLE_CHOICE = re.compile(r"\bor\b|\bsuch as\b|\be\.g\.", re.IGNORECASE)
 PUNCTUATION = {
     char: f"[{equivalents}]"
     for equivalents in ("'‘’", '"“”', "-–—")
@@ -24,18 +23,28 @@ def split_alternatives(skills):
                 groups[mention["alternative_group"]].append(mention)
     replacements = {}
     for label, mentions in groups.items():
-        by_clause = defaultdict(list)
+        by_context = defaultdict(list)
         for mention in mentions:
-            clause = mention.get("evidence")
-            context = mention.get("context")
-            if isinstance(clause, str) and isinstance(context, str):
-                by_clause[context, clause.strip()].append(mention)
-        if (
-            len(by_clause) > 1
-            and all(len(options) >= 2 for options in by_clause.values())
-            and sum(map(len, by_clause.values())) == len(mentions)
-        ):
-            replacements[label] = tuple(by_clause.values())
+            if isinstance(mention.get("context"), str):
+                by_context[mention["context"]].append(mention)
+        if sum(map(len, by_context.values())) != len(mentions):
+            continue
+        subgroups = []
+        for context_mentions in by_context.values():
+            by_clause = defaultdict(list)
+            for mention in context_mentions:
+                if isinstance(mention.get("evidence"), str):
+                    by_clause[mention["evidence"].strip()].append(mention)
+            if (
+                len(by_clause) > 1
+                and all(len(options) >= 2 for options in by_clause.values())
+                and sum(map(len, by_clause.values())) == len(context_mentions)
+            ):
+                subgroups.extend(by_clause.values())
+            else:
+                subgroups.append(context_mentions)
+        if len(subgroups) > 1:
+            replacements[label] = subgroups
     if not replacements:
         return []
     next_id = count(1)
@@ -44,18 +53,23 @@ def split_alternatives(skills):
             normalized = f"alt{next(next_id)}"
             for mention in subgroup:
                 mention["alternative_group"] = normalized
-    return [f"reused alternative labels split by literal evidence clause: {', '.join(replacements)}"]
+    return [f"reused alternative labels split by context or source clause: {', '.join(replacements)}"]
 
 
-def source_excerpt(span, title, description):
+def source_excerpt(span, title, description, trim=False):
     """Find a unique source spelling after typography or case changes."""
     if not isinstance(span, str) or not span.strip():
         return span
     phrase = span.strip()
-    if len(phrase) > MAX_EVIDENCE_CHARS or "\n" in phrase:
+    if "\n" in phrase:
         return span
     if phrase in title or phrase in description:
+        if len(phrase) > MAX_EVIDENCE_CHARS and trim:
+            prefix = phrase[:MAX_EVIDENCE_CHARS]
+            return prefix.rpartition(" ")[0] or prefix
         return phrase
+    if len(phrase) > MAX_EVIDENCE_CHARS:
+        return span
     pattern = r"[^\S\n]+".join(
         "".join(PUNCTUATION.get(char, re.escape(char)) for char in word)
         for word in phrase.split()
@@ -71,9 +85,14 @@ def source_excerpt(span, title, description):
 def align_evidence(reply, title, source):
     role_spans = reply.get("role_evidence")
     if isinstance(role_spans, list):
-        reply["role_evidence"] = [source_excerpt(span, title, source) for span in role_spans]
+        reply["role_evidence"] = [source_excerpt(span, title, source, trim=True) for span in role_spans]
+    duties = reply.get("duties")
+    if isinstance(duties, list):
+        for duty in duties:
+            if isinstance(duty, dict) and "evidence" in duty:
+                duty["evidence"] = source_excerpt(duty["evidence"], title, source, trim=True)
     fields = [reply.get(key) for key in ("seniority", "education")]
-    for key in ("tags", "duties", "experience", "skills"):
+    for key in ("tags", "experience", "skills"):
         items = reply.get(key)
         if not isinstance(items, list):
             continue
@@ -130,7 +149,7 @@ def clean_reply_shape(reply, title, source=""):
                     context = mention.get("context")
                     evidence = mention.get("evidence")
                     if context not in ("required", "preferred") or (
-                        isinstance(evidence, str) and not POSSIBLE_CHOICE.search(evidence)
+                        isinstance(evidence, str) and not OPTION_WORDS.search(evidence)
                     ):
                         mention.setdefault("alternative_group", None)
         if all(isinstance(skill.get("mentions"), list) for skill in skills):

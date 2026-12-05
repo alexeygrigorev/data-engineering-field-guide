@@ -1,0 +1,173 @@
+company:
+  name: Pontera
+  focus: Fintech platform helping advisors manage retirement accounts for savers
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Data Engineer to build the data foundation and AI tools that help teams across Pontera work more effectively. You will build
+  - '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+  - reliable pipelines, develop semantic models that make business data understandable to people and AI agents, and turn that foundation into useful applications
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, semantic models, and AI agents/workflows for business teams
+  consumer: internal business teams (Sales, Marketing, RevOps, Customer Success) and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+  - tag: modeling_and_metrics
+    evidence: '- Develop semantic models and views with clear metric definitions, entity relationships, business rules and verified example queries. Make the same trusted'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+  - tag: ai_ml_data
+    evidence: '- Build and improve AI agents, copilots and automated workflows that combine structured data, documents and business tools. Work on use cases such as client'
+  - tag: quality_and_reliability
+    evidence: '- Build quality and reliability into the full solution, including data tests, monitoring, agent evaluations, version control and deployment practices. Work with'
+  - tag: ai_assisted_coding
+    evidence: '- Use AI coding assistants and development tools in your own work, and help the Data team develop repeatable practices for using them well. Review generated'
+  - tag: self_service_platform
+    evidence: 'questions and get answers independently, within their access permissions. We are now taking the next step: building automated workflows that help colleagues act'
+  duties:
+  - action: build
+    object: data pipelines and integrations
+    evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+  - action: develop
+    object: semantic models and views
+    evidence: '- Develop semantic models and views with clear metric definitions, entity relationships, business rules and verified example queries. Make the same trusted'
+  - action: build
+    object: AI agents and automated workflows
+    evidence: '- Build and improve AI agents, copilots and automated workflows that combine structured data, documents and business tools. Work on use cases such as client'
+  - action: partner
+    object: with business teams on solutions
+    evidence: '- Partner directly with business teams to understand their processes, question assumptions and identify where better data or automation will help. Turn'
+  - action: use
+    object: AI coding assistants in development
+    evidence: '- Use AI coding assistants and development tools in your own work, and help the Data team develop repeatable practices for using them well. Review generated'
+  - action: coach
+    object: colleagues on AI tool adoption
+    evidence: '- Help technical and business colleagues use AI tools effectively through hands-on sessions, documentation, reusable examples and coaching. Use their feedback'
+  - action: build
+    object: data tests and monitoring
+    evidence: '- Build quality and reliability into the full solution, including data tests, monitoring, agent evaluations, version control and deployment practices. Work with'
+  - action: measure
+    object: adoption and business impact
+    evidence: '- Measure whether solutions are useful in practice through sustained adoption, output quality, time saved and improvements in business workflows. Balance new'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, experience with cloud data warehouses, and a solid understanding of dimensional modeling, ELT, API integrations and data'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+      alternative_group: null
+    - context: preferred
+      evidence: quality. Hands-on experience with Snowflake and DBT is preferred.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines and integrations using SQL, Python, DBT and Snowflake. Bring together operational, CRM and third-party data, and create'
+      alternative_group: null
+    - context: preferred
+      evidence: quality. Hands-on experience with Snowflake and DBT is preferred.
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: AI adoption and literacy are high within the team. We work with Snowflake, dbt, Fivetran and use AI tools like Claude and Cortex Code (CoCo) throughout
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, experience with cloud data warehouses, and a solid understanding of dimensional modeling, ELT, API integrations and data'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, experience with cloud data warehouses, and a solid understanding of dimensional modeling, ELT, API integrations and data'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, experience with cloud data warehouses, and a solid understanding of dimensional modeling, ELT, API integrations and data'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, experience with cloud data warehouses, and a solid understanding of dimensional modeling, ELT, API integrations and data'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Snowflake Cortex or similar agent tooling.'
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GTM systems such as Salesforce, Gong or Zendesk.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build quality and reliability into the full solution, including data tests, monitoring, agent evaluations, version control and deployment practices. Work with'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are looking for a Senior Data Engineer to build the data foundation and AI tools that help teams across Pontera work more effectively. You will build
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in data engineering, analytics engineering or a closely related role, with ownership of production data pipelines and models.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12000338'
+  url: https://builtin.com/job/senior-data-engineer/12000338
+  scraped_date: '2026-12-05'
+  raw_file: 12000338_Pontera_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T23:39:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0068840026e8f6e1354991c2a736dad728ff4890918d45f9e737ccb0bce1f3e0
+  extracted_at: '2026-12-05T13:04:17Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

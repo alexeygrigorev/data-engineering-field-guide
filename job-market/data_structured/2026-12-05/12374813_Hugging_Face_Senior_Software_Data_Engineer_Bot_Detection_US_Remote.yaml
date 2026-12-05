@@ -1,0 +1,118 @@
+company:
+  name: Hugging Face
+  focus: Open-source AI platform hosting models, datasets and apps for developers
+position:
+  title: Senior Software/Data Engineer, Bot Detection - US Remote
+  role_type: data_engineering
+  role_evidence:
+  - Safety team, and we're looking for an engineer to own the data and modeling side of it.
+  - '- Build and run detection pipelines on large-scale traffic and activity data (requests, sessions, accounts, repo interactions, API usage)'
+  family: data_delivery
+  support_activity: null
+  primary_output: Bot detection pipelines and models producing reliable abuse decisions
+  consumer: Trust & Safety enforcement and the platform community
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and run detection pipelines on large-scale traffic and activity data (requests, sessions, accounts, repo interactions, API usage)'
+  - tag: ai_ml_data
+    evidence: '- Develop and deploy detection models and heuristics: anomaly detection, clustering of coordinated activity, graph-based approaches, supervised classifiers'
+  - tag: quality_and_reliability
+    evidence: '- Build the feedback loops: labeling, evaluation, false-positive monitoring, dashboards, alerting'
+  - tag: streaming
+    evidence: '- Experience with graph analytics or streaming detection'
+  duties:
+  - action: build
+    object: large-scale detection pipelines
+    evidence: '- Build and run detection pipelines on large-scale traffic and activity data (requests, sessions, accounts, repo interactions, API usage)'
+  - action: develop
+    object: detection models and heuristics
+    evidence: '- Develop and deploy detection models and heuristics: anomaly detection, clustering of coordinated activity, graph-based approaches, supervised classifiers'
+  - action: define
+    object: client and network signal features
+    evidence: '- Define features from client and network signals together with the signals engineer, and measure how robust they are as attackers adapt'
+  - action: build
+    object: labeling, evaluation and alerting feedback loops
+    evidence: '- Build the feedback loops: labeling, evaluation, false-positive monitoring, dashboards, alerting'
+  - action: investigate
+    object: live abuse campaigns
+    evidence: '- Investigate live campaigns end-to-end (fake account waves, metric inflation, large-scale scraping) and turn what you learn into durable detections'
+  - action: minimize
+    object: impact on legitimate users and workloads
+    evidence: '- Keep things proportionate and privacy-respecting, and minimize impact on legitimate users and automated-but-legitimate workloads (CI, research crawlers,'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You''re fluent in Python and SQL, and comfortable with large-scale data tooling (Spark, ClickHouse, BigQuery, or similar)'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You''re fluent in Python and SQL, and comfortable with large-scale data tooling (Spark, ClickHouse, BigQuery, or similar)'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- You''re fluent in Python and SQL, and comfortable with large-scale data tooling (Spark, ClickHouse, BigQuery, or similar)'
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You''re fluent in Python and SQL, and comfortable with large-scale data tooling (Spark, ClickHouse, BigQuery, or similar)'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You''re fluent in Python and SQL, and comfortable with large-scale data tooling (Spark, ClickHouse, BigQuery, or similar)'
+      alternative_group: alt1
+  - name: Streaming
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with graph analytics or streaming detection'
+      alternative_group: null
+  - name: Graph Analytics
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with graph analytics or streaming detection'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software/Data Engineer, Bot Detection - US Remote
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12374813'
+  url: https://builtin.com/job/senior-software-data-engineer-bot-detection-us-remote/12374813
+  scraped_date: '2026-12-05'
+  raw_file: 12374813_Hugging_Face_Senior_Software_Data_Engineer_Bot_Detection_US_Remote.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T17:21:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 19a67dde0584d24b9040054a28662ee187892eaa6661b4f6c9553b49e80f850c
+  extracted_at: '2026-12-05T13:15:00Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,149 @@
+company:
+  name: Confido
+  focus: AI operating system for CPG brands' finance, sales, and operations workflows
+position:
+  title: Data Engineering Manager/Head of Data
+  role_type: data_engineering
+  role_evidence:
+  - many people. We're hiring a Data Engineering Manager to fix that and to build the team that keeps it fixed.
+  - You'll manage our Senior Analytics Engineer to start, and you'll hire as the team grows. For the first stretch you'll write a good amount of code yourself.
+  - Make the big technical decisions on warehouse design, pipelines, orchestration, and tooling.
+  - Write SQL, build models, and review PRs, especially early on.
+  family: data_delivery
+  support_activity: null
+  primary_output: Company data warehouse, pipelines, and a data team delivering trusted data
+  consumer: Finance, Sales, Ops, Engineering, Product, Customer teams across the company
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Make the big technical decisions on warehouse design, pipelines, orchestration, and tooling.
+  - tag: modeling_and_metrics
+    evidence: Work with Engineering, Product, Ops, and Customer teams to agree on metric definitions and figure out what data they actually need.
+  - tag: ingestion_and_integration
+    evidence: Strong SQL and data modeling skills. You've built and maintained ETL/ELT pipelines in production.
+  - tag: quality_and_reliability
+    evidence: Be accountable when numbers are wrong or pipelines break, and put fixes in place so the same problems don't come back.
+  duties:
+  - action: manage
+    object: data team
+    evidence: Manage and develop the data team, starting with our Senior Analytics Engineer.
+  - action: decide
+    object: team priorities and roadmap
+    evidence: Decide what the team works on and in what order, and explain those calls to the rest of the company.
+  - action: own
+    object: warehouse, pipeline, and tooling decisions
+    evidence: Make the big technical decisions on warehouse design, pipelines, orchestration, and tooling.
+  - action: hire
+    object: data engineers
+    evidence: Hire data engineers as we grow. You'll write the job descriptions, run the interviews, and onboard new hires.
+  - action: set
+    object: modeling, testing, and on-call standards
+    evidence: Set standards for modeling, testing, docs, monitoring, and on-call.
+  - action: align
+    object: metric definitions across teams
+    evidence: Work with Engineering, Product, Ops, and Customer teams to agree on metric definitions and figure out what data they actually need.
+  - action: own
+    object: pipeline reliability and incident fixes
+    evidence: Be accountable when numbers are wrong or pipelines break, and put fixes in place so the same problems don't come back.
+  - action: write
+    object: SQL models and PR reviews
+    evidence: Write SQL, build models, and review PRs, especially early on.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Write SQL, build models, and review PRs, especially early on.
+      alternative_group: null
+    - context: required
+      evidence: Strong SQL and data modeling skills. You've built and maintained ETL/ELT pipelines in production.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills. You've built and maintained ETL/ELT pipelines in production.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills. You've built and maintained ETL/ELT pipelines in production.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and data modeling skills. You've built and maintained ETL/ELT pipelines in production.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Snowflake, dbt, Airflow, Dagster, or similar tools.
+      alternative_group: alt1
+  seniority:
+    level: manager
+    evidence: many people. We're hiring a Data Engineering Manager to fix that and to build the team that keeps it fixed.
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 7+ years in data or analytics engineering, with at least 2 years managing engineers.
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 7+ years in data or analytics engineering, with at least 2 years managing engineers.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11400018'
+  url: https://builtin.com/job/data-engineering-manager/11400018
+  scraped_date: '2026-12-05'
+  raw_file: 11400018_Confido_Data_Engineering_Manager_Head_of_Data.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-09-28'
+  valid_through: '2026-10-28T16:59:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 89e05a7af7ba2a64a018ee3a8d145bfea27d6cf98834244aa96ee5465e112329
+  extracted_at: '2026-12-05T12:53:37Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

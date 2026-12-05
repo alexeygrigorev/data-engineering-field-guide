@@ -1,0 +1,276 @@
+company:
+  name: The Carlyle Group
+  focus: private markets investment management firm
+position:
+  title: Lead Data Engineer – Data Engineering, Analytics & AI
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a highly experienced, hands-on Data Engineering Lead to design, develop, and own end-to-end enterprise data solutions supporting business
+  - individual will work closely with business, analytics, AI, and technology teams to build reliable, reusable, and future-ready data products.
+  - This is not a purely managerial or architecture-only role. Continued hands-on engineering involvement is essential.
+  - source-system integration through data consumption.
+  family: data_delivery
+  support_activity: null
+  primary_output: enterprise data pipelines, models, and AI-ready data products
+  consumer: business, analytics, BI, and AI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Data Ingestion & Integration: Design and implement scalable ingestion frameworks supporting databases, enterprise applications, APIs, SaaS platforms, files,'
+  - tag: modeling_and_metrics
+    evidence: '- Data Transformation & Modeling: Develop reusable dbt transformations, dimensional models, fact and dimension tables, bridge tables, and curated data marts'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Snowflake Engineering: Design and optimize Snowflake data solutions, including complex SQL transformations, query tuning, workload performance, data sharing,'
+  - tag: streaming
+    evidence: '- Modern Data Pipelines: Build and optimize batch and incremental ETL/ELT pipelines, including change data capture (CDC), with the ability to evaluate and'
+  - tag: quality_and_reliability
+    evidence: '- Data Quality & Reliability: Establish automated data validation, reconciliation, freshness monitoring, alerting, observability, lineage, and production'
+  - tag: ai_ml_data
+    evidence: '- AI Enablement: Collaborate with AI engineering teams to build trusted, secure, AI-ready data products, including structured and unstructured data integration,'
+  - tag: governance_and_security
+    evidence: '- Experience with data observability, cataloging, lineage, and governance platforms such as Atlan, Monte Carlo, or equivalent solutions.'
+  duties:
+  - action: lead
+    object: end-to-end data solutions
+    evidence: source-system integration through data consumption.
+  - action: design
+    object: ingestion frameworks
+    evidence: '- Data Ingestion & Integration: Design and implement scalable ingestion frameworks supporting databases, enterprise applications, APIs, SaaS platforms, files,'
+  - action: build
+    object: ETL/ELT pipelines with CDC
+    evidence: '- Modern Data Pipelines: Build and optimize batch and incremental ETL/ELT pipelines, including change data capture (CDC), with the ability to evaluate and'
+  - action: develop
+    object: dbt transformations and dimensional models
+    evidence: '- Data Transformation & Modeling: Develop reusable dbt transformations, dimensional models, fact and dimension tables, bridge tables, and curated data marts'
+  - action: optimize
+    object: Snowflake solutions
+    evidence: '- Snowflake Engineering: Design and optimize Snowflake data solutions, including complex SQL transformations, query tuning, workload performance, data sharing,'
+  - action: manage
+    object: Airflow workflows
+    evidence: '- Workflow Orchestration: Develop, manage, and troubleshoot data workflows using managed Apache Airflow or equivalent orchestration frameworks, including'
+  - action: establish
+    object: data quality and observability standards
+    evidence: '- Data Quality & Reliability: Establish automated data validation, reconciliation, freshness monitoring, alerting, observability, lineage, and production'
+  - action: deliver
+    object: governed datasets and reusable metrics
+    evidence: '- Analytics Enablement: Partner with BI and analytics teams to deliver performant, governed datasets and reusable business metrics for dashboards, reporting,'
+  - action: build
+    object: AI-ready data products
+    evidence: '- AI Enablement: Collaborate with AI engineering teams to build trusted, secure, AI-ready data products, including structured and unstructured data integration,'
+  - action: mentor
+    object: engineers
+    evidence: '- Technical Leadership: Lead technical design discussions, mentor engineers, resolve complex engineering challenges, and take direct accountability for'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: The ideal candidate brings strong technical expertise in modern data engineering, particularly Snowflake, dbt, Python, SQL, and orchestration frameworks, along
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Snowflake Engineering: Design and optimize Snowflake data solutions, including complex SQL transformations, query tuning, workload performance, data sharing,'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: The ideal candidate brings strong technical expertise in modern data engineering, particularly Snowflake, dbt, Python, SQL, and orchestration frameworks, along
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Data Transformation & Modeling: Develop reusable dbt transformations, dimensional models, fact and dimension tables, bridge tables, and curated data marts'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: The ideal candidate brings strong technical expertise in modern data engineering, particularly Snowflake, dbt, Python, SQL, and orchestration frameworks, along
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: The ideal candidate brings strong technical expertise in modern data engineering, particularly Snowflake, dbt, Python, SQL, and orchestration frameworks, along
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Workflow Orchestration: Develop, manage, and troubleshoot data workflows using managed Apache Airflow or equivalent orchestration frameworks, including'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with Apache Airflow, including managed Airflow environments, or equivalent production orchestration frameworks.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Data Pipelines: Build and optimize batch and incremental ETL/ELT pipelines, including change data capture (CDC), with the ability to evaluate and'
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience developing and maintaining ETL/ELT pipelines, including batch ingestion, incremental processing, source-to-target mapping, and data'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience developing and maintaining ETL/ELT pipelines, including batch ingestion, incremental processing, source-to-target mapping, and data'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Data Pipelines: Build and optimize batch and incremental ETL/ELT pipelines, including change data capture (CDC), with the ability to evaluate and'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong experience integrating multiple data sources through databases, REST APIs, enterprise applications, and file-based ingestion.'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Fivetran, SnapLogic, or similar enterprise data integration platforms.'
+      alternative_group: alt1
+  - name: SnapLogic
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Fivetran, SnapLogic, or similar enterprise data integration platforms.'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience designing near-real-time or streaming ingestion solutions, including CDC, event-driven architectures, Kafka, Snowpipe Streaming, or equivalent'
+      alternative_group: alt1
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Data Transformation & Modeling: Develop reusable dbt transformations, dimensional models, fact and dimension tables, bridge tables, and curated data marts'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Strong understanding of enterprise data architecture, dimensional modeling, data warehousing, data marts, and reusable data product design.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Data Quality & Reliability: Establish automated data validation, reconciliation, freshness monitoring, alerting, observability, lineage, and production'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Strong understanding of production-grade engineering practices, including Git, CI/CD, automated testing, data quality, monitoring, alerting, and incident'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Data Quality & Reliability: Establish automated data validation, reconciliation, freshness monitoring, alerting, observability, lineage, and production'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with data observability, cataloging, lineage, and governance platforms such as Atlan, Monte Carlo, or equivalent solutions.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Engineering Excellence: Implement Git-based development, CI/CD, automated testing, code reviews, documentation, and consistent engineering standards across'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Engineering Excellence: Implement Git-based development, CI/CD, automated testing, code reviews, documentation, and consistent engineering standards across'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Strong understanding of production-grade engineering practices, including Git, CI/CD, automated testing, data quality, monitoring, alerting, and incident'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Power BI, including semantic models, DAX, Import versus DirectQuery, refresh strategies, and performance optimization.'
+      alternative_group: null
+  - name: Atlan
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data observability, cataloging, lineage, and governance platforms such as Atlan, Monte Carlo, or equivalent solutions.'
+      alternative_group: alt1
+  - name: Monte Carlo
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data observability, cataloging, lineage, and governance platforms such as Atlan, Monte Carlo, or equivalent solutions.'
+      alternative_group: alt1
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience integrating Salesforce, CRM systems, financial applications, or other enterprise SaaS platforms.'
+      alternative_group: null
+  - name: Snowpark
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Snowflake Cortex, Snowpark, Dynamic Tables, Streams, Tasks, or Openflow.'
+      alternative_group: alt1
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: '- Familiarity with AI/LLM applications, including RAG, vector search, Model Context Protocol (MCP), AI agents, and governed data access for AI solutions.'
+      alternative_group: null
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience using AI-assisted development tools, such as Cursor, GitHub Copilot, or equivalent tools, to improve engineering productivity.'
+      alternative_group: alt1
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience using AI-assisted development tools, such as Cursor, GitHub Copilot, or equivalent tools, to improve engineering productivity.'
+      alternative_group: alt1
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer – Data Engineering, Analytics & AI
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimum 8+ years of professional experience in data engineering, data warehousing, or related software engineering roles, with significant hands-on technical'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s Degree, required'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11828968'
+  url: https://builtin.com/job/business-intelligence-analytics-lead/11828968
+  scraped_date: '2026-12-05'
+  raw_file: 11828968_The_Carlyle_Group_Lead_Data_Engineer_Data_Engineering_Analytics_AI.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T10:25:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: caffab87e734242875e28d2198ace3d343326e0eec33f6b9f4e02c71a603eccd
+  extracted_at: '2026-12-05T13:01:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,224 @@
+company:
+  name: Neuroscale
+  focus: AI recruiting operating system platform for talent organizations
+position:
+  title: Founding Data Engineer • PG/Opensearch
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable batch and streaming data pipelines that support Neuroscale AI's core platform
+  - Build robust ingestion, transformation, enrichment, and indexing workflows across structured, semi-structured, and document-centric data
+  - create the data infrastructure that powers search, analytics, and AI-driven product experiences
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines, search/retrieval infrastructure, and data models powering the platform
+  consumer: Backend, AI, and product teams; end customers of AI-driven product features
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build robust ingestion, transformation, enrichment, and indexing workflows across structured, semi-structured, and document-centric data
+  - tag: modeling_and_metrics
+    evidence: Design efficient data models, schemas, and storage patterns that support analytics, search, application workflows, and AI use cases
+  - tag: warehousing_and_lakehouse
+    evidence: Build secure cloud-native data infrastructure using AWS services such as S3, Lambda, Glue, Kinesis, and IAM
+  - tag: streaming
+    evidence: Design, build, and maintain scalable batch and streaming data pipelines that support Neuroscale AI's core platform
+  - tag: quality_and_reliability
+    evidence: Improve observability, lineage, testing, and reliability across the data platform
+  - tag: operational_data_serving
+    evidence: Design and manage search and retrieval pipelines in OpenSearch/Elasticsearch for high-speed, relevant access to data
+  - tag: ai_ml_data
+    evidence: Experience supporting vector search, semantic retrieval, or AI/ML data pipelines
+  - tag: migration
+    evidence: Automate infrastructure provisioning and environment management using Terraform or CloudFormation
+  duties:
+  - action: build
+    object: batch and streaming data pipelines
+    evidence: Design, build, and maintain scalable batch and streaming data pipelines that support Neuroscale AI's core platform
+  - action: develop
+    object: ingestion, transformation, and indexing workflows
+    evidence: Build robust ingestion, transformation, enrichment, and indexing workflows across structured, semi-structured, and document-centric data
+  - action: design
+    object: data models and storage patterns
+    evidence: Design efficient data models, schemas, and storage patterns that support analytics, search, application workflows, and AI use cases
+  - action: operate
+    object: PostgreSQL and OpenSearch data systems
+    evidence: Develop and operate production-grade data systems using PostgreSQL, OpenSearch/Elasticsearch, AWS, and Python-based tooling
+  - action: optimize
+    object: PostgreSQL workloads and replication
+    evidence: Optimize PostgreSQL for advanced SQL workloads, replication, query performance, and data integrity
+  - action: manage
+    object: search and retrieval pipelines
+    evidence: Design and manage search and retrieval pipelines in OpenSearch/Elasticsearch for high-speed, relevant access to data
+  - action: improve
+    object: observability, lineage, and testing
+    evidence: Improve observability, lineage, testing, and reliability across the data platform
+  - action: automate
+    object: infrastructure provisioning
+    evidence: Automate infrastructure provisioning and environment management using Terraform or CloudFormation
+  - action: partner
+    object: backend, product, and AI teams
+    evidence: Partner closely with backend, product, and AI teams to enable new data-driven capabilities and platform features
+  - action: define
+    object: engineering standards and best practices
+    evidence: Help define engineering standards, data platform best practices, and operational playbooks as the company scales
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python; experience with Typescript is a plus
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong programming skills in Python; experience with Typescript is a plus
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep hands-on experience with PostgreSQL, including advanced SQL, schema design, query tuning, indexes, sharding, replication, and modeling
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep hands-on experience with PostgreSQL, including advanced SQL, schema design, query tuning, indexes, sharding, replication, and modeling
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong experience with OpenSearch/Elasticsearch, including indexing strategy, search performance, relevance tuning, and distributed query operations at very large scale
+      alternative_group: alt1
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong experience with OpenSearch/Elasticsearch, including indexing strategy, search performance, relevance tuning, and distributed query operations at very large scale
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building and maintaining ETL/ELT pipelines and data processing workflows for large-scale datasets
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building and maintaining ETL/ELT pipelines and data processing workflows for large-scale datasets
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: IAM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS data and infrastructure services, especially S3, Lambda, Glue, Kinesis, and IAM
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Infrastructure as Code, ideally Terraform or CloudFormation
+      alternative_group: alt2
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Infrastructure as Code, ideally Terraform or CloudFormation
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Kafka, event-driven systems, or other streaming architectures
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with containerized environments, CI/CD pipelines, and production monitoring
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Design efficient data models, schemas, and storage patterns that support analytics, search, application workflows, and AI use cases
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Improve observability, lineage, testing, and reliability across the data platform
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of distributed systems, production operations, fault tolerance, and data reliability
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9193610'
+  url: https://builtin.com/job/founding-data-engineer-pg-opensearch/9193610
+  scraped_date: '2026-12-05'
+  raw_file: 9193610_Neuroscale_Founding_Data_Engineer_PG_Opensearch.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T00:15:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3ce09e614ad8876f475f71832b6fc50fcee3bce8e2f23c484f61f3a908aa1286
+  extracted_at: '2026-12-05T12:20:53Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

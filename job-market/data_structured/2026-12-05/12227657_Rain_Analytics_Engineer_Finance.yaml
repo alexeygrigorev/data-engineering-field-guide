@@ -1,0 +1,149 @@
+company:
+  name: Rain
+  focus: Stablecoin payments infrastructure for enterprises
+position:
+  title: Analytics Engineer, Finance
+  role_type: data_engineering
+  role_evidence:
+  - Analytics Engineer, Finance
+  - 'We’re looking for an Analytics Engineer, Finance to own the data layer Finance runs on: model it, reconcile it against source systems, test it, automate it, and'
+  - 'Build and own models for Finance: ledger, settlements, card transactions, invoicing, fees, and collateral, with clear grain and consistent definitions.'
+  - Build and run reconciliations between internal systems and external sources (card networks, processors, banks, partners); investigate breaks and fix the root
+  family: data_delivery
+  support_activity: null
+  primary_output: Finance data models, reconciliations, and automated reporting
+  consumer: Finance and Accounting teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Build and own models for Finance: ledger, settlements, card transactions, invoicing, fees, and collateral, with clear grain and consistent definitions.'
+  - tag: quality_and_reliability
+    evidence: Add data quality tests and alerts so issues are caught before Finance sees them.
+  - tag: warehousing_and_lakehouse
+    evidence: Strong SQL in a modern data warehouse such as BigQuery, Snowflake, or Redshift, including complex joins, window functions, and incremental logic.
+  - tag: ai_assisted_coding
+    evidence: Proficiency using AI tools to learn new skills, navigate unfamiliar domains, and accelerate your work, while taking responsibility for checking the output.
+  duties:
+  - action: build and own
+    object: Finance data models
+    evidence: 'Build and own models for Finance: ledger, settlements, card transactions, invoicing, fees, and collateral, with clear grain and consistent definitions.'
+  - action: build and run
+    object: reconciliations against external sources
+    evidence: Build and run reconciliations between internal systems and external sources (card networks, processors, banks, partners); investigate breaks and fix the root
+  - action: support
+    object: month-end close and audit readiness
+    evidence: Support month-end close and audit readiness with validated, documented outputs Finance can trust.
+  - action: automate
+    object: recurring Finance reporting and deliveries
+    evidence: Automate recurring Finance reporting and deliveries (scheduled reports, exports, and alerts) so close and partner reporting run without manual work.
+  - action: add
+    object: data quality tests and alerts
+    evidence: Add data quality tests and alerts so issues are caught before Finance sees them.
+  - action: define
+    object: Finance metrics
+    evidence: Partner with Finance to define metrics such as revenue, costs, volume, and contribution profit, and make them reusable across teams.
+  - action: build
+    object: self-serve reporting
+    evidence: Build self-serve reporting so Finance can answer recurring questions independently.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL in a modern data warehouse such as BigQuery, Snowflake, or Redshift, including complex joins, window functions, and incremental logic.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL in a modern data warehouse such as BigQuery, Snowflake, or Redshift, including complex joins, window functions, and incremental logic.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL in a modern data warehouse such as BigQuery, Snowflake, or Redshift, including complex joins, window functions, and incremental logic.
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL in a modern data warehouse such as BigQuery, Snowflake, or Redshift, including complex joins, window functions, and incremental logic.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Hands-on dbt experience: data modeling, testing, documentation, version control, and code review.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Python or another scripting language for automation and data checks.
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with BI as code, such as Lightdash, Looker, or Omni.
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration and ingestion tools such as Dagster, Airflow, Meltano, Fivetran, or Datastream.
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration and ingestion tools such as Dagster, Airflow, Meltano, Fivetran, or Datastream.
+      alternative_group: alt2
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with orchestration and ingestion tools such as Dagster, Airflow, Meltano, Fivetran, or Datastream.
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: At least 3 years of experience in analytics engineering, software engineering, or analytics with a strong data modeling focus.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12227657'
+  url: https://builtin.com/job/analytics-engineer-finance/12227657
+  scraped_date: '2026-12-05'
+  raw_file: 12227657_Rain_Analytics_Engineer_Finance.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:36:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 79b599ad0e5a06e56072a341ca41d0a5e59c4868e664c43bf57ccee21c35d449
+  extracted_at: '2026-12-05T13:10:26Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

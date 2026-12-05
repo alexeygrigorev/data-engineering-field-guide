@@ -1,0 +1,252 @@
+company:
+  name: WisdomTree in Europe
+  focus: Asset manager providing exchange-traded products and digital asset services
+position:
+  title: Data Engineering Lead
+  role_type: data_engineering
+  role_evidence:
+  - WisdomTree is looking for a hands-on Data Engineering Team Lead to own the design, delivery and reliability of our data platform and to lead the team that runs
+  - '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+  - '- Minimum of 15+ years of experience in data engineering or related fields, with at least 5+ years leading engineers and owning delivery and outcomes.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Cloud lakehouse platform and governed data pipelines for the firm
+  consumer: Finance, Sales, Operations, Product, Risk, Compliance, analytics and AI use cases
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+  - tag: modeling_and_metrics
+    evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+  - tag: warehousing_and_lakehouse
+    evidence: being pulled from one urgent request to the next. They will modernise the platform away from legacy tooling (SSIS, SSRS, SSAS) onto a cloud lakehouse and
+  - tag: migration
+    evidence: '- Lead the migration of legacy SSIS, SSRS and SSAS workloads to the modern platform, with a clear plan, sequencing, parallel running and decommission'
+  - tag: quality_and_reliability
+    evidence: '- Implement automated data quality checks, reconciliation and alerting on critical datasets, with clear ownership of breaches.'
+  - tag: governance_and_security
+    evidence: '- Lead data governance in the platform: define and embed ownership, shared definitions, classification, retention and access controls, and ensure lineage and'
+  - tag: ai_ml_data
+    evidence: '- Build and support AI-ready data foundations: well-modelled, documented and governed datasets suitable for analytics and AI use cases across the business.'
+  - tag: ai_assisted_coding
+    evidence: '- Embed AI-assisted engineering in everyday delivery (AI coding assistants and agents for code, tests, documentation and migration), with sensible guardrails,'
+  duties:
+  - action: own
+    object: data engineering roadmap and backlog
+    evidence: '- Own the roadmap. Define, publish and maintain a quarterly data engineering roadmap aligned to business priorities, agreed with the Head of IT and key'
+  - action: lead
+    object: team of data engineers
+    evidence: '- Recruit, coach and develop engineers: regular one-to-ones, clear expectations, honest feedback, growth plans and a positive, accountable team culture.'
+  - action: build
+    object: ELT/ETL pipelines and data models
+    evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+  - action: lead
+    object: legacy SSIS/SSRS/SSAS migration
+    evidence: '- Lead the migration of legacy SSIS, SSRS and SSAS workloads to the modern platform, with a clear plan, sequencing, parallel running and decommission'
+  - action: lead
+    object: data governance, quality and security
+    evidence: '- Lead data governance in the platform: define and embed ownership, shared definitions, classification, retention and access controls, and ensure lineage and'
+  - action: implement
+    object: automated data quality checks and reconciliation
+    evidence: '- Implement automated data quality checks, reconciliation and alerting on critical datasets, with clear ownership of breaches.'
+  - action: set
+    object: engineering standards and CI/CD practices
+    evidence: '- Set and uphold engineering standards: git-based workflow, code review, CI/CD, automated testing, environment promotion and infrastructure as code.'
+  - action: own
+    object: platform reliability and SLAs
+    evidence: '- Own reliability: SLAs and SLOs for key datasets, monitoring and alerting, data observability, cloud cost management and optimisation, and capacity planning.'
+  - action: embed
+    object: AI-assisted engineering practices
+    evidence: '- Embed AI-assisted engineering in everyday delivery (AI coding assistants and agents for code, tests, documentation and migration), with sensible guardrails,'
+  - action: build
+    object: AI-ready governed data foundations
+    evidence: '- Build and support AI-ready data foundations: well-modelled, documented and governed datasets suitable for analytics and AI use cases across the business.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python; deep experience with modern data platforms (Databricks/Snowflake), orchestration (Airflow) and dbt.'
+      alternative_group: null
+  - name: SSIS
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Proven track record of migrating legacy BI/ETL estates (SSIS, SSRS, SSAS) to a modern stack.'
+      alternative_group: alt2
+  - name: SSRS
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Proven track record of migrating legacy BI/ETL estates (SSIS, SSRS, SSAS) to a modern stack.'
+      alternative_group: alt2
+  - name: SSAS
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Proven track record of migrating legacy BI/ETL estates (SSIS, SSRS, SSAS) to a modern stack.'
+      alternative_group: alt2
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build and operate robust, scalable ELT/ETL pipelines and data models on Databricks/Snowflake and SQL Server, using Airflow (or equivalent'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong engineering discipline: git, CI/CD, testing, code review, observability and incident management.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong engineering discipline: git, CI/CD, testing, code review, observability and incident management.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong engineering discipline: git, CI/CD, testing, code review, observability and incident management.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Hands-on experience with governance, cataloguing and lineage features native to Databricks/Snowflake (e.g. Unity Catalog, Snowflake Horizon); data quality and'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with governance, cataloguing and lineage features native to Databricks/Snowflake (e.g. Unity Catalog, Snowflake Horizon); data quality and'
+      alternative_group: alt4
+  - name: Snowflake Horizon
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with governance, cataloguing and lineage features native to Databricks/Snowflake (e.g. Unity Catalog, Snowflake Horizon); data quality and'
+      alternative_group: alt4
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement automated data quality checks, reconciliation and alerting on critical datasets, with clear ownership of breaches.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Lead data governance in the platform: define and embed ownership, shared definitions, classification, retention and access controls, and ensure lineage and'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Lead data governance in the platform: define and embed ownership, shared definitions, classification, retention and access controls, and ensure lineage and'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud experience (Azure preferred), infrastructure as code, and cloud cost management and optimisation.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud experience (Azure preferred), infrastructure as code, and cloud cost management and optimisation.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: WisdomTree is looking for a hands-on Data Engineering Team Lead to own the design, delivery and reliability of our data platform and to lead the team that runs
+  experience:
+  - min_years: 15
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimum of 15+ years of experience in data engineering or related fields, with at least 5+ years leading engineers and owning delivery and outcomes.'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Minimum of 15+ years of experience in data engineering or related fields, with at least 5+ years leading engineers and owning delivery and outcomes.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12758324'
+  url: https://builtin.com/job/data-engineering-lead/12758324
+  scraped_date: '2026-12-05'
+  raw_file: 12758324_WisdomTree_in_Europe_Data_Engineering_Lead.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T02:04:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a949393dbc0bdcd04ea3ebf888f281739b072c454c52b76df63f1d1296245e0a
+  extracted_at: '2026-12-05T13:23:12Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

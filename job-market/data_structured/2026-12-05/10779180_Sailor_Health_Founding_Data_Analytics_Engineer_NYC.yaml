@@ -1,0 +1,139 @@
+company:
+  name: Sailor Health
+  focus: Virtual behavioral health and care platform for older adults on Medicare
+position:
+  title: Founding Data & Analytics Engineer (NYC)
+  role_type: data_engineering
+  role_evidence:
+  - Build pipelines in Snowflake and dbt that unify data from EHR, CRM, and communication systems
+  - architect and scale Sailor’s data foundation, powering everything from clinical insights to AI copilots
+  - Automate backend operations with Python scripts that power clinical and billing workflows
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, models, and web apps powering clinical and business insights
+  consumer: clinicians, co-founders, internal teams, AI copilots
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build pipelines in Snowflake and dbt that unify data from EHR, CRM, and communication systems
+  - tag: modeling_and_metrics
+    evidence: You’ll design the data models that measure patient outcomes
+  - tag: warehousing_and_lakehouse
+    evidence: Build pipelines in Snowflake and dbt
+  - tag: ai_ml_data
+    evidence: Develop AI and ML-driven analyses of therapy transcripts and patient data
+  - tag: quality_and_reliability
+    evidence: Track and visualize clinical outcomes (PHQ-9, GAD-7, etc.)
+  duties:
+  - action: build
+    object: pipelines unifying EHR, CRM, and communication data
+    evidence: Build pipelines in Snowflake and dbt that unify data from EHR, CRM, and communication systems
+  - action: develop
+    object: AI/ML analyses of therapy transcripts
+    evidence: Develop AI and ML-driven analyses of therapy transcripts and patient data
+  - action: automate
+    object: backend clinical and billing workflows
+    evidence: Automate backend operations with Python scripts that power clinical and billing workflows
+  - action: design
+    object: data models for patient outcomes
+    evidence: You’ll design the data models that measure patient outcomes
+  - action: create
+    object: data-powered web apps
+    evidence: Create data-powered web apps to solve tangible business problems
+  - action: track
+    object: clinical outcome metrics
+    evidence: Track and visualize clinical outcomes (PHQ-9, GAD-7, etc.)
+  - action: architect
+    object: long-term data architecture
+    evidence: Build long-term horizon data architectures and solutions that grow as our user base and internal teams grow
+  - action: collaborate
+    object: with clinicians and founders
+    evidence: Collaborate cross-functionally with clinicians and founders to turn data into action
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Are fluent in SQL, Python, dbt, and Snowflake
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Are fluent in SQL, Python, dbt, and Snowflake
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Are fluent in SQL, Python, dbt, and Snowflake
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Are fluent in SQL, Python, dbt, and Snowflake
+      alternative_group: null
+  - name: GraphQL
+    group: other
+    mentions:
+    - context: required
+      evidence: Have experience with GraphQL, REST APIs, and unstructured data (e.g., transcripts, FHIR format)
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Have experience with GraphQL, REST APIs, and unstructured data (e.g., transcripts, FHIR format)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build pipelines in Snowflake and dbt that unify data from EHR, CRM, and communication systems
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: You’ll design the data models that measure patient outcomes
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 10
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Have 3-10 years of experience in data engineering or analytics
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10779180'
+  url: https://builtin.com/job/founding-data-analytics-engineer-nyc/10779180
+  scraped_date: '2026-12-05'
+  raw_file: 10779180_Sailor_Health_Founding_Data_Analytics_Engineer_NYC.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T19:15:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a3cdc7f0450d69236fc2c4607cb0174e678945459583e467ac2e86ee19fec03b
+  extracted_at: '2026-12-05T12:38:45Z'
+  attempts: 1

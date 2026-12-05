@@ -1,0 +1,252 @@
+company:
+  name: Patreon
+  focus: Creator membership platform enabling creators to monetize fan communities
+position:
+  title: Staff Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Architect, build, and operate large scale batch and streaming platforms that directly power Patreon product features, analytics, and experimentation.
+  - Build self-serve data platforms that let engineers, data scientists, and analysts safely discover data, define contracts, and create and operate pipelines with minimal friction.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Foundational streaming, batch, and data lake platform with self-serve tooling for pipelines
+  consumer: Engineers, data scientists, analysts, and product teams building on the platform
+  tags:
+  - tag: streaming
+    evidence: Stand up and scale event-driven and streaming systems (Kafka, Kinesis, PubSub, or similar) for real-time data ingestion, transformation
+  - tag: self_service_platform
+    evidence: Build self-serve data platforms that let engineers, data scientists, and analysts safely discover data
+  - tag: quality_and_reliability
+    evidence: Build the tooling, monitoring, and observability that gives engineers confidence in the data platform's reliability and performance.
+  - tag: ai_ml_data
+    evidence: Experience supporting ML/AI workflows, training pipelines, or evaluation systems.
+  - tag: warehousing_and_lakehouse
+    evidence: Experience with Delta Lake/Iceberg, AWS, or Databricks.
+  - tag: ingestion_and_integration
+    evidence: data flow patterns for keeping them in sync with source systems
+  duties:
+  - action: architect and operate
+    object: large scale batch and streaming platforms
+    evidence: Architect, build, and operate large scale batch and streaming platforms that directly power Patreon product features, analytics, and experimentation.
+  - action: scale
+    object: event-driven streaming systems for real-time ingestion
+    evidence: Stand up and scale event-driven and streaming systems (Kafka, Kinesis, PubSub, or similar) for real-time data ingestion, transformation, aggregation, and delivery
+  - action: build
+    object: self-serve data platform for pipeline creation
+    evidence: Build self-serve data platforms that let engineers, data scientists, and analysts safely discover data, define contracts, and create and operate pipelines
+  - action: drive
+    object: cross-team architectural decisions on storage and compute
+    evidence: Partner with the broader Infrastructure, Platform, and product engineering to drive architectural decisions across storage, compute, deployment, and orchestration
+  - action: build
+    object: monitoring and observability tooling
+    evidence: Build the tooling, monitoring, and observability that gives engineers confidence in the data platform's reliability and performance.
+  - action: mentor
+    object: engineers on infrastructure and streaming practices
+    evidence: Mentor other engineers on infrastructure and streaming best practices, and help shape the long-term data infrastructure roadmap.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python (Java, Scala, or Go a plus) and SQL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python (Java, Scala, or Go a plus) and SQL.
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong programming skills in Python (Java, Scala, or Go a plus) and SQL.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong programming skills in Python (Java, Scala, or Go a plus) and SQL.
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong programming skills in Python (Java, Scala, or Go a plus) and SQL.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep, hands-on experience architecting both batch (Airflow, Dagster, or similar) and stream processing systems at scale
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep, hands-on experience architecting both batch (Airflow, Dagster, or similar) and stream processing systems at scale
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: stream processing systems at scale (Spark, Flink, Kafka Streams, or similar)
+      alternative_group: alt3
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: stream processing systems at scale (Spark, Flink, Kafka Streams, or similar)
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: stream processing systems at scale (Spark, Flink, Kafka Streams, or similar)
+      alternative_group: alt3
+    - context: responsibility
+      evidence: Stand up and scale event-driven and streaming systems (Kafka, Kinesis, PubSub, or similar)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Object storage (S3), RDMS (MySQL, or Postgres, etc.)
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: RDMS (MySQL, or Postgres, etc.)
+      alternative_group: alt4
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: RDMS (MySQL, or Postgres, etc.)
+      alternative_group: alt4
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Key value (DynamoDB), OLAP (Clickhouse, Pinot, or Druid, etc.)
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: OLAP (Clickhouse, Pinot, or Druid, etc.)
+      alternative_group: alt5
+  - name: Pinot
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: OLAP (Clickhouse, Pinot, or Druid, etc.)
+      alternative_group: alt5
+  - name: Druid
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: OLAP (Clickhouse, Pinot, or Druid, etc.)
+      alternative_group: alt5
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: search/indexing (Elasticsearch) plus data flow patterns for keeping them in sync with source systems
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Stand up and scale event-driven and streaming systems (Kafka, Kinesis, PubSub, or similar)
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with Delta Lake/Iceberg, AWS, or Databricks.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with Delta Lake/Iceberg, AWS, or Databricks.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Delta Lake/Iceberg, AWS, or Databricks.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Delta Lake/Iceberg, AWS, or Databricks.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with data quality, lineage, observability, and governance tooling.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with data quality, lineage, observability, and governance tooling.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with data quality, lineage, observability, and governance tooling.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data Infrastructure
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of software engineering experience, including 4+ years focused on data or platform infrastructure.
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: including 4+ years focused on data or platform infrastructure
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Computer Engineering, or a related field, or the equivalent.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8943874'
+  url: https://builtin.com/job/senior-software-engineer-product-foundations/8943874
+  scraped_date: '2026-12-05'
+  raw_file: 8943874_Patreon_Staff_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-06'
+  valid_through: '2026-09-05T16:40:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e1be3182d96e2a641b51a30cbd66f17c00d047106822f1a39892296df754f3cb
+  extracted_at: '2026-12-05T12:21:23Z'
+  attempts: 5
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

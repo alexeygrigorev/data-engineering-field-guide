@@ -1,0 +1,157 @@
+company:
+  name: Kanbrick
+  focus: Manufactures consumables for life science analytical instruments across multiple business units
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Build and maintain data pipelines. Get data flowing into the warehouse cleanly and consistently from across AAG’s companies and systems (e.g., ERP, CRM, shop'
+  - '- Own the reporting layer. Shape raw data into models that people can use, so the business gets answers. Build and maintain reporting that ties the numbers to'
+  - '- Take ownership of the system. Working alongside current technical leadership, take over its development and day-to-day maintenance.'
+  - '- A data or analytics engineer who has built or substantially contributed to data pipelines or a warehouse and wants to own one end to end.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Consolidated data warehouse, pipelines, and reporting models for the group
+  consumer: Business functions and leadership running the group's companies
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain data pipelines. Get data flowing into the warehouse cleanly and consistently from across AAG’s companies and systems (e.g., ERP, CRM, shop'
+  - tag: modeling_and_metrics
+    evidence: '- Own the reporting layer. Shape raw data into models that people can use, so the business gets answers. Build and maintain reporting that ties the numbers to'
+  - tag: warehousing_and_lakehouse
+    evidence: 'AAG runs on data spread across companies, sites, and systems that operate largely independently. We are building a consolidated data warehouse: the one place'
+  - tag: quality_and_reliability
+    evidence: '- Lead the creation of production-grade infrastructure. Develop reliable, documented, and stable technology to run reporting and decisions against.'
+  - tag: ai_assisted_coding
+    evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+  duties:
+  - action: build
+    object: production data infrastructure
+    evidence: '- Lead the creation of production-grade infrastructure. Develop reliable, documented, and stable technology to run reporting and decisions against.'
+  - action: maintain
+    object: ELT pipelines into the warehouse
+    evidence: '- Build and maintain data pipelines. Get data flowing into the warehouse cleanly and consistently from across AAG’s companies and systems (e.g., ERP, CRM, shop'
+  - action: model
+    object: reporting layer data models
+    evidence: '- Own the reporting layer. Shape raw data into models that people can use, so the business gets answers. Build and maintain reporting that ties the numbers to'
+  - action: own
+    object: warehouse system development and maintenance
+    evidence: '- Take ownership of the system. Working alongside current technical leadership, take over its development and day-to-day maintenance.'
+  - action: translate
+    object: leadership requirements into code
+    evidence: '- A quick learner who can work with the Strategy & Corporate Development team to translate user requirements from the CEO and AAG Leadership Team into code.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Azure PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: is built in SQL and Python and deployed from GitHub. The gold layer is mirrored nightly into Azure PostgreSQL and served through an Entra gated web portal.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: Nexus runs on Azure. Fivetran lands data from the group’s ERP systems into Databricks, where a medallion model (bronze, silver, gold) governed by Unity Catalog
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: Nexus runs on Azure. Fivetran lands data from the group’s ERP systems into Databricks, where a medallion model (bronze, silver, gold) governed by Unity Catalog
+      alternative_group: null
+  - name: ERP systems
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: Finance and accounting literacy · ERP systems · Manufacturing data / process experience'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'Essential: SQL · Python · Azure · Databricks · Dimensional modeling · ELT Pipelines · CI/CD and Github / branching · AI-native development and experience with'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12176797'
+  url: https://builtin.com/job/data-engineer/12176797
+  scraped_date: '2026-12-05'
+  raw_file: 12176797_Kanbrick_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T03:56:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fcc3b36471c008b3a82468a79ea4c3a5ca8f1487064295bb43d36ac1ae103fdf
+  extracted_at: '2026-12-05T13:08:04Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

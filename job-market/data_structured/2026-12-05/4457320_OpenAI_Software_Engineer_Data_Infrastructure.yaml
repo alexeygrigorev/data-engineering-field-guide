@@ -1,0 +1,157 @@
+company:
+  name: OpenAI
+  focus: AI research and deployment company
+position:
+  title: Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - 'You will take full lifecycle ownership: architecture, implementation, production operations, and on-call participation.'
+  - You’ll help design, build, and operate the next generation of data infrastructure at OpenAI.
+  - scale and harden big data compute and storage platforms, build and support high-throughput streaming systems
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared data infrastructure platforms for compute, storage, streaming and ingestion
+  consumer: internal engineers, product, research and analytics teams
+  tags:
+  - tag: self_service_platform
+    evidence: Accelerate company productivity by empowering your fellow engineers & teammates with excellent data tooling and systems
+  - tag: streaming
+    evidence: build and support high-throughput streaming systems
+  - tag: warehousing_and_lakehouse
+    evidence: design, and build data lakes and metadata systems on Iceberg and Delta
+  - tag: ingestion_and_integration
+    evidence: build and operate low latency data ingestions
+  - tag: quality_and_reliability
+    evidence: Own the reliability of the systems you build, including participation in an on-call rotation
+  - tag: governance_and_security
+    evidence: enable secure and governed data access for ML and analytics
+  - tag: ai_ml_data
+    evidence: support ML feature engineering tooling such as Chronon
+  duties:
+  - action: build and operate
+    object: distributed compute and storage infrastructure
+    evidence: Design, build, and maintain data infrastructure systems such as distributed compute, data orchestration, distributed storage, streaming infrastructure
+  - action: scale
+    object: data platform capacity
+    evidence: Ensure our data platform can scale by orders of magnitude while remaining reliable and efficient
+  - action: build
+    object: streaming systems
+    evidence: build and support high-throughput streaming systems
+  - action: operate
+    object: low latency data ingestions
+    evidence: build and operate low latency data ingestions
+  - action: enable
+    object: governed data access
+    evidence: enable secure and governed data access for ML and analytics
+  - action: own
+    object: system reliability and on-call
+    evidence: Own the reliability of the systems you build, including participation in an on-call rotation for critical incidents
+  - action: build
+    object: data tooling for engineers
+    evidence: empowering your fellow engineers & teammates with excellent data tooling and systems
+  - action: collaborate
+    object: with product, research and analytics teams
+    evidence: Collaborate with product, research and analytics teams to build the technical foundations capabilities
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: We operate some of the largest Spark compute fleets in production
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: run high throughput streaming platforms on Kafka and Flink
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: run high throughput streaming platforms on Kafka and Flink
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: provide orchestration with Airflow
+      alternative_group: null
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: You’ve supported Spark, Kafka, Flink, Airflow, Trino, or Iceberg as platforms.
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: You’ve supported Spark, Kafka, Flink, Airflow, Trino, or Iceberg as platforms.
+      alternative_group: alt1
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: design, and build data lakes and metadata systems on Iceberg and Delta
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You’re well-versed in infrastructure tooling like Terraform
+      alternative_group: null
+  - name: Chronon
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: support ML feature engineering tooling such as Chronon
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: Have 4+ years in data infrastructure engineering OR
+  - min_years: 4
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: Have 4+ years in infrastructure engineering with a strong interest in data
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '4457320'
+  url: https://builtin.com/job/data-infrastructure-engineer/4457320
+  scraped_date: '2026-12-05'
+  raw_file: 4457320_OpenAI_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:13:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Seattle, Washington, USA
+  - New York, New York, USA
+  - Mountain View, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 00207794300eb8b143ba25594e99eed4efbeecc7fcf786aaf00a76520cefc9d6
+  extracted_at: '2026-12-05T12:14:02Z'
+  attempts: 2

@@ -1,0 +1,262 @@
+company:
+  name: SailPoint
+  focus: Identity security software company
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'As a Senior Data Engineer, you will design, build, and operate critical pieces of that platform: batch and streaming pipelines, warehouse and lakehouse models,'
+  - This is a strong individual contributor role. You will own features and components end to end, raise the engineering bar for your team, and mentor more junior
+  - '- Own meaningful pipelines and datasets end to end — from requirements through production support.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Lakehouse pipelines, data models, and data services powering identity products
+  consumer: Product teams, analytics and ML products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and operate scalable ETL/ELT pipelines and data services on our managed lake-house.'
+  - tag: modeling_and_metrics
+    evidence: '- Build robust data models for the warehouse and lakehouse that support product features, analytics, and ML.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Improve performance, reliability, and cost across Snowflake, Iceberg, Spark/Flink, and the storage and serving layers.'
+  - tag: streaming
+    evidence: '- Working experience with distributed processing (batch and streaming) and production experience with Kafka, Flink and Spark is a must'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks, governance, lineage, and observability standards for the work you own.'
+  - tag: governance_and_security
+    evidence: '- Implement data quality checks, governance, lineage, and observability standards for the work you own.'
+  - tag: ai_ml_data
+    evidence: Identity Security Cloud, the Identity Graph, and analytics and ML products across SailPoint, so product teams can ingest, store, process, and serve identity
+  - tag: ai_assisted_coding
+    evidence: '- Use AI-assisted development practices to accelerate delivery while upholding code review, security, and data governance standards.'
+  duties:
+  - action: build
+    object: ETL/ELT pipelines and data services
+    evidence: '- Design, build, and operate scalable ETL/ELT pipelines and data services on our managed lake-house.'
+  - action: own
+    object: pipelines and datasets end to end
+    evidence: '- Own meaningful pipelines and datasets end to end — from requirements through production support.'
+  - action: model
+    object: warehouse and lakehouse data models
+    evidence: '- Build robust data models for the warehouse and lakehouse that support product features, analytics, and ML.'
+  - action: optimize
+    object: performance, reliability, and cost of data systems
+    evidence: '- Improve performance, reliability, and cost across Snowflake, Iceberg, Spark/Flink, and the storage and serving layers.'
+  - action: implement
+    object: data quality, governance, and observability standards
+    evidence: '- Implement data quality checks, governance, lineage, and observability standards for the work you own.'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Mentor junior engineers and contribute to team practices, tooling, and onboarding.'
+  - action: participate
+    object: on-call rotation for data systems
+    evidence: '- Participate in the on-call rotation for data systems and turn incident learnings into lasting fixes.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with SQL, data modeling, and query optimization — ideally on Snowflake or a comparable cloud warehouse.'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in at least one programming language: Java is a must.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with dbt and Airflow, or close equivalents.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with dbt and Airflow, or close equivalents.'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with SQL, data modeling, and query optimization — ideally on Snowflake or a comparable cloud warehouse.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working experience with distributed processing (batch and streaming) and production experience with Kafka, Flink and Spark is a must'
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working experience with distributed processing (batch and streaming) and production experience with Kafka, Flink and Spark is a must'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Working experience with distributed processing (batch and streaming) and production experience with Kafka, Flink and Spark is a must'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience with SQL, data modeling, and query optimization — ideally on Snowflake or a comparable cloud warehouse.'
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Background building data platforms at scale, including lakehouse patterns with Apache Iceberg.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Comfort working with cloud-native systems on AWS, Azure, or GCP.'
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Comfort working with cloud-native systems on AWS, Azure, or GCP.'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Comfort working with cloud-native systems on AWS, Azure, or GCP.'
+      alternative_group: alt3
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Kubernetes, infrastructure as code (Terraform, CloudFormation), and continuous delivery for data systems.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Kubernetes, infrastructure as code (Terraform, CloudFormation), and continuous delivery for data systems.'
+      alternative_group: alt4
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Kubernetes, infrastructure as code (Terraform, CloudFormation), and continuous delivery for data systems.'
+      alternative_group: alt4
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Kubernetes, infrastructure as code (Terraform, CloudFormation), and continuous delivery for data systems.'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SLOs and modern observability for data systems (Grafana, Prometheus, Datadog) and with instrumenting data jobs for performance, quality, and'
+      alternative_group: alt5
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SLOs and modern observability for data systems (Grafana, Prometheus, Datadog) and with instrumenting data jobs for performance, quality, and'
+      alternative_group: alt5
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SLOs and modern observability for data systems (Grafana, Prometheus, Datadog) and with instrumenting data jobs for performance, quality, and'
+      alternative_group: alt5
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SLOs and modern observability for data systems (Grafana, Prometheus, Datadog) and with instrumenting data jobs for performance, quality, and'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality checks, governance, lineage, and observability standards for the work you own.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Knowledge of data governance, security, and compliance best practices.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data quality checks, governance, lineage, and observability standards for the work you own.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and operate scalable ETL/ELT pipelines and data services on our managed lake-house.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and operate scalable ETL/ELT pipelines and data services on our managed lake-house.'
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with search and information retrieval systems such as OpenSearch.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of professional experience building production software, with substantial time in data engineering.'
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years owning meaningful pipelines, datasets, or data services in production.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- BS in Computer Science, Engineering, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11393682'
+  url: https://builtin.com/job/senior-data-engineer/11393682
+  scraped_date: '2026-12-05'
+  raw_file: 11393682_SailPoint_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T14:26:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 89bf1870ca137fe50405a9879a3b7585d8824fe1ddf968e1814b7f7b0b3ee354
+  extracted_at: '2026-12-05T12:53:40Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

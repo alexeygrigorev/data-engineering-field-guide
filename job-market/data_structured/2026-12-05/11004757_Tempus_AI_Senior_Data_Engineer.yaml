@@ -1,0 +1,368 @@
+company:
+  name: Tempus AI
+  focus: Precision medicine platform delivering real-world evidence and AI-driven clinical insights
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - real-time clinical evaluation across federated networks of hospitals. We are looking for a Senior Data Engineer to build and own the data platform underneath it
+  - — the pipelines, models, and services that make EHR records, genomic results, and cardiovascular imaging discoverable, trustworthy, and usable by agents.
+  - Build the pipelines that feed the agents. Develop the systems that fetch, parse, and serve both structured and unstructured data in formats optimized for
+  - Own the warehouse and its transformations. Build and maintain our dbt models on BigQuery, along with the tests, documentation, and SQL standards that keep a
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platform, pipelines, models and services feeding clinical AI agents
+  consumer: AI agents, clinical, analytics and platform engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build the pipelines that feed the agents. Develop the systems that fetch, parse, and serve both structured and unstructured data in formats optimized for
+  - tag: warehousing_and_lakehouse
+    evidence: Own the warehouse and its transformations. Build and maintain our dbt models on BigQuery, along with the tests, documentation, and SQL standards that keep a
+  - tag: modeling_and_metrics
+    evidence: Model the multi-modal patient record. Shape the data model across those domains, applying normalized and dimensional design as each one demands, and write the
+  - tag: streaming
+    evidence: Move data through event-driven services. Build and operate the Pub/Sub topics, subscriptions, and dead-letter handling that connect ingestion, evaluation, and
+  - tag: operational_data_serving
+    evidence: Make the data agent-ready. Build the data access patterns and metadata layers that let AI agents autonomously discover, query, and reason over structured and
+  - tag: ai_ml_data
+    evidence: unstructured datasets, and the retrieval services those agents call.
+  - tag: quality_and_reliability
+    evidence: Guarantee ground truth. Implement automated solutions to monitor data quality and lineage with strict traceability back to source systems, ensuring "ground
+  - tag: governance_and_security
+    evidence: maintaining data integrity in a HIPAA-regulated environment.
+  - tag: migration
+    evidence: Our goal is to move beyond static data warehousing toward a dynamic, "agent-ready" data fabric that supports real-time clinical evaluation at enterprise scale,
+  duties:
+  - action: build
+    object: ingestion pipelines for clinical and imaging data
+    evidence: Build the pipelines that feed the agents. Develop the systems that fetch, parse, and serve both structured and unstructured data in formats optimized for
+  - action: own
+    object: warehouse and dbt transformations
+    evidence: Own the warehouse and its transformations. Build and maintain our dbt models on BigQuery, along with the tests, documentation, and SQL standards that keep a
+  - action: model
+    object: multi-modal patient record
+    evidence: Model the multi-modal patient record. Shape the data model across those domains, applying normalized and dimensional design as each one demands, and write the
+  - action: operate
+    object: Pub/Sub event-driven messaging
+    evidence: Move data through event-driven services. Build and operate the Pub/Sub topics, subscriptions, and dead-letter handling that connect ingestion, evaluation, and
+  - action: build
+    object: agent-ready data access and metadata layers
+    evidence: Make the data agent-ready. Build the data access patterns and metadata layers that let AI agents autonomously discover, query, and reason over structured and
+  - action: write
+    object: TypeScript services and APIs
+    evidence: Write the software on top. Build the TypeScript services and APIs that handle agent input and output and coordinate specialized agents, meeting the platform's
+  - action: manage
+    object: Google Cloud infrastructure in Terraform
+    evidence: Own the infrastructure your platform runs on. Extend and operate the platform's Google Cloud footprint in Terraform — BigQuery datasets, Pub/Sub, Cloud SQL,
+  - action: monitor
+    object: data quality and lineage
+    evidence: Guarantee ground truth. Implement automated solutions to monitor data quality and lineage with strict traceability back to source systems, ensuring "ground
+  - action: build
+    object: observability and error tracking
+    evidence: Instrument for trust. Build the observability, error tracking, and human-in-the-loop checkpoints that make automated clinical evaluation transparent and
+  - action: partner
+    object: data modeling standards and governance
+    evidence: Raise the standard around you. Partner with clinical, analytics, and platform engineering teams on data modeling standards, governance, and practices for
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Analytics engineering. Strong SQL and practical experience with dbt or an equivalent transformation framework, including testing, documentation, and managing a
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python and TypeScript. Python strong enough for production pipelines as well as hands-on data profiling and debugging, plus enough TypeScript or another
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Languages: Python for data pipelines and transforms; TypeScript on Node for platform services and APIs'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Python and TypeScript. Python strong enough for production pipelines as well as hands-on data profiling and debugging, plus enough TypeScript or another
+      alternative_group: null
+    - context: responsibility
+      evidence: Write the software on top. Build the TypeScript services and APIs that handle agent input and output and coordinate specialized agents, meeting the platform's
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Analytics engineering. Strong SQL and practical experience with dbt or an equivalent transformation framework, including testing, documentation, and managing a
+      alternative_group: null
+    - context: responsibility
+      evidence: Own the warehouse and its transformations. Build and maintain our dbt models on BigQuery, along with the tests, documentation, and SQL standards that keep a
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Model the multi-modal patient record. Shape the data model across those domains, applying normalized and dimensional design as each one demands, and write the
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Advanced modeling techniques. Experience with Data Vault 2.0, Master Data Management, or comparable enterprise modeling methodologies.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Move data through event-driven services. Build and operate the Pub/Sub topics, subscriptions, and dead-letter handling that connect ingestion, evaluation, and
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Software engineering ability. You write production-quality application and service code, not just pipeline glue — including APIs, tests, and the design work
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Interoperability standards. Working knowledge of HL7, FHIR, and Epic/Cerner data structures, along with DICOM and genomic data formats.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Interoperability standards. Working knowledge of HL7, FHIR, and Epic/Cerner data structures, along with DICOM and genomic data formats.
+      alternative_group: null
+  - name: DICOM
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Interoperability standards. Working knowledge of HL7, FHIR, and Epic/Cerner data structures, along with DICOM and genomic data formats.
+      alternative_group: null
+  - name: Avro
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Healthcare data: Google Cloud Healthcare API FHIR stores, HL7/FHIR, DICOM, Avro'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Google Cloud fluency. Hands-on experience designing and running workloads on GCP — BigQuery, Pub/Sub, Cloud Storage, Cloud SQL, and Secret Manager — including
+      alternative_group: null
+    - context: responsibility
+      evidence: Own the warehouse and its transformations. Build and maintain our dbt models on BigQuery, along with the tests, documentation, and SQL standards that keep a
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Operational data stores: Cloud SQL (PostgreSQL), Memorystore (Redis), Cloud Storage'
+      alternative_group: null
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Operational data stores: Cloud SQL (PostgreSQL), Memorystore (Redis), Cloud Storage'
+      alternative_group: null
+  - name: Cloud SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Google Cloud fluency. Hands-on experience designing and running workloads on GCP — BigQuery, Pub/Sub, Cloud Storage, Cloud SQL, and Secret Manager — including
+      alternative_group: null
+  - name: Pinecone
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: AI data engineering. Experience with vector databases (Pinecone, Weaviate, pgvector) or graph databases to support RAG and agentic memory.
+      alternative_group: null
+  - name: Weaviate
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: AI data engineering. Experience with vector databases (Pinecone, Weaviate, pgvector) or graph databases to support RAG and agentic memory.
+      alternative_group: null
+  - name: pgvector
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: AI data engineering. Experience with vector databases (Pinecone, Weaviate, pgvector) or graph databases to support RAG and agentic memory.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Operational data stores: Cloud SQL (PostgreSQL), Memorystore (Redis), Cloud Storage'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Google Cloud fluency. Hands-on experience designing and running workloads on GCP — BigQuery, Pub/Sub, Cloud Storage, Cloud SQL, and Secret Manager — including
+      alternative_group: null
+    - context: responsibility
+      evidence: Own the infrastructure your platform runs on. Extend and operate the platform's Google Cloud footprint in Terraform — BigQuery datasets, Pub/Sub, Cloud SQL,
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: AWS. Experience with AWS services alongside GCP in a multi-cloud environment.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure practice. Comfort owning infrastructure as code in Terraform, working in containers, and taking responsibility for the operational
+      alternative_group: null
+    - context: responsibility
+      evidence: Own the infrastructure your platform runs on. Extend and operate the platform's Google Cloud footprint in Terraform — BigQuery datasets, Pub/Sub, Cloud SQL,
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Kubernetes. Experience running containerized workloads on Kubernetes.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Docker, Secret Manager, service-account and IAM-based access control'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Google Cloud fluency. Hands-on experience designing and running workloads on GCP — BigQuery, Pub/Sub, Cloud Storage, Cloud SQL, and Secret Manager — including
+      alternative_group: null
+    - context: responsibility
+      evidence: Move data through event-driven services. Build and operate the Pub/Sub topics, subscriptions, and dead-letter handling that connect ingestion, evaluation, and
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: Event-driven systems. Experience with pub/sub or queue-based architectures and the failure modes that come with them — retries, ordering, idempotency, and
+      alternative_group: null
+  - name: NestJS
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Application frameworks: NestJS, TypeORM'
+      alternative_group: null
+  - name: TypeORM
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Application frameworks: NestJS, TypeORM'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Guarantee ground truth. Implement automated solutions to monitor data quality and lineage with strict traceability back to source systems, ensuring "ground
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Instrument for trust. Build the observability, error tracking, and human-in-the-loop checkpoints that make automated clinical evaluation transparent and
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Guarantee ground truth. Implement automated solutions to monitor data quality and lineage with strict traceability back to source systems, ensuring "ground
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: maintaining data integrity in a HIPAA-regulated environment.
+      alternative_group: null
+  - name: Google Cloud Healthcare API
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Healthcare data: Google Cloud Healthcare API FHIR stores, HL7/FHIR, DICOM, Avro'
+      alternative_group: null
+    - context: preferred
+      evidence: Google Cloud Healthcare API. Direct experience with managed FHIR or DICOM stores.
+      alternative_group: null
+  - name: GoRules ZEN
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Decisioning: GoRules ZEN engine for versioned decision models'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 'Total Professional Experience: 5+ years building data-intensive software systems in production.'
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Data Engineering: 3+ years focused on data engineering, pipeline ownership, or data modeling, ideally in the healthcare or life sciences domain.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Google Cloud
+    requirement: required
+    evidence: 'Cloud Infrastructure: 2+ years hands-on building and operating on Google Cloud, with demonstrated ownership of infrastructure decisions rather than consuming'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: HIPAA-regulated healthcare environments
+    requirement: required
+    evidence: 'Healthcare Domain: 2+ years in HIPAA-regulated environments, with hands-on exposure to EMR integrations (Epic, Cerner) and healthcare data standards.'
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: Large Language Models
+    requirement: required
+    evidence: 'AI/ML Orchestration: 1+ years hands-on building with Large Language Models — agentic workflows, RAG, or autonomous tool use.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: 'Primary Requirement: Bachelor''s degree in Computer Science, Software Engineering, Data Science, Health Informatics, or a related technical field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11004757'
+  url: https://builtin.com/job/senior-data-engineer/11004757
+  scraped_date: '2026-12-05'
+  raw_file: 11004757_Tempus_AI_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-03'
+  valid_through: '2026-10-03T18:11:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - Boston, Massachusetts, USA
+  - New York, New York, USA
+  - Aliso Viejo, California, USA
+  - Redwood City, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 054567e29244c16503c63e8770f73c7c08909e225a3198b0e86c76760aa6a1e2
+  extracted_at: '2026-12-05T12:53:13Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,245 @@
+company:
+  name: TriEdge Investments
+  focus: Healthcare MSO enabling value-based care through data and technology
+position:
+  title: Director, BI & Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a hands-on Director of BI & Data Engineering to own the Salud Enterprise Datawarehouse (EDW) on Databricks and the BI solution that sits on top
+  - 'of it. This is a player / coach role: you will personally design and build permanent EDW tables, data models, ETL, and stored procedures, while leading a small'
+  - Design, build, and own the permanent tables of the Databricks EDW — dimensional and normalized data models across the Bronze / Silver / Gold medallion layers
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise Databricks data warehouse, data models, and governed BI/semantic layer
+  consumer: Clinical, operations, finance, growth stakeholders and leadership
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Design, build, and own the permanent tables of the Databricks EDW — dimensional and normalized data models across the Bronze / Silver / Gold medallion layers
+  - tag: modeling_and_metrics
+    evidence: Build and govern the semantic / metrics layer — including Databricks-native semantic capabilities — as the single source of truth for business metrics, so every
+  - tag: ingestion_and_integration
+    evidence: Develop and maintain production ETL / ELT pipelines and stored procedures (SQL, Spark / PySpark), and set standards for ingestion from payer, claims, clinical,
+  - tag: quality_and_reliability
+    evidence: Put data-quality gates in place — freshness, completeness, and reconciliation checks — so upstream disruptions never propagate downstream, and failures are loud
+  - tag: governance_and_security
+    evidence: 'Enforce HIPAA-aligned controls across the data estate: least-privilege access, private networking, encryption, audit logging, and access review.'
+  - tag: ai_ml_data
+    evidence: Bring deep working knowledge of healthcare data — payer, claims, eligibility, membership, and clinical — and model it to support value-based care performance.
+  - tag: ai_assisted_coding
+    evidence: Set engineering standards — PR review, tests that assert effect, CI/CD, and dev / QA / prod parity — and champion AI-assisted development (e.g., Claude Code,
+  duties:
+  - action: design and build
+    object: Databricks EDW permanent tables and medallion models
+    evidence: Design, build, and own the permanent tables of the Databricks EDW — dimensional and normalized data models across the Bronze / Silver / Gold medallion layers
+  - action: develop
+    object: production ETL/ELT pipelines and stored procedures
+    evidence: Develop and maintain production ETL / ELT pipelines and stored procedures (SQL, Spark / PySpark), and set standards for ingestion from payer, claims, clinical,
+  - action: govern
+    object: platform via Delta and Unity Catalog
+    evidence: 'Govern the platform through Delta and Unity Catalog: lineage, access, performance tuning, and per-workload cost management on Azure and Databricks.'
+  - action: implement
+    object: data-quality gates and reconciliation checks
+    evidence: Put data-quality gates in place — freshness, completeness, and reconciliation checks — so upstream disruptions never propagate downstream, and failures are loud
+  - action: own
+    object: BI solution product roadmap and backlog
+    evidence: 'Serve as product owner of Salud’s BI solution: own the vision, roadmap, prioritized backlog, requirements, and user acceptance.'
+  - action: build
+    object: semantic/metrics layer as source of truth
+    evidence: Build and govern the semantic / metrics layer — including Databricks-native semantic capabilities — as the single source of truth for business metrics, so every
+  - action: lead
+    object: enterprise BI platform development
+    evidence: 'Lead development on an enterprise BI platform (e.g., Looker, Omni, MicroStrategy): governed, reusable models and the dashboards leadership and operations run'
+  - action: enforce
+    object: HIPAA-aligned security controls
+    evidence: 'Enforce HIPAA-aligned controls across the data estate: least-privilege access, private networking, encryption, audit logging, and access review.'
+  - action: lead and mentor
+    object: team of data engineers and BI developers
+    evidence: Lead, mentor, and grow a small team of data engineers and BI developers, and direct offshore engineering resources; build hiring pipelines and lead interview
+  - action: set
+    object: engineering standards and agile sprint process
+    evidence: Set engineering standards — PR review, tests that assert effect, CI/CD, and dev / QA / prod parity — and champion AI-assisted development (e.g., Claude Code,
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: procedures; expert SQL.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain production ETL / ELT pipelines and stored procedures (SQL, Spark / PySpark), and set standards for ingestion from payer, claims, clinical,
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain production ETL / ELT pipelines and stored procedures (SQL, Spark / PySpark), and set standards for ingestion from payer, claims, clinical,
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on Databricks experience — lakehouse, Delta, Unity Catalog, SQL warehouses — including semantic layer development.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on Databricks experience — lakehouse, Delta, Unity Catalog, SQL warehouses — including semantic layer development.
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Proven experience with an enterprise BI and semantic modeling platform such as Looker (LookML), Omni, or MicroStrategy.
+      alternative_group: alt1
+  - name: MicroStrategy
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Proven experience with an enterprise BI and semantic modeling platform such as Looker (LookML), Omni, or MicroStrategy.
+      alternative_group: alt1
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Proven experience with an enterprise BI and semantic modeling platform such as Looker (LookML), Omni, or MicroStrategy.
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Strong, hands-on experience building enterprise data warehouse permanent tables: data modeling (dimensional and normalized), ETL / ELT development, and stored'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Strong, hands-on experience building enterprise data warehouse permanent tables: data modeling (dimensional and normalized), ETL / ELT development, and stored'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Strong, hands-on experience building enterprise data warehouse permanent tables: data modeling (dimensional and normalized), ETL / ELT development, and stored'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: dbt, Airflow / Astronomer, or comparable data-platform tooling; Azure cloud data services.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: dbt, Airflow / Astronomer, or comparable data-platform tooling; Azure cloud data services.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: dbt, Airflow / Astronomer, or comparable data-platform tooling; Azure cloud data services.
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Salesforce data pipelines; FinOps / cloud cost management.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Proven ability to lead a team through agile processes — sprints, code review, testing, and CI/CD — while remaining a hands-on contributor.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Put data-quality gates in place — freshness, completeness, and reconciliation checks — so upstream disruptions never propagate downstream, and failures are loud
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Govern the platform through Delta and Unity Catalog: lineage, access, performance tuning, and per-workload cost management on Azure and Databricks.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: 'Medicare Advantage specifics: HEDIS, HCC / risk adjustment, MMR, eligibility, and claims (X12 837/835/834/270/271).'
+      alternative_group: null
+  - name: JIRA
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Run a 2-week sprint cadence (JIRA, GitHub, Confluence): requirements defined and frozen per sprint, backlog grooming, sprint planning, reviews, and'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Run a 2-week sprint cadence (JIRA, GitHub, Confluence): requirements defined and frozen per sprint, backlog grooming, sprint planning, reviews, and'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Set engineering standards — PR review, tests that assert effect, CI/CD, and dev / QA / prod parity — and champion AI-assisted development (e.g., Claude Code,
+      alternative_group: alt2
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Set engineering standards — PR review, tests that assert effect, CI/CD, and dev / QA / prod parity — and champion AI-assisted development (e.g., Claude Code,
+      alternative_group: alt2
+  seniority:
+    level: director
+    evidence: Director, BI & Data Engineering
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 10+ years in data warehousing, data engineering, and business intelligence, including 3+ years leading teams.
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 10+ years in data warehousing, data engineering, and business intelligence, including 3+ years leading teams.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Excellent communication with executives and business users; you translate between the two.Bachelor’s degree in Computer Science, Data/Information Systems,
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12000391'
+  url: https://builtin.com/job/director-bi-data-engineering/12000391
+  scraped_date: '2026-12-05'
+  raw_file: 12000391_TriEdge_Investments_Director_BI_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T23:40:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d47d6a3fc1f0db7217b6320da48d833eff889e33d185803066f63e30ae5c3fe0
+  extracted_at: '2026-12-05T13:04:32Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

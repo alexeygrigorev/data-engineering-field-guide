@@ -1,0 +1,103 @@
+company:
+  name: Point72
+  focus: Global alternative investment firm conducting fundamental and systematic investing
+position:
+  title: Data Engineer, Proprietary Research
+  role_type: data_engineering
+  role_evidence:
+  - design and build solutions that enable investment professionals to effortlessly, extract insights from large, complex compliance approved structured and unstructured data sets
+  - design, build, and launch robust end-to-end data pipelines and tools
+  - Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
+  family: data_delivery
+  support_activity: null
+  primary_output: End-to-end data pipelines and tools turning alternative data into research inputs
+  consumer: investment professionals, researchers, and data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
+  - tag: warehousing_and_lakehouse
+    evidence: Build out cloud-based infrastructure using distributed techniques for other data engineers / data scientists / researchers
+  - tag: ai_ml_data
+    evidence: applying data science and engineering techniques to alternative data sets
+  - tag: operational_data_serving
+    evidence: end-customer delivery
+  duties:
+  - action: develop
+    object: big data processing pipelines
+    evidence: Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
+  - action: build
+    object: cloud-based distributed infrastructure
+    evidence: Build out cloud-based infrastructure using distributed techniques for other data engineers / data scientists / researchers
+  - action: evaluate
+    object: new big data technologies
+    evidence: conduct proof of concepts evaluations of new technologies
+  - action: build
+    object: visualization and exploration capabilities
+    evidence: Build and support visualization and exploration capabilities around our big data sets
+  - action: transform
+    object: unstructured data sets
+    evidence: Transforming large unstructured, data sets into valuable investment research inputs
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong experience in Python Development
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with Spark or Scala
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with Spark or Scala
+      alternative_group: alt1
+  - name: Graph databases
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Knowledge of/experience with graph databases is a plus
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience in Data Engineering or related field
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '3367496'
+  url: https://builtin.com/job/data-engineer-proprietary-research/3367496
+  scraped_date: '2026-12-05'
+  raw_file: 3367496_Point72_Data_Engineer_Proprietary_Research.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T00:12:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dca2ec5e4d649ae3b7385a6c4973771007df17c63ec68410c71021285c66bcad
+  extracted_at: '2026-12-05T12:13:08Z'
+  attempts: 3

@@ -1,0 +1,184 @@
+company:
+  name: Ekimetrics
+  focus: Marketing effectiveness and AI-powered analytics consulting
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, develop, and deploy scalable data pipelines and ETL workflows in Databricks.
+  - Build and industrialize cloud-based data solutions and frameworks that support efficient data ingestion, integration, processing, and delivery
+  - Take ownership of project deliverables from planning through execution, managing priorities, timelines, and risks
+  family: data_delivery
+  support_activity: null
+  primary_output: Analytics-ready data pipelines and ETL solutions for client marketing analytics
+  consumer: Data scientists, marketing analytics teams, and client stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Transform and harmonize data from diverse sources and formats (i.e. APIs, CSV files, JSON, databases, cloud platforms, file transfers, etc.)
+  - tag: warehousing_and_lakehouse
+    evidence: Design, develop, and deploy scalable data pipelines and ETL workflows in Databricks.
+  - tag: quality_and_reliability
+    evidence: Define and implement robust data architectures, QA, validation, and monitoring processes
+  - tag: client_implementation
+    evidence: Translate client requirements into scalable data engineering designs
+  - tag: ai_ml_data
+    evidence: designing, implementing, and optimizing ETL solutions that support Marketing Mix Modeling and Optimization
+  duties:
+  - action: build
+    object: Databricks ETL pipelines
+    evidence: Design, develop, and deploy scalable data pipelines and ETL workflows in Databricks.
+  - action: transform
+    object: diverse source data
+    evidence: Transform and harmonize data from diverse sources and formats (i.e. APIs, CSV files, JSON, databases, cloud platforms, file transfers, etc.)
+  - action: industrialize
+    object: cloud data solutions and frameworks
+    evidence: Build and industrialize cloud-based data solutions and frameworks that support efficient data ingestion, integration, processing, and delivery
+  - action: implement
+    object: QA, validation and monitoring processes
+    evidence: Define and implement robust data architectures, QA, validation, and monitoring processes to ensure accuracy, consistency, reliability, and scalability.
+  - action: translate
+    object: client requirements into data designs
+    evidence: Translate client requirements into scalable data engineering designs, collaborating cross-functional teams to develop effective ETL frameworks.
+  - action: own
+    object: project deliverables
+    evidence: Take ownership of project deliverables from planning through execution, managing priorities, timelines, and risks
+  - action: mitigate
+    object: project and data risks
+    evidence: Proactively identify and mitigate potential project, technical, and data-related risks
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficient with Databricks (Delta Lake, Spark, Asset Bundles, Unity Catalog, Cluster Management)
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Proficient with Databricks (Delta Lake, Spark, Asset Bundles, Unity Catalog, Cluster Management)
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficient with Databricks (Delta Lake, Spark, Asset Bundles, Unity Catalog, Cluster Management)
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Proficient with Databricks (Delta Lake, Spark, Asset Bundles, Unity Catalog, Cluster Management)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and working knowledge of SQL, Spark, and Bash scripting.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and working knowledge of SQL, Spark, and Bash scripting.
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and working knowledge of SQL, Spark, and Bash scripting.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Skilled in building and deploying production-grade data pipelines and architectures complete with CI/CD plus experience with ELT/ETL processes.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Skilled in building and deploying production-grade data pipelines and architectures complete with CI/CD plus experience with ELT/ETL processes.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, develop, and deploy scalable data pipelines and ETL workflows in Databricks.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Azure required, familiarity with GCP or AWS a plus.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Azure required, familiarity with GCP or AWS a plus.
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Azure required, familiarity with GCP or AWS a plus.
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with PowerBI or Tableau for dashboarding and data visualizations.
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with PowerBI or Tableau for dashboarding and data visualizations.
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Transform and harmonize data from diverse sources and formats (i.e. APIs, CSV files, JSON, databases, cloud platforms, file transfers, etc.)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: 6
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: with 4-6 years of experience in data engineering, analytics, or statistical modeling.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s or Master’s degree in Data Science, Computer Science, Engineering, or a related quantitative field
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10675084'
+  url: https://builtin.com/job/senior-data-engineer/10675084
+  scraped_date: '2026-12-05'
+  raw_file: 10675084_Ekimetrics_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-13'
+  valid_through: '2026-09-12T21:26:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Portland, Oregon, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 65231bb5cd4ebc6bacbda9f60931499e6010a3bfa9cf23134219a35299b2131d
+  extracted_at: '2026-12-05T12:37:52Z'
+  attempts: 1

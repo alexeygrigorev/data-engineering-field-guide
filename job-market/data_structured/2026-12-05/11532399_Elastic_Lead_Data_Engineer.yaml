@@ -1,0 +1,200 @@
+company:
+  name: Elastic
+  focus: Search AI platform for enterprise search, security, and observability
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll design, maintain, and improve the pipelines and infrastructure that power our data platform. Day to day, that means working across the full data
+  - We're looking for a Lead Data Engineer to join our Data Engineering & Architecture team. In this role, you'll help grow a Data Platform that makes it easier for
+  - Help steward the platform by reviewing code and ensuring good practices and standard processes are followed.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Internal data platform pipelines and infrastructure for company teams
+  consumer: Internal teams and stakeholders across the company
+  tags:
+  - tag: ingestion_and_integration
+    evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+  - tag: warehousing_and_lakehouse
+    evidence: Understanding of Apache Iceberg for data table formats and data warehouse and lakehouse strategies
+  - tag: streaming
+    evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+  - tag: modeling_and_metrics
+    evidence: includes co-creating data contracts, writing clear documentation, and guiding teammates on how to get the most out of the platform.
+  - tag: quality_and_reliability
+    evidence: Monitor and refine pipeline performance and refine processes to keep things running smoothly.
+  - tag: governance_and_security
+    evidence: Process access requests and support compliance with platform policies.
+  - tag: self_service_platform
+    evidence: teams across our company to work with data confidently and effectively. Your work will directly support our business goals not just by keeping data flowing, but
+  duties:
+  - action: design and maintain
+    object: data platform pipelines
+    evidence: You'll design, maintain, and improve the pipelines and infrastructure that power our data platform. Day to day, that means working across the full data
+  - action: monitor
+    object: pipeline performance
+    evidence: Monitor and refine pipeline performance and refine processes to keep things running smoothly.
+  - action: provision
+    object: GCP resources with Terraform
+    evidence: Use Terraform to provision and manage resources on Google Cloud Platform (GCP).
+  - action: review
+    object: code and platform standards
+    evidence: Help steward the platform by reviewing code and ensuring good practices and standard processes are followed.
+  - action: process
+    object: access requests and compliance
+    evidence: Process access requests and support compliance with platform policies.
+  - action: co-create
+    object: data contracts and documentation
+    evidence: includes co-creating data contracts, writing clear documentation, and guiding teammates on how to get the most out of the platform.
+  - action: guide
+    object: teammates on platform usage
+    evidence: includes co-creating data contracts, writing clear documentation, and guiding teammates on how to get the most out of the platform.
+  skills:
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Apache Airflow for orchestrating data workflows
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with Spark, Flink, Kafka, and dbt Labs for data processing and transformation
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with Spark, Flink, Kafka, and dbt Labs for data processing and transformation
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with Spark, Flink, Kafka, and dbt Labs for data processing and transformation
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with Spark, Flink, Kafka, and dbt Labs for data processing and transformation
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Understanding of Apache Iceberg for data table formats and data warehouse and lakehouse strategies
+      alternative_group: null
+    - context: responsibility
+      evidence: lifecycle — from ingestion and streaming to transformation and delivery — using tools like Apache Airflow, Spark, Iceberg, Kafka, Flink, and dbt Labs.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Skilled in using Terraform for infrastructure-as-code deployments
+      alternative_group: null
+    - context: responsibility
+      evidence: Use Terraform to provision and manage resources on Google Cloud Platform (GCP).
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in programming languages, particularly Bash, Python, and SQL
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in programming languages, particularly Bash, Python, and SQL
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in programming languages, particularly Bash, Python, and SQL
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Google Cloud Platform (GCP) for cloud resource management
+      alternative_group: null
+    - context: responsibility
+      evidence: Use Terraform to provision and manage resources on Google Cloud Platform (GCP).
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Knowledge of database systems, including OLAP, OLTP, Document, and Vector databases
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: 'Bonus: Proven experience with data security and access controls for SOX Compliant data'
+      alternative_group: null
+  - name: Elasticsearch
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Bonus: Experience and knowledge of the Elastic stack'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in data engineering or related roles
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11532399'
+  url: https://builtin.com/job/lead-data-engineer/11532399
+  scraped_date: '2026-12-05'
+  raw_file: 11532399_Elastic_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-06'
+  valid_through: '2026-11-05T20:32:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 04261f53eee69601870fa1c013ad9d83939112da45cb84dd47562a5f2cfb4f88
+  extracted_at: '2026-12-05T12:56:57Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

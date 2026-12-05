@@ -1,0 +1,218 @@
+company:
+  name: Merkle Science
+  focus: Blockchain transaction monitoring and intelligence for crypto compliance and investigations
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will design, build and run the systems behind our data products, covering ingestion, processing, analytical storage and serving. You own your work from the
+  - design document through to production. The people who design a pipeline also run it and answer for its numbers.
+  - Design and build scalable, high-throughput data pipelines and platform systems for blockchain data across 30+ chains.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable blockchain data pipelines, platform systems and analytical data models
+  consumer: product, analytics and investigations teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and build scalable, high-throughput data pipelines and platform systems for blockchain data across 30+ chains.
+  - tag: modeling_and_metrics
+    evidence: Design and evolve data models and analytical workloads in ClickHouse, and tune them for sub-second queries.
+  - tag: quality_and_reliability
+    evidence: Keep improving the scale, reliability, freshness, performance and cost efficiency of the platform.
+  - tag: operational_data_serving
+    evidence: Build backend data services and loaders in Go and Python.
+  duties:
+  - action: build
+    object: blockchain data pipelines
+    evidence: Design and build scalable, high-throughput data pipelines and platform systems for blockchain data across 30+ chains.
+  - action: build
+    object: backend data services
+    evidence: Build backend data services and loaders in Go and Python.
+  - action: design
+    object: ClickHouse analytical models
+    evidence: Design and evolve data models and analytical workloads in ClickHouse, and tune them for sub-second queries.
+  - action: build
+    object: incremental Databricks pipelines
+    evidence: Build incremental, idempotent pipelines on Databricks over billions of rows and tens of terabytes.
+  - action: improve
+    object: platform performance and reliability
+    evidence: Keep improving the scale, reliability, freshness, performance and cost efficiency of the platform.
+  - action: investigate
+    object: performance and reliability problems
+    evidence: Investigate hard performance and reliability problems and see them through to resolution.
+  - action: translate
+    object: team data needs into designs
+    evidence: Work closely with the product, analytics and investigations teams that use the data, and turn their needs into platform designs.
+  - action: set
+    object: technical direction and reviews
+    evidence: Help set technical direction through architecture discussions, design reviews and code reviews.
+  - action: mentor
+    object: engineers
+    evidence: Mentor engineers and help set strong engineering and operational practices.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert Python and strong SQL. You write typed, tested code, are comfortable with asyncio and concurrency, and have built incremental data models over billions
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert Python and strong SQL. You write typed, tested code, are comfortable with asyncio and concurrency, and have built incremental data models over billions
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Go for backend services. You have built and run high-throughput services or data loaders in Go in production.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years building and operating production data systems, including ETL and ELT pipelines. At least two of those years should be spent owning systems that other
+      alternative_group: alt2
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 5+ years building and operating production data systems, including ETL and ELT pipelines. At least two of those years should be spent owning systems that other
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Kafka, Airflow and Kubernetes in production. You understand delivery semantics and idempotent writes, have handled backfills and failures, and have run data
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Kafka, Airflow and Kubernetes in production. You understand delivery semantics and idempotent writes, have handled backfills and failures, and have run data
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Kafka, Airflow and Kubernetes in production. You understand delivery semantics and idempotent writes, have handled backfills and failures, and have run data
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: workloads with Docker and Helm. Google Cloud is preferred; AWS is fine.
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: workloads with Docker and Helm. Google Cloud is preferred; AWS is fine.
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: workloads with Docker and Helm. Google Cloud is preferred; AWS is fine.
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: workloads with Docker and Helm. Google Cloud is preferred; AWS is fine.
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: ClickHouse in production. You know MergeTree schema and sort-key design, materialised views, bulk loads and query tuning.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Databricks in production. You have worked with PySpark, Delta Lake and Unity Catalog, designed incremental and idempotent tables, and kept an eye on compute
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Databricks in production. You have worked with PySpark, Delta Lake and Unity Catalog, designed incremental and idempotent tables, and kept an eye on compute
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Databricks in production. You have worked with PySpark, Delta Lake and Unity Catalog, designed incremental and idempotent tables, and kept an eye on compute
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Infrastructure as code, GitOps and observability: Terraform, Helm, ArgoCD, OpenTelemetry, Prometheus and Grafana, and load-test design.'
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Infrastructure as code, GitOps and observability: Terraform, Helm, ArgoCD, OpenTelemetry, Prometheus and Grafana, and load-test design.'
+      alternative_group: null
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Infrastructure as code, GitOps and observability: Terraform, Helm, ArgoCD, OpenTelemetry, Prometheus and Grafana, and load-test design.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Infrastructure as code, GitOps and observability: Terraform, Helm, ArgoCD, OpenTelemetry, Prometheus and Grafana, and load-test design.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Keep improving the scale, reliability, freshness, performance and cost efficiency of the platform.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years building and operating production data systems, including ETL and ELT pipelines. At least two of those years should be spent owning systems that other
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12182248'
+  url: https://builtin.com/job/senior-data-engineer/12182248
+  scraped_date: '2026-12-05'
+  raw_file: 12182248_Merkle_Science_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T20:04:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1a069201975c638831ffb6f98439220e537265e15f0b9d1108219556a1983cfe
+  extracted_at: '2026-12-05T13:15:13Z'
+  attempts: 4
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

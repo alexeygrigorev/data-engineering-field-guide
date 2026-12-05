@@ -1,0 +1,142 @@
+company:
+  name: Codat
+  focus: Advisory intelligence for commercial banking built on financial data
+position:
+  title: Software Engineer (Data)
+  role_type: data_engineering
+  role_evidence:
+  - That's you. You write production software, and you care about the data it moves as much as the code that moves it.
+  - The data behind every answer. Services and pipelines that take raw data from accounting platforms, banks and payment systems and turn it into something a model
+  - 'The semantic layer. The definitions the model is allowed to use: what counts as revenue, when a month ends, which currency. Get it right and every answer agrees'
+  - The tools the assistant calls. MCP (Model Context Protocol) servers and APIs that serve data to agents. You'll build them, test them and find out how they break
+  family: data_delivery
+  support_activity: null
+  primary_output: Pipelines, semantic and signal layers serving data to a banking assistant
+  consumer: Bank relationship managers via AI assistant; ML/AI engineers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: The data behind every answer. Services and pipelines that take raw data from accounting platforms, banks and payment systems and turn it into something a model
+  - tag: modeling_and_metrics
+    evidence: 'The semantic layer. The definitions the model is allowed to use: what counts as revenue, when a month ends, which currency. Get it right and every answer agrees'
+  - tag: ai_ml_data
+    evidence: can trust. When a source sends rubbish, your code notices.
+  - tag: quality_and_reliability
+    evidence: Keeping the numbers honest. Tests, data checks and observability that prove a number is right, and catch it the moment it isn't.
+  - tag: ai_assisted_coding
+    evidence: AI as part of how you work, and you can explain and defend what it helped you build.
+  duties:
+  - action: build
+    object: data services and ingestion pipelines
+    evidence: The data behind every answer. Services and pipelines that take raw data from accounting platforms, banks and payment systems and turn it into something a model
+  - action: define
+    object: semantic layer definitions
+    evidence: 'The semantic layer. The definitions the model is allowed to use: what counts as revenue, when a month ends, which currency. Get it right and every answer agrees'
+  - action: build
+    object: signal change detection
+    evidence: build the detection and make it fast and reliable.
+  - action: build
+    object: MCP servers and data APIs
+    evidence: The tools the assistant calls. MCP (Model Context Protocol) servers and APIs that serve data to agents. You'll build them, test them and find out how they break
+  - action: add
+    object: tests, data checks and observability
+    evidence: Keeping the numbers honest. Tests, data checks and observability that prove a number is right, and catch it the moment it isn't.
+  - action: detect
+    object: bad source data
+    evidence: can trust. When a source sends rubbish, your code notices.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Good engineering habits in Python, C# or another general-purpose language. Tested, modular code the next person can change without fear.
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Good engineering habits in Python, C# or another general-purpose language. Tested, modular code the next person can change without fear.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: An eye for SQL. You can read a query and tell whether it's right, whoever or whatever wrote it.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Some time with CI/CD, Docker and cloud (we're on Azure). You've changed a pipeline, not just pushed to one.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Some time with CI/CD, Docker and cloud (we're on Azure). You've changed a pipeline, not just pushed to one.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Some time with CI/CD, Docker and cloud (we're on Azure). You've changed a pipeline, not just pushed to one.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Useful, not essential: fintech, lending or accounting; Spark, Databricks or dbt; anything that puts data in front of an LLM.'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Useful, not essential: fintech, lending or accounting; Spark, Databricks or dbt; anything that puts data in front of an LLM.'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: 'Useful, not essential: fintech, lending or accounting; Spark, Databricks or dbt; anything that puts data in front of an LLM.'
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: The tools the assistant calls. MCP (Model Context Protocol) servers and APIs that serve data to agents. You'll build them, test them and find out how they break
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12273958'
+  url: https://builtin.com/job/software-engineer-data/12273958
+  scraped_date: '2026-12-05'
+  raw_file: 12273958_Codat_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T19:19:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4a53ab64392754d4af73bca236828f7f4351afa89d8d45af80be4381522db815
+  extracted_at: '2026-12-05T13:11:36Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

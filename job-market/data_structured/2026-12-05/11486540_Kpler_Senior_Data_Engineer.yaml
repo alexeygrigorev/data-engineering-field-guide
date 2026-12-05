@@ -1,0 +1,199 @@
+company:
+  name: Kpler
+  focus: Global trade and maritime market intelligence platforms
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Design and own end-to-end data pipelines: Build, deploy, and operate production-grade data pipelines and infrastructure from initial architecture through'
+  - intelligence platform. You will lead the end-to-end design and delivery of complex data pipelines and cloud infrastructure, ingesting, processing, and serving
+  - large-scale data to our global customers. Acting as a technical leader, you will set data architecture directions and mentor peer engineers, ensuring our
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines and cloud infrastructure serving market data
+  consumer: global customers, product managers, data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: intelligence platform. You will lead the end-to-end design and delivery of complex data pipelines and cloud infrastructure, ingesting, processing, and serving
+  - tag: streaming
+    evidence: 'Ensure data integrity and event streaming: Architect robust PostgreSQL database structures and event-streaming flows (Kafka/Flink) to guarantee seamless data'
+  - tag: quality_and_reliability
+    evidence: 'Set technical direction and standards: Lead complex pipeline design, peer reviews, and logging, monitoring, and alerting frameworks to maintain pipeline'
+  - tag: operational_data_serving
+    evidence: intelligence platform. You will lead the end-to-end design and delivery of complex data pipelines and cloud infrastructure, ingesting, processing, and serving
+  - tag: ai_assisted_coding
+    evidence: 'Technical leadership & AI coding tools: Demonstrated ability to lead architectural discussions, mentor engineers, and leverage AI-assisted coding tools'
+  duties:
+  - action: build
+    object: end-to-end production data pipelines
+    evidence: 'Design and own end-to-end data pipelines: Build, deploy, and operate production-grade data pipelines and infrastructure from initial architecture through'
+  - action: deploy
+    object: containerized AWS services
+    evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+  - action: architect
+    object: PostgreSQL structures and event-streaming flows
+    evidence: 'Ensure data integrity and event streaming: Architect robust PostgreSQL database structures and event-streaming flows (Kafka/Flink) to guarantee seamless data'
+  - action: lead
+    object: pipeline design and monitoring standards
+    evidence: 'Set technical direction and standards: Lead complex pipeline design, peer reviews, and logging, monitoring, and alerting frameworks to maintain pipeline'
+  - action: mentor
+    object: peer engineers
+    evidence: 'Partner cross-functionally and mentor peers: Collaborate closely with engineers, product managers, and data scientists while mentoring engineers to elevate team'
+  - action: evaluate
+    object: emerging data tools and frameworks
+    evidence: 'Evaluate emerging data tools: Research and implement modern data infrastructure improvements and frameworks to continuously elevate Kpler''s platform'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: (Terraform).
+      alternative_group: null
+    - context: required
+      evidence: 'Streaming, IaC, and observability: Practical experience with event streaming (Kafka/Flink), Infrastructure as Code (Terraform), CI/CD practices, and production'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Deploy containerized AWS services: Develop and containerize applications within AWS using Python, Docker, Kubernetes, Airflow, and Infrastructure as Code'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: 'Ensure data integrity and event streaming: Architect robust PostgreSQL database structures and event-streaming flows (Kafka/Flink) to guarantee seamless data'
+      alternative_group: null
+    - context: required
+      evidence: 'Core tech stack depth: Strong Python skills with hands-on experience in Docker, Kubernetes, AWS, Airflow, and relational databases like PostgreSQL.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: 'Ensure data integrity and event streaming: Architect robust PostgreSQL database structures and event-streaming flows (Kafka/Flink) to guarantee seamless data'
+      alternative_group: alt1
+    - context: required
+      evidence: 'Streaming, IaC, and observability: Practical experience with event streaming (Kafka/Flink), Infrastructure as Code (Terraform), CI/CD practices, and production'
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: 'Ensure data integrity and event streaming: Architect robust PostgreSQL database structures and event-streaming flows (Kafka/Flink) to guarantee seamless data'
+      alternative_group: alt1
+    - context: required
+      evidence: 'Streaming, IaC, and observability: Practical experience with event streaming (Kafka/Flink), Infrastructure as Code (Terraform), CI/CD practices, and production'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Streaming, IaC, and observability: Practical experience with event streaming (Kafka/Flink), Infrastructure as Code (Terraform), CI/CD practices, and production'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: logging/monitoring systems.
+      alternative_group: null
+  - name: Copilot
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (Copilot, Cursor, Claude) with strong technical judgment.
+      alternative_group: alt3
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (Copilot, Cursor, Claude) with strong technical judgment.
+      alternative_group: alt3
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (Copilot, Cursor, Claude) with strong technical judgment.
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Data engineering experience at scale: 5+ years of experience designing, operating, and owning production-grade data pipelines and infrastructure.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11486540'
+  url: https://builtin.com/job/senior-data-engineer/11486540
+  scraped_date: '2026-12-05'
+  raw_file: 11486540_Kpler_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-02'
+  valid_through: '2026-11-01T18:34:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e5101b1b225f19c74f6b10e307ef588fdc934a42afa3de0188afa0b376eb1970
+  extracted_at: '2026-12-05T12:58:20Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

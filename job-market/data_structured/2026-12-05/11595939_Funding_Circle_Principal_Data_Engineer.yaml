@@ -1,0 +1,161 @@
+company:
+  name: Funding Circle
+  focus: Fintech platform lending to UK small businesses
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As Principal Data Engineer you are the primary technical authority for Funding Circle's Data Engineering and Data Platform architecture, designing innovative
+  - Own the Data Platform strategy and execute the multi-phased roadmap for migrating to the Future State Data Platform on Snowflake and AWS, advising on migration
+  - Lead the architecture, design and development of scalable cloud data warehouse, lakehouse, streaming and analytics solutions.
+  - Define ingestion, transformation and orchestration patterns, naming and structural conventions, and the publication boundary between Product Engineering and
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Future State Data Platform architecture, standards and migration roadmap
+  consumer: data engineering teams and analytics consumers across the company
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Lead the architecture, design and development of scalable cloud data warehouse, lakehouse, streaming and analytics solutions.
+  - tag: streaming
+    evidence: Lead the architecture, design and development of scalable cloud data warehouse, lakehouse, streaming and analytics solutions.
+  - tag: ingestion_and_integration
+    evidence: Define ingestion, transformation and orchestration patterns, naming and structural conventions, and the publication boundary between Product Engineering and
+  - tag: quality_and_reliability
+    evidence: Champion data quality, lineage, observability and governance, ensuring checks, SLAs and alerting are expressed as code and monitored in production rather than
+  - tag: governance_and_security
+    evidence: Ability to implement data governance, technical catalogues, end-to-end lineage, and data product portals to maximise data observability.
+  - tag: migration
+    evidence: architecture, transition states, historical data migration and legacy decommissioning.
+  - tag: self_service_platform
+    evidence: 'Own the Data as a Product Community of Practice and the standards that bind every Data Product: metadata and data contract specifications, output port and'
+  - tag: ai_ml_data
+    evidence: Experience leveraging AI tooling to accelerate data engineering workflows, migrations, and platform readiness for AI applications.
+  duties:
+  - action: own
+    object: data platform strategy and migration roadmap
+    evidence: Own the Data Platform strategy and execute the multi-phased roadmap for migrating to the Future State Data Platform on Snowflake and AWS, advising on migration
+  - action: lead
+    object: cloud warehouse, lakehouse and streaming solutions
+    evidence: Lead the architecture, design and development of scalable cloud data warehouse, lakehouse, streaming and analytics solutions.
+  - action: define
+    object: ingestion, transformation and orchestration patterns
+    evidence: Define ingestion, transformation and orchestration patterns, naming and structural conventions, and the publication boundary between Product Engineering and
+  - action: resolve
+    object: architectural bottlenecks and technical debt
+    evidence: Identify, mitigate and resolve architectural bottlenecks, control weaknesses and technical debt across the data ecosystem.
+  - action: own
+    object: data product standards and community of practice
+    evidence: 'Own the Data as a Product Community of Practice and the standards that bind every Data Product: metadata and data contract specifications, output port and'
+  - action: champion
+    object: data quality, lineage and observability
+    evidence: Champion data quality, lineage, observability and governance, ensuring checks, SLAs and alerting are expressed as code and monitored in production rather than
+  - action: decide
+    object: data architecture review board decisions
+    evidence: As a key member of the Data Architecture Review Board, work on and carry formal decision rights over data architecture decisions, ensuring every proposal is
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Extensive hands-on experience designing, building and operating cloud data platforms on Snowflake and AWS, and a proven track record leading complex,
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive hands-on experience designing, building and operating cloud data platforms on Snowflake and AWS, and a proven track record leading complex,
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Proven ability to architect and scale modern cloud data platforms using Snowflake, Apache Iceberg, Amazon Redshift, and S3.
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Proven ability to architect and scale modern cloud data platforms using Snowflake, Apache Iceberg, Amazon Redshift, and S3.
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Proven ability to architect and scale modern cloud data platforms using Snowflake, Apache Iceberg, Amazon Redshift, and S3.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Hands-on expertise in developing robust data transformation pipelines and orchestrating complex workflows using dbt and Apache Airflow.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on expertise in developing robust data transformation pipelines and orchestrating complex workflows using dbt and Apache Airflow.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Strong track record of automating infrastructure and deployment pipelines using Infrastructure as Code tools like Terraform and GitHub Actions.
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Strong track record of automating infrastructure and deployment pipelines using Infrastructure as Code tools like Terraform and GitHub Actions.
+      alternative_group: alt2
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Ability to implement data governance, technical catalogues, end-to-end lineage, and data product portals to maximise data observability.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Ability to implement data governance, technical catalogues, end-to-end lineage, and data product portals to maximise data observability.
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: A minimum of 10 years of experience in Data & Analytics, with experience in Staff, Principal (or equivalent) roles in Data Engineering, Data Architecture, or
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: A minimum of 10 years of experience in Data & Analytics, with experience in Staff, Principal (or equivalent) roles in Data Engineering, Data Architecture, or
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11595939'
+  url: https://builtin.com/job/principal-data-engineer/11595939
+  scraped_date: '2026-12-05'
+  raw_file: 11595939_Funding_Circle_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-09'
+  valid_through: '2026-11-08T16:17:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f09264ae52db61c5277373be703580e5a2eda30cba774186e83f25301f47ddfd
+  extracted_at: '2026-12-05T12:57:02Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

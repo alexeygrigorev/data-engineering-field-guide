@@ -1,0 +1,174 @@
+company:
+  name: Cohere AI
+  focus: Enterprise AI foundation models and products
+position:
+  title: Senior Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - curious people to help us do it. As the head of the Data Foundation pillar of our Analytics and Data Insights team, you’ll lead the team that makes Cohere’s
+  - Your team owns the full data lifecycle. You’ll run ingestion into BigQuery from internal and external data sources, orchestrate it in Airflow and Cloud Run,
+  - Own the data platform end to end. Ingestion (managed connectors and an open-source connector framework), orchestration on Airflow and Cloud Run, warehouse
+  - 'Set the roadmap from company strategy. Own and sequence the Data Foundation roadmap: the warehouse buildout, the agentic analytics program, data governance, and'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Company-wide governed data warehouse platform with pipelines and agentic analytics layer
+  consumer: internal analytics and product teams, executives, and their AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Your team owns the full data lifecycle. You’ll run ingestion into BigQuery from internal and external data sources, orchestrate it in Airflow and Cloud Run,
+  - tag: warehousing_and_lakehouse
+    evidence: modeling in BigQuery with dbt (raw, core, mart layers), and serving through Looker, export APIs, and semantic layers. All of it provisioned as code in
+  - tag: modeling_and_metrics
+    evidence: modeling in BigQuery with dbt (raw, core, mart layers), and serving through Looker, export APIs, and semantic layers. All of it provisioned as code in
+  - tag: governance_and_security
+    evidence: 'Own data governance. Define how humans, service accounts, and agents get access to governed data: VPC service controls, IAM patterns, documented onboarding'
+  - tag: quality_and_reliability
+    evidence: Operate for reliability. Run the alerting and anomaly-detection framework, own data freshness SLAs, lead incident response and postmortems, and turn every
+  - tag: self_service_platform
+    evidence: Set the standard for analytics across the company. The medallion framework, naming conventions, and testing patterns your team maintains become the way other
+  - tag: ai_ml_data
+    evidence: Lead the agentic analytics program. Wire the semantic layer into an internal analytics agent, build the eval harness that measures its accuracy, and make the
+  duties:
+  - action: build and lead
+    object: data and infrastructure engineering team
+    evidence: Build and lead the team. Hire and grow a team of data and infrastructure engineers; set the technical bar; develop strong talent and raise team performance,
+  - action: own
+    object: Data Foundation roadmap
+    evidence: 'Set the roadmap from company strategy. Own and sequence the Data Foundation roadmap: the warehouse buildout, the agentic analytics program, data governance, and'
+  - action: own
+    object: data platform end to end
+    evidence: Own the data platform end to end. Ingestion (managed connectors and an open-source connector framework), orchestration on Airflow and Cloud Run, warehouse
+  - action: own
+    object: data governance and access model
+    evidence: 'Own data governance. Define how humans, service accounts, and agents get access to governed data: VPC service controls, IAM patterns, documented onboarding'
+  - action: operate
+    object: alerting and incident response practice
+    evidence: Operate for reliability. Run the alerting and anomaly-detection framework, own data freshness SLAs, lead incident response and postmortems, and turn every
+  - action: lead
+    object: agentic analytics program with eval harness
+    evidence: Lead the agentic analytics program. Wire the semantic layer into an internal analytics agent, build the eval harness that measures its accuracy, and make the
+  - action: set standards
+    object: company-wide analytics modeling conventions
+    evidence: Set the standard for analytics across the company. The medallion framework, naming conventions, and testing patterns your team maintains become the way other
+  - action: partner
+    object: cross-functional analytics surfaces
+    evidence: Partner across the org. Work with the North product and engineering teams on the analytics surfaces that ship in the product (including a customer-facing
+  skills:
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Your team owns the full data lifecycle. You’ll run ingestion into BigQuery from internal and external data sources, orchestrate it in Airflow and Cloud Run,
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Your team owns the full data lifecycle. You’ll run ingestion into BigQuery from internal and external data sources, orchestrate it in Airflow and Cloud Run,
+      alternative_group: null
+    - context: required
+      evidence: Production experience with cloud data warehouses (BigQuery, Snowflake, or similar), workflow orchestration (Airflow or similar), and infrastructure as code
+      alternative_group: alt2
+  - name: Cloud Run
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Your team owns the full data lifecycle. You’ll run ingestion into BigQuery from internal and external data sources, orchestrate it in Airflow and Cloud Run,
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: model the data warehouse in dbt, and serve the results through Looker, export APIs, and customer-facing analytics surfaces. Everything is provisioned as code in
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: model the data warehouse in dbt, and serve the results through Looker, export APIs, and customer-facing analytics surfaces. Everything is provisioned as code in
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Terraform, and governance is part of the design: VPC service controls, IAM patterns, and documented access paths that let people and agents move fast without'
+      alternative_group: null
+    - context: required
+      evidence: Production experience with cloud data warehouses (BigQuery, Snowflake, or similar), workflow orchestration (Airflow or similar), and infrastructure as code
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with cloud data warehouses (BigQuery, Snowflake, or similar), workflow orchestration (Airflow or similar), and infrastructure as code
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Depth in data modeling: you think in fact and dimension tables, raw/core/mart separation, and semantic layers, and you have opinions on where tests and'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Depth in data modeling: you think in fact and dimension tables, raw/core/mart separation, and semantic layers, and you have opinions on where tests and'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Exposure to data security and governance: IAM, access management, VPC service controls or equivalent, audit and compliance workflows'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Operational excellence you can point to: alerting you trust, SLAs you meet, incidents you run to ground and write up so they teach'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: curious people to help us do it. As the head of the Data Foundation pillar of our Analytics and Data Insights team, you’ll lead the team that makes Cohere’s
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years of experience across data engineering, data infrastructure, or analytics platform work, with a strong management track record leading data platform or
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11808297'
+  url: https://builtin.com/job/senior-staff-data-engineer/11808297
+  scraped_date: '2026-12-05'
+  raw_file: 11808297_Cohere_AI_Senior_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T11:22:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - USA
+  - Ottawa, Ontario, CAN
+  - Toronto, Ontario, CAN
+  - Montréal, Québec, CAN
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: fe2822c4bd37873c3c2cbc68406e4f2c8fe0c33b1517547871b176be4a5f8e8c
+  extracted_at: '2026-12-05T13:00:27Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

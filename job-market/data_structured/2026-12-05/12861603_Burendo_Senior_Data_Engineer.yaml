@@ -1,0 +1,148 @@
+company:
+  name: Burendo
+  focus: Technology consultancy delivering products and services for client organisations
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Data Engineer you will design, build and test the data pipelines and platforms that deliver trusted data to analysts, scientists and services. You
+  - will design solutions, set standards, review code and help the engineers around you grow. It's a really exciting time to join Burendo as we build new community
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and platforms delivering trusted data
+  consumer: analysts, scientists and services
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Experience designing, building and testing data pipelines, with automated data quality validation and monitoring'
+  - tag: modeling_and_metrics
+    evidence: '- Data modelling'
+  - tag: quality_and_reliability
+    evidence: '- Experience supporting production issues and improving cost and performance'
+  - tag: ai_assisted_coding
+    evidence: '- Experience using AI in your day-to-day work'
+  duties:
+  - action: build
+    object: data pipelines and platforms
+    evidence: As a Senior Data Engineer you will design, build and test the data pipelines and platforms that deliver trusted data to analysts, scientists and services. You
+  - action: review
+    object: engineers' code and solutions
+    evidence: '- Experience designing solutions and reviewing the code of others'
+  - action: maintain
+    object: production pipelines and performance
+    evidence: '- Experience supporting production issues and improving cost and performance'
+  - action: write
+    object: runbooks and automated deployments
+    evidence: '- Git and CI/CD, including automated deployment of data pipelines and writing runbooks'
+  - action: implement
+    object: data quality validation and monitoring
+    evidence: '- Experience designing, building and testing data pipelines, with automated data quality validation and monitoring'
+  - action: secure
+    object: sensitive and regulated data
+    evidence: '- Secure handling of sensitive and regulated data'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python (SQL would be helpful also)'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Strong Python (SQL would be helpful also)'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Spark or Databricks'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Spark or Databricks'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud data services on AWS'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data modelling'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Git and CI/CD, including automated deployment of data pipelines and writing runbooks'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git and CI/CD, including automated deployment of data pipelines and writing runbooks'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid day-to-day experience with infrastructure as code (e.g. Terraform or others)'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience designing, building and testing data pipelines, with automated data quality validation and monitoring'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Unity Catalogue or other catalogue tooling'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Experience using AI in your day-to-day work'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12861603'
+  url: https://builtin.com/job/senior-data-engineer/12861603
+  scraped_date: '2026-12-05'
+  raw_file: 12861603_Burendo_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T18:41:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 97e5ec45267c9323312c4a4ed10e15a95fde999527f8683ca16a1b62a9d4d746
+  extracted_at: '2026-12-05T13:24:36Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

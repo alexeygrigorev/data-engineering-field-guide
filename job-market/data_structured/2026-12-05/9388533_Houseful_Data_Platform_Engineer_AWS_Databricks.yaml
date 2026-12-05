@@ -1,0 +1,224 @@
+company:
+  name: Houseful
+  focus: B2B SaaS software for UK housing transactions and estate agents
+position:
+  title: Data Platform Engineer - (AWS, Databricks)
+  role_type: data_engineering
+  role_evidence:
+  - You'll help us scale the data lakehouse that powers analytics and AI across the business, build the infrastructure behind new data commercialisation products, and create the reusable building blocks
+  - Write ETL processes and contribute to data modelling for both internal analytics and external-facing data products
+  - Play a key role in modernising our legacy monolithic SQL Server database — extracting data into our lakehouse
+  family: mixed
+  support_activity: null
+  primary_output: Reusable data platform building blocks, lakehouse infrastructure and ETL for internal and commercial data products
+  consumer: Internal analytics teams, AI use cases, product and commercial teams, external data product customers
+  tags:
+  - tag: self_service_platform
+    evidence: Design and build the abstractions, blueprints and reusable templates that let service and analytics teams work with data safely and consistently
+  - tag: ingestion_and_integration
+    evidence: Write ETL processes and contribute to data modelling for both internal analytics and external-facing data products
+  - tag: warehousing_and_lakehouse
+    evidence: Provide ongoing operational support and build new solutions for our data lakehouse
+  - tag: streaming
+    evidence: an interest in building the abstractions that make event-driven data flows easy for other teams to adopt
+  - tag: migration
+    evidence: extracting data into our lakehouse and other parallel data stores, introducing data retention policies, and helping migrate to modern SQL frameworks
+  - tag: ai_ml_data
+    evidence: scale it out to serve internal analytics and AI use cases
+  duties:
+  - action: operate and build
+    object: data lakehouse for analytics and AI
+    evidence: Provide ongoing operational support and build new solutions for our data lakehouse and scale it out to serve internal analytics and AI use cases
+  - action: build
+    object: data commercialisation product infrastructure
+    evidence: Build the infrastructure and business logic behind our new data commercialisation opportunities
+  - action: design
+    object: reusable platform abstractions and templates
+    evidence: Design and build the abstractions, blueprints and reusable templates that let service and analytics teams work with data safely
+  - action: migrate
+    object: legacy SQL Server data to the lakehouse
+    evidence: extracting data into our lakehouse and other parallel data stores, introducing data retention policies
+  - action: write
+    object: ETL processes and data models
+    evidence: Write ETL processes and contribute to data modelling for both internal analytics and external-facing data products
+  - action: own
+    object: work from design to deployment
+    evidence: Take ownership of your work from design to deployment, either independently or as part of a collaborative team.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: A data or platform engineer with strong Python skills
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Languages: Python, SQL'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid SQL skills and a good sense for data modelling
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Languages: Python, SQL'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS and Terraform
+      alternative_group: null
+    - context: team_stack
+      evidence: AWS (EventBridge, Kinesis, Lambda, S3, EC2)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with AWS and Terraform, and a comfort with infrastructure-as-code
+      alternative_group: null
+    - context: team_stack
+      evidence: Terraform (Infrastructure as Code)
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with a modern lakehouse or warehouse platform (Databricks ideally, or Snowflake/BigQuery)
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Data Platform: Databricks, DBT, Fivetran'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with a modern lakehouse or warehouse platform (Databricks ideally, or Snowflake/BigQuery)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with a modern lakehouse or warehouse platform (Databricks ideally, or Snowflake/BigQuery)
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: with data ingestion and transformation tools (Fivetran/DBT)
+      alternative_group: alt2
+    - context: team_stack
+      evidence: 'Data Platform: Databricks, DBT, Fivetran'
+      alternative_group: null
+  - name: DBT
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: with data ingestion and transformation tools (Fivetran/DBT)
+      alternative_group: alt2
+    - context: team_stack
+      evidence: 'Data Platform: Databricks, DBT, Fivetran'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Kafka or similar streaming systems
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Streaming: Kafka'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Awareness of container orchestration (ECS, Kubernetes)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'Containers & Orchestration: ECS, Kubernetes'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: SQL Server (legacy, being modernised)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: plus lakehouse storage on S3
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Write ETL processes and contribute to data modelling
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid SQL skills and a good sense for data modelling
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: AWS (EventBridge, Kinesis, Lambda, S3, EC2)
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: AWS (EventBridge, Kinesis, Lambda, S3, EC2)
+      alternative_group: null
+  - name: EventBridge
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: AWS (EventBridge, Kinesis, Lambda, S3, EC2)
+      alternative_group: null
+  - name: ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Awareness of container orchestration (ECS, Kubernetes)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: 'Containers & Orchestration: ECS, Kubernetes'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9388533'
+  url: https://builtin.com/job/data-platform-engineer-aws-databricks/9388533
+  scraped_date: '2026-12-05'
+  raw_file: 9388533_Houseful_Data_Platform_Engineer_AWS_Databricks.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T00:11:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 86c00b8f559e84cfc289012bebe0ea61fd807490c38ad1dfaf8f69c49e2b114f
+  extracted_at: '2026-12-05T12:22:11Z'
+  attempts: 2

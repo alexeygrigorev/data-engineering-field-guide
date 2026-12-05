@@ -1,0 +1,119 @@
+company:
+  name: Foundational
+  focus: Satellite laser ranging stations producing tracking and orbit data
+position:
+  title: Backend / Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll build the platform that ingests, processes and serves our tracking data, all the way from station to customer API.
+  - Build ingest pipelines from our stations and from third-party data sources
+  family: data_delivery
+  support_activity: null
+  primary_output: Platform ingesting, processing and serving satellite tracking data to customers
+  consumer: satellite operators, space agencies, governments
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build ingest pipelines from our stations and from third-party data sources
+  - tag: modeling_and_metrics
+    evidence: Design data models and storage for high-volume, time-series scientific data
+  - tag: operational_data_serving
+    evidence: Build and maintain customer APIs and data delivery in standard formats
+  - tag: quality_and_reliability
+    evidence: Make pipelines reliable, observable and secure, including for customers with strict data-handling requirements
+  - tag: streaming
+    evidence: Streaming platforms such as Kafka
+  duties:
+  - action: build
+    object: ingest pipelines from stations and third-party sources
+    evidence: Build ingest pipelines from our stations and from third-party data sources
+  - action: design
+    object: data models and time-series storage
+    evidence: Design data models and storage for high-volume, time-series scientific data
+  - action: build
+    object: customer APIs and data delivery
+    evidence: Build and maintain customer APIs and data delivery in standard formats
+  - action: make
+    object: pipelines reliable, observable and secure
+    evidence: Make pipelines reliable, observable and secure, including for customers with strict data-handling requirements
+  - action: collaborate
+    object: with front-end, geodesy and orbit engineers
+    evidence: Work closely with front-end, geodesy and orbit determination engineers
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python (or Go or Rust) and SQL
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python (or Go or Rust) and SQL
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python (or Go or Rust) and SQL
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python (or Go or Rust) and SQL
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Cloud infrastructure and containers (Docker, Kubernetes)
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Cloud infrastructure and containers (Docker, Kubernetes)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Streaming platforms such as Kafka
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11448370'
+  url: https://builtin.com/job/backend-data-platform-engineer/11448370
+  scraped_date: '2026-12-05'
+  raw_file: 11448370_Foundational_Backend_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-30'
+  valid_through: '2026-10-30T21:02:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 09aee5c3eee42f6b5635e4e7262dc454fc68ca52f3050495bc7e83d7579e66df
+  extracted_at: '2026-12-05T12:54:40Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

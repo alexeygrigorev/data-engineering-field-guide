@@ -1,0 +1,206 @@
+company:
+  name: Sia Partners
+  focus: management consulting with data science and digital transformation services
+position:
+  title: Consultant Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Engineering team:'
+  - '- Data pipelines: development of ETL scripts in Big Data environments'
+  - As a Data engineer consultant you will be working on various client projects as well as on building our own Sia AI solutions, together with our French Data
+  family: mixed
+  support_activity: null
+  primary_output: Data pipelines and ML-ready infrastructure for client projects and internal AI solutions
+  consumer: clients and internal Data Scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Data pipelines: development of ETL scripts in Big Data environments'
+  - tag: ai_ml_data
+    evidence: '- Infrastructures & Services adapted to Machine Learning: technology watch and implementation of solutions useful to Data Scientists in the learning and'
+  - tag: client_implementation
+    evidence: clients' sites
+  - tag: quality_and_reliability
+    evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+  duties:
+  - action: develop
+    object: ETL scripts in big data environments
+    evidence: '- Data pipelines: development of ETL scripts in Big Data environments'
+  - action: choose
+    object: cloud architecture and services
+    evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+  - action: manage
+    object: CI/CD integration and deployment
+    evidence: '- CI/CD: managing the integration and ongoing deployment of our applications and internal platforms, supporting the deployment of Data Science projects at our'
+  - action: containerize
+    object: applications with Docker and Kubernetes
+    evidence: '- Docker and Kubernetes: containerization & orchestration of applications, management of K8s clusters adapted to Data Science workloads'
+  - action: build
+    object: server-side Python tools
+    evidence: '- Python programming: development of server-side tools (bulk data processing, REST API server, authentication, ...)'
+  - action: implement
+    object: ML infrastructure and services
+    evidence: '- Infrastructures & Services adapted to Machine Learning: technology watch and implementation of solutions useful to Data Scientists in the learning and'
+  - action: support
+    object: client deployments of data science projects
+    evidence: clients' sites
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have a good level in Python and have a solid foundation in other languages. You are familiar with at least one SQL DBMS (ideally PostgreSQL) and ideally'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Python programming: development of server-side tools (bulk data processing, REST API server, authentication, ...)'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have a good level in Python and have a solid foundation in other languages. You are familiar with at least one SQL DBMS (ideally PostgreSQL) and ideally'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You have a good level in Python and have a solid foundation in other languages. You are familiar with at least one SQL DBMS (ideally PostgreSQL) and ideally'
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: noSQL (ideally MongoDB).
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Ideally, you are already familiar with at least one cloud services platform (GCP, AWS, Azure) with experience mixing different services within the same'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Ideally, you are already familiar with at least one cloud services platform (GCP, AWS, Azure) with experience mixing different services within the same'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Ideally, you are already familiar with at least one cloud services platform (GCP, AWS, Azure) with experience mixing different services within the same'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You are comfortable using Docker, automating CI/CD pipelines and have a strong appetite for gaining competence in Kubernetes if you do not yet have experience'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- You are comfortable using Docker, automating CI/CD pipelines and have a strong appetite for gaining competence in Kubernetes if you do not yet have experience'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Docker and Kubernetes: containerization & orchestration of applications, management of K8s clusters adapted to Data Science workloads'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: (mastery of the Gitlab-CE ecosystem is a plus). You are also familiar with Infrastructure as Code concepts and tools (ideally Terraform).
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- You are comfortable using Docker, automating CI/CD pipelines and have a strong appetite for gaining competence in Kubernetes if you do not yet have experience'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: (mastery of the Gitlab-CE ecosystem is a plus). You are also familiar with Infrastructure as Code concepts and tools (ideally Terraform).
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Data pipelines: development of ETL scripts in Big Data environments'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Python programming: development of server-side tools (bulk data processing, REST API server, authentication, ...)'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Cloud Services at GCP, AWS and Azure: architecture choices, use of storage & compute services, cost monitoring and optimization, role management,'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- You are sensitive to security issues and have experience in implementing application protection solutions (certificate management, HTTPS security, OAuth2'
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: provision of their ML models.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 1
+    max_years: 3
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- You have 1-3 years of relevant experience in Data, DevOps, Cloud or Software Engineering.'
+  education:
+    degree: master
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- You hold a Master’s Degree with a strong quantitative component (e.g. Econometrics, Physics, Mathematics, Statistics, Quantitative Finance)'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12485144'
+  url: https://builtin.com/job/consultant-data-engineer/12485144
+  scraped_date: '2026-12-05'
+  raw_file: 12485144_Sia_Partners_Consultant_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T22:33:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6e968d4791a74072415b0a9295082962176b03a471b6a8282641c5eda4a104cf
+  extracted_at: '2026-12-05T13:20:46Z'
+  attempts: 3
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,163 @@
+company:
+  name: Baringa
+  focus: Global management and technology consulting firm serving multiple industry sectors
+position:
+  title: Consultant - Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - '- Strong hands on expertise in data engineering, delivering data architectures, data pipelines and solutions that are robust and scalable using modern delivery'
+  - the company. We’re looking for people who can both advise our clients and, when needed, get hands on in technical delivery to bring
+  - '- Working with clients in more traditional areas of data engineering such as, data warehousing, building operational ETL/ELT data pipelines across a number of'
+  family: data_delivery
+  support_activity: null
+  primary_output: Client data platforms, pipelines and data architectures delivered through consulting engagements
+  consumer: Consulting clients across multiple industry sectors
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Defining and implementing on premise or cloud architectures, for example, a cloud data warehouse, data lake or a data platform to enable digital'
+  - tag: ingestion_and_integration
+    evidence: '- Working with clients in more traditional areas of data engineering such as, data warehousing, building operational ETL/ELT data pipelines across a number of'
+  - tag: modeling_and_metrics
+    evidence: sources, and constructing relational and dimensional data models
+  - tag: governance_and_security
+    evidence: '- Working with clients in key areas of data governance, such as in defining principles including, but not limited to Master Data Management, Data Lineage and'
+  - tag: client_implementation
+    evidence: the company. We’re looking for people who can both advise our clients and, when needed, get hands on in technical delivery to bring
+  duties:
+  - action: define and implement
+    object: cloud and on-premise data architectures
+    evidence: '- Defining and implementing on premise or cloud architectures, for example, a cloud data warehouse, data lake or a data platform to enable digital'
+  - action: build
+    object: ETL/ELT data pipelines
+    evidence: '- Working with clients in more traditional areas of data engineering such as, data warehousing, building operational ETL/ELT data pipelines across a number of'
+  - action: construct
+    object: relational and dimensional data models
+    evidence: sources, and constructing relational and dimensional data models
+  - action: perform
+    object: data capability maturity assessments
+    evidence: '- Performing maturity assessments across clients’ data capabilities and recommending improvements'
+  - action: advise
+    object: clients on technology options and blueprints
+    evidence: '- Building technology blueprints and advising clients on the different technology options'
+  - action: translate
+    object: business requirements into solutions
+    evidence: '- Translating business requirements (both functional and non-functional) into solutions, ensuring compliance with the organisations strategy, policies and'
+  - action: guide
+    object: client transitions to cloud infrastructure
+    evidence: '- Helping clients to identify risks and mitigations for their complex data programmes, as well as transition to modern cloud-based infrastructures (AWS, Azure,'
+  - action: advise on
+    object: data governance principles
+    evidence: '- Working with clients in key areas of data governance, such as in defining principles including, but not limited to Master Data Management, Data Lineage and'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Competent in SQL and at least one modern programming language, such as Python'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Competent in SQL and at least one modern programming language, such as Python'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong hands on expertise in data engineering, delivering data architectures, data pipelines and solutions that are robust and scalable using modern delivery'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience in using cloud technologies (Azure, AWS, GCP) as both infrastructure and as a service, as well as big data platforms either on-premise or cloud'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience in using cloud technologies (Azure, AWS, GCP) as both infrastructure and as a service, as well as big data platforms either on-premise or cloud'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience in using cloud technologies (Azure, AWS, GCP) as both infrastructure and as a service, as well as big data platforms either on-premise or cloud'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Working with clients in more traditional areas of data engineering such as, data warehousing, building operational ETL/ELT data pipelines across a number of'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Working with clients in more traditional areas of data engineering such as, data warehousing, building operational ETL/ELT data pipelines across a number of'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: ability to build CI/CD pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: sources, and constructing relational and dimensional data models
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Working with clients in key areas of data governance, such as in defining principles including, but not limited to Master Data Management, Data Lineage and'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: GCP) by leveraging related architecture patterns (e.g., APIs, events)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Working with clients in key areas of data governance, such as in defining principles including, but not limited to Master Data Management, Data Lineage and'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Consultant - Manager, Data Engineering
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: customer_facing
+meta:
+  job_id: '12382931'
+  url: https://builtin.com/job/consultant-senior-consultant-data-engineering/12382931
+  scraped_date: '2026-12-05'
+  raw_file: 12382931_Baringa_Consultant_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T22:13:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5cd56d6d926bae4b46eccf406520db15e7c87dfcf067f59c836a3ad95871c42d
+  extracted_at: '2026-12-05T13:15:03Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,154 @@
+company:
+  name: Enfuce
+  focus: Payments issuing and licensing partner running card programmes on a cloud platform
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Analytics Engineer at Enfuce, you act as a technical authority for data and analytics across the company. You define how data is transformed,
+  - Define and evolve analytics modeling standards, architectural patterns, and semantic layers across domains to ensure consistent, trusted, and scalable
+  - Design and maintain data contracts, SLAs, and SLOs for analytics datasets and critical metrics, setting clear expectations for quality, freshness, and
+  - Lead complex, cross-domain analytics initiatives independently from problem definition through delivery, coordinating with Data Engineering, Product, and
+  family: data_delivery
+  support_activity: null
+  primary_output: Semantic layers, governed analytics datasets and analytics platform standards
+  consumer: Analytics engineers, Data Engineering, Product and business teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define and evolve analytics modeling standards, architectural patterns, and semantic layers across domains to ensure consistent, trusted, and scalable
+  - tag: warehousing_and_lakehouse
+    evidence: Deep technical expertise in modern data warehouses (e.g. Snowflake), analytics transformation tooling (e.g. dbt) and self-service analytics platforms (e.g.
+  - tag: governance_and_security
+    evidence: Own data governance for analytics, including data privacy, RBAC, access patterns, and compliance requirements, ensuring secure and regulated use of data across
+  - tag: quality_and_reliability
+    evidence: reliability. Own and continuously improve CI/CD, developer experience, and observability for analytics, making development, deployment, and debugging reliable
+  duties:
+  - action: define
+    object: analytics modeling standards and semantic layers
+    evidence: Define and evolve analytics modeling standards, architectural patterns, and semantic layers across domains to ensure consistent, trusted, and scalable
+  - action: drive
+    object: data mesh enablement for analytics
+    evidence: Drive data mesh enablement across analytics by defining domain boundaries, ownership models, data products, and shared guardrails that scale self-service
+  - action: own
+    object: data governance for analytics
+    evidence: Own data governance for analytics, including data privacy, RBAC, access patterns, and compliance requirements, ensuring secure and regulated use of data across
+  - action: design
+    object: data contracts, SLAs and SLOs for datasets
+    evidence: Design and maintain data contracts, SLAs, and SLOs for analytics datasets and critical metrics, setting clear expectations for quality, freshness, and
+  - action: improve
+    object: CI/CD, developer experience and observability
+    evidence: reliability. Own and continuously improve CI/CD, developer experience, and observability for analytics, making development, deployment, and debugging reliable
+  - action: optimize
+    object: analytics performance and cost
+    evidence: and low-friction. Optimize analytics performance and cost across transformation and BI layers by improving query design, warehouse usage, materialization
+  - action: own
+    object: lineage, metadata and cataloging practices
+    evidence: Own end-to-end lineage, metadata, and cataloging practices to ensure analytics assets are discoverable, well-documented, and easy to understand and trust.
+  - action: mentor
+    object: Analytics Engineers
+    evidence: Act as the technical escalation point and mentor for Analytics Engineers, leading deep reviews and raising standards in modeling, testing, and architecture.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong command of SQL and data modeling, with the ability to design scalable transformation layers, semantic models and reusable analytics patterns.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep technical expertise in modern data warehouses (e.g. Snowflake), analytics transformation tooling (e.g. dbt) and self-service analytics platforms (e.g.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep technical expertise in modern data warehouses (e.g. Snowflake), analytics transformation tooling (e.g. dbt) and self-service analytics platforms (e.g.
+      alternative_group: alt1
+  - name: ThoughtSpot
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Deep technical expertise in modern data warehouses (e.g. Snowflake), analytics transformation tooling (e.g. dbt) and self-service analytics platforms (e.g.
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: ThoughtSpot, Looker).
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong command of SQL and data modeling, with the ability to design scalable transformation layers, semantic models and reusable analytics patterns.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Hands-on experience owning and improving CI/CD pipelines, developer workflows, testing strategies, and observability for analytics in production.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Design and maintain data contracts, SLAs, and SLOs for analytics datasets and critical metrics, setting clear expectations for quality, freshness, and
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Solid experience with data governance, including data privacy, RBAC, masking and operating in regulated or security-conscious environments. Experience owning or
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: driving lineage, metadata and data catalog practices to improve the discoverability, trust, and usability of analytics assets.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: analytics solutions are performant, cost-efficient, secure, and production-grade. This is a senior individual-contributor role with broad technical ownership
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience as an Analytics Engineer (or equivalent), with proven ownership of complex, cross-domain analytics initiatives.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12267142'
+  url: https://builtin.com/job/senior-analytics-engineer/12267142
+  scraped_date: '2026-12-05'
+  raw_file: 12267142_Enfuce_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T17:35:21+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Espoo, South Finland, FIN
+  - Mariehamn, Åland, FIN
+  - Berlin, Berlin, DEU
+  - London, England, GBR
+  - Madrid, Community of Madrid, ESP
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a96a411027e7b65064a00d7ee81dbc026b531ebbf9be432edb7c3f6ee1657d1c
+  extracted_at: '2026-12-05T13:11:28Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

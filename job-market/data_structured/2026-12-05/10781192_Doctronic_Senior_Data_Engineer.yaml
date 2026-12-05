@@ -1,0 +1,255 @@
+company:
+  name: Doctronic
+  focus: AI-powered healthcare company
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'you will own the plumbing end to end: how data moves from our production systems into our lakehouse and warehouse'
+  - Build reliable, monitored CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB) into our S3 + Iceberg lake and Snowflake
+  - Stand up a transformation layer (e.g. dbt) on Snowflake so core business metrics (visits, bookings, revenue, retention) come from tested, version-controlled models
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed lakehouse and warehouse delivering trusted, documented data to all teams
+  consumer: AI engineering, product, finance, partnerships, and analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build reliable, monitored CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB) into our S3 + Iceberg lake and Snowflake
+  - tag: modeling_and_metrics
+    evidence: so core business metrics (visits, bookings, revenue, retention) come from tested, version-controlled models
+  - tag: warehousing_and_lakehouse
+    evidence: Design and build a best-practice warehouse architecture with clean raw, transformed, and business-ready layers
+  - tag: governance_and_security
+    evidence: row/column-level PHI restrictions, HIPAA Safe Harbor compliance, anonymization pipelines, and account deletion workflows
+  - tag: quality_and_reliability
+    evidence: Select and implement an orchestration tool so pipelines and dashboard refreshes run automatically, with alerting when they break
+  - tag: ai_ml_data
+    evidence: Support the AI team's data needs for model training
+  duties:
+  - action: build
+    object: CDC pipelines into lake and warehouse
+    evidence: Build reliable, monitored CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB) into our S3 + Iceberg lake and Snowflake
+  - action: implement
+    object: dbt transformation layer with tested models
+    evidence: Stand up a transformation layer (e.g. dbt) on Snowflake so core business metrics
+  - action: select
+    object: orchestration tool with alerting
+    evidence: Select and implement an orchestration tool so pipelines and dashboard refreshes run automatically, with alerting when they break
+  - action: enforce
+    object: PHI access control and anonymization
+    evidence: 'Design and enforce the access control model for patient data: row/column-level PHI restrictions, HIPAA Safe Harbor compliance'
+  - action: establish
+    object: single governed copy of production data
+    evidence: Establish a single governed copy of production data that analytics, finance, and the AI team all read from
+  - action: support
+    object: AI team training data needs
+    evidence: Support the AI team's data needs for model training
+  - action: design
+    object: layered warehouse architecture
+    evidence: Design and build a best-practice warehouse architecture with clean raw, transformed, and business-ready layers powering our executive dashboards
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with experience building and operating ELT/CDC pipelines
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with experience building and operating ELT/CDC pipelines
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with experience building and operating ELT/CDC pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, with experience building and operating ELT/CDC pipelines
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: experience building and operating ELT/CDC pipelines (Fivetran, Airbyte, or similar)
+      alternative_group: alt1
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: experience building and operating ELT/CDC pipelines (Fivetran, Airbyte, or similar)
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with a modern lakehouse/warehouse stack: S3, Apache Iceberg, a catalog layer, and Snowflake'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with a modern lakehouse/warehouse stack: S3, Apache Iceberg, a catalog layer, and Snowflake'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Hands-on experience with a modern lakehouse/warehouse stack: S3, Apache Iceberg, a catalog layer, and Snowflake or an equivalent warehouse'
+      alternative_group: null
+  - name: MariaDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB)
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: CDC pipelines from our production databases (MariaDB, PostgreSQL, MongoDB)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with transformation frameworks (dbt or similar)
+      alternative_group: null
+    - context: responsibility
+      evidence: Stand up a transformation layer (e.g. dbt) on Snowflake
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestration tools (Airflow, Dagster, Glue workflows, or similar)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestration tools (Airflow, Dagster, Glue workflows, or similar)
+      alternative_group: alt2
+  - name: AWS Glue
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestration tools (Airflow, Dagster, Glue workflows, or similar)
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Solid AWS fundamentals: IAM, Lambda, Kinesis, Glue'
+      alternative_group: null
+  - name: IAM
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Solid AWS fundamentals: IAM, Lambda, Kinesis, Glue'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Solid AWS fundamentals: IAM, Lambda, Kinesis, Glue'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Solid AWS fundamentals: IAM, Lambda, Kinesis, Glue'
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with event/behavioral data pipelines (ClickHouse, GTM/server-side tracking, CDPs)
+      alternative_group: null
+  - name: CDPs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with event/behavioral data pipelines (ClickHouse, GTM/server-side tracking, CDPs)
+      alternative_group: null
+  - name: SageMaker
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: notebook environments (SageMaker, Databricks, Jupyter)
+      alternative_group: alt3
+  - name: Databricks
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: notebook environments (SageMaker, Databricks, Jupyter)
+      alternative_group: alt3
+  - name: Jupyter
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: notebook environments (SageMaker, Databricks, Jupyter)
+      alternative_group: alt3
+  - name: Metabase
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with BI tooling (Metabase or similar) and semantic/metrics layers
+      alternative_group: null
+  - name: HIPAA
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with HIPAA/PHI data governance, anonymization, or healthcare data
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of data engineering experience, including ownership of production data platforms end to end
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10781192'
+  url: https://builtin.com/job/senior-data-engineer/10781192
+  scraped_date: '2026-12-05'
+  raw_file: 10781192_Doctronic_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T19:32:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d174f7bdf26bc9d27c0e5c914d918fd13b47abe29d848c51ab95881246ceadea
+  extracted_at: '2026-12-05T12:39:21Z'
+  attempts: 1

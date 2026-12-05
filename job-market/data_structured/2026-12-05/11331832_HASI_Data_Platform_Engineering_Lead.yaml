@@ -1,0 +1,171 @@
+company:
+  name: HASI
+  focus: Investor in sustainable infrastructure assets advancing the energy transition
+position:
+  title: Data Platform Engineering Lead
+  role_type: data_engineering
+  role_evidence:
+  - engineering and CI/CD practices, automate infrastructure and deployments, improve observability and operational reliability, and create reusable platform
+  - 'Integration Enablement: Design and enable reusable integration patterns and platform capabilities that allow Data Engineering, BI & Data Products, AI Product'
+  - This is a hands-on technical leadership role. You will own the architecture and roadmap for HASI's enterprise data platform, establish modern platform
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data platform with reusable, reliable engineering capabilities
+  consumer: data engineering, BI, AI product, and enterprise application teams
+  tags:
+  - tag: self_service_platform
+    evidence: engineering and CI/CD practices, automate infrastructure and deployments, improve observability and operational reliability, and create reusable platform
+  - tag: quality_and_reliability
+    evidence: 'Platform Reliability & Operations: Engineer platforms for production reliability. Establish observability, monitoring, incident response, change management,'
+  - tag: governance_and_security
+    evidence: 'Security: Own the technical security of the data platform in partnership with Cybersecurity, including identity and access controls, data protection, secure'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep hands-on experience with modern data platforms and cloud data architecture, ideally including Snowflake, Airflow, and modern cloud data warehouse or'
+  duties:
+  - action: own
+    object: data platform architecture and roadmap
+    evidence: 'Platform Architecture & Roadmap: Own the architecture and multi-year roadmap for HASI''s enterprise data platform, balancing business requirements, engineering'
+  - action: establish
+    object: CI/CD and deployment automation
+    evidence: 'Platform Engineering & Automation: Establish modern platform engineering practices across the environment, including CI/CD, infrastructure and configuration'
+  - action: engineer
+    object: production reliability and observability practices
+    evidence: 'Platform Reliability & Operations: Engineer platforms for production reliability. Establish observability, monitoring, incident response, change management,'
+  - action: secure
+    object: data platform technical security
+    evidence: 'Security: Own the technical security of the data platform in partnership with Cybersecurity, including identity and access controls, data protection, secure'
+  - action: optimize
+    object: platform performance and cost
+    evidence: 'Performance & Cost Optimization: Continuously evaluate platform utilization, performance, scalability, reliability, and cost. Identify inefficiencies and'
+  - action: enable
+    object: reusable integration patterns
+    evidence: 'Integration Enablement: Design and enable reusable integration patterns and platform capabilities that allow Data Engineering, BI & Data Products, AI Product'
+  - action: own
+    object: metadata, catalog, and lineage platforms
+    evidence: 'Metadata & Catalog Platforms: Own the technical platforms and capabilities that enable metadata management, data cataloging, lineage, and data discoverability'
+  - action: manage
+    object: platform lifecycle, upgrades, and migrations
+    evidence: 'Platform Standards & Lifecycle Management: Establish technical standards and best practices across the platform ecosystem and own upgrades, patching,'
+  - action: mentor
+    object: platform engineers
+    evidence: 'Engineering Leadership: Provide technical direction to platform engineers, establish a high engineering bar, mentor team members, and help build the Platform'
+  - action: evaluate
+    object: emerging technologies and vendor decisions
+    evidence: technologies and lead build-vs-buy and vendor decisions based on capability, architecture, cost, security, operational complexity, and risk.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Snowflake administration and architecture, Apache Airflow, SQL Server, and cloud infrastructure'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Snowflake administration and architecture, Apache Airflow, SQL Server, and cloud infrastructure'
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: ecosystem that includes Snowflake, Airflow, SQL Server, Power BI Service, SAP, JupyterHub, BusinessObjects and the broader data warehouse, integration, and
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with Snowflake administration and architecture, Apache Airflow, SQL Server, and cloud infrastructure'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong coding fundamentals, with proficiency in Python or an equivalent language and the ability to build platform tooling, automation, integrations, and'
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong experience with CI/CD, infrastructure automation, deployment automation, source control, environment management, and modern software engineering'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with enterprise analytics platforms such as Power BI Service, SAP Datasphere, SAP Analytics Cloud, Sigma, or similar technologies'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with infrastructure-as-code and configuration management technologies'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data catalog, metadata management, lineage, observability, or related platform technologies'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Metadata & Catalog Platforms: Own the technical platforms and capabilities that enable metadata management, data cataloging, lineage, and data discoverability'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data catalog, metadata management, lineage, observability, or related platform technologies'
+      alternative_group: null
+  - name: SAP
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: ecosystem that includes Snowflake, Airflow, SQL Server, Power BI Service, SAP, JupyterHub, BusinessObjects and the broader data warehouse, integration, and
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: 'Technology Strategy: Stay current with developments across cloud, data infrastructure, platform engineering, and developer tooling. Evaluate emerging'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Data Platform Engineering Lead
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of experience in platform engineering, data engineering, cloud infrastructure, DevOps, or a closely related technical discipline, with demonstrated'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11331832'
+  url: https://builtin.com/job/data-platform-engineering-lead/11331832
+  scraped_date: '2026-12-05'
+  raw_file: 11331832_HASI_Data_Platform_Engineering_Lead.yaml
+  role_class: core
+  title_rule: C3-data-platform-infra-pipeline-eng
+  date_posted: '2026-09-23'
+  valid_through: '2026-10-23T15:20:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Annapolis, Maryland, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f41237e07ec263f6648d04da2715da549018d29e56d3d2cc902231b1714bd02d
+  extracted_at: '2026-12-05T12:55:21Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

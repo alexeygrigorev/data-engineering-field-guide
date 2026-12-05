@@ -1,0 +1,187 @@
+company:
+  name: Valarian
+  focus: Secure infrastructure for running frontier AI in government and enterprise
+position:
+  title: Senior DataOps Engineer — Data Platform Reliability
+  role_type: data_engineering_support
+  role_evidence:
+  - You will make the data services and processing workloads supporting ACRA and Valarie reproducible to deploy, observable in production and safe to recover. You
+  - '- Operate workload-owned data services and coordinate with ACRA platform owners for shared database, messaging and storage services.'
+  - '- Investigate production incidents, improve runbooks and automate recurring operational work.'
+  - '- Demonstrable experience operating production data pipelines or data platforms, with ownership of reliability and incident resolution.'
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Reliable, observable, recoverable production data services and pipeline operations
+  consumer: data engineers and ACRA platform engineers
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Establish monitoring and actionable alerts for pipeline freshness, completeness, processing latency, failures and resource usage.'
+  - tag: operational_data_serving
+    evidence: '- Operate workload-owned data services and coordinate with ACRA platform owners for shared database, messaging and storage services.'
+  - tag: governance_and_security
+    evidence: '- Integrate data workloads with ACRA’s identity, secrets and network controls, preserving enclave isolation and authorised access.'
+  duties:
+  - action: build
+    object: CI/CD and GitOps workflows
+    evidence: '- Build and maintain CI/CD and GitOps workflows for data applications, pipelines, configuration and database changes, including validation, promotion and'
+  - action: develop
+    object: reusable pipeline operations tooling
+    evidence: '- Develop reusable tooling for scheduling, dependency management, retries, checkpoints, replay and backfills.'
+  - action: establish
+    object: pipeline monitoring and alerting
+    evidence: '- Establish monitoring and actionable alerts for pipeline freshness, completeness, processing latency, failures and resource usage.'
+  - action: operate
+    object: workload-owned data services
+    evidence: '- Operate workload-owned data services and coordinate with ACRA platform owners for shared database, messaging and storage services.'
+  - action: implement
+    object: recovery and backup procedures
+    evidence: '- Implement and exercise recovery procedures, including backup restoration, interrupted processing and failed upgrades.'
+  - action: integrate
+    object: data workloads with security controls
+    evidence: '- Integrate data workloads with ACRA’s identity, secrets and network controls, preserving enclave isolation and authorised access.'
+  - action: investigate
+    object: production incidents and runbooks
+    evidence: '- Investigate production incidents, improve runbooks and automate recurring operational work.'
+  skills:
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong practical Kubernetes, container and Linux skills, including troubleshooting workloads, networking, resource limits and persistent storage.'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong practical Kubernetes, container and Linux skills, including troubleshooting workloads, networking, resource limits and persistent storage.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience building automated delivery workflows using Git, CI/CD and declarative configuration; familiarity with Helm, GitOps or equivalent approaches.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain CI/CD and GitOps workflows for data applications, pipelines, configuration and database changes, including validation, promotion and'
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building automated delivery workflows using Git, CI/CD and declarative configuration; familiarity with Helm, GitOps or equivalent approaches.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python and shell scripting for automation, plus sufficient SQL to investigate processing failures and database performance.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Python and shell scripting for automation, plus sufficient SQL to investigate processing failures and database performance.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration, such as Airflow, Dagster, Prefect or an equivalent system.'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration, such as Airflow, Dagster, Prefect or an equivalent system.'
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration, such as Airflow, Dagster, Prefect or an equivalent system.'
+      alternative_group: alt1
+  - name: OpenShift
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- OpenShift, on-premises deployments or environments with restricted connectivity.'
+      alternative_group: null
+  - name: ArgoCD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- ArgoCD, Terraform, Prometheus, Grafana or OpenTelemetry.'
+      alternative_group: alt2
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- ArgoCD, Terraform, Prometheus, Grafana or OpenTelemetry.'
+      alternative_group: alt2
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- ArgoCD, Terraform, Prometheus, Grafana or OpenTelemetry.'
+      alternative_group: alt2
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- ArgoCD, Terraform, Prometheus, Grafana or OpenTelemetry.'
+      alternative_group: alt2
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- ArgoCD, Terraform, Prometheus, Grafana or OpenTelemetry.'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Operating PostgreSQL, graph databases, document stores or messaging systems.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing metrics, logs, dashboards and alerting, with meaningful service and data reliability targets.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior DataOps Engineer — Data Platform Reliability
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11872302'
+  url: https://builtin.com/job/senior-dataops-engineer-data-platform-reliability/11872302
+  scraped_date: '2026-12-05'
+  raw_file: 11872302_Valarian_Senior_DataOps_Engineer_Data_Platform_Reliability.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T13:18:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dff4de0ddc7209a3e481efd2f4eb3cb6e9d26b8bd3190861ca8b017c33ac16d5
+  extracted_at: '2026-12-05T13:02:07Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

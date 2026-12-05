@@ -1,0 +1,106 @@
+company:
+  name: Anthropic
+  focus: AI safety research building reliable, steerable AI systems
+position:
+  title: Staff+ Research Engineer, RL Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - build the backend services and data pipelines behind them
+  - Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
+  - Design the data model for a kind of feedback we haven't collected before, and ship the pipeline that gets it into the training mix.
+  family: data_delivery
+  support_activity: null
+  primary_output: Pipelines and interfaces turning human feedback into RL training data
+  consumer: RL researchers and training systems
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
+  - tag: quality_and_reliability
+    evidence: Own the reliability, latency, and usability of systems that run continuously against live model endpoints.
+  - tag: ai_ml_data
+    evidence: the pipelines that turn raw feedback into training signal
+  - tag: self_service_platform
+    evidence: Build a campaign launcher that lets a researcher stand up a new data collection effort (task, rubric, population, quality checks) without writing code.
+  - tag: ai_assisted_coding
+    evidence: Effective use of AI tools in your own day-to-day work.
+  duties:
+  - action: build
+    object: annotator feedback interfaces
+    evidence: Design, build, and operate the feedback and data collection interfaces used by human annotators, domain experts, and internal researchers.
+  - action: maintain
+    object: backend services and feedback pipelines
+    evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
+  - action: own
+    object: reliability of live systems
+    evidence: Own the reliability, latency, and usability of systems that run continuously against live model endpoints.
+  - action: partner
+    object: RL researchers on data needs
+    evidence: Partner with RL researchers to translate loosely specified data needs into well-scoped collection campaigns and the tooling to run them.
+  - action: build
+    object: data quality dashboards and monitoring
+    evidence: Build dashboards, monitoring, and inspection tools so researchers can see data quality and throughput without asking an engineer.
+  - action: design
+    object: feedback data models and training-ready pipelines
+    evidence: Design the data model for a kind of feedback we haven't collected before, and ship the pipeline that gets it into the training mix.
+  - action: instrument
+    object: annotator behaviour for quality detection
+    evidence: Instrument annotator behaviour to detect low-effort or adversarial work and surface it to the quality team automatically.
+  skills:
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: required
+      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff+ Research Engineer, RL Data Platform
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree or an equivalent combination of education, training, and/or experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10890262'
+  url: https://builtin.com/job/staff-research-engineer-rl-data-platform/10890262
+  scraped_date: '2026-12-05'
+  raw_file: 10890262_Anthropic_Staff_Research_Engineer_RL_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-08-27'
+  valid_through: '2026-09-26T20:58:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 57f205030988d52719c5552db468fe1f3d664fbe8ae8380f38b31782b70a6704
+  extracted_at: '2026-12-05T12:40:54Z'
+  attempts: 1

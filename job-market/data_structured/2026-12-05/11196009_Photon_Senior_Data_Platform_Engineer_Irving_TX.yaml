@@ -1,0 +1,179 @@
+company:
+  name: Photon
+  focus: Digital engineering consultancy serving financial services clients
+position:
+  title: Senior Data Platform Engineer -  Irving,TX
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and enhance large-scale data platforms and data pipelines supporting fraud, analytics, AI/ML, and operational use cases.
+  - Build reusable data services and frameworks that enable downstream applications to consume trusted enterprise data.
+  - A strong hands-on engineer who can build the data platform, not just design it.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable enterprise data platform with batch and streaming pipelines and reusable data services
+  consumer: Fraud teams, AI/ML engineers, application teams, analytics and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop pipelines to ingest and process customer, account, transaction, payment, channel, device, and behavioral data from multiple enterprise systems.
+  - tag: streaming
+    evidence: Develop and support real-time event-driven pipelines used for fraud detection, monitoring, alerting, and decisioning.
+  - tag: modeling_and_metrics
+    evidence: Implement data models and physical data structures based on defined conceptual and logical models.
+  - tag: ai_ml_data
+    evidence: Experience building data platforms that support AI/ML models, feature engineering, model scoring, and analytics.
+  - tag: quality_and_reliability
+    evidence: Implement appropriate data quality, lineage, monitoring, reconciliation, security, and operational controls.
+  - tag: self_service_platform
+    evidence: Build reusable data services and frameworks that enable downstream applications to consume trusted enterprise data.
+  duties:
+  - action: design and build
+    object: large-scale data platforms and pipelines
+    evidence: Design, build, and enhance large-scale data platforms and data pipelines supporting fraud, analytics, AI/ML, and operational use cases.
+  - action: develop
+    object: ingestion pipelines from enterprise systems
+    evidence: Develop pipelines to ingest and process customer, account, transaction, payment, channel, device, and behavioral data from multiple enterprise systems.
+  - action: build
+    object: batch and streaming processing solutions
+    evidence: Build batch, near-real-time, and streaming data processing solutions for high-volume and high-velocity data.
+  - action: optimize
+    object: distributed data processing
+    evidence: Develop and optimize distributed data processing using technologies such as Spark, Hadoop, Kafka, and related Big Data frameworks.
+  - action: implement
+    object: transformations, enrichment and reconciliation
+    evidence: Implement scalable data transformation, enrichment, aggregation, and reconciliation processes.
+  - action: build
+    object: reusable data services and frameworks
+    evidence: Build reusable data services and frameworks that enable downstream applications to consume trusted enterprise data.
+  - action: implement
+    object: physical data models
+    evidence: Implement data models and physical data structures based on defined conceptual and logical models.
+  - action: integrate
+    object: data across legacy and distributed systems
+    evidence: Integrate data across legacy systems, relational databases, enterprise data platforms, APIs, messaging platforms, and distributed data environments.
+  - action: improve
+    object: platform performance and reliability
+    evidence: Improve platform performance, scalability, resiliency, and reliability through tuning and optimization.
+  - action: troubleshoot
+    object: production data issues
+    evidence: Troubleshoot complex production data issues and drive root-cause analysis and remediation.
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong development experience with Apache Spark, including large-scale distributed processing and performance optimization.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong experience with Kafka or equivalent event-streaming technologies.
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience working with Hadoop and distributed data ecosystems.
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming experience in Java, Python, Scala, or similar languages.
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming experience in Java, Python, Scala, or similar languages.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming experience in Java, Python, Scala, or similar languages.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced proficiency in SQL and large-scale data transformation.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong experience building ETL/ELT and streaming data pipelines.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong experience building ETL/ELT and streaming data pipelines.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Integrate data across legacy systems, relational databases, enterprise data platforms, APIs, messaging platforms, and distributed data environments.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data models, schemas, data structures, and enterprise data integration patterns.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Understanding of data quality, lineage, metadata, security, and governance requirements within regulated environments.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Understanding of data quality, lineage, metadata, security, and governance requirements within regulated environments.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with production support, monitoring, troubleshooting, and performance optimization of enterprise data platforms.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Photon is looking for a Senior Data Platform Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11196009'
+  url: https://builtin.com/job/senior-data-platform-engineer-irving-tx/11196009
+  scraped_date: '2026-12-05'
+  raw_file: 11196009_Photon_Senior_Data_Platform_Engineer_Irving_TX.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-15'
+  valid_through: '2026-10-15T22:32:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - Irving, Texas, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c043c95d0be2dcfce64df7b3cddf63780f184133ed368c51f4da6fe97cf5ef35
+  extracted_at: '2026-12-05T12:48:28Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

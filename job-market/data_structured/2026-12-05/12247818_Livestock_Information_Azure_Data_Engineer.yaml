@@ -1,0 +1,150 @@
+company:
+  name: Livestock Information
+  focus: Livestock data services supporting disease control and agriculture productivity
+position:
+  title: Azure Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Engineer at LI, you will play a key role in delivering scalable, high-quality data solutions that support critical business needs.
+  - In this role, you’ll design and build new data services, lead migrations of existing solutions, and ensure the ongoing performance and enhancement of live data
+  - Data Factory and Azure Databricks. Ensure data pipelines are scalable and efficient.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable Azure data pipelines, storage solutions and data models
+  consumer: Cross-functional teams needing data for analytics and reporting
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Building and Maintaining Data Pipelines for Data Integration and Processing: Build and maintain data pipelines for data movement and process orchestration.'
+  - tag: modeling_and_metrics
+    evidence: '- Developing & Maintaining Data Models & Schemas: Develop and maintain data models and schemas optimised for specific use cases. Select the appropriate data'
+  - tag: warehousing_and_lakehouse
+    evidence: You’ll work with a modern Azure data stack, including Databricks, Synapse, Data Factory, and Data Lake technologies, using tools like Azure DevOps to support
+  - tag: quality_and_reliability
+    evidence: '- Ensuring Data Quality & Accuracy Through Testing & Validation: Test and verify data at different phases of the data pipeline, from extraction through to'
+  - tag: governance_and_security
+    evidence: '- Ensuring Data Security & Privacy Prerequisites Are Followed: Ensure that data streamed and processed on Azure confirms with applicable data security and'
+  - tag: migration
+    evidence: In this role, you’ll design and build new data services, lead migrations of existing solutions, and ensure the ongoing performance and enhancement of live data
+  duties:
+  - action: design
+    object: Azure data storage solutions and schemas
+    evidence: '- Designing & Implementing Data Storage Solutions on Azure: Select Azure data storage services appropriately and design data storage schemas, ensuring they are'
+  - action: build
+    object: data integration and processing pipelines
+    evidence: '- Building and Maintaining Data Pipelines for Data Integration and Processing: Build and maintain data pipelines for data movement and process orchestration.'
+  - action: collect
+    object: data from various sources into Azure storage
+    evidence: Collect data from various sources, transform data into a practical format and load it into appropriate data storage solutions on Azure using tools such as Azure
+  - action: test
+    object: data quality across pipeline phases
+    evidence: '- Ensuring Data Quality & Accuracy Through Testing & Validation: Test and verify data at different phases of the data pipeline, from extraction through to'
+  - action: optimise
+    object: data processing performance via tuning and monitoring
+    evidence: '- Optimising Data Processing Performance Through Tuning & Monitoring: Ensure data processing is efficient and scalable by tuning the data pipeline and'
+  - action: develop
+    object: data models and schemas
+    evidence: '- Developing & Maintaining Data Models & Schemas: Develop and maintain data models and schemas optimised for specific use cases. Select the appropriate data'
+  - action: provide
+    object: data for analytics and reporting teams
+    evidence: '- Collaborating With Other Teams to Provide Data for Analytics & Reporting: Work closely with other teams to provide data they need to perform their job'
+  - action: ensure
+    object: data security and privacy compliance (GDPR)
+    evidence: '- Ensuring Data Security & Privacy Prerequisites Are Followed: Ensure that data streamed and processed on Azure confirms with applicable data security and'
+  - action: analyse
+    object: very large datasets
+    evidence: '- Working with Large Datasets & Performing Data Analysis: Work with large datasets of hundreds of millions and billions of rows of data and perform data'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proven experience in Python programming for data engineering and analytics'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL, including the Microsoft T-SQL dialect'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of data integration and processing frameworks, such as Azure Databricks and Azure Data Factory'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: You’ll work with a modern Azure data stack, including Databricks, Synapse, Data Factory, and Data Lake technologies, using tools like Azure DevOps to support
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of data integration and processing frameworks, such as Azure Databricks and Azure Data Factory'
+      alternative_group: alt2
+    - context: team_stack
+      evidence: You’ll work with a modern Azure data stack, including Databricks, Synapse, Data Factory, and Data Lake technologies, using tools like Azure DevOps to support
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Azure data storage solutions'
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: You’ll work with a modern Azure data stack, including Databricks, Synapse, Data Factory, and Data Lake technologies, using tools like Azure DevOps to support
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: You’ll work with a modern Azure data stack, including Databricks, Synapse, Data Factory, and Data Lake technologies, using tools like Azure DevOps to support
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modelling concepts and schema design best practices'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL, including the Microsoft T-SQL dialect'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12247818'
+  url: https://builtin.com/job/azure-data-engineer/12247818
+  scraped_date: '2026-12-05'
+  raw_file: 12247818_Livestock_Information_Azure_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:54:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e05c9e32a05fbe4049e9fc2d8f38b5dc419673f176da5d26efd57b68af4e1f4e
+  extracted_at: '2026-12-05T13:10:45Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

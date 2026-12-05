@@ -1,0 +1,153 @@
+company:
+  name: Tokio Marine
+  focus: specialty insurance underwriting and risk management
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - To work as the Data Engineer embedded within the Underwriting Performance (UWP) product team, designing, building and supporting high-quality data pipelines and
+  - · Independently deliver production-ready data products and dbt models that meet DD&E design and engineering standards
+  - · Design, develop and maintain data pipelines ingesting data from internal and external sources into Snowflake
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines and dbt data products for underwriting performance analytics
+  consumer: underwriting performance product team, underwriters, actuarial and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: · Design, develop and maintain data pipelines ingesting data from internal and external sources into Snowflake
+  - tag: modeling_and_metrics
+    evidence: · Build, test and document data models and data products using dbt Cloud, in line with TMHCC data standards and Medallion Architecture principles
+  - tag: warehousing_and_lakehouse
+    evidence: data products on TMHCC’s Snowflake data platform. The role is seconded to UWP day to day while remaining part of the Data Design & Engineering (DD&E) function,
+  - tag: quality_and_reliability
+    evidence: · Ensure data quality through the implementation of tests, validations and monitoring
+  - tag: governance_and_security
+    evidence: · Adhere to data security, governance and regulatory requirements at all times
+  duties:
+  - action: build and maintain
+    object: ingestion pipelines into Snowflake
+    evidence: · Design, develop and maintain data pipelines ingesting data from internal and external sources into Snowflake
+  - action: develop
+    object: data models and data products in dbt Cloud
+    evidence: · Build, test and document data models and data products using dbt Cloud, in line with TMHCC data standards and Medallion Architecture principles
+  - action: shape
+    object: business data requirements with stakeholders
+    evidence: · Work closely with the UWP product team, underwriters, actuarial, operations and other business stakeholders to understand product priorities and shape data
+  - action: ensure
+    object: data quality via tests and monitoring
+    evidence: · Ensure data quality through the implementation of tests, validations and monitoring
+  - action: support
+    object: reliability of production pipelines
+    evidence: · Support the operation and reliability of production data pipelines, including investigating and resolving data issues
+  - action: contribute to
+    object: version control, CI/CD and code reviews
+    evidence: · Contribute to version control, CI/CD pipelines and peer code reviews, with attention to Snowflake performance and cost
+  - action: maintain
+    object: technical documentation
+    evidence: · Maintain clear technical documentation for data models, pipelines and processes
+  - action: adhere to
+    object: data security and governance requirements
+    evidence: · Adhere to data security, governance and regulatory requirements at all times
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: · Strong practical experience building production data pipelines and models on Snowflake
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: · Commercial experience with dbt Cloud, including models, tests, macros, incremental strategies, snapshots, environments and jobs
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '· Strong data engineering fundamentals: advanced SQL, dimensional modelling, handling of slowly changing data, and layered architectures such as Medallion'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '· Strong data engineering fundamentals: advanced SQL, dimensional modelling, handling of slowly changing data, and layered architectures such as Medallion'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: · Experience using Git, pull requests, code reviews and CI/CD for data
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: · Experience using Git, pull requests, code reviews and CI/CD for data
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: · Sound understanding of data quality, testing and data governance principles
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: · Sound understanding of data quality, testing and data governance principles
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: · Experience supporting analytics or BI tools (e.g. Power BI, Tableau, Looker)
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: · Experience supporting analytics or BI tools (e.g. Power BI, Tableau, Looker)
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: · Experience supporting analytics or BI tools (e.g. Power BI, Tableau, Looker)
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12030882'
+  url: https://builtin.com/job/data-engineer/12030882
+  scraped_date: '2026-12-05'
+  raw_file: 12030882_Tokio_Marine_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T14:06:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8411590d863e9fbf864d764545ca9e2f2849b96690b10b83fd2c953f9c6f9962
+  extracted_at: '2026-12-05T13:04:44Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

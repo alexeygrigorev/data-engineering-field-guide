@@ -1,0 +1,164 @@
+company:
+  name: Backblaze
+  focus: Object storage cloud services for businesses and developers
+position:
+  title: Senior Software Engineer - Data Infrastructure
+  role_type: other
+  role_evidence:
+  - You will work on our data infrastructure platform which supports the B2 Object Storage and Computer Backup products, responsible for the data infrastructure
+  - '- Design and build automation frameworks that let other engineers provision, configure, and repair fleet infrastructure themselves'
+  - '- Design and extend the observability stack (metrics, logs, traces, alerts) that tells us whether the storage platform is healthy and where it is degrading'
+  - '- Build system health tooling that detects failing hardware, drifting configuration, and capacity risk before they turn into incidents'
+  family: null
+  support_activity: null
+  primary_output: Automation frameworks and observability tooling for a storage fleet
+  consumer: internal engineers, engineering and leadership
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Design and extend the observability stack (metrics, logs, traces, alerts) that tells us whether the storage platform is healthy and where it is degrading'
+  - tag: ai_assisted_coding
+    evidence: '- Professional experience incorporating AI-assisted development tools (Gemini, Cursor, Claude Code, or similar)'
+  duties:
+  - action: build
+    object: self-service fleet automation frameworks
+    evidence: '- Design and build automation frameworks that let other engineers provision, configure, and repair fleet infrastructure themselves'
+  - action: design
+    object: observability stack
+    evidence: '- Design and extend the observability stack (metrics, logs, traces, alerts) that tells us whether the storage platform is healthy and where it is degrading'
+  - action: build
+    object: fleet health dashboards and reporting
+    evidence: '- Build reporting, dashboards, and visualizations that give engineering and leadership a clear view into fleet health, capacity, and operational trends'
+  - action: build
+    object: system health and failure detection tooling
+    evidence: '- Build system health tooling that detects failing hardware, drifting configuration, and capacity risk before they turn into incidents'
+  - action: lead
+    object: cross-service technical design discussions
+    evidence: '- Lead technical design discussions and produce clear design documents for changes that span multiple services and teams'
+  - action: drive
+    object: large feature rollouts including migrations
+    evidence: '- Drive the implementation of large features from design through rollout, including the migration and backfill work that real systems require'
+  - action: reduce
+    object: on-call toil via automation
+    evidence: '- Partner with the on-call rotation to turn recurring toil and incident findings into automation and better signal'
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Proficiency in Java'
+      alternative_group: null
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+      alternative_group: alt1
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+      alternative_group: alt1
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of an observability stack (Prometheus, Grafana, OpenTelemetry, ELK, Datadog, or equivalent), including instrumenting a service and designing'
+      alternative_group: alt2
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of an observability stack (Prometheus, Grafana, OpenTelemetry, ELK, Datadog, or equivalent), including instrumenting a service and designing'
+      alternative_group: alt2
+  - name: OpenTelemetry
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of an observability stack (Prometheus, Grafana, OpenTelemetry, ELK, Datadog, or equivalent), including instrumenting a service and designing'
+      alternative_group: alt2
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of an observability stack (Prometheus, Grafana, OpenTelemetry, ELK, Datadog, or equivalent), including instrumenting a service and designing'
+      alternative_group: alt2
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong Linux fundamentals and comfort operating in a bare-metal or hybrid environment rather than a fully managed cloud'
+      alternative_group: null
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with configuration management or infrastructure-as-code tooling (Ansible, Salt, Puppet, Chef, Terraform)'
+      alternative_group: alt3
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with configuration management or infrastructure-as-code tooling (Ansible, Salt, Puppet, Chef, Terraform)'
+      alternative_group: alt3
+  - name: PromQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with time-series databases and query languages such as PromQL'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer - Data Infrastructure
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of backend development in an enterprise environment, working in an object-oriented or systems language (Java, Rust, C++, C#, Go, or similar)'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11761170'
+  url: https://builtin.com/job/senior-software-engineer-data-infrastructure/11761170
+  scraped_date: '2026-12-05'
+  raw_file: 11761170_Backblaze_Senior_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-20'
+  valid_through: '2026-11-19T01:28:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: be3caeb9127329e5936bfb4be8b563ee36d37a37d41f9fa0be89c3a7f277f572
+  extracted_at: '2026-12-05T12:59:42Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

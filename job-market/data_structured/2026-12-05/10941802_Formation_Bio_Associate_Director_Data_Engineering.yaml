@@ -1,0 +1,192 @@
+company:
+  name: Formation Bio
+  focus: AI-driven pharmaceutical company accelerating drug development and clinical trials
+position:
+  title: Associate Director, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - you're accountable for the pipelines, warehouse, and data products they build
+  - you will lead a team of data engineers and evolve an established data platform
+  - Oversee the architecture and maintenance of the data platform, including ingestion from clinical, operational, and third-party vendor sources
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platform with pipelines, warehouse, and governed data products
+  consumer: Data Science, Analytics, Clinical Operations, Biostatistics, Business Development
+  tags:
+  - tag: ingestion_and_integration
+    evidence: including ingestion from clinical, operational, and third-party vendor sources
+  - tag: warehousing_and_lakehouse
+    evidence: orchestration, transformation, and the Snowflake warehouse
+  - tag: quality_and_reliability
+    evidence: maintains strong data quality, observability, lineage, and documentation practices
+  - tag: governance_and_security
+    evidence: Own data governance practices for regulated and sensitive data, including access controls, auditability
+  - tag: ai_ml_data
+    evidence: advanced analytics and ML use cases
+  - tag: ai_assisted_coding
+    evidence: modern AI tools, including agentic coding systems, can do as a core part of how the team builds pipelines
+  - tag: modeling_and_metrics
+    evidence: design and delivery of pipelines and data models that support operational reporting
+  duties:
+  - action: manage and develop
+    object: team of data engineers
+    evidence: Hire, coach, and develop a team of data engineers, including setting goals, delivering feedback, and managing performance.
+  - action: set
+    object: data engineering technical direction and roadmap
+    evidence: Set the technical direction and roadmap for data engineering, prioritizing work across data quality, governance, scalability
+  - action: oversee
+    object: data platform architecture and maintenance
+    evidence: Oversee the architecture and maintenance of the data platform, including ingestion from clinical, operational, and third-party vendor sources
+  - action: partner on
+    object: pipelines and data models for stakeholders
+    evidence: 'Partner with key stakeholders such as: Data Science, Analytics, Clinical Operations, Data Managers, and Business Development on the design and delivery of pipelines and data models'
+  - action: ensure
+    object: data quality, observability, and lineage practices
+    evidence: Ensure the team establishes and maintains strong data quality, observability, lineage, and documentation practices
+  - action: own
+    object: data governance for regulated data
+    evidence: Own data governance practices for regulated and sensitive data, including access controls, auditability, and traceability
+  - action: own
+    object: data platform incident support rotation
+    evidence: Own the team's support rotation coverage for data platform incidents, including staffing, escalation paths, and incident retrospectives.
+  - action: review
+    object: requirements and design documents
+    evidence: Review and provide feedback on requirements and design documents for new data products and pipelines
+  - action: drive
+    object: data engineering knowledge sharing and training
+    evidence: Drive knowledge sharing, training, and mentoring on data engineering fundamentals and modern data tooling
+  - action: manage
+    object: team budgeting and resourcing
+    evidence: Manage team budgeting, resourcing, and reporting for data engineering initiatives.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: orchestration, transformation, and the Snowflake warehouse
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestration (e.g. Dagster or Airflow)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: orchestration (e.g. Dagster or Airflow)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: transformation (e.g. dbt)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: alt2
+  - name: OpenTofu
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python, SQL, Docker, GitHub, and Terraform/OpenTofu
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Working knowledge of data governance, access control, and auditability practices
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience overseeing data quality frameworks, testing, and observability tooling
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience overseeing data quality frameworks, testing, and observability tooling
+      alternative_group: null
+  - name: AI coding tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Skilled at directing a team that uses AI tools, including LLMs and agentic coding systems
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: Associate Director, Data Engineering
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of total experience across hands-on data engineering and people management
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: including 3+ years directly managing Data Engineers, Analytics Engineers, or similar
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '10941802'
+  url: https://builtin.com/job/associate-director-data-engineering/10941802
+  scraped_date: '2026-12-05'
+  raw_file: 10941802_Formation_Bio_Associate_Director_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-31'
+  valid_through: '2026-09-30T22:07:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - Boston, Massachusetts, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 626e18887b9e18f3814dc17bed960db0d79bc6d47c79ba84f8c30fba3dd4f3e2
+  extracted_at: '2026-12-05T12:42:25Z'
+  attempts: 2

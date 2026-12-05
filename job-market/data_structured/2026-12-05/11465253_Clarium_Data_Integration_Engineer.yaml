@@ -1,0 +1,172 @@
+company:
+  name: Clarium
+  focus: AI-powered healthcare supply chain platform for hospitals
+position:
+  title: Data Integration Engineer
+  role_type: data_engineering
+  role_evidence:
+  - with customers to understand their systems and bring integrations into production, designing reliable ingestion and transformation workflows along the way.
+  - Design, build, and own production data pipelines that ingest and transform data from customer ERP, supply chain, and operational systems into Clarium's platform
+  - Build reusable connectors and integration patterns that reduce onboarding time for future customers
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Production customer data integrations feeding Clarium's platform
+  consumer: Hospital customers and internal product/engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and own production data pipelines that ingest and transform data from customer ERP, supply chain, and operational systems into Clarium's platform
+  - tag: client_implementation
+    evidence: Lead technical discovery sessions with hospital IT and supply chain teams to understand source systems, data structures, and integration requirements
+  - tag: quality_and_reliability
+    evidence: Troubleshoot integration failures in live customer environments from schema mismatches to authentication issues to upstream data quality problems
+  - tag: ai_ml_data
+    evidence: You'll partner closely with data engineers and product managers to iterate on the customer data feeds that power end-user features, ensure integrations are
+  duties:
+  - action: lead
+    object: technical discovery with customer IT teams
+    evidence: Lead technical discovery sessions with hospital IT and supply chain teams to understand source systems, data structures, and integration requirements
+  - action: build
+    object: production ingestion pipelines from customer systems
+    evidence: Design, build, and own production data pipelines that ingest and transform data from customer ERP, supply chain, and operational systems into Clarium's platform
+  - action: troubleshoot
+    object: integration failures in live environments
+    evidence: Troubleshoot integration failures in live customer environments from schema mismatches to authentication issues to upstream data quality problems
+  - action: build
+    object: reusable connectors and integration patterns
+    evidence: Build reusable connectors and integration patterns that reduce onboarding time for future customers
+  - action: partner
+    object: with product on platform improvements
+    evidence: Partner with product and engineering to translate field learnings into platform improvements
+  - action: document
+    object: integration runbooks
+    evidence: Maintain clear documentation and runbooks so integrations are supportable at scale
+  - action: communicate
+    object: integration status and timelines to stakeholders
+    evidence: Communicate integration status, risks, and timelines clearly to both technical and non-technical stakeholders
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills; you write production code, not just scripts
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills; you write production code, not just scripts
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with REST APIs, webhooks, SFTP, or similar data exchange patterns
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Need to Know: Python · SQL · REST APIs · ETL / Data Pipelines · AWS or equivalent cloud'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Need to Know: Python · SQL · REST APIs · ETL / Data Pipelines · AWS or equivalent cloud'
+      alternative_group: alt1
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: Epic
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: Cerner
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: Workday
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: Oracle
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with healthcare data standards (HL7, FHIR) or EHR/ERP systems (Epic, Cerner, Workday, Oracle, Infor)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: HL7 · FHIR · Epic · Cerner · Workday · Oracle · Airflow · dbt · Snowflake'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: HL7 · FHIR · Epic · Cerner · Workday · Oracle · Airflow · dbt · Snowflake'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: HL7 · FHIR · Epic · Cerner · Workday · Oracle · Airflow · dbt · Snowflake'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of professional software engineering experience
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11465253'
+  url: https://builtin.com/job/data-integration-engineer/11465253
+  scraped_date: '2026-12-05'
+  raw_file: 11465253_Clarium_Data_Integration_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T16:33:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6a4cd198345e3337463301a90baceee9c3bd8d496ed1ac40d8ef27fba0b975df
+  extracted_at: '2026-12-05T12:54:57Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

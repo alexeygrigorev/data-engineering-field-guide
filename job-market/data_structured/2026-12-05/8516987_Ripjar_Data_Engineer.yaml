@@ -1,0 +1,239 @@
+company:
+  name: Ripjar
+  focus: AI software for detecting and investigating financial crime
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Engineer distributed ingestion services that reliably pull data from diverse sources
+  - Build high-throughput processing components (batch and/or near-real-time)
+  - whose prime responsibility is the development and operation of the Data Collection Hub
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A data ingestion and processing platform feeding downstream systems
+  consumer: downstream products and teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Engineer distributed ingestion services that reliably pull data from diverse sources
+  - tag: quality_and_reliability
+    evidence: Improve platform reliability by hardening pipelines against partial failures, retries, rate limits, data drift
+  - tag: streaming
+    evidence: Build high-throughput processing components (batch and/or near-real-time)
+  - tag: governance_and_security
+    evidence: Design and evolve data contracts (schemas, validation rules, versioning, backward compatibility)
+  - tag: operational_data_serving
+    evidence: distributes it to multiple downstream systems
+  duties:
+  - action: build
+    object: distributed ingestion services
+    evidence: Engineer distributed ingestion services that reliably pull data from diverse sources, handle messy real-world edge cases
+  - action: build
+    object: batch and near-real-time processing components
+    evidence: Build high-throughput processing components (batch and/or near-real-time) with a focus on performance, scalability, and predictable cost
+  - action: design
+    object: data contracts and schemas
+    evidence: Design and evolve data contracts (schemas, validation rules, versioning, backward compatibility)
+  - action: own
+    object: production code quality and observability
+    evidence: 'Own production quality: write maintainable code, strong unit/integration tests, and add the observability you need'
+  - action: improve
+    object: pipeline reliability
+    evidence: Improve platform reliability by hardening pipelines against partial failures, retries, rate limits, data drift
+  - action: contribute
+    object: CI/CD and developer experience
+    evidence: 'Contribute to CI/CD and developer experience: faster builds, better test signal, safer releases'
+  - action: participate
+    object: design and code reviews
+    evidence: Participate in design reviews, code reviews, incident retrospectives, and iterative delivery
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Predominantly Python and Node.js'
+      alternative_group: null
+    - context: preferred
+      evidence: Fluency in at least one programming language (Python/Node.js a plus)
+      alternative_group: alt1
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Predominantly Python and Node.js'
+      alternative_group: null
+    - context: preferred
+      evidence: Fluency in at least one programming language (Python/Node.js a plus)
+      alternative_group: alt1
+  - name: HDFS
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Distributed/data platforms: HDFS, HBase, Spark'
+      alternative_group: null
+    - context: preferred
+      evidence: Hadoop ecosystem exposure (HDFS/HBase)
+      alternative_group: null
+  - name: HBase
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Distributed/data platforms: HDFS, HBase, Spark'
+      alternative_group: null
+    - context: preferred
+      evidence: Hadoop ecosystem exposure (HDFS/HBase)
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'Distributed/data platforms: HDFS, HBase, Spark'
+      alternative_group: null
+    - context: preferred
+      evidence: Spark/PySpark experience
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: plus increasing use of Kubernetes and cloud services
+      alternative_group: null
+    - context: preferred
+      evidence: Kubernetes and infrastructure-as-code
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Storage/search: MongoDB, OpenSearch'
+      alternative_group: null
+    - context: preferred
+      evidence: Search/indexing (OpenSearch, MongoDB)
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Storage/search: MongoDB, OpenSearch'
+      alternative_group: null
+    - context: preferred
+      evidence: Search/indexing (OpenSearch, MongoDB)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Orchestration: Airflow, Dagster, NiFi'
+      alternative_group: null
+    - context: preferred
+      evidence: Workflow orchestration (Airflow/Dagster/NiFi)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Orchestration: Airflow, Dagster, NiFi'
+      alternative_group: null
+    - context: preferred
+      evidence: Workflow orchestration (Airflow/Dagster/NiFi)
+      alternative_group: alt2
+  - name: NiFi
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Orchestration: Airflow, Dagster, NiFi'
+      alternative_group: null
+    - context: preferred
+      evidence: Workflow orchestration (Airflow/Dagster/NiFi)
+      alternative_group: alt2
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Tooling: GitHub, GitHub Actions, Rundeck, Jira, Confluence'
+      alternative_group: null
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Deployment/config: Ansible (physical), Terraform / Argo CD / Helm (Kubernetes)'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Terraform / Argo CD / Helm (Kubernetes)
+      alternative_group: null
+  - name: Argo CD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Terraform / Argo CD / Helm (Kubernetes)
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Terraform / Argo CD / Helm (Kubernetes)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Contribute to CI/CD and developer experience
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Strong fundamentals: data structures, testing, version control, Linux basics'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Spark/PySpark experience
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 2+ years building and operating production software systems
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: Degree in Computer Science or numerical degree
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '8516987'
+  url: https://builtin.com/job/data-engineer/8516987
+  scraped_date: '2026-12-05'
+  raw_file: 8516987_Ripjar_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:17:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Bristol, England, GBR
+  - London, England, GBR
+  - Cheltenham, England, GBR
+  - Manchester, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 824a1babb14efe68af68b0b1acf45fbb7544e1912678cac18e9b845de6e360a0
+  extracted_at: '2026-12-05T12:18:26Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

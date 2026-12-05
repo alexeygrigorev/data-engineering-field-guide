@@ -1,0 +1,221 @@
+company:
+  name: GlassDollar
+  focus: Company data platform for corporate innovation and startup partnerships
+position:
+  title: Senior Data Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - 'TL;DRYou build and run the pipelines behind GlassDollar''s company data: ingestion, scraping, enrichment, entity resolution, LLM extraction and signal detection'
+  - '- Ingestion and pipelines: vendor feeds, APIs and scraping jobs – scheduled, idempotent, monitored, with backfills and alerts when a feed stops or drifts.'
+  - You join sprint planning and review, triage data errors reported by users and agents, and take datapoints from prototype to production yourself.What you'll
+  - duplicates slip through, and some signals users ask for, like headcount changes, have no reliable live source. Making this robust, observable and fast is the
+  family: data_delivery
+  support_activity: null
+  primary_output: Company data pipelines delivering enriched, deduplicated, monitored company records
+  consumer: internal product users, AI agents, API/MCP partners, marketing
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Ingestion and pipelines: vendor feeds, APIs and scraping jobs – scheduled, idempotent, monitored, with backfills and alerts when a feed stops or drifts.'
+  - tag: modeling_and_metrics
+    evidence: '- Schema and data model: the Postgres schema and data dictionary as the source of truth, including migrations and the Hasura layer on top.'
+  - tag: quality_and_reliability
+    evidence: '- Data quality and observability: automated tests and metrics for coverage, accuracy, freshness and completeness.'
+  - tag: ai_ml_data
+    evidence: '- LLM extraction and classification: pipelines that turn unstructured sources into structured records, evaluated on labelled samples and tuned for cost per'
+  - tag: streaming
+    evidence: '- Signals: funding, acquisitions, shutdowns, case studies and headcount as event pipelines with change detection and correct event dates.'
+  duties:
+  - action: build and run
+    object: ingestion, vendor feed and scraping pipelines
+    evidence: '- Ingestion and pipelines: vendor feeds, APIs and scraping jobs – scheduled, idempotent, monitored, with backfills and alerts when a feed stops or drifts.'
+  - action: own
+    object: Postgres schema, data dictionary and migrations
+    evidence: '- Schema and data model: the Postgres schema and data dictionary as the source of truth, including migrations and the Hasura layer on top.'
+  - action: implement
+    object: entity resolution and deduplication
+    evidence: '- Entity resolution: matching and deduplicating companies across sources, with measurable precision and recall.'
+  - action: build
+    object: LLM extraction and classification pipelines
+    evidence: '- LLM extraction and classification: pipelines that turn unstructured sources into structured records, evaluated on labelled samples and tuned for cost per'
+  - action: create
+    object: event/signal pipelines with change detection
+    evidence: '- Signals: funding, acquisitions, shutdowns, case studies and headcount as event pipelines with change detection and correct event dates.'
+  - action: ensure
+    object: data quality tests and observability metrics
+    evidence: '- Data quality and observability: automated tests and metrics for coverage, accuracy, freshness and completeness.'
+  - action: evaluate
+    object: data vendors and sources for quality and cost
+    evidence: '- Data sources: you test vendors, APIs and scraping partners on real samples and give a clear recommendation on quality and cost per datapoint.'
+  - action: triage
+    object: data errors reported by users and agents
+    evidence: You join sprint planning and review, triage data errors reported by users and agents, and take datapoints from prototype to production yourself.What you'll
+  - action: document
+    object: data platform architecture and runbooks
+    evidence: '- Document the data platform: architecture, runbooks and on-call handover.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Fluent Python: scrapers and enrichment services (requests or Playwright, pandas or polars), tested and production-ready.'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: Postgres, Hasura, Python, PostHog and LLM APIs.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL on a production Postgres database: schema design, migrations, indexing and query performance.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL on a production Postgres database: schema design, migrations, indexing and query performance.'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: Postgres, Hasura, Python, PostHog and LLM APIs.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- You''ve built and run production data pipelines end to end: orchestration (e.g. Airflow, Dagster or Prefect), monitoring, alerting and backfills.'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- You''ve built and run production data pipelines end to end: orchestration (e.g. Airflow, Dagster or Prefect), monitoring, alerting and backfills.'
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- You''ve built and run production data pipelines end to end: orchestration (e.g. Airflow, Dagster or Prefect), monitoring, alerting and backfills.'
+      alternative_group: alt1
+  - name: pandas
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Fluent Python: scrapers and enrichment services (requests or Playwright, pandas or polars), tested and production-ready.'
+      alternative_group: alt2
+  - name: polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Fluent Python: scrapers and enrichment services (requests or Playwright, pandas or polars), tested and production-ready.'
+      alternative_group: alt2
+  - name: Playwright
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Fluent Python: scrapers and enrichment services (requests or Playwright, pandas or polars), tested and production-ready.'
+      alternative_group: null
+  - name: LLM APIs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on with LLMs for extraction and classification, measured on a labelled sample, with an eye on cost and latency.'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: Postgres, Hasura, Python, PostHog and LLM APIs.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- dbt, Docker and a major cloud (AWS or GCP); infrastructure as code.'
+      alternative_group: null
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality testing (e.g. dbt tests, Great Expectations or your own checks).'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- dbt, Docker and a major cloud (AWS or GCP); infrastructure as code.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- dbt, Docker and a major cloud (AWS or GCP); infrastructure as code.'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- dbt, Docker and a major cloud (AWS or GCP); infrastructure as code.'
+      alternative_group: alt3
+  - name: Hasura
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- GraphQL / Hasura.'
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Stack: Postgres, Hasura, Python, PostHog and LLM APIs.'
+      alternative_group: null
+  - name: GraphQL
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- GraphQL / Hasura.'
+      alternative_group: null
+  - name: PostHog
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Stack: Postgres, Hasura, Python, PostHog and LLM APIs.'
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of GDPR for company and people data.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (m/f/d)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in data engineering (or backend engineering with a data focus), ideally with company, market or B2B data at a data business, marketplace or SaaS'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12623530'
+  url: https://builtin.com/job/senior-data-engineer-m-f-d/12623530
+  scraped_date: '2026-12-05'
+  raw_file: 12623530_GlassDollar_Senior_Data_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T03:53:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e3bf1b4f3ad3304632f69d4e1412405ecd54c2c8ec16e91954bc1841533940d6
+  extracted_at: '2026-12-05T13:20:20Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,279 @@
+company:
+  name: Climavision
+  focus: weather radar network and weather prediction modeling company
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are hiring a Data Platform Engineer to build and improve that platform. You will own features from start to finish, work alongside experienced engineers, and
+  - '- Build and maintain the services that ingest, transform, store, and serve weather data, including radar data, station observations, model output, and derived'
+  - '- Deliver features end-to-end, including design within your assigned components, implementation, testing, and release.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platform services delivering weather data to customers and internal teams
+  consumer: customers and internal teams relying on weather data
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain the services that ingest, transform, store, and serve weather data, including radar data, station observations, model output, and derived'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg'
+  - tag: modeling_and_metrics
+    evidence: '- Design and implement data models optimized for the storage, processing, and retrieval of time series data.'
+  - tag: quality_and_reliability
+    evidence: '- Add logging, metrics, quality control, and alerting so pipeline failures and delays and data quality problems are caught early and troubleshoot and fix issues'
+  - tag: operational_data_serving
+    evidence: '- Build data access for gridded, radar, observation and time-series data, enabling users to retrieve time series at specific locations or subsets without'
+  duties:
+  - action: develop
+    object: backend services and APIs
+    evidence: '- Develop and maintain backend services, APIs, and data platform components in C# / .NET and Python.'
+  - action: build
+    object: data lakes
+    evidence: '- Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg'
+  - action: design
+    object: time series data models
+    evidence: '- Design and implement data models optimized for the storage, processing, and retrieval of time series data.'
+  - action: build
+    object: weather data ingestion and serving services
+    evidence: '- Build and maintain the services that ingest, transform, store, and serve weather data, including radar data, station observations, model output, and derived'
+  - action: write
+    object: SQL and data models in PostgreSQL
+    evidence: '- Write and tune SQL and data models in PostgreSQL / PostGIS for query performance and storage efficiency.'
+  - action: build
+    object: data access for gridded and time-series data
+    evidence: '- Build data access for gridded, radar, observation and time-series data, enabling users to retrieve time series at specific locations or subsets without'
+  - action: deliver
+    object: features end-to-end
+    evidence: '- Deliver features end-to-end, including design within your assigned components, implementation, testing, and release.'
+  - action: add
+    object: logging, metrics, and alerting
+    evidence: '- Add logging, metrics, quality control, and alerting so pipeline failures and delays and data quality problems are caught early and troubleshoot and fix issues'
+  - action: write
+    object: unit and integration tests
+    evidence: '- Write unit and integration tests and take part in code reviews.'
+  skills:
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in C#/.NET as well as some experience with Python, and willingness to work in both.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in C#/.NET as well as some experience with Python, and willingness to work in both.'
+      alternative_group: null
+  - name: .NET
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency in C#/.NET as well as some experience with Python, and willingness to work in both.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg'
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL and relational databases. PostgreSQL preferred.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with SQL and relational databases. PostgreSQL preferred.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Orchestration tools (Airflow, Dagster, Temporal or similiar)'
+      alternative_group: alt2
+    - context: preferred
+      evidence: '- Experience running scheduled pipelines with Airflow or a similar orchestrator.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Orchestration tools (Airflow, Dagster, Temporal or similiar)'
+      alternative_group: alt2
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Orchestration tools (Airflow, Dagster, Temporal or similiar)'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Docker and exposure to Kubernetes.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Docker and exposure to Kubernetes.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with SDLC practices including CI/CD and testing frameworks.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with Git and GitHub.'
+      alternative_group: null
+  - name: GitHub
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with Git and GitHub.'
+      alternative_group: null
+  - name: PostGIS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with PostGIS or other geospatial data.'
+      alternative_group: null
+  - name: RabbitMQ
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with RabbitMQ, NATS, or other message brokers.'
+      alternative_group: alt3
+  - name: NATS
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with RabbitMQ, NATS, or other message brokers.'
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Microsoft Azure.'
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GitHub Actions and Octopus Deploy.'
+      alternative_group: null
+  - name: Octopus Deploy
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GitHub Actions and Octopus Deploy.'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with observability tools such as Datadog, Prometheus, or Grafana.'
+      alternative_group: alt4
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with observability tools such as Datadog, Prometheus, or Grafana.'
+      alternative_group: alt4
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with observability tools such as Datadog, Prometheus, or Grafana.'
+      alternative_group: alt4
+  - name: NetCDF
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with weather or scientific data formats such as NetCDF, GRIB2, or Zarr, and Python libraries such as xarray, including weather model output (e.g.,'
+      alternative_group: alt5
+  - name: GRIB2
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with weather or scientific data formats such as NetCDF, GRIB2, or Zarr, and Python libraries such as xarray, including weather model output (e.g.,'
+      alternative_group: alt5
+  - name: Zarr
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with weather or scientific data formats such as NetCDF, GRIB2, or Zarr, and Python libraries such as xarray, including weather model output (e.g.,'
+      alternative_group: alt5
+  - name: xarray
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with weather or scientific data formats such as NetCDF, GRIB2, or Zarr, and Python libraries such as xarray, including weather model output (e.g.,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Add logging, metrics, quality control, and alerting so pipeline failures and delays and data quality problems are caught early and troubleshoot and fix issues'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2 to 5 years of professional software development experience.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12856806'
+  url: https://builtin.com/job/data-platform-engineer/12856806
+  scraped_date: '2026-12-05'
+  raw_file: 12856806_Climavision_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T17:52:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5d1487e800eca2ef9126d39f5fb0665245af2052058fa6e7d8032c0c8b9b7c3f
+  extracted_at: '2026-12-05T13:22:39Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

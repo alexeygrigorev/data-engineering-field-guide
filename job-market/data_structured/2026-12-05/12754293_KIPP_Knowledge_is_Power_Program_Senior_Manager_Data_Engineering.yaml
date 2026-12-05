@@ -1,0 +1,192 @@
+company:
+  name: KIPP (Knowledge is Power Program)
+  focus: nonprofit supporting a national network of public charter schools
+position:
+  title: Senior Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - This role is responsible for creating, managing, and optimizing data engineering pipelines, managing data platform operations, and partnering closely with
+  - data platform and solutions delivery (including, but not limited to, ETL/Extract-Transform-Load, pipelines, data models, and monitoring controls) and leads
+  - Own and drive the end-to-end delivery of data architecture and pipeline solutions, including holistic planning, requirements-gathering, design, build, and
+  - Manage and continuously improve data architecture and pipelines, establishing clear monitoring standards and operational controls.
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines, semantic layer, and data platform operations
+  consumer: business, analytics, and regional teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: data platform and solutions delivery (including, but not limited to, ETL/Extract-Transform-Load, pipelines, data models, and monitoring controls) and leads
+  - tag: modeling_and_metrics
+    evidence: testing strategy per assessed business needs. Design and evolve the semantic layer to be the well-governed single source of truth for business intelligence and
+  - tag: warehousing_and_lakehouse
+    evidence: Experience with SQL-based data platforms (such as SQL Server) and modern cloud-based data warehouse/lakehouse platforms, such as Fabric/OneLake, Snowflake, or
+  - tag: quality_and_reliability
+    evidence: Design and operationalize data quality framework to ensure trust and consistency in data, with proactive monitoring, alerting, root cause analysis (including
+  - tag: ai_ml_data
+    evidence: Establish foundational capabilities for MLOps (Machine Learning Operations), Machine Learning, and feature engineering along with ML/AI platform integration as
+  duties:
+  - action: own
+    object: data architecture and pipeline delivery
+    evidence: Own and drive the end-to-end delivery of data architecture and pipeline solutions, including holistic planning, requirements-gathering, design, build, and
+  - action: design
+    object: semantic layer for BI
+    evidence: testing strategy per assessed business needs. Design and evolve the semantic layer to be the well-governed single source of truth for business intelligence and
+  - action: lead
+    object: sprint planning and release delivery
+    evidence: Lead sprint planning and operations. Manage sprint execution, release planning and release delivery, ensuring aligned planning, timely outcomes, and resolution
+  - action: operationalize
+    object: data quality framework and monitoring
+    evidence: Design and operationalize data quality framework to ensure trust and consistency in data, with proactive monitoring, alerting, root cause analysis (including
+  - action: establish
+    object: MLOps and feature engineering capabilities
+    evidence: Establish foundational capabilities for MLOps (Machine Learning Operations), Machine Learning, and feature engineering along with ML/AI platform integration as
+  - action: manage
+    object: data platform operations and pipelines
+    evidence: Manage and continuously improve data architecture and pipelines, establishing clear monitoring standards and operational controls.
+  - action: partner
+    object: with stakeholder teams on project plans
+    evidence: Partner closely with stakeholders on the Analytics, Application Development, Data Collection Strategy & Operations, IT Operations, Product Management, and
+  - action: mentor
+    object: data engineers
+    evidence: Manage and develop one or more team members (FTEs or contractors) as needed, providing clear expectations, timely feedback, and coaching to support performance
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Technical Proficiency: Has knowledge and skills in SQL, Spark, Pyspark, on-prem and cloud-based data platform management (SQL Server, Fabric/Snowflake, etc.)'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong technical proficiency in SSIS, Spark, PySpark, and SQL.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong technical proficiency in SSIS, Spark, PySpark, and SQL.
+      alternative_group: null
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with SQL-based data platforms (such as SQL Server) and modern cloud-based data warehouse/lakehouse platforms, such as Fabric/OneLake, Snowflake, or
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with SQL Server and MS Fabric/OneLake preferred.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with SQL-based data platforms (such as SQL Server) and modern cloud-based data warehouse/lakehouse platforms, such as Fabric/OneLake, Snowflake, or
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with SQL-based data platforms (such as SQL Server) and modern cloud-based data warehouse/lakehouse platforms, such as Fabric/OneLake, Snowflake, or
+      alternative_group: alt1
+    - context: preferred
+      evidence: Experience with SQL Server and MS Fabric/OneLake preferred.
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with SQL-based data platforms (such as SQL Server) and modern cloud-based data warehouse/lakehouse platforms, such as Fabric/OneLake, Snowflake, or
+      alternative_group: alt1
+  - name: SSIS
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong technical proficiency in SSIS, Spark, PySpark, and SQL.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: data platform and solutions delivery (including, but not limited to, ETL/Extract-Transform-Load, pipelines, data models, and monitoring controls) and leads
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with version control and CI/CD workflows using Git and platforms, such as Bitbucket, GitHub, and Azure DevOps.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with version control and CI/CD workflows using Git and platforms, such as Bitbucket, GitHub, and Azure DevOps.
+      alternative_group: null
+  - name: Bitbucket
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with version control and CI/CD workflows using Git and platforms, such as Bitbucket, GitHub, and Azure DevOps.
+      alternative_group: alt2
+  - name: GitHub
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with version control and CI/CD workflows using Git and platforms, such as Bitbucket, GitHub, and Azure DevOps.
+      alternative_group: alt2
+  - name: Azure DevOps
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with version control and CI/CD workflows using Git and platforms, such as Bitbucket, GitHub, and Azure DevOps.
+      alternative_group: alt2
+  - name: JIRA
+    group: other
+    mentions:
+    - context: required
+      evidence: Demonstrated experience in managing agile sprint operations, DevOps metrics, and proficiency in JIRA (or similar tool) for project and sprint planning, sprint
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Senior Manager, Data Engineering
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of professional experience in data engineering, infrastructure engineering, or a closely related technical field.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor’s degree in data engineering, computer science, or a related field; Master’s degree preferred.
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12754293'
+  url: https://builtin.com/job/senior-manager-data-engineering/12754293
+  scraped_date: '2026-12-05'
+  raw_file: 12754293_KIPP_Knowledge_is_Power_Program_Senior_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T23:22:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  - Halland County, SWE
+  - Andaman and Nicobar Islands, IND
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 37e449a520a2e9e441a1ca392e87c25f81a3273b446ff06b8ddf7d57d4df1fce
+  extracted_at: '2026-12-05T13:22:39Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

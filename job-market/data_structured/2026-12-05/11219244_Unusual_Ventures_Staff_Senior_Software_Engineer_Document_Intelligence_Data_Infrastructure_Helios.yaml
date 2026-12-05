@@ -1,0 +1,116 @@
+company:
+  name: Unusual Ventures
+  focus: Building government interaction intelligence software for agencies and enterprises
+position:
+  title: Staff/Senior Software Engineer, Document Intelligence & Data Infrastructure (Helios)
+  role_type: data_engineering
+  role_evidence:
+  - Build and operate the acquisition and processing infrastructure that turns global public-sector and open-source data into reliable, searchable intelligence.
+  - This role owns the path from source discovery and collection through normalization, extraction, enrichment, and publication.
+  - Expand Proxi’s ingestion and document-processing platform from source acquisition through downstream publication.
+  family: data_delivery
+  support_activity: null
+  primary_output: Acquisition and document-processing pipelines delivering searchable public-sector intelligence
+  consumer: Organizations using Proxi; downstream systems and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Construct crawling and connector infrastructure required to discover, acquire, and continuously maintain international data sources.
+  - tag: quality_and_reliability
+    evidence: Maintain pipeline reliability, security, observability, and cost efficiency while ensuring corrections propagate through every downstream system.
+  - tag: streaming
+    evidence: Build and operate real-time audio intelligence pipelines for low-latency multilingual transcription
+  - tag: ai_ml_data
+    evidence: Scale the distributed processing environment that supports document conversion, extraction, transcription, enrichment, replay, and backfills.
+  - tag: governance_and_security
+    evidence: Secure handling of untrusted content with rigorous quality evaluation, observability, and cost controls.
+  duties:
+  - action: expand
+    object: ingestion and document-processing platform
+    evidence: Expand Proxi’s ingestion and document-processing platform from source acquisition through downstream publication.
+  - action: build
+    object: crawlers and connectors
+    evidence: Construct crawling and connector infrastructure required to discover, acquire, and continuously maintain international data sources.
+  - action: scale
+    object: distributed processing environment
+    evidence: Scale the distributed processing environment that supports document conversion, extraction, transcription, enrichment, replay, and backfills.
+  - action: establish
+    object: data contracts for normalization
+    evidence: Establish common data contracts that normalize heterogeneous and multilingual sources without discarding their jurisdictional context or provenance.
+  - action: maintain
+    object: pipeline reliability and observability
+    evidence: Maintain pipeline reliability, security, observability, and cost efficiency while ensuring corrections propagate through every downstream system.
+  - action: operate
+    object: real-time audio transcription pipelines
+    evidence: Build and operate real-time audio intelligence pipelines for low-latency multilingual transcription, speaker attribution, timestamp alignment
+  skills:
+  - name: OCR
+    group: other
+    mentions:
+    - context: mentioned
+      evidence: Document conversion, OCR, layout analysis, and structural extraction across complex file formats.
+      alternative_group: null
+  - name: Web Crawling
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: Web crawlers and connectors for continuously changing international sources.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: mentioned
+      evidence: Stable schemas, source lineage, correction propagation.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: Operating secure, observable, scalable, and cost-efficient processing systems across cloud and restricted environments.
+      alternative_group: null
+  - name: GPU
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Scalable inference infrastructure for batch and real-time processing across CPU and GPU workloads.
+      alternative_group: null
+  - name: GovCloud
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience deploying secure processing systems in GovCloud, air-gapped, or other restricted environments.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff/Senior Software Engineer, Document Intelligence & Data Infrastructure (Helios)
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11219244'
+  url: https://builtin.com/job/staff-senior-software-engineer-document-intelligence-data-infrastructure-helios/11219244
+  scraped_date: '2026-12-05'
+  raw_file: 11219244_Unusual_Ventures_Staff_Senior_Software_Engineer_Document_Intelligence_Data_Infrastructure_Helios.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-09-16'
+  valid_through: '2026-10-16T22:59:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4d792d8a0ce05c878fef74fce7c0f3d9a8c20aa9857bb34e646e4717aede763c
+  extracted_at: '2026-12-05T12:47:46Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

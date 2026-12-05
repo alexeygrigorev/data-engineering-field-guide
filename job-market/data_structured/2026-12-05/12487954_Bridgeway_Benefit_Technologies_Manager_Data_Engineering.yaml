@@ -1,0 +1,155 @@
+company:
+  name: Bridgeway Benefit Technologies
+  focus: Benefits administration technology and data conversion platform
+position:
+  title: Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - The Manager, Data Engineering leads a team of software engineers, data engineers, and systems analysts responsible for the conversion of participant,
+  - data conversion team owns the full conversion lifecycle, from source analysis through cutover, and makes sure ongoing integrations with funds, plan
+  - contribution, eligibility, claims, pension, and other benefits management related data into Bridgeway’s platform. This is a technical manager who spends some of
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Benefits data conversions and integrations migrated onto the platform
+  consumer: implementation, product, engineering, and client-facing teams; plan participants
+  tags:
+  - tag: migration
+    evidence: '- Own the full conversion lifecycle (source analysis, mapping, transformation, validation, reconciliation, and cutover), migrating historical data from legacy'
+  - tag: quality_and_reliability
+    evidence: '- Build and maintain reusable conversion templates and mappings, with validation, reconciliation, and data quality controls that catch errors before they affect'
+  - tag: ai_assisted_coding
+    evidence: '- Evaluate and adopt AI-based conversion tools on platforms such as Databricks for mapping, profiling, validation, and code review, where they improve'
+  - tag: governance_and_security
+    evidence: '- Protect sensitive participant data following Bridgeway’s security standards.'
+  duties:
+  - action: own
+    object: end-to-end data conversion lifecycle
+    evidence: '- Own the full conversion lifecycle (source analysis, mapping, transformation, validation, reconciliation, and cutover), migrating historical data from legacy'
+  - action: build
+    object: reusable conversion templates and mappings
+    evidence: '- Build and maintain reusable conversion templates and mappings, with validation, reconciliation, and data quality controls that catch errors before they affect'
+  - action: maintain
+    object: ongoing integrations with funds and employers
+    evidence: '- Make sure ongoing integrations with funds, plan administrators, and contributing employers run accurately and on schedule.'
+  - action: set
+    object: technical direction and engineering standards
+    evidence: '- Set technical direction and engineering standards (tool development, testing, source control, etc.) for conversion and integration tasks.'
+  - action: evaluate
+    object: AI-based conversion and profiling tools
+    evidence: '- Evaluate and adopt AI-based conversion tools on platforms such as Databricks for mapping, profiling, validation, and code review, where they improve'
+  - action: manage
+    object: team of engineers and analysts
+    evidence: '- Manage a team of software engineers, data engineers, and systems analysts, owning performance management, coaching on technical skills and judgment, and'
+  - action: troubleshoot
+    object: failures and complex data mapping problems
+    evidence: '- Work hands-on to review results, troubleshoot issues, design tools, and work through complex data mapping problems.'
+  - action: protect
+    object: sensitive participant data
+    evidence: '- Protect sensitive participant data following Bridgeway’s security standards.'
+  - action: track
+    object: delivery and workload metrics
+    evidence: '- Use throughput, cycle time, backlog, defect, and workload metrics to balance workloads, set priorities, and raise risks early.'
+  - action: partner
+    object: with implementation, product, and client-facing teams
+    evidence: '- Partner with implementation, product, engineering, and client-facing teams on priorities, timelines, and handoffs, explaining technical risks and data issues'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep hands-on Databricks and SQL experience, including Microsoft SQL Server.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep hands-on Databricks and SQL experience, including Microsoft SQL Server.'
+      alternative_group: null
+  - name: Microsoft SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep hands-on Databricks and SQL experience, including Microsoft SQL Server.'
+      alternative_group: null
+  - name: Databricks Assistant
+    group: ai_and_ml
+    mentions:
+    - context: mentioned
+      evidence: '- Practical experience applying AI tools (such as Databricks Assistant, GitHub Copilot, or Claude) to data engineering work, including development, code review,'
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: mentioned
+      evidence: '- Practical experience applying AI tools (such as Databricks Assistant, GitHub Copilot, or Claude) to data engineering work, including development, code review,'
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: mentioned
+      evidence: '- Practical experience applying AI tools (such as Databricks Assistant, GitHub Copilot, or Claude) to data engineering work, including development, code review,'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong engineering practices: source control, automated testing, and code review.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain reusable conversion templates and mappings, with validation, reconciliation, and data quality controls that catch errors before they affect'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience handling sensitive personal data (PII/PHI) with appropriate security and accuracy controls.'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: The Manager, Data Engineering leads a team of software engineers, data engineers, and systems analysts responsible for the conversion of participant,
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years in data engineering, including 3+ years managing engineers or technical analysts.'
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 7+ years in data engineering, including 3+ years managing engineers or technical analysts.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12487954'
+  url: https://builtin.com/job/manager-data-engineering/12487954
+  scraped_date: '2026-12-05'
+  raw_file: 12487954_Bridgeway_Benefit_Technologies_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T01:23:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8eb751ff140158afb69ff5ed2a575f945d21198f68f0d6de2ba46463559c1418
+  extracted_at: '2026-12-05T13:22:24Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

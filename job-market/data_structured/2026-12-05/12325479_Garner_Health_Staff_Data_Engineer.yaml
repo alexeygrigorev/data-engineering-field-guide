@@ -1,0 +1,291 @@
+company:
+  name: Garner Health
+  focus: Healthcare quality improvement using clinical metrics to steer members to better doctors
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You’ll be the technical leader for two squads on the Data Ecosystem team. Data Management owns ingestion, data quality, governance, the data catalog, and the
+  - '- Own the critical data pipelines and domain data products of the Data Management and Reporting Engineering squads end to end, from ingestion through'
+  - pipelines and canonical models the rest of Garner builds on. Reporting turns those models into the KPIs, semantic layer and dashboards our leaders use to make
+  family: data_delivery
+  support_activity: null
+  primary_output: Critical data pipelines, canonical models and governance for company data
+  consumer: Analysts, leadership, product teams and AI self-service analytics
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You’ll be the technical leader for two squads on the Data Ecosystem team. Data Management owns ingestion, data quality, governance, the data catalog, and the
+  - tag: modeling_and_metrics
+    evidence: pipelines and canonical models the rest of Garner builds on. Reporting turns those models into the KPIs, semantic layer and dashboards our leaders use to make
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+  - tag: streaming
+    evidence: '- Experience building event-driven and change data capture (CDC) pipelines, such as Debezium streaming database changes through Kafka or Redpanda, to power'
+  - tag: quality_and_reliability
+    evidence: '- Strong data quality engineering practices: automated testing in CI/CD, data validation, observability, data contracts and SLOs for critical datasets'
+  - tag: governance_and_security
+    evidence: '- Own governance for core data: classification of PII, PHI and financial data, retention, lineage, access policies and stewardship, plus a company-wide catalog'
+  - tag: ai_ml_data
+    evidence: deployed to the move toward real-time and near-real-time processing, and help enable AI self-service and new ML and AI use cases on top of it.
+  - tag: ai_assisted_coding
+    evidence: '- Make AI-first the default way our data teams work and lead the path to becoming AI-native: set the technical direction, paved paths and guardrails for AI'
+  duties:
+  - action: own
+    object: data pipelines and domain data products
+    evidence: '- Own the critical data pipelines and domain data products of the Data Management and Reporting Engineering squads end to end, from ingestion through'
+  - action: define
+    object: target-state data architecture
+    evidence: '- As tech lead for both squads, define the target-state architecture that scales Garner''s analytical platforms for the next phase of growth, spanning batch,'
+  - action: set
+    object: engineering standards for testing and observability
+    evidence: '- Write performant, secure code on the most complex, business-critical problems, and set the engineering standards that keep it trustworthy: CI/CD automated'
+  - action: own
+    object: data governance and company-wide catalog
+    evidence: '- Own governance for core data: classification of PII, PHI and financial data, retention, lineage, access policies and stewardship, plus a company-wide catalog'
+  - action: standardize
+    object: metrics in a semantic layer and golden datasets
+    evidence: '- Partner with product, analytics and platform teams to standardize metrics in a semantic layer and publish trusted golden datasets that enable reporting,'
+  - action: lead
+    object: AI coding practices and guardrails
+    evidence: '- Make AI-first the default way our data teams work and lead the path to becoming AI-native: set the technical direction, paved paths and guardrails for AI'
+  - action: mentor
+    object: senior and mid-level engineers
+    evidence: '- Mentor senior and mid-level engineers, take part in hiring, and grow the team''s technical depth so that no critical system depends on a single person'
+  - action: translate
+    object: technical tradeoffs for stakeholders
+    evidence: '- Translate technical tradeoffs into business terms for stakeholders up to leadership, and document design rationale clearly enough that decisions outlive the'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong experience with dimensional data modeling and related analytical approaches (Kimball, Data Vault, Medallion); you understand how'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong experience with dimensional data modeling and related analytical approaches (Kimball, Data Vault, Medallion); you understand how'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong experience with dimensional data modeling and related analytical approaches (Kimball, Data Vault, Medallion); you understand how'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: null
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience building event-driven and change data capture (CDC) pipelines, such as Debezium streaming database changes through Kafka or Redpanda, to power'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience building event-driven and change data capture (CDC) pipelines, such as Debezium streaming database changes through Kafka or Redpanda, to power'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience building event-driven and change data capture (CDC) pipelines, such as Debezium streaming database changes through Kafka or Redpanda, to power'
+      alternative_group: alt1
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience building event-driven and change data capture (CDC) pipelines, such as Debezium streaming database changes through Kafka or Redpanda, to power'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: tables, including vendor-feed ingestion on AWS and query performance and cost tuning. Spark or Trino experience is a plus
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: tables, including vendor-feed ingestion on AWS and query performance and cost tuning. Spark or Trino experience is a plus
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Infrastructure: AWS (S3, EKS, Glue), Snowflake, Apache Iceberg, Postgres, Kubernetes'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Deep experience building data pipelines with Temporal, Airflow and Python, and production dbt models on Snowflake or Redshift and Apache Iceberg lakehouse'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- Infrastructure: AWS (S3, EKS, Glue), Snowflake, Apache Iceberg, Postgres, Kubernetes'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: tables, including vendor-feed ingestion on AWS and query performance and cost tuning. Spark or Trino experience is a plus
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- Infrastructure: AWS (S3, EKS, Glue), Snowflake, Apache Iceberg, Postgres, Kubernetes'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong data quality engineering practices: automated testing in CI/CD, data validation, observability, data contracts and SLOs for critical datasets'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong data quality engineering practices: automated testing in CI/CD, data validation, observability, data contracts and SLOs for critical datasets'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong data quality engineering practices: automated testing in CI/CD, data validation, observability, data contracts and SLOs for critical datasets'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience putting data governance into practice: data classification, lineage, access controls and auditability; experience with healthcare claims or other'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience putting data governance into practice: data classification, lineage, access controls and auditability; experience with healthcare claims or other'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: through to semantic layers and BI tools such as Lightdash, Looker or Streamlit
+      alternative_group: alt3
+  - name: Lightdash
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: through to semantic layers and BI tools such as Lightdash, Looker or Streamlit
+      alternative_group: alt3
+  - name: dlt
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: '- Data pipelines: Python, SQL, dbt, dlt, Airflow, Temporal, Debezium, Kafka, Redpanda'
+      alternative_group: null
+  - name: OpenMetadata
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: '- Catalog and BI: OpenMetadata, Lightdash, Looker, Streamlit'
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- Catalog and BI: OpenMetadata, Lightdash, Looker, Streamlit'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: '- Technical leadership at staff scope, including 2+ years as the tech lead for other data engineers while scaling data platforms and teams through rapid growth:'
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience, with the 5+ most recent years in data engineering or distributed software engineering, and a Computer Science degree or equivalent'
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of experience, with the 5+ most recent years in data engineering or distributed software engineering, and a Computer Science degree or equivalent'
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Technical leadership at staff scope, including 2+ years as the tech lead for other data engineers while scaling data platforms and teams through rapid growth:'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- 8+ years of experience, with the 5+ most recent years in data engineering or distributed software engineering, and a Computer Science degree or equivalent'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12325479'
+  url: https://builtin.com/job/staff-data-engineer/12325479
+  scraped_date: '2026-12-05'
+  raw_file: 12325479_Garner_Health_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T00:08:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 77cb09ad6938d54f8fe6397b20998337bd9e952fe281b5f4a90cc48dbab5c9e5
+  extracted_at: '2026-12-05T13:13:28Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

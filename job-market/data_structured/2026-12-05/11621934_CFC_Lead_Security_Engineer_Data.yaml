@@ -1,0 +1,102 @@
+company:
+  name: CFC
+  focus: Specialist insurance provider focused on emerging risk and cyber
+position:
+  title: Lead Security Engineer (Data)
+  role_type: other
+  role_evidence:
+  - security and privacy requirements into effective technical controls.
+  - You will work with engineering, data, privacy and the business to create reusable patterns, policy-as-code, implement and automate controls, diagnose weaknesses
+  - '- Design, implement and operate data discovery, classification and loss-prevention controls across CFC''s stores, and record coverage in the control register.'
+  family: null
+  support_activity: null
+  primary_output: Data protection controls, standards and policy-as-code for company data
+  consumer: Engineering, data and privacy teams
+  tags:
+  - tag: governance_and_security
+    evidence: '- Design, implement and operate data discovery, classification and loss-prevention controls across CFC''s stores, and record coverage in the control register.'
+  - tag: ai_ml_data
+    evidence: '- Design technical guardrails for data handling, including generative AI tools, and publish the guardrail catalogue in the standard.'
+  - tag: ai_assisted_coding
+    evidence: '- Design and implement automation for privacy and security policies and guardrails across workflows and endpoints, including use of AI augmentation.'
+  duties:
+  - action: design and operate
+    object: data discovery, classification and DLP controls
+    evidence: '- Design, implement and operate data discovery, classification and loss-prevention controls across CFC''s stores, and record coverage in the control register.'
+  - action: create
+    object: reusable encryption, masking and disposal patterns
+    evidence: '- Create reusable patterns for encryption, masking and secure disposal, and publish them as standards for new systems.'
+  - action: implement
+    object: DLP policy-as-code
+    evidence: '- Implement data-loss-prevention policy-as-code for email, endpoints and cloud stores, and record the test results for each rule change.'
+  - action: diagnose
+    object: insider and data-loss incidents
+    evidence: '- Diagnose insider and data-loss incidents to root cause, implement the control to prevent recurrence, and document both in the incident report.'
+  - action: preserve
+    object: digital evidence for investigations
+    evidence: '- Preserve and prepare digital evidence for insider, data-loss and sensitive investigations, maintaining chain of custody and applying recognised digital'
+  - action: lead
+    object: data-protection design reviews
+    evidence: '- Lead cross-functional data-protection design reviews for new products and record the decisions as standards.'
+  - action: design
+    object: guardrails for data handling including generative AI
+    evidence: '- Design technical guardrails for data handling, including generative AI tools, and publish the guardrail catalogue in the standard.'
+  - action: build
+    object: security metrics for data owners
+    evidence: '- Build security metrics for classification coverage, loss-prevention events and encryption of sensitive stores, and publish them to data owners.'
+  - action: advise
+    object: on data-protection exceptions
+    evidence: '- Advise the security function on data-protection exceptions and record each decision in the risk register.'
+  skills:
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Design, implement and operate data discovery, classification and loss-prevention controls across CFC''s stores, and record coverage in the control register.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build security metrics for classification coverage, loss-prevention events and encryption of sensitive stores, and publish them to data owners.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Advise the security function on data-protection exceptions and record each decision in the risk register.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Security Engineer (Data)
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11621934'
+  url: https://builtin.com/job/lead-security-engineer-data/11621934
+  scraped_date: '2026-12-05'
+  raw_file: 11621934_CFC_Lead_Security_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-12'
+  valid_through: '2026-11-11T19:11:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0e4d83dd2a7281576fd6a0e136089e8a5b9517578c4b18ba93d205542e1e9cc5
+  extracted_at: '2026-12-05T12:57:08Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

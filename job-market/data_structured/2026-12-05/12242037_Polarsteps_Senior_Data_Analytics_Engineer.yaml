@@ -1,0 +1,259 @@
+company:
+  name: Polarsteps
+  focus: Mobile travel app for planning, tracking and reliving trips
+position:
+  title: Senior Data & Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As our first Senior Data & Analytics Engineer, you'll own the foundation that every data-driven decision at Polarsteps is built on.
+  - You'll set the direction for our data platform, bring structure to data governance, and own the data infra
+  - Design, build and maintain scalable ingestion pipelines for both internal (product events, back-end data) and external sources (ad platforms, attribution, app store data).
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platform, ingestion pipelines and modeled warehouse data for business decisions
+  consumer: Product, growth, marketing teams, analysts, data scientists, leadership
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build and maintain scalable ingestion pipelines for both internal (product events, back-end data) and external sources (ad platforms, attribution, app store data).
+  - tag: modeling_and_metrics
+    evidence: Build and maintain a clean, documented modeling layer (e.g. dbt) that serves as the single source of truth for analysts, data scientists and self-serving PMs.
+  - tag: warehousing_and_lakehouse
+    evidence: set the strategy for our data infrastructure and warehouse, make the build-vs-buy and tooling calls
+  - tag: governance_and_security
+    evidence: 'Lead data governance: define and enforce event naming and tracking standards, a schema change process, documentation, and dashboard ownership.'
+  - tag: quality_and_reliability
+    evidence: 'Own the health of the stack: monitoring, alerting, data quality checks and cost management'
+  - tag: self_service_platform
+    evidence: help teams get the most out of self-serve analytics
+  - tag: ai_ml_data
+    evidence: Explore how we can safely use LLMs (such as Claude) on top of our data for analysis and reporting.
+  duties:
+  - action: own
+    object: data platform roadmap and warehouse strategy
+    evidence: 'Own the data platform roadmap: set the strategy for our data infrastructure and warehouse, make the build-vs-buy and tooling calls'
+  - action: build
+    object: ingestion pipelines from internal and external sources
+    evidence: Design, build and maintain scalable ingestion pipelines for both internal (product events, back-end data) and external sources (ad platforms, attribution, app store data).
+  - action: maintain
+    object: documented data modeling layer
+    evidence: Build and maintain a clean, documented modeling layer (e.g. dbt) that serves as the single source of truth for analysts, data scientists and self-serving PMs.
+  - action: lead
+    object: data governance and tracking standards
+    evidence: 'Lead data governance: define and enforce event naming and tracking standards, a schema change process, documentation, and dashboard ownership.'
+  - action: embed
+    object: privacy controls in the data stack
+    evidence: 'Embed privacy in the data stack: make sure personal data is categorized, minimized and pseudonymized before it reaches downstream and third-party tools'
+  - action: own
+    object: monitoring, data quality and cost management
+    evidence: 'Own the health of the stack: monitoring, alerting, data quality checks and cost management'
+  - action: enable
+    object: self-serve analytics and tooling ownership
+    evidence: help teams get the most out of self-serve analytics
+  - action: explore
+    object: LLM use on company data
+    evidence: Explore how we can safely use LLMs (such as Claude) on top of our data for analysis and reporting.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, and hands-on experience modeling large event datasets in a modern warehouse
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and Python, and hands-on experience modeling large event datasets in a modern warehouse
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt and an orchestration tool such as Airflow or Dagster.
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modeling large event datasets in a modern warehouse (e.g. ClickHouse, Snowflake, BigQuery, Redshift)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modeling large event datasets in a modern warehouse (e.g. ClickHouse, Snowflake, BigQuery, Redshift)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modeling large event datasets in a modern warehouse (e.g. ClickHouse, Snowflake, BigQuery, Redshift)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modeling large event datasets in a modern warehouse (e.g. ClickHouse, Snowflake, BigQuery, Redshift)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with dbt and an orchestration tool such as Airflow or Dagster.
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with dbt and an orchestration tool such as Airflow or Dagster.
+      alternative_group: alt2
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with product analytics tools (e.g. Mixpanel, Amplitude) and BI tools (e.g. Metabase, Looker).
+      alternative_group: null
+  - name: Amplitude
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with product analytics tools (e.g. Mixpanel, Amplitude) and BI tools (e.g. Metabase, Looker).
+      alternative_group: null
+  - name: Metabase
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with product analytics tools (e.g. Mixpanel, Amplitude) and BI tools (e.g. Metabase, Looker).
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience with product analytics tools (e.g. Mixpanel, Amplitude) and BI tools (e.g. Metabase, Looker).
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud (AWS/GCP/Azure), infrastructure-as-code (e.g. Terraform), CI/CD for data.
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud (AWS/GCP/Azure), infrastructure-as-code (e.g. Terraform), CI/CD for data.
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud (AWS/GCP/Azure), infrastructure-as-code (e.g. Terraform), CI/CD for data.
+      alternative_group: alt3
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: cloud (AWS/GCP/Azure), infrastructure-as-code (e.g. Terraform), CI/CD for data.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: cloud (AWS/GCP/Azure), infrastructure-as-code (e.g. Terraform), CI/CD for data.
+      alternative_group: null
+  - name: AppsFlyer
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with mobile attribution or marketing data (e.g. AppsFlyer, SKAdNetwork, ad platform APIs).
+      alternative_group: null
+  - name: SKAdNetwork
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with mobile attribution or marketing data (e.g. AppsFlyer, SKAdNetwork, ad platform APIs).
+      alternative_group: null
+  - name: RudderStack
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with reverse ETL or CDPs (e.g. RudderStack, Twilio Segment).
+      alternative_group: null
+  - name: Twilio Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with reverse ETL or CDPs (e.g. RudderStack, Twilio Segment).
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with reverse ETL or CDPs (e.g. RudderStack, Twilio Segment).
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Explore how we can safely use LLMs (such as Claude) on top of our data for analysis and reporting.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Proven track record of bringing structure to data governance: tracking plans, event ownership, documentation and data quality.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Proven track record of bringing structure to data governance: tracking plans, event ownership, documentation and data quality.'
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Knowledge of GDPR and handling personal data responsibly in an analytics stack.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data & Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in data engineering, analytics engineering or a hybrid data role
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12242037'
+  url: https://builtin.com/job/senior-data-analytics-engineer/12242037
+  scraped_date: '2026-12-05'
+  raw_file: 12242037_Polarsteps_Senior_Data_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:30:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a4928ea725eba26253e75651cb6d0280bf49cc954f2699897fc9deb1795abc14
+  extracted_at: '2026-12-05T13:10:39Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

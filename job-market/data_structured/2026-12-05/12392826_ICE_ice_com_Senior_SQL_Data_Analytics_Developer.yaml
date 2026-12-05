@@ -1,0 +1,224 @@
+company:
+  name: ICE (ice.com)
+  focus: Operates stock exchanges and financial market infrastructure and data services
+position:
+  title: Senior SQL/ Data Analytics Developer
+  role_type: data_engineering
+  role_evidence:
+  - The New York Stock Exchange is seeking a senior developer to join the team responsible for data analytics workflows for trading data. The successful candidate
+  - '- Data engineering and analytics solutions'
+  - '- Design, write and optimize SQL to develop and maintain data science and analytics solutions in partnership with business teams.'
+  - and machine learning to market microstructure. The role carries responsibility for every phase of delivery, from requirements through production support.
+  family: data_delivery
+  support_activity: null
+  primary_output: SQL-based analytics and data science pipelines on trading data
+  consumer: business and technology teams across NYSE
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build frameworks and tools that automate data collection.'
+  - tag: modeling_and_metrics
+    evidence: '- Convert data formats to support analysis, and maintain the databases and data systems behind it.'
+  - tag: quality_and_reliability
+    evidence: '- Optimize SQL queries and review query plans to improve performance.'
+  - tag: ai_ml_data
+    evidence: will be responsible for ingesting and analyzing large volumes of data, collaborating with business and technology teams across NYSE, and applying data science
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with cloud data platforms and warehouses, such as Snowflake, Databricks, BigQuery or Redshift.'
+  duties:
+  - action: develop
+    object: SQL analytics solutions
+    evidence: '- Design, write and optimize SQL to develop and maintain data science and analytics solutions in partnership with business teams.'
+  - action: build
+    object: data collection automation frameworks
+    evidence: '- Build frameworks and tools that automate data collection.'
+  - action: maintain
+    object: databases and data systems
+    evidence: '- Convert data formats to support analysis, and maintain the databases and data systems behind it.'
+  - action: optimize
+    object: SQL query performance
+    evidence: '- Optimize SQL queries and review query plans to improve performance.'
+  - action: analyze
+    object: large data sets for patterns and trends
+    evidence: '- Search large data sets for meaningful patterns, and apply statistical methods to interpret trends and support diagnosis and prediction.'
+  - action: create
+    object: reports for business stakeholders
+    evidence: '- Create reports and presentations for business stakeholders.'
+  - action: prototype
+    object: ML, AI, NLP and LLM solutions
+    evidence: '- Prototype new algorithms and ML, AI, NLP and LLM solutions for quantitative analysis and market monitoring, with the aim of improving automation, insight and'
+  - action: test
+    object: code with developers and QA
+    evidence: '- Collaborate with developers and QA engineers on integration, functional and regression testing.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills, including query tuning and query plan management.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, including the libraries commonly used for data science (such as pandas, NumPy and PySpark).'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, including the libraries commonly used for data science (such as pandas, NumPy and PySpark).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience working in cloud environments such as AWS.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud data platforms and warehouses, such as Snowflake, Databricks, BigQuery or Redshift.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud data platforms and warehouses, such as Snowflake, Databricks, BigQuery or Redshift.'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud data platforms and warehouses, such as Snowflake, Databricks, BigQuery or Redshift.'
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud data platforms and warehouses, such as Snowflake, Databricks, BigQuery or Redshift.'
+      alternative_group: alt1
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency with Git and experience working in Agile teams of 5 to 8 engineers.'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with other languages used in data and quantitative work, such as Java, Scala, R or Julia.'
+      alternative_group: alt2
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with other languages used in data and quantitative work, such as Java, Scala, R or Julia.'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Spark SQL and Parquet.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Spark SQL and Parquet.'
+      alternative_group: null
+  - name: kdb+
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with time series databases and engines, such as Deephaven, kdb+, InfluxDB or TimescaleDB.'
+      alternative_group: alt3
+  - name: Deephaven
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with time series databases and engines, such as Deephaven, kdb+, InfluxDB or TimescaleDB.'
+      alternative_group: alt3
+  - name: InfluxDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with time series databases and engines, such as Deephaven, kdb+, InfluxDB or TimescaleDB.'
+      alternative_group: alt3
+  - name: TimescaleDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with time series databases and engines, such as Deephaven, kdb+, InfluxDB or TimescaleDB.'
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data visualization and analytics tools such as Tableau, Power BI or Alteryx.'
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data visualization and analytics tools such as Tableau, Power BI or Alteryx.'
+      alternative_group: alt4
+  - name: Alteryx
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data visualization and analytics tools such as Tableau, Power BI or Alteryx.'
+      alternative_group: alt4
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Scripting experience in bash or AWK.'
+      alternative_group: alt5
+  - name: AWK
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Scripting experience in bash or AWK.'
+      alternative_group: alt5
+  seniority:
+    level: senior
+    evidence: The New York Stock Exchange is seeking a senior developer to join the team responsible for data analytics workflows for trading data. The successful candidate
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of professional software development experience.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in computer science, data science, finance or mathematics, or equivalent experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12392826'
+  url: https://builtin.com/job/senior-data-engineer/12392826
+  scraped_date: '2026-12-05'
+  raw_file: 12392826_ICE_ice_com_Senior_SQL_Data_Analytics_Developer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-21'
+  valid_through: '2026-12-21T04:11:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 18ccabafdbdd14785eb1c835b84a21cb4577f7dae954ac5d1c147505d4b71e7b
+  extracted_at: '2026-12-05T13:17:21Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

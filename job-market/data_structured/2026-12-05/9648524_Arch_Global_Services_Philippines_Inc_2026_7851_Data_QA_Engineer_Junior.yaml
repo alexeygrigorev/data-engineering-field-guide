@@ -1,0 +1,128 @@
+company:
+  name: Arch Global Services (Philippines) Inc.
+  focus: Insurance underwriting services supporting Arch divisions
+position:
+  title: 2026-7851 Data QA Engineer-Junior
+  role_type: data_engineering_support
+  role_evidence:
+  - Front‑door for MDM (Master Data Management) queries
+  - Keep our Party, Risk, and Reference master data accurate, complete, and trusted so downstream processes and analytics work first time.
+  - Operate Stibo STEP
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Accurate, deduplicated master data and resolved MDM data quality issues
+  consumer: downstream processes and analytics teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: Review dashboards/scorecards, spot patterns, and raise prevention actions (new rules, validations, or process tweaks).
+  - tag: governance_and_security
+    evidence: Execute stewardship workflows, match/merge, golden‑record maintenance, and reference-data governance.
+  - tag: migration
+    evidence: Support the validation of data model or rule changes in lower environments; support UAT and cutover tasks affecting master data.
+  duties:
+  - action: triage and resolve
+    object: incoming MDM queries and issues
+    evidence: Triage, investigate, and work with current GSO and Onshore operations teams to resolve incoming issues and requests
+  - action: run
+    object: data cleansing sprints for master data domains
+    evidence: Work with current Operations teams in GSO and Onshore to plan and run targeted cleansing sprints for Party, Risk, and Reference domains
+  - action: operate
+    object: Stibo STEP stewardship workflows
+    evidence: Execute stewardship workflows, match/merge, golden‑record maintenance, and reference-data governance.
+  - action: monitor
+    object: data quality dashboards and scorecards
+    evidence: Review dashboards/scorecards, spot patterns, and raise prevention actions (new rules, validations, or process tweaks).
+  - action: support
+    object: release, UAT and cutover validation
+    evidence: Support the validation of data model or rule changes in lower environments; support UAT and cutover tasks affecting master data.
+  - action: maintain
+    object: MDM documentation and playbooks
+    evidence: Maintain “how‑to” guides, FAQs, and known‑issue playbooks for common MDM requests.
+  skills:
+  - name: Stibo STEP
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Operate Stibo STEP
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Data profiling and analysis skills; comfortable with Excel/SQL basics
+      alternative_group: null
+  - name: Excel
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: comfortable with Excel/SQL basics
+      alternative_group: null
+  - name: ServiceNow
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with ticketing (e.g., ServiceNow/Jira)
+      alternative_group: alt1
+  - name: Jira
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with ticketing (e.g., ServiceNow/Jira)
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: drive continuous data quality improvement in Stibo STEP
+      alternative_group: null
+  - name: MDM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Hands‑on MDM (Master Data Management) or data operations experience (2–5 years)
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: 2026-7851 Data QA Engineer-Junior
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: specific_skill
+    subject: MDM
+    requirement: required
+    evidence: Hands‑on MDM (Master Data Management) or data operations experience (2–5 years), ideally in customer/party and reference data domains.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9648524'
+  url: https://builtin.com/job/2026-7851-data-qa-engineer-junior/9648524
+  scraped_date: '2026-12-05'
+  raw_file: 9648524_Arch_Global_Services_Philippines_Inc_2026_7851_Data_QA_Engineer_Junior.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:21:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - IND
+  - AUS
+  - IRL
+  - GBR
+  - Singapore, Singapore, SGP
+  - Saint Bonifacius, Minnesota, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b7e7e379ee06ff3c6427e0e25e47ff5cbefbc3d56105d131445a6f027ecc378d
+  extracted_at: '2026-12-05T12:23:33Z'
+  attempts: 1

@@ -1,0 +1,268 @@
+company:
+  name: NeuroHire
+  focus: null
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, develop, and maintain scalable data pipelines and ETL/ELT workflows.
+  - Collect, process, transform, and integrate data from multiple sources.
+  - Build and maintain data warehouses and data processing systems.
+  - Ensure data accuracy, consistency, quality, and reliability across data pipelines.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines and data warehouse processing systems
+  consumer: Data scientists, analysts, software developers, and business decision-makers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Collect, process, transform, and integrate data from multiple sources.
+  - tag: warehousing_and_lakehouse
+    evidence: Build and maintain data warehouses and data processing systems.
+  - tag: modeling_and_metrics
+    evidence: Basic knowledge of data warehousing, data modeling, and database optimization.
+  - tag: quality_and_reliability
+    evidence: Ensure data accuracy, consistency, quality, and reliability across data pipelines.
+  - tag: governance_and_security
+    evidence: Follow data security, governance, and engineering best practices.
+  - tag: streaming
+    evidence: Exposure to streaming technologies such as Apache Kafka.
+  duties:
+  - action: build
+    object: scalable data pipelines and ETL/ELT workflows
+    evidence: Design, develop, and maintain scalable data pipelines and ETL/ELT workflows.
+  - action: integrate
+    object: data from multiple sources
+    evidence: Collect, process, transform, and integrate data from multiple sources.
+  - action: optimize
+    object: SQL queries for extraction and transformation
+    evidence: Develop and optimize SQL queries for data extraction and transformation.
+  - action: manage
+    object: structured and unstructured data in databases
+    evidence: Work with relational and non-relational databases to manage structured and unstructured data.
+  - action: maintain
+    object: data warehouses and data processing systems
+    evidence: Build and maintain data warehouses and data processing systems.
+  - action: ensure
+    object: data accuracy and pipeline quality
+    evidence: Ensure data accuracy, consistency, quality, and reliability across data pipelines.
+  - action: monitor
+    object: data workflows and pipeline performance
+    evidence: Monitor data workflows, troubleshoot issues, and improve pipeline performance.
+  - action: document
+    object: pipelines, database structures, and workflows
+    evidence: Maintain technical documentation for data pipelines, database structures, and workflows.
+  - action: assist
+    object: cloud-based data engineering solutions
+    evidence: Assist with cloud-based data engineering solutions and infrastructure.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong understanding of SQL, relational databases, and database management concepts.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming knowledge in Python, Java, or Scala.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming knowledge in Python, Java, or Scala.
+      alternative_group: alt3
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programming knowledge in Python, Java, or Scala.
+      alternative_group: alt5
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Understanding of ETL/ELT processes and data pipeline development.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Understanding of ETL/ELT processes and data pipeline development.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with relational databases such as PostgreSQL, MySQL, or SQL Server.
+      alternative_group: alt1
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with relational databases such as PostgreSQL, MySQL, or SQL Server.
+      alternative_group: alt3
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with relational databases such as PostgreSQL, MySQL, or SQL Server.
+      alternative_group: alt5
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of Git, GitHub, and version control systems.
+      alternative_group: null
+  - name: GitHub
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of Git, GitHub, and version control systems.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Basic knowledge of data warehousing, data modeling, and database optimization.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Basic knowledge of data governance, data security, and data quality frameworks.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Basic knowledge of data governance, data security, and data quality frameworks.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Apache Spark, Hadoop, or distributed data processing frameworks.
+      alternative_group: alt2
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Apache Spark, Hadoop, or distributed data processing frameworks.
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Exposure to cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform.
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Exposure to cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform.
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Exposure to cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform.
+      alternative_group: alt6
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Basic knowledge of data pipeline orchestration tools such as Apache Airflow.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Snowflake, Databricks, BigQuery, or Amazon Redshift.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Snowflake, Databricks, BigQuery, or Amazon Redshift.
+      alternative_group: alt4
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Snowflake, Databricks, BigQuery, or Amazon Redshift.
+      alternative_group: alt6
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Snowflake, Databricks, BigQuery, or Amazon Redshift.
+      alternative_group: alt7
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Understanding of Docker, Kubernetes, and CI/CD pipelines.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Understanding of Docker, Kubernetes, and CI/CD pipelines.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Understanding of Docker, Kubernetes, and CI/CD pipelines.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Exposure to streaming technologies such as Apache Kafka.
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: systems. This entry-level opportunity is ideal for recent graduates with a strong foundation in computer science, data engineering, database management, and
+  experience:
+  - min_years: 0
+    max_years: 1
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 0–1 year of experience in data engineering, database development, or a related technical role.
+  education:
+    degree: master
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Master's degree in Computer Science, Data Engineering, Information Technology, Software Engineering, or a related field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12592785'
+  url: https://builtin.com/job/data-engineer/12592785
+  scraped_date: '2026-12-05'
+  raw_file: 12592785_NeuroHire_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-28'
+  valid_through: '2026-12-28T07:47:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - CAN
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3edfc4e8f9e2c5b2186f82592555d7b4898754382899ff4e99f6ff4baa3510d5
+  extracted_at: '2026-12-05T13:19:44Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

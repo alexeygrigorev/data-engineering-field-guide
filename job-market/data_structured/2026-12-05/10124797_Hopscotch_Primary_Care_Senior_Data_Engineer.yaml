@@ -1,0 +1,156 @@
+company:
+  name: Hopscotch Primary Care
+  focus: Primary care services for rural communities in the US
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Architect, build, and maintain our data model, data pipelines, and data access layer
+  - Own the end-to-end lifecycle of data pipelines that enable key business operations
+  - You’ll design and scale the systems that ensure our data is trustworthy, accessible
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, data models, and data access layer powering operations and analytics
+  consumer: Care delivery, operations, analytics teams, clinicians, and external platforms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: support third-party integrations, and ensure timely, accurate data delivery across internal and external platforms
+  - tag: modeling_and_metrics
+    evidence: Experience designing and optimizing data models, warehouses, and/or lakehouses
+  - tag: quality_and_reliability
+    evidence: 'Ensure data quality & governance: implement practices that make our data trustworthy'
+  - tag: ai_ml_data
+    evidence: laying the foundation for high quality workflow enhancements as well as advanced analytics and AI
+  - tag: warehousing_and_lakehouse
+    evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+  duties:
+  - action: architect
+    object: data model, pipelines and data access layer
+    evidence: Architect, build, and maintain our data model, data pipelines, and data access layer
+  - action: own
+    object: end-to-end pipeline lifecycle
+    evidence: Own the end-to-end lifecycle of data pipelines
+  - action: support
+    object: third-party integrations
+    evidence: support third-party integrations, and ensure timely, accurate data delivery across internal and external platforms
+  - action: implement
+    object: data quality and governance practices
+    evidence: 'Ensure data quality & governance: implement practices that make our data trustworthy'
+  - action: monitor
+    object: data infrastructure performance
+    evidence: 'Monitor and optimize data infrastructure: troubleshoot issues, improve system performance'
+  - action: review
+    object: code and engineering best practices
+    evidence: review code and set engineering best practices across the team
+  - action: design
+    object: data models, warehouses, lakehouses
+    evidence: Experience designing and optimizing data models, warehouses, and/or lakehouses
+  - action: collaborate
+    object: cross-functional stakeholders
+    evidence: work with product managers, analytics, operations, and care delivery stakeholders to translate business needs into scalable data solutions
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills (Python, Pyspark, or similar)
+      alternative_group: alt1
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong programming skills (Python, Pyspark, or similar)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: Palantir Foundry
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data platforms and cloud ecosystems (ex. Palantir Foundry, DBT, Databricks, Snowflake, AWS/GCP/Azure).
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience designing and optimizing data models, warehouses, and/or lakehouses
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Track record of ensuring data quality, governance, and reliability
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of professional experience in data engineering and software architecture shipping production level code
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in computer science, engineering, or related field
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10124797'
+  url: https://builtin.com/job/senior-data-engineer/10124797
+  scraped_date: '2026-12-05'
+  raw_file: 10124797_Hopscotch_Primary_Care_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-04'
+  valid_through: '2026-09-03T00:25:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4b3bcc3e7f0f03ba6928a8a6e6312a72a734e9b58d51c35879301c86ff38a514
+  extracted_at: '2026-12-05T12:29:05Z'
+  attempts: 2

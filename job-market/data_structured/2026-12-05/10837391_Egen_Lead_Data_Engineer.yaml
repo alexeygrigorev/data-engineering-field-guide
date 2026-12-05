@@ -1,0 +1,168 @@
+company:
+  name: Egen
+  focus: consulting firm building data and cloud solutions on GCP and Salesforce
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, architect, develop, support GCP data pipelines to extract, load, and transform data
+  - You will collaborate with cross-functional teams to design, develop, and deploy robust data solutions
+  family: data_delivery
+  support_activity: null
+  primary_output: GCP data pipelines and technical designs for healthcare data
+  consumer: business analysts, project teams, healthcare decision-makers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, architect, develop, support GCP data pipelines to extract, load, and transform data
+  - tag: warehousing_and_lakehouse
+    evidence: Expertise in optimizing GCP BigQuery SQL queries and scripts
+  - tag: ai_ml_data
+    evidence: driving our ML and data engineering initiatives
+  duties:
+  - action: build
+    object: GCP ETL/ELT pipelines
+    evidence: Design, architect, develop, support GCP data pipelines to extract, load, and transform data
+  - action: document
+    object: information asset artifacts
+    evidence: Maintain a holistic view of information assets by creating and maintaining artifacts that illustrate how information is stored, processed, and supported
+  - action: estimate
+    object: project work effort
+    evidence: Work with the project team, estimate and plan the work effort
+  - action: translate
+    object: business requirements into technical specs
+    evidence: review business requirements and and produce technical design specs that will meet the requirements
+  - action: optimize
+    object: BigQuery SQL queries
+    evidence: Expertise in optimizing GCP BigQuery SQL queries and scripts
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Expert proficiency in Google Cloud Platform (GCP) tools
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Expert proficiency in Google Cloud Platform (GCP) tools, including: Google Cloud Storage (GCS), BigQuery'
+      alternative_group: null
+  - name: Google Cloud Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Google Cloud Storage (GCS)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Cloud Composer/Airflow
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Dataproc/Spark
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL skills, including writing, tuning, and interpreting complex SQL queries
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in developing Python-based ELT data pipelines
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience writing and maintaining Unix/Linux shell scripts
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid understanding of Data Build Tool (DBT)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with CI/CD pipelines
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, architect, develop, support GCP data pipelines to extract, load, and transform data
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proficiency in developing Python-based ELT data pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience as a Data Engineer or Data Architect
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Machine Learning experience
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Proficiency in a Business Intelligence (BI) tool
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of hands-on experience as a Data Engineer or Data Architect
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10837391'
+  url: https://builtin.com/job/lead-data-engineer/10837391
+  scraped_date: '2026-12-05'
+  raw_file: 10837391_Egen_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-07'
+  valid_through: '2026-11-06T16:09:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c5daacd3406025d389682daa424bac2cb29298b9a7cd3052f728b974664e6f66
+  extracted_at: '2026-12-05T12:39:54Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

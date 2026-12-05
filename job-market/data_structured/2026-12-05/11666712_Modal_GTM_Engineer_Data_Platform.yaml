@@ -1,0 +1,146 @@
+company:
+  name: Modal
+  focus: AI cloud infrastructure for GPU compute, inference, and storage
+position:
+  title: GTM Engineer - Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'We’re looking for a GTM Engineer to own our GTM data platform. This role combines analytics engineering with revenue operations: you’ll build the org map,'
+  - Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+  - Build reverse ETL pipelines for ad audiences, lifecycle campaigns, CRM enrichment, outbound, and event outreach, preserving engagement history and campaign
+  family: data_delivery
+  support_activity: null
+  primary_output: 'GTM data platform: org/people graph, data models, and reverse ETL pipelines'
+  consumer: Sales reps, RevOps, Marketing, and GTM agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+  - tag: warehousing_and_lakehouse
+    evidence: Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+  - tag: ingestion_and_integration
+    evidence: Build reverse ETL pipelines for ad audiences, lifecycle campaigns, CRM enrichment, outbound, and event outreach, preserving engagement history and campaign
+  - tag: quality_and_reliability
+    evidence: Own data quality and system health, from graph coverage and stale enrichment to failed syncs and historical reporting accuracy
+  - tag: ai_ml_data
+    evidence: people graph, and data systems that help us discover future customers and support our GTM workflows, partnering closely with our Data team on the shared
+  - tag: ai_assisted_coding
+    evidence: You already use AI coding tools and agents to build, debug, and automate your work, and help teammates do the same
+  - tag: governance_and_security
+    evidence: Own identity resolution, enrichment, and CRM schemas so affiliations, roles, and relationships stay accurate, current, and traceable to their sources
+  duties:
+  - action: build
+    object: org map and people graph
+    evidence: Build and maintain an org map and people graph connecting companies, labs, teams, and individuals to identify researchers, engineers, and early-stage startups,
+  - action: own
+    object: identity resolution and CRM schemas
+    evidence: Own identity resolution, enrichment, and CRM schemas so affiliations, roles, and relationships stay accurate, current, and traceable to their sources
+  - action: build
+    object: GTM data models in Snowflake and dbt
+    evidence: Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+  - action: define
+    object: GTM metrics and business rules
+    evidence: Partner with RevOps and Marketing to define and implement metrics, data models, and business rules for routing, territory assignments, compensation, pipeline
+  - action: build
+    object: forecast and attainment reporting
+    evidence: Partner with Data on usage forecasts and account signals; build reproducible reporting that reconciles actuals, forecasts, human adjustments, and credited
+  - action: build
+    object: reverse ETL pipelines
+    evidence: Build reverse ETL pipelines for ad audiences, lifecycle campaigns, CRM enrichment, outbound, and event outreach, preserving engagement history and campaign
+  - action: own
+    object: data quality and system health
+    evidence: Own data quality and system health, from graph coverage and stale enrichment to failed syncs and historical reporting accuracy
+  - action: build
+    object: internal engineering tooling
+    evidence: Build the tooling that helps GTM Engineering ship reliably, from development environments, automated tests, and deployments to backups and shared AI agents and
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You’re fluent in SQL and proficient in Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You’re fluent in SQL and proficient in Python
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation
+      alternative_group: alt1
+  - name: Modal
+    group: other
+    mentions:
+    - context: required
+      evidence: You’ve built data models and production pipelines with tools like Snowflake, dbt, Modal, or Hex
+      alternative_group: alt2
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: You’ve built data models and production pipelines with tools like Snowflake, dbt, Modal, or Hex
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build reverse ETL pipelines for ad audiences, lifecycle campaigns, CRM enrichment, outbound, and event outreach, preserving engagement history and campaign
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You already use AI coding tools and agents to build, debug, and automate your work, and help teammates do the same
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Own data quality and system health, from graph coverage and stale enrichment to failed syncs and historical reporting accuracy
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11666712'
+  url: https://builtin.com/job/gtm-engineer-data-platform/11666712
+  scraped_date: '2026-12-05'
+  raw_file: 11666712_Modal_GTM_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-13'
+  valid_through: '2026-11-12T22:44:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 331923da0373d2d79d4373b1f0028e7f369bf39403ce487933084945ca634429
+  extracted_at: '2026-12-05T13:02:15Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

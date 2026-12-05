@@ -1,0 +1,113 @@
+company:
+  name: TryFi
+  focus: Pet tracking and health monitoring smart collars
+position:
+  title: Lead Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Fi is looking for a Lead Analytics Engineer to take ownership of the data layer that powers how we understand our business. You’ll design the models, own the BI
+  - '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+  - '- Set the standard for testing, documentation, and data quality so the numbers are never in question'
+  family: data_delivery
+  support_activity: null
+  primary_output: Modeled data layers and BI platform powering business analytics
+  consumer: Business stakeholders and product teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+  - tag: quality_and_reliability
+    evidence: '- Set the standard for testing, documentation, and data quality so the numbers are never in question'
+  - tag: ai_ml_data
+    evidence: '- Build the subscription data foundation that powers acquisition, retention, churn, LTV, and cohort analysis and connect it to a complete collar telemetry'
+  duties:
+  - action: design
+    object: dbt medallion models
+    evidence: '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+  - action: own
+    object: BI platform
+    evidence: '- Fully own the BI platform, from the data layers underneath to the final product teams use every day'
+  - action: build
+    object: subscription data foundation
+    evidence: '- Build the subscription data foundation that powers acquisition, retention, churn, LTV, and cohort analysis and connect it to a complete collar telemetry'
+  - action: create
+    object: self-serve analytics tools
+    evidence: '- Dig into the toughest analytics questions across the business and turn the answers into self-serve tools'
+  - action: set
+    object: testing and data quality standards
+    evidence: '- Set the standard for testing, documentation, and data quality so the numbers are never in question'
+  - action: evaluate
+    object: new stack tools
+    evidence: '- Lead the evaluation and rollout of new tools when they make the stack meaningfully better'
+  skills:
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design and maintain Fi’s dbt models in our medallion architecture on Databricks'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong command of modern cloud data stacks'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep data modeling experience, including hands-on ETL and medallion architecture development'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep data modeling experience, including hands-on ETL and medallion architecture development'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Fi is looking for a Lead Analytics Engineer!
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 8+ years in analytics engineering, data engineering, or BI, with meaningful time at a DTC subscription or device / tracking based business'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12194447'
+  url: https://builtin.com/job/lead-analytics-engineer/12194447
+  scraped_date: '2026-12-05'
+  raw_file: 12194447_TryFi_Lead_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T07:05:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 73babbbaf9a54a82728d301082eff9e291a132f16a4156e7e8e2748eb8e28a04
+  extracted_at: '2026-12-05T13:08:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

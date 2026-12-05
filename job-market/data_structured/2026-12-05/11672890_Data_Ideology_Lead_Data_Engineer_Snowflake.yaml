@@ -1,0 +1,205 @@
+company:
+  name: Data Ideology
+  focus: Data and analytics consulting services for client business outcomes
+position:
+  title: Lead Data Engineer (Snowflake)
+  role_type: data_engineering
+  role_evidence:
+  - hands-on delivery. You will work directly with clients and our internal teams to design, implement, and optimize modern data platforms in Snowflake.
+  - '- Design and build scalable, secure, and cost-effective data solutions in Snowflake.'
+  - '- Lead modernization and migration initiatives to move clients from legacy systems into Snowflake.'
+  - sales role — your primary focus will be on technical execution, solution architecture, and delivery leadership.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Client data platforms, pipelines, and Snowflake migrations
+  consumer: Clients and internal delivery teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and build scalable, secure, and cost-effective data solutions in Snowflake.'
+  - tag: ingestion_and_integration
+    evidence: '- Develop and optimize data pipelines using tools such as dbt, Python, CloverDX, and cloud-native services.'
+  - tag: migration
+    evidence: '- Lead modernization and migration initiatives to move clients from legacy systems into Snowflake.'
+  - tag: client_implementation
+    evidence: '- Participate in discovery sessions with clients to gather requirements and translate them into solution designs and project plans.'
+  - tag: ai_ml_data
+    evidence: '- Integrate Snowflake with BI tools, governance platforms, and AI/ML frameworks.'
+  - tag: governance_and_security
+    evidence: '- Serve as a Snowflake subject matter expert, guiding best practices in performance tuning, cost optimization, access control, and workload management.'
+  duties:
+  - action: design and build
+    object: Snowflake data solutions
+    evidence: '- Design and build scalable, secure, and cost-effective data solutions in Snowflake.'
+  - action: develop
+    object: data pipelines
+    evidence: '- Develop and optimize data pipelines using tools such as dbt, Python, CloverDX, and cloud-native services.'
+  - action: gather
+    object: client requirements in discovery sessions
+    evidence: '- Participate in discovery sessions with clients to gather requirements and translate them into solution designs and project plans.'
+  - action: support
+    object: project scoping and SOWs
+    evidence: '- Collaborate with engagement managers and account teams to help scope work and provide technical input for Statements of Work (SOWs).'
+  - action: advise
+    object: Snowflake best practices as subject matter expert
+    evidence: '- Serve as a Snowflake subject matter expert, guiding best practices in performance tuning, cost optimization, access control, and workload management.'
+  - action: lead
+    object: legacy system migrations to Snowflake
+    evidence: '- Lead modernization and migration initiatives to move clients from legacy systems into Snowflake.'
+  - action: integrate
+    object: Snowflake with BI, governance, and AI/ML tools
+    evidence: '- Integrate Snowflake with BI tools, governance platforms, and AI/ML frameworks.'
+  - action: contribute
+    object: internal accelerators and proofs of concept
+    evidence: '- Contribute to internal accelerators, frameworks, and proofs of concept.'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Mentor junior engineers and support knowledge sharing across the team.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 3+ years of hands-on Snowflake experience (performance tuning, data sharing, Snowpark, Snowpipe, etc.).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design and build scalable, secure, and cost-effective data solutions in Snowflake.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, with production experience using dbt.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, with production experience using dbt.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, with production experience using dbt.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop and optimize data pipelines using tools such as dbt, Python, CloverDX, and cloud-native services.'
+      alternative_group: null
+  - name: CloverDX
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and optimize data pipelines using tools such as dbt, Python, CloverDX, and cloud-native services.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: null
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Familiarity with cloud platforms (AWS, Azure, or GCP) and modern data tooling (Airflow, Fivetran, Power BI, Looker, Informatica, etc.).'
+      alternative_group: null
+  - name: Snowpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- 3+ years of hands-on Snowflake experience (performance tuning, data sharing, Snowpark, Snowpipe, etc.).'
+      alternative_group: null
+  - name: Snowpipe
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 3+ years of hands-on Snowflake experience (performance tuning, data sharing, Snowpark, Snowpipe, etc.).'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Integrate Snowflake with BI tools, governance platforms, and AI/ML frameworks.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer (Snowflake)
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of experience in data engineering, data warehousing, or data architecture.'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Snowflake
+    requirement: required
+    evidence: '- 3+ years of hands-on Snowflake experience (performance tuning, data sharing, Snowpark, Snowpipe, etc.).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11672890'
+  url: https://builtin.com/job/lead-data-engineer-snowflake/11672890
+  scraped_date: '2026-12-05'
+  raw_file: 11672890_Data_Ideology_Lead_Data_Engineer_Snowflake.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-14'
+  valid_through: '2026-11-13T10:48:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 660f580b3d6158b0dee9676b8c4bf863c951bd56f78ebb375fcab3dc946ddedc
+  extracted_at: '2026-12-05T12:58:02Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

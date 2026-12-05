@@ -1,0 +1,182 @@
+company:
+  name: Velir
+  focus: Data and analytics consultancy serving nonprofit and enterprise clients
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - At Brooklyn Data, Senior Analytics Engineers lead the design and implementation of scalable data models and pipelines that turn complex data into clear,
+  - '- Lead complex technical implementations, shaping data architecture and transformation pipelines that prioritize performance, maintainability, and reusability.'
+  - '- Lead end-to-end delivery of analytics engineering workstreams, ensuring solutions are reliable, well-documented, and aligned with client objectives.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data models and transformation pipelines for client analytics
+  consumer: Analysts, stakeholders, and client organizations
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Partner with analysts, engineers, and stakeholders to translate complex and often ambiguous business requirements into well-structured data models and'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Expert proficiency with at least one cloud data warehouse (e.g., Snowflake, BigQuery)'
+  - tag: quality_and_reliability
+    evidence: '- Anticipate and address systemic data quality or modeling issues, implementing durable solutions that improve trust and efficiency across the stack.'
+  - tag: client_implementation
+    evidence: '- Lead end-to-end delivery of analytics engineering workstreams, ensuring solutions are reliable, well-documented, and aligned with client objectives.'
+  - tag: self_service_platform
+    evidence: '- Contribute to internal tooling, shared dbt packages, and scalable frameworks that raise the standard of analytics engineering across teams and clients.'
+  - tag: governance_and_security
+    evidence: '- Serve as a technical and strategic advisor in cross-functional planning—balancing stakeholder requirements, data governance, and long-term scalability.'
+  - tag: ai_assisted_coding
+    evidence: '- Experience using AI or automation tools to enhance analytics engineering workflows—whether for testing, documentation, or performance optimization.'
+  duties:
+  - action: lead
+    object: client data architecture and transformation pipelines
+    evidence: '- Lead complex technical implementations, shaping data architecture and transformation pipelines that prioritize performance, maintainability, and reusability.'
+  - action: drive
+    object: dbt development, testing and CI/CD best practices
+    evidence: '- Drive adoption of best practices for dbt development, testing, and CI/CD while mentoring peers through code reviews, pairing, and technical guidance.'
+  - action: build
+    object: internal tooling and shared dbt packages
+    evidence: '- Contribute to internal tooling, shared dbt packages, and scalable frameworks that raise the standard of analytics engineering across teams and clients.'
+  - action: translate
+    object: business requirements into data models and semantic layers
+    evidence: '- Partner with analysts, engineers, and stakeholders to translate complex and often ambiguous business requirements into well-structured data models and'
+  - action: advise
+    object: cross-functional planning on governance and scalability
+    evidence: '- Serve as a technical and strategic advisor in cross-functional planning—balancing stakeholder requirements, data governance, and long-term scalability.'
+  - action: deliver
+    object: end-to-end analytics engineering workstreams
+    evidence: '- Lead end-to-end delivery of analytics engineering workstreams, ensuring solutions are reliable, well-documented, and aligned with client objectives.'
+  - action: fix
+    object: systemic data quality and modeling issues
+    evidence: '- Anticipate and address systemic data quality or modeling issues, implementing durable solutions that improve trust and efficiency across the stack.'
+  - action: mentor
+    object: peers through code reviews and pairing
+    evidence: '- Drive adoption of best practices for dbt development, testing, and CI/CD while mentoring peers through code reviews, pairing, and technical guidance.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming languages (e.g., SQL, Python)'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming languages (e.g., SQL, Python)'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency in dbt is required.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Drive adoption of best practices for dbt development, testing, and CI/CD while mentoring peers through code reviews, pairing, and technical guidance.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency in data modeling approaches and philosophies (e.g., Kimball, OBT)'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Business intelligence platforms (e.g., PowerBI, Sigma)'
+      alternative_group: alt1
+  - name: Sigma
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Business intelligence platforms (e.g., PowerBI, Sigma)'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency with at least one cloud data warehouse (e.g., Snowflake, BigQuery)'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency with at least one cloud data warehouse (e.g., Snowflake, BigQuery)'
+      alternative_group: alt2
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency with version control and git.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Drive adoption of best practices for dbt development, testing, and CI/CD while mentoring peers through code reviews, pairing, and technical guidance.'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of common data integration patterns (e.g., CDC, ELT, etc.)'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of common data integration patterns (e.g., CDC, ELT, etc.)'
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of common data integration / orchestration platforms (e.g., Fivetran, Dagster, Apache Airflow)'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of common data integration / orchestration platforms (e.g., Fivetran, Dagster, Apache Airflow)'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of common data integration / orchestration platforms (e.g., Fivetran, Dagster, Apache Airflow)'
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11361820'
+  url: https://builtin.com/job/senior-analytics-engineer/11361820
+  scraped_date: '2026-12-05'
+  raw_file: 11361820_Velir_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-24'
+  valid_through: '2026-10-24T20:28:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 49f4aecda5899ea4764be01146ffb6363e9e29864413398dfde7c59c8e806c22
+  extracted_at: '2026-12-05T12:53:17Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

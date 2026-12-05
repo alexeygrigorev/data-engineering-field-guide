@@ -1,0 +1,209 @@
+company:
+  name: Machinify
+  focus: Healthcare intelligence software helping health plans pay claims accurately
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Machinify builds AI-powered software that helps health plans pay claims accurately. As a Senior Data Engineer, you will design, build and run the data pipelines
+  - 'This is a broad engineering role. You''ll own pipelines end to end: ingestion, modeling, quality, deployment and day-to-day operations, in an AI-assisted'
+  - and models behind our payer-facing products, and help bring legacy data processes over into a common platform. You'll extend and integrate tooling along the way
+  family: mixed
+  support_activity: null
+  primary_output: Automated data pipelines and canonical/analytical models for payer-facing products
+  consumer: payer-facing products, partner teams, ML/Product/Analytics teams, customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Large-scale batch file ingestion (SFTP and cloud storage, EDI X12, fixed-width, CSV/Parquet) and schema drift handling.'
+  - tag: modeling_and_metrics
+    evidence: '- Model complex, messy healthcare data into clear, trustworthy canonical and analytical models.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Expertise with Snowflake and/or Databricks, Spark SQL experience'
+  - tag: quality_and_reliability
+    evidence: '- Data quality and CI/CD practices applied to data: validation and reconciliation, pull requests, automated tests, deployment automation.'
+  - tag: migration
+    evidence: '- Bring legacy processes, pipelines and models over into a common platform, preserving the logic and behavior that already work.'
+  - tag: ai_assisted_coding
+    evidence: '- Good intuition on how to leverage AI in development and automation in day-to-day engineering practices, understands how to leverage AI as a force multiplier'
+  - tag: ai_ml_data
+    evidence: '- High visibility — partner with ML, Product, Analytics, Platform, Operations, and Customer teams on critical data initiatives.'
+  duties:
+  - action: build and operate
+    object: automated data pipelines
+    evidence: '- Design, build and operate reliable, automated data pipelines for health plan data.'
+  - action: model
+    object: healthcare canonical and analytical models
+    evidence: '- Model complex, messy healthcare data into clear, trustworthy canonical and analytical models.'
+  - action: migrate
+    object: legacy pipelines and models to a common platform
+    evidence: '- Bring legacy processes, pipelines and models over into a common platform, preserving the logic and behavior that already work.'
+  - action: extend
+    object: tooling for reuse by other teams
+    evidence: '- Extend and integrate tools and workflows so other teams can adopt them.'
+  - action: build in
+    object: data validation and CI/CD discipline
+    evidence: '- Build in data quality and software engineering discipline: validation, automated testing, code review, CI/CD.'
+  - action: document
+    object: built components and review AI-generated work
+    evidence: '- Document what you build and review AI-generated work critically.'
+  - action: onboard
+    object: new data sources end to end
+    evidence: including incident response, and you onboard a new data source from discovery to delivery.
+  - action: respond to
+    object: production incidents
+    evidence: '- Generalist range: you can take a broad, loosely defined problem and run it end to end across ingestion, modeling, infrastructure, APIs and operations,'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Production dbt and workflow orchestration (Airflow or similar).'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Production dbt and workflow orchestration (Airflow or similar).'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expertise with Snowflake and/or Databricks, Spark SQL experience'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expertise with Snowflake and/or Databricks, Spark SQL experience'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Expertise with Snowflake and/or Databricks, Spark SQL experience'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality and CI/CD practices applied to data: validation and reconciliation, pull requests, automated tests, deployment automation.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data quality and CI/CD practices applied to data: validation and reconciliation, pull requests, automated tests, deployment automation.'
+      alternative_group: null
+  - name: SFTP
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Large-scale batch file ingestion (SFTP and cloud storage, EDI X12, fixed-width, CSV/Parquet) and schema drift handling.'
+      alternative_group: null
+  - name: EDI X12
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Large-scale batch file ingestion (SFTP and cloud storage, EDI X12, fixed-width, CSV/Parquet) and schema drift handling.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Large-scale batch file ingestion (SFTP and cloud storage, EDI X12, fixed-width, CSV/Parquet) and schema drift handling.'
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Automation: GitHub Actions, infrastructure-as-code, and turning recurring data operations into tested, repeatable workflows.'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- experience with Scala'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Strong AWS experience.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data modeling: canonical and dimensional design, conflicting sources, history, adjustments. You can explain why a model is shaped the way it is.'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- AI engineering: building your own agent tools, MCP servers, skills or plugins.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Spark performance tuning, data contracts and schema governance, HIPAA/PHI handling.'
+      alternative_group: null
+  - name: HIPAA/PHI handling
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Spark performance tuning, data contracts and schema governance, HIPAA/PHI handling.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in data engineering, including production ownership of the pipelines you built.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12054707'
+  url: https://builtin.com/job/senior-data-engineer/12054707
+  scraped_date: '2026-12-05'
+  raw_file: 12054707_Machinify_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T23:32:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c14589f35f2b911c02d3cfea8b6a1df3842852beda965ebeb52c7cbe388b344b
+  extracted_at: '2026-12-05T13:05:31Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

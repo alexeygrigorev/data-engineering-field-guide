@@ -1,0 +1,245 @@
+company:
+  name: SentiLink
+  focus: Identity resolution and fraud detection for financial institutions
+position:
+  title: Senior Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - Build, expand, and optimize data infrastructure in order to create the most accurate dataset of identities and their relationships
+  - Develop and operate secure, scalable, and reliable data ingestion and ETL/ELT pipelines that meet product requirements
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data platform infrastructure and pipelines powering fraud detection products
+  consumer: product, engineering, and data science teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and operate secure, scalable, and reliable data ingestion and ETL/ELT pipelines that meet product requirements
+  - tag: quality_and_reliability
+    evidence: Design and maintain a data observability framework to ensure our data meets strict quality and freshness standards
+  - tag: warehousing_and_lakehouse
+    evidence: Optimize data storage layer and build/maintain interfaces to enable scalable and fast data access to our data stores
+  - tag: streaming
+    evidence: Built streaming applications
+  - tag: ai_assisted_coding
+    evidence: Proficiency with using an AI tool such as Claude Code, ChatGPT/Codex, Cursor or another similar tool
+  duties:
+  - action: build
+    object: data infrastructure
+    evidence: Build, expand, and optimize data infrastructure in order to create the most accurate dataset of identities and their relationships
+  - action: develop and operate
+    object: ETL/ELT pipelines
+    evidence: Develop and operate secure, scalable, and reliable data ingestion and ETL/ELT pipelines that meet product requirements
+  - action: design and maintain
+    object: data observability framework
+    evidence: Design and maintain a data observability framework to ensure our data meets strict quality and freshness standards
+  - action: optimize
+    object: data storage layer and access interfaces
+    evidence: Optimize data storage layer and build/maintain interfaces to enable scalable and fast data access to our data stores
+  - action: collaborate with
+    object: product teams on data platform needs
+    evidence: Collaborate with product teams (squads) supporting their data platform needs for smooth delivery of existing and new products
+  - action: participate in
+    object: production call rotation
+    evidence: Participate in call rotation for production issues, along with the rest of engineering
+  - action: mentor
+    object: junior engineers
+    evidence: Mentor junior engineers and contribute to our evolving engineering best practices
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+    - context: required
+      evidence: Proficient in in python or golang and related technologies and frameworks
+      alternative_group: alt1
+  - name: Golang
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+    - context: required
+      evidence: Proficient in in python or golang and related technologies and frameworks
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+    - context: required
+      evidence: Deep understanding of different database technologies including but not limited to RDBMS (e.g. postgres), NoSQL (OpenSearch, vector DB), Columnar data stores etc.
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+    - context: required
+      evidence: NoSQL (OpenSearch, vector DB)
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS technologies such as EKS, SQS/SNS, EMR, Redshift, S3 etc.
+      alternative_group: null
+  - name: EMR
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS technologies such as EKS, SQS/SNS, EMR, Redshift, S3 etc.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: leveraging distributed data processing technologies like spark, hadoop, kafka or similar technologies
+      alternative_group: alt2
+    - context: preferred
+      evidence: Experience working with Spark/EMR
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: leveraging distributed data processing technologies like spark, hadoop, kafka or similar technologies
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: leveraging distributed data processing technologies like spark, hadoop, kafka or similar technologies
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Python, Golang, PostgreSQL (RDS), OpenSearch, Redshift, EMR, Spark, Docker, Lambda, AWS technologies
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with public cloud platforms such as AWS, Microsoft Azure or GCP
+      alternative_group: alt3
+    - context: preferred
+      evidence: Experience with AWS technologies such as EKS, SQS/SNS, EMR, Redshift, S3 etc.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with public cloud platforms such as AWS, Microsoft Azure or GCP
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with public cloud platforms such as AWS, Microsoft Azure or GCP
+      alternative_group: alt3
+  - name: EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS technologies such as EKS, SQS/SNS, EMR, Redshift, S3 etc.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS technologies such as EKS, SQS/SNS, EMR, Redshift, S3 etc.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience building enterprise grade, scalable, containerized data services and frameworks on Kubernetes or similar platforms
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Develop and operate secure, scalable, and reliable data ingestion and ETL/ELT pipelines that meet product requirements
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Develop and operate secure, scalable, and reliable data ingestion and ETL/ELT pipelines that meet product requirements
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design and maintain a data observability framework to ensure our data meets strict quality and freshness standards
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Working knowledge of Infrastructure-as-Code and devops practices
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: ensure our data meets strict quality and freshness standards
+      alternative_group: null
+  - name: ai_assisted_coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency with using an AI tool such as Claude Code, ChatGPT/Codex, Cursor or another similar tool
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Platform
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience in software engineering, data engineering or related field
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9035218'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/9035218
+  scraped_date: '2026-12-05'
+  raw_file: 9035218_SentiLink_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:18:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d63d781d5a58fb0211b659961cc6d176a15237996c098167f64f111cdb290bac
+  extracted_at: '2026-12-05T12:23:03Z'
+  attempts: 3
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

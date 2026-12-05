@@ -1,0 +1,143 @@
+company:
+  name: Horizon3.ai
+  focus: Autonomous cybersecurity pentesting platform for finding exploitable attack vectors
+position:
+  title: Staff Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - configurations. Every team at Horizon3 depends on the data stores this team builds and operates. You will set the technical direction for how Horizon3 designs,
+  - This is a hands-on staff-level role. You will write production code, produce architecture designs, drive critical performance and reliability decisions, and
+  - provisions, scales, and operates its database systems — from PostgreSQL and graph databases to time-series stores.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reliable, well-architected production database systems and migration tooling
+  consumer: All internal application engineering teams building NodeZero
+  tags:
+  - tag: quality_and_reliability
+    evidence: 'Reliability & Operations: Own the reliability engineering for all data stores — replication, failover, backup validation, capacity planning, and database'
+  - tag: migration
+    evidence: 'Migration Engineering: Design and own the migration framework that makes schema evolution safe in production — zero-downtime migrations, reversible changes, and'
+  - tag: modeling_and_metrics
+    evidence: 'Database Architecture: Set the technical direction for Horizon3''s database systems — schema design philosophy, data modeling standards, indexing strategies, and'
+  - tag: operational_data_serving
+    evidence: provisions, scales, and operates its database systems — from PostgreSQL and graph databases to time-series stores.
+  duties:
+  - action: set direction
+    object: database architecture standards
+    evidence: 'Database Architecture: Set the technical direction for Horizon3''s database systems — schema design philosophy, data modeling standards, indexing strategies, and'
+  - action: own
+    object: query performance engineering
+    evidence: 'Performance Engineering: Own query performance across the platform — identify slow queries, produce execution plan analyses, implement fixes, and design the'
+  - action: own
+    object: data store reliability and operations
+    evidence: 'Reliability & Operations: Own the reliability engineering for all data stores — replication, failover, backup validation, capacity planning, and database'
+  - action: build
+    object: zero-downtime schema migration framework
+    evidence: 'Migration Engineering: Design and own the migration framework that makes schema evolution safe in production — zero-downtime migrations, reversible changes, and'
+  - action: review
+    object: application team schemas and query patterns
+    evidence: 'Cross-team Enablement: Serve as the database expert for application engineering teams — review their schemas, query patterns, and ORM usage; set the access'
+  - action: mentor
+    object: engineers through design and code review
+    evidence: 'Mentorship: Mentor P4 engineers through design review, code review, and deep technical pairing; be the person the team turns to when they hit a hard database'
+  skills:
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Expert-level PostgreSQL proficiency — you have tuned complex production query plans, managed replication topology, and debugged the hardest vacuum and locking
+      alternative_group: null
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with graph databases (Neo4j or equivalent) — NodeZero's asset model is fundamentally graph-structured and you need to be comfortable in that paradigm
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency with time-series or columnar stores (ClickHouse, TimescaleDB, or equivalent) for high-throughput analytics workloads
+      alternative_group: alt1
+  - name: TimescaleDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proficiency with time-series or columnar stores (ClickHouse, TimescaleDB, or equivalent) for high-throughput analytics workloads
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Track record running database systems in Kubernetes or cloud-managed environments (RDS, Cloud SQL, or equivalent) at production scale
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Track record running database systems in Kubernetes or cloud-managed environments (RDS, Cloud SQL, or equivalent) at production scale
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Go or Python for building tooling, access layers, and migration infrastructure
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Go or Python for building tooling, access layers, and migration infrastructure
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Deep understanding of database architecture trade-offs: normalization vs. denormalization, indexing strategies (partial, composite, covering), partitioning, and'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: observability systems that catch regressions early
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: This is a hands-on staff-level role. You will write production code, produce architecture designs, drive critical performance and reliability decisions, and
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of professional software engineering experience with deep specialization in database systems and data infrastructure
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11849747'
+  url: https://builtin.com/job/staff-software-engineer-database-platform/11849747
+  scraped_date: '2026-12-05'
+  raw_file: 11849747_Horizon3_ai_Staff_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T21:02:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 435073dbc2f9017fd15158be102d074e653f50822750f4992387ff49f711e532
+  extracted_at: '2026-12-05T13:01:31Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

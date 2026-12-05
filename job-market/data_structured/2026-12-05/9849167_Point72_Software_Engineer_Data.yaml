@@ -1,0 +1,133 @@
+company:
+  name: Point72
+  focus: Global alternative investment firm delivering fundamental and systematic investing strategies.
+position:
+  title: Software Engineer - Data
+  role_type: data_engineering
+  role_evidence:
+  - Build high-impact, enterprise-grade data services and pipelines that support research, trading, and AI projects across the firm
+  - Define the service contracts, data models, and integration patterns that will serve as future firmwide standards for data access
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data services, pipelines, and firmwide data access standards
+  consumer: research, trading, and AI teams across the firm
+  tags:
+  - tag: operational_data_serving
+    evidence: Define the service contracts, data models, and integration patterns that will serve as future firmwide standards for data access
+  - tag: modeling_and_metrics
+    evidence: Define the service contracts, data models, and integration patterns
+  - tag: quality_and_reliability
+    evidence: Ensure backend systems are reliable, observable, and performant at scale
+  - tag: ai_ml_data
+    evidence: Build high-impact, enterprise-grade data services and pipelines that support research, trading, and AI projects across the firm
+  - tag: ai_assisted_coding
+    evidence: Build and maintain agentic workflows and tooling that leverage large language models
+  - tag: warehousing_and_lakehouse
+    evidence: you will help create a unified, enterprise-grade data platform with clear ownership, shared standards
+  duties:
+  - action: build
+    object: agentic LLM workflows and tooling
+    evidence: Build and maintain agentic workflows and tooling that leverage large language models
+  - action: define
+    object: firmwide service contracts and data models
+    evidence: Define the service contracts, data models, and integration patterns that will serve as future firmwide standards for data access
+  - action: build
+    object: data services and pipelines
+    evidence: Build high-impact, enterprise-grade data services and pipelines that support research, trading, and AI projects across the firm
+  - action: ensure
+    object: backend reliability and observability
+    evidence: Ensure backend systems are reliable, observable, and performant at scale
+  - action: containerize
+    object: services and workload orchestration
+    evidence: Containerize services and orchestrate workloads to ensure resilient, observable, and scalable deployments together with cloud engineers
+  - action: contribute
+    object: CI/CD pipelines and infrastructure as code
+    evidence: Contribute to CI/CD pipelines, infrastructure as code, and deployment automation
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong programming skills in Python and experience with team development on business-critical systems
+      alternative_group: null
+  - name: relational databases
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with relational databases, including schema design and performance tuning
+      alternative_group: null
+  - name: agentic development
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Exposure to agentic development in a commercial environment
+      alternative_group: null
+  - name: cloud development
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Exposure to cloud development
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Contribute to CI/CD pipelines, infrastructure as code, and deployment automation
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Containerize services and orchestrate workloads to ensure resilient, observable, and scalable deployments together with cloud engineers
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Define the service contracts, data models, and integration patterns that will serve as future firmwide standards for data access
+      alternative_group: null
+  - name: large language models
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain agentic workflows and tooling that leverage large language models
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of professional experience in software engineering roles building enterprise-grade systems
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in computer science or a similar engineering field
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9849167'
+  url: https://builtin.com/job/software-engineer-data/9849167
+  scraped_date: '2026-12-05'
+  raw_file: 9849167_Point72_Software_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:11:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7bca238b0566d5a19994cf546e7bd5f55177b456c10dae4a4b85e3314896caa8
+  extracted_at: '2026-12-05T12:24:13Z'
+  attempts: 1

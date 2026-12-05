@@ -1,0 +1,230 @@
+company:
+  name: DataSnipper
+  focus: Intelligent automation platform for audit and finance professionals
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+  - Build and operate dbt transformation pipelines that stay reliable as volume, source count, and model complexity grow
+  - Evolve the core data models (event, user, license, company) that everything else depends on
+  - as much as what you ship. You will set the technical direction for ingestion and modeling, and you will be the person other engineering teams come to when they
+  family: data_delivery
+  support_activity: null
+  primary_output: Usage event ingestion, Snowflake data models, and internal self-service analytics
+  consumer: Product, Customer Success, GTM teams, analysts, and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+  - tag: modeling_and_metrics
+    evidence: Evolve the core data models (event, user, license, company) that everything else depends on
+  - tag: warehousing_and_lakehouse
+    evidence: Snowflake; a dbt estate built on medallion principles and managed in dbt Cloud; Terraform-managed Snowflake and Azure infrastructure; and a set of product teams
+  - tag: streaming
+    evidence: 'Concretely, you''d be walking into: billions of usage events flowing from our Excel Add-in, web apps, and product backends through Azure Event Hubs into'
+  - tag: quality_and_reliability
+    evidence: quality layer that is designed but not yet built. We would rather tell you that up front.
+  - tag: self_service_platform
+    evidence: Build the guardrails and tooling that let product teams create events, models, and dashboards themselves
+  - tag: ai_ml_data
+    evidence: Contribute to the semantic / context layer so metrics have one agreed definition across BI tools, customer-facing dashboards, and LLM and agent consumers
+  - tag: client_implementation
+    evidence: Support the customer-facing analytics surfaces (in-product dashboards, standard and advanced data exports) with the aggregation and modeling work behind them
+  duties:
+  - action: own
+    object: event ingestion architecture
+    evidence: Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+  - action: build
+    object: dbt transformation pipelines
+    evidence: Build and operate dbt transformation pipelines that stay reliable as volume, source count, and model complexity grow
+  - action: define
+    object: event contracts and schemas
+    evidence: Define and enforce event contracts and schemas so product teams can instrument new features without silent breakage downstream
+  - action: build
+    object: reverse ETL activation paths
+    evidence: Build reverse ETL and activation paths that push modeled data back into the tools the business works in - HubSpot properties and rollups, MongoDB, Postgres, and
+  - action: evolve
+    object: core data models
+    evidence: Evolve the core data models (event, user, license, company) that everything else depends on
+  - action: own
+    object: Snowflake performance and cost
+    evidence: Own Snowflake performance and cost, and keep the platform's tech debt, dependency, and compliance obligations (audit logging, vulnerability remediation, Vanta
+  - action: integrate
+    object: new business data sources
+    evidence: Integrate and model new data sources across the business - product backends, MongoDB, HubSpot, billing, and third-party tools
+  - action: build
+    object: self-service guardrails and tooling
+    evidence: Build the guardrails and tooling that let product teams create events, models, and dashboards themselves
+  - action: contribute
+    object: semantic / context layer
+    evidence: Contribute to the semantic / context layer so metrics have one agreed definition across BI tools, customer-facing dashboards, and LLM and agent consumers
+  - action: support
+    object: customer-facing analytics surfaces
+    evidence: Support the customer-facing analytics surfaces (in-product dashboards, standard and advanced data exports) with the aggregation and modeling work behind them
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep SQL and strong Python, including query optimization and performance tuning on a cloud warehouse
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep SQL and strong Python, including query optimization and performance tuning on a cloud warehouse
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Production experience with a cloud data warehouse (we use Snowflake) and a modern transformation framework (we use dbt)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with a cloud data warehouse (we use Snowflake) and a modern transformation framework (we use dbt)
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Integrate and model new data sources across the business - product backends, MongoDB, HubSpot, billing, and third-party tools
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Build reverse ETL and activation paths that push modeled data back into the tools the business works in - HubSpot properties and rollups, MongoDB, Postgres, and
+      alternative_group: null
+  - name: Azure Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Own the event ingestion architecture end to end - Azure Event Hub, Snowpipe, Fivetran, and our shared Python/TypeScript event client libraries
+      alternative_group: null
+  - name: Reverse ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Reverse ETL experience and familiarity with CRM data models (HubSpot, Salesforce) or customer success platforms
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform, Docker, and governance at scale
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform, Docker, and governance at scale
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience on a cloud platform at the infrastructure level (we're on Azure; AWS/GCP transfers fine)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience on a cloud platform at the infrastructure level (we're on Azure; AWS/GCP transfers fine)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience on a cloud platform at the infrastructure level (we're on Azure; AWS/GCP transfers fine)
+      alternative_group: alt1
+  - name: Mixpanel
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with product analytics tooling (Mixpanel, RudderStack) and warehouse-native BI (Netspring/Optimizely Analytics, Omni, Embeddable, or similar)
+      alternative_group: null
+  - name: RudderStack
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with product analytics tooling (Mixpanel, RudderStack) and warehouse-native BI (Netspring/Optimizely Analytics, Omni, Embeddable, or similar)
+      alternative_group: null
+  - name: HubSpot
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Reverse ETL experience and familiarity with CRM data models (HubSpot, Salesforce) or customer success platforms
+      alternative_group: alt2
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Reverse ETL experience and familiarity with CRM data models (HubSpot, Salesforce) or customer success platforms
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Solid data modeling fundamentals and the ability to defend a modeling decision to both engineers and business stakeholders
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform, Docker, and governance at scale
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years in data engineering or a closely related backend/platform role, with a track record of owning a data platform area end to end
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12603766'
+  url: https://builtin.com/job/senior-data-engineer/12603766
+  scraped_date: '2026-12-05'
+  raw_file: 12603766_DataSnipper_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T15:30:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 06dcb3b398fcab4592ea3a40f3fb34ae6577cafc2377897366b6825b1c5cc56f
+  extracted_at: '2026-12-05T13:20:11Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

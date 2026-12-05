@@ -1,0 +1,94 @@
+company:
+  name: Coinbase
+  focus: Crypto exchange and financial services platform
+position:
+  title: Analytics Engineer Intern
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain dimensional data models that transform raw data into clean, reliable datasets used by analysts, data scientists, and product teams
+  - Develop data pipelines using SQL, ensuring data quality, freshness, and documentation meet production standards.
+  family: data_delivery
+  support_activity: null
+  primary_output: Dimensional data models and SQL pipelines delivering reliable datasets
+  consumer: analysts, data scientists, and product teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build and maintain dimensional data models that transform raw data into clean, reliable datasets
+  - tag: quality_and_reliability
+    evidence: Investigate and resolve data quality issues, implementing tests and monitors
+  - tag: ai_assisted_coding
+    evidence: Leverage generative AI tools to streamline data development, modeling, and documentation workflows.
+  duties:
+  - action: build
+    object: dimensional data models
+    evidence: Build and maintain dimensional data models that transform raw data into clean, reliable datasets
+  - action: develop
+    object: SQL data pipelines
+    evidence: Develop data pipelines using SQL, ensuring data quality, freshness, and documentation meet production standards.
+  - action: partner with
+    object: cross-functional stakeholders
+    evidence: Partner with cross-functional stakeholders to understand their data needs and deliver well-structured datasets or dashboards
+  - action: use
+    object: generative AI tools
+    evidence: Leverage generative AI tools to streamline data development, modeling, and documentation workflows.
+  - action: investigate
+    object: data quality issues
+    evidence: Investigate and resolve data quality issues, implementing tests and monitors that catch problems before they reach downstream consumers.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Demonstrated proficiency in SQL through coursework, projects, or prior internship experience
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Familiarity with at least one programming language (Python preferred)
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain dimensional data models
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Investigate and resolve data quality issues, implementing tests and monitors
+      alternative_group: null
+  seniority:
+    level: intern
+    evidence: Analytics Engineer Intern
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Currently pursuing a degree in computer science, data science, statistics, economics, or a related quantitative field, or equivalent experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11064893'
+  url: https://builtin.com/job/analytics-engineer-intern/11064893
+  scraped_date: '2026-12-05'
+  raw_file: 11064893_Coinbase_Analytics_Engineer_Intern.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-08'
+  valid_through: '2026-10-08T23:00:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: INTERN
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 842d1a64182ffb08b3ba943cd82b8d3f4651da8cfe5f7f47cf849a3bc9e24b8b
+  extracted_at: '2026-12-05T12:43:46Z'
+  attempts: 1

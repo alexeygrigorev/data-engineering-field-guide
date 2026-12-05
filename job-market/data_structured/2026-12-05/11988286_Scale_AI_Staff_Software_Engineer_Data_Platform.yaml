@@ -1,0 +1,159 @@
+company:
+  name: Scale AI
+  focus: AI data engine and RLHF data products for LLM development
+position:
+  title: Staff Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - At the foundation of these products is the Platform Engineering team. In this role, you will lead the design and development of core data storage, streaming,
+  - '- Drive the architecture, design, implementation, and reliability of our foundational data platforms and systems, working closely with stakeholders and internal'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Foundational data storage, streaming, caching and indexing platforms
+  consumer: internal product teams and internal customers
+  tags:
+  - tag: streaming
+    evidence: At the foundation of these products is the Platform Engineering team. In this role, you will lead the design and development of core data storage, streaming,
+  - tag: warehousing_and_lakehouse
+    evidence: streaming, and warehousing systems.
+  - tag: quality_and_reliability
+    evidence: '- Drive the architecture, design, implementation, and reliability of our foundational data platforms and systems, working closely with stakeholders and internal'
+  duties:
+  - action: drive
+    object: foundational data platform architecture
+    evidence: '- Drive the architecture, design, implementation, and reliability of our foundational data platforms and systems, working closely with stakeholders and internal'
+  - action: design and build
+    object: storage, streaming, caching and indexing systems
+    evidence: At the foundation of these products is the Platform Engineering team. In this role, you will lead the design and development of core data storage, streaming,
+  - action: deliver
+    object: new platform features with cross-functional teams
+    evidence: '- Collaborate with cross-functional teams to define, design, and deliver new features.'
+  - action: improve
+    object: programming practices and tooling
+    evidence: '- Proactively identify opportunities for, and driving improvements to, current programming practices, including process enhancements and tool upgrades.'
+  - action: mentor
+    object: junior engineers and engineering standards
+    evidence: '- Provide technical leadership, including: upholding and upleveling engineering standards across the organization, mentoring junior engineers.'
+  - action: present
+    object: technical guidance to stakeholders
+    evidence: '- Present technical information to teams and stakeholders, providing guidance and insight on development processes and technologies.'
+  skills:
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Extensive experience in various database technologies (MongoDB, Postgres), streaming/processing solutions (Kinesis, Flink, Spark), indexing/caching'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Extensive experience in various database technologies (MongoDB, Postgres), streaming/processing solutions (Kinesis, Flink, Spark), indexing/caching'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Extensive experience in various database technologies (MongoDB, Postgres), streaming/processing solutions (Kinesis, Flink, Spark), indexing/caching'
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Extensive experience in various database technologies (MongoDB, Postgres), streaming/processing solutions (Kinesis, Flink, Spark), indexing/caching'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Extensive experience in various database technologies (MongoDB, Postgres), streaming/processing solutions (Kinesis, Flink, Spark), indexing/caching'
+      alternative_group: alt1
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: (ElasticSearch, Redis), and various data query engines (Trino, Presto, Snowflake, etc.).
+      alternative_group: alt2
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: (ElasticSearch, Redis), and various data query engines (Trino, Presto, Snowflake, etc.).
+      alternative_group: alt2
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: (ElasticSearch, Redis), and various data query engines (Trino, Presto, Snowflake, etc.).
+      alternative_group: alt3
+  - name: Presto
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: (ElasticSearch, Redis), and various data query engines (Trino, Presto, Snowflake, etc.).
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: (ElasticSearch, Redis), and various data query engines (Trino, Presto, Snowflake, etc.).
+      alternative_group: alt3
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience working fluently with standard containerization & deployment technologies like Kubernetes and various public cloud offerings.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Strong knowledge of software engineering best practices and CI/CD tooling (CircleCI).'
+      alternative_group: null
+  - name: CircleCI
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Strong knowledge of software engineering best practices and CI/CD tooling (CircleCI).'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data Platform
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 8+ years of full-time engineering experience, post-graduation with specialties in back-end systems, specifically related to building large-scale data storage,'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11988286'
+  url: https://builtin.com/job/staff-software-engineer-data-platform/11988286
+  scraped_date: '2026-12-05'
+  raw_file: 11988286_Scale_AI_Staff_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T16:03:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8ff8b0bfadd75993fd37744d465f0c7deb2c5837529a7553868e9319111a0ea8
+  extracted_at: '2026-12-05T13:05:33Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

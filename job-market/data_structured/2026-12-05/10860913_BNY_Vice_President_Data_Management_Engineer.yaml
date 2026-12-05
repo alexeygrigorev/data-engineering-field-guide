@@ -1,0 +1,185 @@
+company:
+  name: BNY
+  focus: Global financial services company
+position:
+  title: Vice President, Data Management Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and develop scalable data processing workflows using Pyspark and Python
+  - Perform data extraction, transformation and loading (ETL)
+  - Analyzes application requirements and develops conceptual, logical and first-cut physical database designs (data models).
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models, ETL workflows and quality-assured warehouse data
+  consumer: Reporting team and source system data owners
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Perform data extraction, transformation and loading (ETL)
+  - tag: modeling_and_metrics
+    evidence: Analyzes and designs data models, logical databases and relational database definitions
+  - tag: warehousing_and_lakehouse
+    evidence: planning and conducting moderately complex data warehouse system tests
+  - tag: quality_and_reliability
+    evidence: Determine root cause for data quality errors and make recommendations for long-term solutions.
+  - tag: ai_ml_data
+    evidence: proven experience implementing AI/ML based data solutions to solve complex data management problems
+  - tag: governance_and_security
+    evidence: ensures that data dictionaries are maintained across multiple database environments
+  duties:
+  - action: design
+    object: conceptual, logical and physical data models
+    evidence: Analyzes application requirements and develops conceptual, logical and first-cut physical database designs (data models).
+  - action: build
+    object: data processing workflows with PySpark and Python
+    evidence: Design and develop scalable data processing workflows using Pyspark and Python
+  - action: perform
+    object: ETL of large datasets
+    evidence: Perform data extraction, transformation and loading (ETL)
+  - action: write
+    object: complex performance-optimized SQL queries
+    evidence: Write complex and performance optimized SQL queries
+  - action: optimize
+    object: Spark job performance and stability
+    evidence: Troubleshoot and optimize Spark jobs for performance and stability
+  - action: ensure
+    object: data content and quality
+    evidence: Ensure adherence to data quality standards.
+  - action: document
+    object: data requirements and dictionaries
+    evidence: Establish partnerships with source system data owners and reporting team (data users) to understand and document requirements
+  - action: resolve
+    object: data discrepancies and quality errors
+    evidence: Investigates and corrects data discrepancies by reconciling faulty codes.
+  - action: promote
+    object: data sharing and reduced redundancy
+    evidence: Seeks opportunities to promote data sharing, and to reduce redundant data processes within the corporation
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: The candidate should be a Python expert, SQL with Data Engineering capabilities.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: The candidate should be a Python expert, SQL with Data Engineering capabilities.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design and develop scalable data processing workflows using Pyspark and Python
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Troubleshoot and optimize Spark jobs for performance and stability
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: strong understanding of big data technology stack such as Snowflake.
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: The candidate should have proven experience with RDBMS like Oracle.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: nice-to-have Skills AI, ETL tools like Apache airflow , Restful API design and development
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: ETL tools like Apache airflow , Restful API design and development
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Restful API design and development
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Reporting/BI tool such as Microsoft Power BI
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: GIT Lab CICD and JIRA.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: GIT Lab CICD and JIRA.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong Data Management, Data Modeling and Metadata Analysis skills.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure adherence to data quality standards.
+      alternative_group: null
+  - name: AI/ML data solutions
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: proven experience implementing AI/ML based data solutions to solve complex data management problems
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 6
+    max_years: 10
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 6-10 years of experience in software development required
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in computer science engineering or a related discipline, or equivalent work experience required
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10860913'
+  url: https://builtin.com/job/vice-president-data-management-engineer/10860913
+  scraped_date: '2026-12-05'
+  raw_file: 10860913_BNY_Vice_President_Data_Management_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T20:08:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3c48b67f5b36f64ed46507d8b88d87b07efd9726696a5e04951c1dc14b02e47c
+  extracted_at: '2026-12-05T12:40:22Z'
+  attempts: 1

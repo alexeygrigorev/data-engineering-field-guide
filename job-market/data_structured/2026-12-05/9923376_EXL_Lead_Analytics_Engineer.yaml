@@ -1,0 +1,113 @@
+company:
+  name: EXL
+  focus: null
+position:
+  title: Lead Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable data pipelines and ETL/ELT workflows to ingest and transform data from multiple sources
+  - Build and maintain data warehouse and data lake structures to support business intelligence and analytics use cases
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, warehouse/lake structures, and data models for analytics
+  consumer: Analysts, BI developers, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain scalable data pipelines and ETL/ELT workflows to ingest and transform data from multiple sources
+  - tag: warehousing_and_lakehouse
+    evidence: Build and maintain data warehouse and data lake structures to support business intelligence and analytics use cases
+  - tag: modeling_and_metrics
+    evidence: Implement and maintain data models that support efficient querying and reporting
+  - tag: quality_and_reliability
+    evidence: Implement data quality checks, monitoring, and logging to ensure reliability of data pipelines
+  - tag: ai_ml_data
+    evidence: Exposure to AI initiatives and experience building data pipelines supporting AI workflows
+  duties:
+  - action: build
+    object: ETL/ELT data pipelines
+    evidence: Design, build, and maintain scalable data pipelines and ETL/ELT workflows to ingest and transform data from multiple sources
+  - action: develop
+    object: batch and near real-time pipelines
+    evidence: Develop and optimize batch and near real-time data processing pipelines for analytics and reporting
+  - action: build
+    object: data warehouse and data lake structures
+    evidence: Build and maintain data warehouse and data lake structures to support business intelligence and analytics use cases
+  - action: implement
+    object: data models
+    evidence: Implement and maintain data models that support efficient querying and reporting
+  - action: optimize
+    object: data system performance
+    evidence: Improve performance and scalability of data systems through query optimization, indexing, and partitioning strategies
+  - action: implement
+    object: data quality checks and monitoring
+    evidence: Implement data quality checks, monitoring, and logging to ensure reliability of data pipelines
+  - action: support
+    object: AI workflows with data pipelines
+    evidence: Exposure to AI initiatives and experience building data pipelines supporting AI workflows
+  - action: maintain
+    object: pipeline and model documentation
+    evidence: Maintain documentation for data pipelines, data models, and data workflows
+  skills:
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable data pipelines and ETL/ELT workflows to ingest and transform data from multiple sources
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable data pipelines and ETL/ELT workflows to ingest and transform data from multiple sources
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Implement and maintain data models that support efficient querying and reporting
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement data quality checks, monitoring, and logging to ensure reliability of data pipelines
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: 8
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: Bachelor's/Master's in Engineering 5-8 years
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor's/Master's in Engineering
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9923376'
+  url: https://builtin.com/job/lead-analytics-engineer/9923376
+  scraped_date: '2026-12-05'
+  raw_file: 9923376_EXL_Lead_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:13:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c227cc077811c4ccbeebfd393827c12632fd629c4e14cfa527f5cc8904e7978c
+  extracted_at: '2026-12-05T12:25:12Z'
+  attempts: 2

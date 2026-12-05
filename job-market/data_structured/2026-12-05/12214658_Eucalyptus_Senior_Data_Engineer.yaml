@@ -1,0 +1,226 @@
+company:
+  name: Eucalyptus
+  focus: Consumer digital healthcare platform delivering personalised preventative care globally
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Data Engineer, you will help design, build and look after the data pipelines and infrastructure that support insight, experimentation and machine
+  - '- Build Scalable Pipelines: Design and build data pipelines that are dependable, high quality and ready to grow with the business.'
+  - '- Support Data Processing & Integration: Build and look after batch and streaming workflows using Python, SQL, dbt, Kafka (AWS MSK), Flink and Airflow, bringing'
+  - '- Enable Self-Service Onboarding: Build platform capabilities such as config-driven table onboarding that help analytics engineers, analysts and business'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable batch and streaming data pipelines and warehouse data products
+  consumer: Analytics engineers, analysts, ML engineers and business colleagues
+  tags:
+  - tag: ingestion_and_integration
+    evidence: data into the BigQuery warehouse via CDC and user event tracking (UET) streams and REST APIs.
+  - tag: warehousing_and_lakehouse
+    evidence: data into the BigQuery warehouse via CDC and user event tracking (UET) streams and REST APIs.
+  - tag: streaming
+    evidence: '- Support Data Processing & Integration: Build and look after batch and streaming workflows using Python, SQL, dbt, Kafka (AWS MSK), Flink and Airflow, bringing'
+  - tag: quality_and_reliability
+    evidence: '- Improve Quality & Reliability: Implement testing frameworks, monitoring as code (Datadog or equivalent), anomaly detection, SLOs and runbooks so our data'
+  - tag: self_service_platform
+    evidence: '- Enable Self-Service Onboarding: Build platform capabilities such as config-driven table onboarding that help analytics engineers, analysts and business'
+  - tag: governance_and_security
+    evidence: '- Embed Governance & Security: Partner with legal and security colleagues on governance, data compliance and security policies, including HIPAA/PHI handling, UK'
+  - tag: ai_ml_data
+    evidence: As a Senior Data Engineer, you will help design, build and look after the data pipelines and infrastructure that support insight, experimentation and machine
+  - tag: modeling_and_metrics
+    evidence: foundations for deploying models. Transformation logic and data marts remain with Analytics Engineering.
+  duties:
+  - action: build
+    object: scalable data pipelines
+    evidence: '- Build Scalable Pipelines: Design and build data pipelines that are dependable, high quality and ready to grow with the business.'
+  - action: operate
+    object: containerised ETL deployments on Kubernetes
+    evidence: '- Care for Containerised Deployments: Take responsibility for production deployments of containerised data applications and ETL infrastructure on Kubernetes'
+  - action: maintain
+    object: batch and streaming ingestion workflows
+    evidence: '- Support Data Processing & Integration: Build and look after batch and streaming workflows using Python, SQL, dbt, Kafka (AWS MSK), Flink and Airflow, bringing'
+  - action: implement
+    object: testing, monitoring and anomaly detection frameworks
+    evidence: '- Improve Quality & Reliability: Implement testing frameworks, monitoring as code (Datadog or equivalent), anomaly detection, SLOs and runbooks so our data'
+  - action: build
+    object: self-service table onboarding capabilities
+    evidence: '- Enable Self-Service Onboarding: Build platform capabilities such as config-driven table onboarding that help analytics engineers, analysts and business'
+  - action: support
+    object: ML engineers with reliable platform foundations
+    evidence: '- Partner Across Data Teams: Work with analytics engineers to keep core data sources performant and dependable, and support ML engineers with reliable platform'
+  - action: embed
+    object: governance, compliance and security policies
+    evidence: '- Embed Governance & Security: Partner with legal and security colleagues on governance, data compliance and security policies, including HIPAA/PHI handling, UK'
+  - action: deliver
+    object: infrastructure as code and CI/CD for pipelines
+    evidence: '- Deliver Infrastructure as Code: Help shape how we approach DevOps on Terraform (IaC) and CI/CD within the data platform, taking responsibility for versioning'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Support Data Processing & Integration: Build and look after batch and streaming workflows using Python, SQL, dbt, Kafka (AWS MSK), Flink and Airflow, bringing'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: to consumption. You are comfortable working with Python, SQL, dbt, Kafka, Flink, Airflow and REST APIs.
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: data into the BigQuery warehouse via CDC and user event tracking (UET) streams and REST APIs.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Care for Containerised Deployments: Take responsibility for production deployments of containerised data applications and ETL infrastructure on Kubernetes'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: data into the BigQuery warehouse via CDC and user event tracking (UET) streams and REST APIs.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure & Operational Skills: You have experience running containerised infrastructure on Kubernetes and are comfortable with Terraform, CI/CD and code'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure & Operational Skills: You have experience running containerised infrastructure on Kubernetes and are comfortable with Terraform, CI/CD and code'
+      alternative_group: null
+  - name: CI/CD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure & Operational Skills: You have experience running containerised infrastructure on Kubernetes and are comfortable with Terraform, CI/CD and code'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: (EKS) across our AWS and GCP environments.
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: (EKS) across our AWS and GCP environments.
+      alternative_group: alt1
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Improve Quality & Reliability: Implement testing frameworks, monitoring as code (Datadog or equivalent), anomaly detection, SLOs and runbooks so our data'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Quality & Reliability Mindset: You care about data quality as a core part of the job, with hands-on experience implementing testing frameworks, observability'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Quality & Reliability Mindset: You care about data quality as a core part of the job, with hands-on experience implementing testing frameworks, observability'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Embed Governance & Security: Partner with legal and security colleagues on governance, data compliance and security policies, including HIPAA/PHI handling, UK'
+      alternative_group: null
+  - name: Hightouch
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: stopped by them. Familiarity with reverse-ETL / data activation tools such as Hightouch or Segment is also a plus.
+      alternative_group: alt2
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: stopped by them. Familiarity with reverse-ETL / data activation tools such as Hightouch or Segment is also a plus.
+      alternative_group: alt2
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Data Engineering Depth: You are an experienced data engineer (typically 5+ years) who can design and look after pipelines end to end, from ingestion through'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12214658'
+  url: https://builtin.com/job/senior-data-engineer/12214658
+  scraped_date: '2026-12-05'
+  raw_file: 12214658_Eucalyptus_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T13:46:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c9de79b3ec3964ed80ed215dadfaf01c653d7638ce69cba1123076247a915ca6
+  extracted_at: '2026-12-05T13:09:12Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

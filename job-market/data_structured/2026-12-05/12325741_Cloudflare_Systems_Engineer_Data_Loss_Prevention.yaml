@@ -1,0 +1,137 @@
+company:
+  name: Cloudflare
+  focus: Global network and security services protecting and accelerating Internet applications
+position:
+  title: Systems Engineer, Data Loss Prevention
+  role_type: other
+  role_evidence:
+  - We are looking for a talented, experienced software engineer to join our team and help take our Data Loss Prevention product to the next level. You'll help us
+  - make our DLP product more efficient and more accurate, while also helping us build out more features. You'll contribute to the design and implementation of a
+  - Rust codebase that is deployed across Cloudflare's entire edge fleet, and in Kubernetes clusters in our core datacenters. You'll use AI models to improve how
+  family: null
+  support_activity: null
+  primary_output: DLP product features and detection services in Rust deployed at edge scale
+  consumer: Cloudflare customers protecting sensitive data
+  tags:
+  - tag: ai_ml_data
+    evidence: Rust codebase that is deployed across Cloudflare's entire edge fleet, and in Kubernetes clusters in our core datacenters. You'll use AI models to improve how
+  - tag: governance_and_security
+    evidence: In this role, you'll help us build Cloudflare's Data Loss Prevention (DLP) product that helps customers of any size protect the data that powers their business.
+  duties:
+  - action: build
+    object: DLP product features
+    evidence: make our DLP product more efficient and more accurate, while also helping us build out more features. You'll contribute to the design and implementation of a
+  - action: implement
+    object: Rust edge services
+    evidence: Rust codebase that is deployed across Cloudflare's entire edge fleet, and in Kubernetes clusters in our core datacenters. You'll use AI models to improve how
+  - action: improve
+    object: DLP detection and classification using AI models
+    evidence: DLP detects, classifies, and protects sensitive data at Cloudflare scale.
+  skills:
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Solid Rust coding experience (the entire product is written in Rust)'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Container orchestration (e.g. k8s)'
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: '- For service monitoring we use Prometheus and Grafana'
+      alternative_group: null
+  - name: Grafana
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- For service monitoring we use Prometheus and Grafana'
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- For service logging we use Elasticsearch and Kibana'
+      alternative_group: null
+  - name: Kibana
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: '- For service logging we use Elasticsearch and Kibana'
+      alternative_group: null
+  - name: Clickhouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- For product analytics we use Clickhouse and BigQuery'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- For product analytics we use Clickhouse and BigQuery'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Our REST API is also written in Rust, runs on Kubernetes, and uses Postgres as a data store.'
+      alternative_group: null
+  - name: Distributed systems
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Distributed systems (performance, consistency, observability, resilience)'
+      alternative_group: null
+  - name: Data Quality
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Advanced data/document classification (e.g. statistical, ML)'
+      alternative_group: null
+  - name: AI models
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Experience with a variety of AI models.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12325741'
+  url: https://builtin.com/job/systems-engineer-data-loss-prevention/12325741
+  scraped_date: '2026-12-05'
+  raw_file: 12325741_Cloudflare_Systems_Engineer_Data_Loss_Prevention.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T00:15:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Austin, Texas, USA
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dc63cf78836bf0c2626040a1a52b8b14d742542080b22925f0de9ef713e692c3
+  extracted_at: '2026-12-05T13:13:25Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

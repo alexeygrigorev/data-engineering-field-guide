@@ -1,0 +1,164 @@
+company:
+  name: Kpler
+  focus: Commodities, energy and maritime trade intelligence platforms
+position:
+  title: Data Engineer (Natural Gas)
+  role_type: data_engineering
+  role_evidence:
+  - 'Scale and structure data acquisition: Codify, structure, expand, and maintain robust data scrapers and ingestion pipelines to capture US natural gas market'
+  - As a Data Engineer on our Natural Gas team, you will be dedicated to building and scaling a brand-new intelligence product covering the US natural gas markets.
+  - development of tailored analytics. Your work will directly equip global energy traders and market analysts with reliable, real-time insights into North American
+  family: data_delivery
+  support_activity: null
+  primary_output: US natural gas market datasets delivered via ingestion pipelines and APIs
+  consumer: global energy traders and market analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Scale and structure data acquisition: Codify, structure, expand, and maintain robust data scrapers and ingestion pipelines to capture US natural gas market'
+  - tag: operational_data_serving
+    evidence: 'Optimize API performance and distribution: Ensure high availability, speed, and reliability across our RESTful APIs to distribute datasets seamlessly to end'
+  - tag: quality_and_reliability
+    evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to safeguard data integrity and pipeline'
+  - tag: modeling_and_metrics
+    evidence: 'Enrich product capabilities: Collaborate across the team to design and ship new data features and tailored analytics for our expanding natural gas offering.'
+  duties:
+  - action: build and maintain
+    object: scrapers and ingestion pipelines
+    evidence: 'Scale and structure data acquisition: Codify, structure, expand, and maintain robust data scrapers and ingestion pipelines to capture US natural gas market'
+  - action: design and ship
+    object: new data features and analytics
+    evidence: 'Enrich product capabilities: Collaborate across the team to design and ship new data features and tailored analytics for our expanding natural gas offering.'
+  - action: optimize
+    object: RESTful API performance and availability
+    evidence: 'Optimize API performance and distribution: Ensure high availability, speed, and reliability across our RESTful APIs to distribute datasets seamlessly to end'
+  - action: build
+    object: monitoring dashboards and alerting systems
+    evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to safeguard data integrity and pipeline'
+  - action: plan
+    object: technical roadmaps with product and DevOps teams
+    evidence: 'Shape sustainable product roadmaps: Partner closely with Product Managers, Engineering Managers, Analysts, and DevOps teams to build ambitious yet sustainable'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Strong Python & API expertise: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: FastAPI
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Strong Python & API expertise: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Strong Python & API expertise: Significant experience working with Python (FastAPI is a plus) alongside proficiency in building and consuming RESTful APIs.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Database design & time-series data: Hands-on experience with PostgreSQL or similar data stores, encompassing database design, data normalization, and handling'
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Modern engineering workflows & communication: Comfortable working with Git, peer code reviews, and Agile methodologies, backed by a strong command of written'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Database design & time-series data: Hands-on experience with PostgreSQL or similar data stores, encompassing database design, data normalization, and handling'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & orchestration tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform) and production orchestration tools like'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & orchestration tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform) and production orchestration tools like'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: 'Cloud & orchestration tooling: Experience with AWS (or another cloud provider) using Infrastructure as Code (Terraform) and production orchestration tools like'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containerization & architecture: Practical experience with Docker and Kubernetes, as well as familiarity with hexagonal and medallion architecture patterns.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containerization & architecture: Practical experience with Docker and Kubernetes, as well as familiarity with hexagonal and medallion architecture patterns.'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Observability & NoSQL databases: Experience utilizing monitoring solutions (e.g., Datadog, Grafana) and working with NoSQL data stores.'
+      alternative_group: alt2
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Observability & NoSQL databases: Experience utilizing monitoring solutions (e.g., Datadog, Grafana) and working with NoSQL data stores.'
+      alternative_group: alt2
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Build observability and alerting tools: Develop and enhance monitoring dashboards and proactive alerting systems to safeguard data integrity and pipeline'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'Data engineering foundation: Circa 3–5 years of experience as a data-focused Software Engineer building and maintaining production data pipelines.'
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: true
+    evidence: and spoken English and a BSc/MSc in Computer Science, Computer Engineering, or equivalent experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12592133'
+  url: https://builtin.com/job/data-engineer-natural-gas/12592133
+  scraped_date: '2026-12-05'
+  raw_file: 12592133_Kpler_Data_Engineer_Natural_Gas.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-28'
+  valid_through: '2026-12-28T05:00:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0821fcbc4191f60362f5cc47042a58723c35294c89d72c7e178676c6cc10226c
+  extracted_at: '2026-12-05T13:20:49Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,291 @@
+company:
+  name: Capital One
+  focus: financial services company driving a technology and data transformation
+position:
+  title: Data Engineer 4
+  role_type: data_engineering
+  role_evidence:
+  - '- Independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers'
+  - '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - Americans achieve financial empowerment
+  family: data_delivery
+  support_activity: null
+  primary_output: cloud data solutions and pipelines on data platforms
+  consumer: internal stakeholders, product teams, data scientists and analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- At least 2 years of experience in data pipeline design and development'
+  - tag: warehousing_and_lakehouse
+    evidence: '- 4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+  - tag: streaming
+    evidence: '- 4+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  - tag: modeling_and_metrics
+    evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - tag: governance_and_security
+    evidence: '- Implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations'
+  - tag: quality_and_reliability
+    evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+  - tag: ai_ml_data
+    evidence: '- Influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture,'
+  duties:
+  - action: design and build
+    object: data pipelines and platforms
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - action: deliver
+    object: cloud-first data solutions
+    evidence: '- Collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of'
+  - action: enforce
+    object: data engineering design patterns
+    evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - action: implement
+    object: data security standards
+    evidence: '- Implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations'
+  - action: develop
+    object: reusable data products
+    evidence: '- 2+ years of experience developing user-centric reusable data products'
+  - action: operate
+    object: real-time streaming pipelines
+    evidence: '- 4+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  - action: mentor
+    object: members of the data community
+    evidence: communities, and mentoring other members of the data community
+  - action: communicate
+    object: technical concepts to stakeholders
+    evidence: '- Serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience in data pipeline design and development'
+      alternative_group: null
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 4 years of experience in application development (Internship experience does not apply)'
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 2 years of experience in distributed data'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- At least 2 years of experience with SQL'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: required
+    evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 2 years of experience in data pipeline design and development'
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: Data Modeling
+    requirement: required
+    evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 7
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics,'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11424573'
+  url: https://builtin.com/job/data-engineer-4/11424573
+  scraped_date: '2026-12-05'
+  raw_file: 11424573_Capital_One_Data_Engineer_4.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-29'
+  valid_through: '2026-10-29T18:22:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Plano, Texas, USA
+  - McLean, Virginia, USA
+  - Richmond, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b59ed702d5604ab5c327deba4b49852a7d10bfda38b5648023631d1091e24fe5
+  extracted_at: '2026-12-05T12:58:16Z'
+  attempts: 5
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  - seniority senior not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

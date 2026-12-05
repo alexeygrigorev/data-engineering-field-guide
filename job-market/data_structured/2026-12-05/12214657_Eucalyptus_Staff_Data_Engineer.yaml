@@ -1,0 +1,236 @@
+company:
+  name: Eucalyptus
+  focus: Consumer digital healthcare platform serving patients across multiple countries
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Staff Data Engineer, you will take responsibility for our most complex data platform work, owning the ingestion pipelines, streaming infrastructure and
+  - Working across data engineering, platform engineering and analytics, you will act as the directly responsible owner for multi-sprint initiatives, including CDC
+  - '- Empower Data Teams: Build platform capabilities that unblock Analytics Engineering, Data Science and ML roadmaps. Partner with legal, security and DevOps on'
+  - '- Own CDC Ingestion: Take responsibility for change-data-capture pipelines from source systems into BigQuery end to end, from Terraform provisioning through'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Ingestion and streaming pipelines plus shared data platform capabilities
+  consumer: Analytics Engineering, Data Science, ML and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build Dependable Ingestion: Design and maintain ingestion pipelines and platform infrastructure, from source connectivity through the raw and cleansed'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Guide Platform Initiatives: Take ownership of high-complexity, multi-sprint initiatives, including CDC connector buildouts, BigQuery warehouse workstreams,'
+  - tag: streaming
+    evidence: '- Run Streaming Pipelines: Design and look after event-driven and streaming pipelines using Kafka (AWS MSK) and Flink on EKS, delivering CDC and user event'
+  - tag: quality_and_reliability
+    evidence: '- Champion Data Quality: Ship pipelines with built-in quality checks, including dbt tests, anomaly detection, schema validation and data-drift alerting, so our'
+  - tag: governance_and_security
+    evidence: compliance controls, including HIPAA/PHI handling, UK GDPR and cross-border access to patient data, and on IaC hardening.
+  - tag: self_service_platform
+    evidence: '- Empower Data Teams: Build platform capabilities that unblock Analytics Engineering, Data Science and ML roadmaps. Partner with legal, security and DevOps on'
+  - tag: ai_ml_data
+    evidence: '- Empower Data Teams: Build platform capabilities that unblock Analytics Engineering, Data Science and ML roadmaps. Partner with legal, security and DevOps on'
+  - tag: migration
+    evidence: '- Own CDC Ingestion: Take responsibility for change-data-capture pipelines from source systems into BigQuery end to end, from Terraform provisioning through'
+  duties:
+  - action: own
+    object: multi-sprint platform initiatives
+    evidence: '- Guide Platform Initiatives: Take ownership of high-complexity, multi-sprint initiatives, including CDC connector buildouts, BigQuery warehouse workstreams,'
+  - action: design and maintain
+    object: ingestion pipelines
+    evidence: '- Build Dependable Ingestion: Design and maintain ingestion pipelines and platform infrastructure, from source connectivity through the raw and cleansed'
+  - action: build
+    object: event-driven streaming pipelines
+    evidence: '- Run Streaming Pipelines: Design and look after event-driven and streaming pipelines using Kafka (AWS MSK) and Flink on EKS, delivering CDC and user event'
+  - action: own
+    object: CDC pipelines into BigQuery
+    evidence: '- Own CDC Ingestion: Take responsibility for change-data-capture pipelines from source systems into BigQuery end to end, from Terraform provisioning through'
+  - action: own
+    object: data contracts and schema governance
+    evidence: '- Own Data Contracts: Take responsibility for raw-to-cleansed data contracts, schema governance and SLAs, agreeing expectations with the teams who depend on'
+  - action: ship
+    object: pipelines with built-in quality checks
+    evidence: '- Champion Data Quality: Ship pipelines with built-in quality checks, including dbt tests, anomaly detection, schema validation and data-drift alerting, so our'
+  - action: build
+    object: monitoring and alerting as code
+    evidence: '- Strengthen System Reliability: Agree KPIs and SLOs, build monitoring and alerting as code with Datadog (or equivalent), join the on-call rotation, and look'
+  - action: build
+    object: platform capabilities for data teams
+    evidence: '- Empower Data Teams: Build platform capabilities that unblock Analytics Engineering, Data Science and ML roadmaps. Partner with legal, security and DevOps on'
+  - action: mentor
+    object: Senior Data Engineers
+    evidence: '- Mentor & Share Standards: Mentor Senior Data Engineers through design reviews, code reviews and pairing, helping them grow their impact to cross-squad scope.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+  - name: Kotlin
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: services in Kotlin, Go or similar.
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: services in Kotlin, Go or similar.
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Run Streaming Pipelines: Design and look after event-driven and streaming pipelines using Kafka (AWS MSK) and Flink on EKS, delivering CDC and user event'
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Run Streaming Pipelines: Design and look after event-driven and streaming pipelines using Kafka (AWS MSK) and Flink on EKS, delivering CDC and user event'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Champion Data Quality: Ship pipelines with built-in quality checks, including dbt tests, anomaly detection, schema validation and data-drift alerting, so our'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: platforms at scale. You are confident in Python and SQL, comfortable with Kafka, Flink, dbt, Airflow and BigQuery, and ideally have built Kafka-ecosystem
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Guide Platform Initiatives: Take ownership of high-complexity, multi-sprint initiatives, including CDC connector buildouts, BigQuery warehouse workstreams,'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: services on Kubernetes (EKS) across our AWS and GCP environments.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: services on Kubernetes (EKS) across our AWS and GCP environments.
+      alternative_group: null
+    - context: required
+      evidence: '- Infrastructure as Code: You are comfortable with Terraform and CI/CD patterns across AWS and GCP, and enjoy working alongside DevOps and security colleagues'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: services on Kubernetes (EKS) across our AWS and GCP environments.
+      alternative_group: null
+    - context: required
+      evidence: '- Infrastructure as Code: You are comfortable with Terraform and CI/CD patterns across AWS and GCP, and enjoy working alongside DevOps and security colleagues'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as Code: You are comfortable with Terraform and CI/CD patterns across AWS and GCP, and enjoy working alongside DevOps and security colleagues'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own CDC Ingestion: Take responsibility for change-data-capture pipelines from source systems into BigQuery end to end, from Terraform provisioning through'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as Code: You are comfortable with Terraform and CI/CD patterns across AWS and GCP, and enjoy working alongside DevOps and security colleagues'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Working across data engineering, platform engineering and analytics, you will act as the directly responsible owner for multi-sprint initiatives, including CDC
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: stopped by them. Familiarity with reverse-ETL / data activation tools such as Hightouch or Segment is also a plus.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Help the team adopt good practice in testing, CI/CD, observability as code, Airflow, dbt and Schema Registry governance, and join ARC reviews for changes with
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data Quality & Governance: You build quality checks into pipelines from the start, and you have experience with data contracts, schema governance and tooling'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Data Quality & Governance: You build quality checks into pipelines from the start, and you have experience with data contracts, schema governance and tooling'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Platform Engineering Depth: You are a highly experienced data engineer (typically 8+ years) who has designed, built and run production ingestion and streaming'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12214657'
+  url: https://builtin.com/job/staff-data-engineer/12214657
+  scraped_date: '2026-12-05'
+  raw_file: 12214657_Eucalyptus_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T13:45:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4fa192c06d41e6fe67c783edd049ab4fac158d4bdd290274beb20e9c34eb4ed2
+  extracted_at: '2026-12-05T13:09:10Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

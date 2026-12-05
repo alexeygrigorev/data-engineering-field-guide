@@ -1,0 +1,189 @@
+company:
+  name: CPI Card Group
+  focus: Payment technology provider of credit, debit and prepaid card solutions
+position:
+  title: Director Data Engineering - Remote Schedule
+  role_type: data_engineering
+  role_evidence:
+  - The Director of Data Engineering leads CPI Card Group's data engineering function and is accountable for building, operating, and scaling the company's cloud-native Databricks Lakehouse on AWS.
+  - Own the strategy, roadmap, and delivery of the enterprise data platform on Databricks and AWS
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise cloud data platform delivering reliable governed data lakehouse
+  consumer: Business units, executives, analysts, and AI/analytics teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Own the strategy, roadmap, and delivery of the enterprise data platform on Databricks and AWS, including the Medallion model
+  - tag: governance_and_security
+    evidence: Oversee the governance model, including Unity Catalog administration, RBAC, data classification, lineage, and quality
+  - tag: quality_and_reliability
+    evidence: Ensure the production data platform is reliable, secure, and cost-efficient, with clear SLAs, monitoring, and incident management
+  - tag: ai_ml_data
+    evidence: anticipates future analytics, GenAI, and agentic AI workloads
+  duties:
+  - action: lead
+    object: data engineering team
+    evidence: Build, lead, and develop the data engineering team, including hiring, coaching, performance management, and career development
+  - action: own
+    object: data platform strategy and delivery
+    evidence: Own the strategy, roadmap, and delivery of the enterprise data platform on Databricks and AWS, including the Medallion model
+  - action: oversee
+    object: governance and compliance
+    evidence: Oversee the governance model, including Unity Catalog administration, RBAC, data classification, lineage, and quality
+  - action: ensure
+    object: platform reliability and operations
+    evidence: Ensure the production data platform is reliable, secure, and cost-efficient, with clear SLAs, monitoring, and incident management
+  - action: manage
+    object: budget and vendors
+    evidence: Own the data engineering budget, including cloud spend, tooling, and consulting partners
+  - action: set
+    object: engineering standards and architectures
+    evidence: Set the engineering standards, reference architectures, and best practices the team follows, including Infrastructure-as-Code (Terraform), monorepo CI/CD (GitLab)
+  - action: sponsor
+    object: master data management program
+    evidence: Sponsor enterprise master data management (MDM), including the Unique Customer ID (UCID) program.
+  - action: support
+    object: ERP migration strategy
+    evidence: Ensure the data platform and migration strategy support the future Acumatica ERP implementation.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong technical foundation in SQL, Python, PySpark, data modeling, CI/CD, and Infrastructure-as- Code
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong technical foundation in SQL, Python, PySpark, data modeling, CI/CD, and Infrastructure-as- Code
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong technical foundation in SQL, Python, PySpark, data modeling, CI/CD, and Infrastructure-as- Code
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong technical foundation in SQL, Python, PySpark, data modeling, CI/CD, and Infrastructure-as- Code
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong technical foundation in SQL, Python, PySpark, data modeling, CI/CD, and Infrastructure-as- Code
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: including Infrastructure-as-Code (Terraform), monorepo CI/CD (GitLab), and pipeline design patterns (PySpark, Delta)
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: monorepo CI/CD (GitLab), and pipeline design patterns (PySpark, Delta)
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience with Databricks (Lakehouse architecture, Delta Lake, Unity Catalog) and AWS at enterprise scale.
+      alternative_group: alt1
+    - context: preferred
+      evidence: Databricks and/or AWS professional-level certifications preferred.
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience with Databricks (Lakehouse architecture, Delta Lake, Unity Catalog) and AWS at enterprise scale.
+      alternative_group: alt1
+    - context: preferred
+      evidence: Databricks and/or AWS professional-level certifications preferred.
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 5+ years of hands-on experience with Databricks (Lakehouse architecture, Delta Lake, Unity Catalog) and AWS at enterprise scale.
+      alternative_group: null
+  - name: Databricks Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Oversee the governance model, including Unity Catalog administration, RBAC, data classification, lineage, and quality
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: including Unity Catalog administration, RBAC, data classification, lineage, and quality
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: including Unity Catalog administration, RBAC, data classification, lineage, and quality
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure the production data platform is reliable, secure, and cost-efficient, with clear SLAs, monitoring, and incident management
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: Director Data Engineering - Remote Schedule
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 12+ years of progressive experience in data engineering, data platform, or data architecture roles.
+  - min_years: 4
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience directly managing and building engineering teams, including hiring and performance management.
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Databricks and AWS
+    requirement: required
+    evidence: 5+ years of hands-on experience with Databricks (Lakehouse architecture, Delta Lake, Unity Catalog) and AWS at enterprise scale.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's degree in Computer Science, Data Engineering, Information Systems, or a related quantitative field; Master's degree preferred.
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11084587'
+  url: https://builtin.com/job/director-data-engineering-remote-schedule/11084587
+  scraped_date: '2026-12-05'
+  raw_file: 11084587_CPI_Card_Group_Director_Data_Engineering_Remote_Schedule.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-09'
+  valid_through: '2026-10-09T18:25:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6c2d480c54690a3ef4559d963f9264c5dd08de37f8ebc39dde67987b3d238f5a
+  extracted_at: '2026-12-05T12:45:16Z'
+  attempts: 3

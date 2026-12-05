@@ -1,0 +1,152 @@
+company:
+  name: The Carlyle Group
+  focus: Private markets investment firm
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a highly skilled Data Engineer to join our dynamic team. The ideal candidate will be responsible for creating robust data pipelines from various
+  - '- Implement and optimize high-performance data pipelines -- extraction, loading, transformation, and orchestration – that are designed for scalability,'
+  - '- Collaborate closely with business stakeholders to transform use cases into production-ready services and solutions, owning the system from concept to'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines delivering gold tables of financial data
+  consumer: Machine Learning team
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Implement and optimize high-performance data pipelines -- extraction, loading, transformation, and orchestration – that are designed for scalability,'
+  - tag: warehousing_and_lakehouse
+    evidence: data vendors to gold tables, primarily for our Machine Learning (ML) team, utilizing Snowflake and Databricks platforms. The role demands expertise in Python,
+  - tag: ai_ml_data
+    evidence: We are seeking a highly skilled Data Engineer to join our dynamic team. The ideal candidate will be responsible for creating robust data pipelines from various
+  - tag: quality_and_reliability
+    evidence: '- Implement rigorous testing and monitoring practices to maintain superior data quality and integrity.'
+  duties:
+  - action: build
+    object: data pipelines from vendors to gold tables
+    evidence: We are seeking a highly skilled Data Engineer to join our dynamic team. The ideal candidate will be responsible for creating robust data pipelines from various
+  - action: implement
+    object: high-performance ETL pipelines
+    evidence: '- Implement and optimize high-performance data pipelines -- extraction, loading, transformation, and orchestration – that are designed for scalability,'
+  - action: lead
+    object: LLM and RAG software projects
+    evidence: '- Lead software development projects end to end involving large language models (LLMs), retrieval-augmented generation (RAG) frameworks, and other AI'
+  - action: champion
+    object: modern engineering practices
+    evidence: '- Champion modern software engineering practices as CI/CD, infrastructure-as-code, containerization, and cloud-native deployments'
+  - action: collaborate
+    object: with business stakeholders on production services
+    evidence: '- Collaborate closely with business stakeholders to transform use cases into production-ready services and solutions, owning the system from concept to'
+  - action: implement
+    object: testing and monitoring practices
+    evidence: '- Implement rigorous testing and monitoring practices to maintain superior data quality and integrity.'
+  - action: mentor
+    object: junior team members
+    evidence: '- Mentor and develop junior team members, fostering a culture of excellence and continuous learning within the team.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in Python and SQL, with a strong foundation in data manipulation and analysis.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in Python and SQL, with a strong foundation in data manipulation and analysis.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Proficient with Databricks/PySpark and dbt for data warehousing and data transformation tasks.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: data vendors to gold tables, primarily for our Machine Learning (ML) team, utilizing Snowflake and Databricks platforms. The role demands expertise in Python,
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: data vendors to gold tables, primarily for our Machine Learning (ML) team, utilizing Snowflake and Databricks platforms. The role demands expertise in Python,
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proficient with Databricks/PySpark and dbt for data warehousing and data transformation tasks.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration tools e.g. Airflow, Temporal'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proficient in handling large-scale data projects, including data cleaning, ETL, and information retrieval.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Champion modern software engineering practices as CI/CD, infrastructure-as-code, containerization, and cloud-native deployments'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement rigorous testing and monitoring practices to maintain superior data quality and integrity.'
+      alternative_group: null
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration tools e.g. Airflow, Temporal'
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 6 years of experience in data engineering or a related discipline, with a proven track record of success, required'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- A bachelor''s degree, required'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11829013'
+  url: https://builtin.com/job/data-engineer/11829013
+  scraped_date: '2026-12-05'
+  raw_file: 11829013_The_Carlyle_Group_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T10:26:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 119f87b20a60c4c0f36b99cbbfc242f5cb0bfdabdf1bd53684bb3d659c0cabc6
+  extracted_at: '2026-12-05T13:02:29Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

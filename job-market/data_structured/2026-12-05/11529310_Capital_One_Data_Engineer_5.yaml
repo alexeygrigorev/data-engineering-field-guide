@@ -1,0 +1,285 @@
+company:
+  name: Capital One
+  focus: Financial services company building a centralized travel data platform
+position:
+  title: Data Engineer 5
+  role_type: data_engineering
+  role_evidence:
+  - Data Engineer 5
+  - This data engineering team is building an end-to-end travel platform designed to centralize product data and power premium customer experiences. You will lead
+  - key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+  - '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  family: data_delivery
+  support_activity: null
+  primary_output: Central travel data lake and pipelines powering customer experiences
+  consumer: product teams, data scientists, customer-facing experiences
+  tags:
+  - tag: migration
+    evidence: key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+  - tag: warehousing_and_lakehouse
+    evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+  - tag: modeling_and_metrics
+    evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - tag: streaming
+    evidence: '- 5+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  - tag: quality_and_reliability
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - tag: ai_ml_data
+    evidence: this foundational data backbone, you will directly enable real-time personalized recommendations, tailored travel offers, and intelligent user benefits. It's an
+  duties:
+  - action: lead
+    object: cross-cloud migration to central data lake
+    evidence: key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+  - action: design and build
+    object: scalable data pipelines and platforms
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - action: architect
+    object: data engineering design patterns
+    evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - action: deliver
+    object: cloud-first data solutions with product teams
+    evidence: '- Collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of'
+  - action: evaluate
+    object: platform choices like Snowflake versus Databricks
+    evidence: choices, such as Snowflake versus Databricks, based on technical and business requirements
+  - action: mentor
+    object: peers and junior engineers
+    evidence: '- Serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and'
+  - action: communicate
+    object: technical concepts to stakeholders
+    evidence: '- Serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 9+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+    - context: responsibility
+      evidence: key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 9+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience with SQL'
+      alternative_group: null
+    - context: preferred
+      evidence: '- 9+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+      alternative_group: null
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: key aspects of a large-scale, cross-cloud migration-unifying multi-cloud datasets into a central data lake using Python, Spark, and Databricks. By architecting
+      alternative_group: null
+    - context: team_stack
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 5+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt3
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt4
+  - name: EMR
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 3+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 3+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt3
+  - name: Monte Carlo
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 3+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt2
+  - name: Splunk
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 3+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Cloud)
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Cloud)
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Cloud)
+      alternative_group: alt4
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+    - context: preferred
+      evidence: '- 4+ years of data modeling experience'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 6 years of experience in application development (Internship experience does not apply)'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: distributed data
+    requirement: required
+    evidence: '- At least 4 years of experience in distributed data'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- At least 4 years of experience with SQL'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: data pipelines
+    requirement: required
+    evidence: '- At least 4 years of experience designing and developing data pipelines'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- At least 2 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 8+ years of experience in data engineering'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: streaming data pipelines
+    requirement: preferred
+    evidence: '- 5+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics,'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11529310'
+  url: https://builtin.com/job/data-engineer-5/11529310
+  scraped_date: '2026-12-05'
+  raw_file: 11529310_Capital_One_Data_Engineer_5.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-06'
+  valid_through: '2026-11-05T18:27:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - McLean, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 635cc1b7f31e737867fc0c31d7768312de09b200f1ac93711c5ae397bf1c010a
+  extracted_at: '2026-12-05T12:55:53Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  - seniority senior not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

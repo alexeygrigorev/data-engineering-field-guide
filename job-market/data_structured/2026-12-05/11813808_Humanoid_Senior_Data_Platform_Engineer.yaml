@@ -1,0 +1,239 @@
+company:
+  name: Humanoid
+  focus: Building commercially-scalable humanoid robots for industrial environments
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You'll be the team's first platform engineer and the technical owner of the platform that does this at scale. An early version exists. You'll design the
+  - architecture, write infrastructure and pipeline code, and direct the external contract engineers who help us build faster. This is an engineering role, not a
+  - 'Design the data platform: Own the architecture that takes robot data from vendors, our collection sites and partners through ingestion, storage, processing,'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Platform that prepares, validates, enriches and delivers robot training data at scale
+  consumer: Humanoid's ML/training teams and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Build the ingestion and processing pipelines: Data arrives from vendor buckets, partners and other clouds, including GCP, Azure and on-prem systems, in formats'
+  - tag: quality_and_reliability
+    evidence: 'Run quality checks at scale: Operate the pipelines that check every delivery against its project specification. Run cheap programmatic checks on everything and'
+  - tag: warehousing_and_lakehouse
+    evidence: deciding what stays in hot storage, what gets archived and what gets deleted, downscaling video where training doesn't need full resolution, and choosing where
+  - tag: governance_and_security
+    evidence: 'Protect the data: Our video and sensor data can contain PII such as faces, so detecting and anonymizing it has to be part of the pipeline. You''ll make the'
+  - tag: ai_ml_data
+    evidence: quality checks and enrichment, then hands it to Humanoid's internal console for training.
+  - tag: streaming
+    evidence: This is what we run today. You'll decide what we add, including monitoring tools and whether any data needs streaming instead of batch processing.
+  duties:
+  - action: design
+    object: end-to-end data platform architecture
+    evidence: 'Design the data platform: Own the architecture that takes robot data from vendors, our collection sites and partners through ingestion, storage, processing,'
+  - action: build
+    object: ingestion and processing pipelines
+    evidence: 'Build the ingestion and processing pipelines: Data arrives from vendor buckets, partners and other clouds, including GCP, Azure and on-prem systems, in formats'
+  - action: operate
+    object: quality-check pipelines
+    evidence: 'Run quality checks at scale: Operate the pipelines that check every delivery against its project specification. Run cheap programmatic checks on everything and'
+  - action: optimize
+    object: storage, compute and egress costs
+    evidence: 'Own the cost of every hour of data: Make storage, compute, transfer and egress costs visible per dataset and per hour of data, then bring them down. That means'
+  - action: manage
+    object: cloud infrastructure as code
+    evidence: 'Run the cloud infrastructure: Manage accounts, storage, compute, Kubernetes workloads, networking and environments as code across AWS and Cloudflare, including'
+  - action: anonymize
+    object: PII in video and sensor data
+    evidence: 'Protect the data: Our video and sensor data can contain PII such as faces, so detecting and anonymizing it has to be part of the pipeline. You''ll make the'
+  - action: lead
+    object: external contract engineers
+    evidence: 'Lead the contractors: Split the work between yourself and the external contract engineers. Write clear briefs and acceptance criteria, review their designs and'
+  - action: set up
+    object: monitoring, alerting and incident response
+    evidence: 'Keep it running: Set up monitoring, alerting and incident response that work when you''re the only internal platform engineer. Keep an immutable copy of every'
+  - action: establish
+    object: engineering standards and CI/CD
+    evidence: 'Set engineering standards: Adapt Humanoid''s monorepo, CI/CD and code review rules to the data platform, including who can merge, how many human reviewers'
+  - action: agree
+    object: data formats with ML teams
+    evidence: 'Work across Humanoid: Agree with the ML and training teams on the shape and format their data needs. Work with Humanoid''s internal platform team, which runs the'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have deep, hands-on AWS experience across identity and access management, networking, storage and compute. You manage all of it as code with Terraform and
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Cloud: AWS, in the data team''s own account, and Cloudflare R2 for storage, with backups on AWS.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Build the ingestion and processing pipelines: Data arrives from vendor buckets, partners and other clouds, including GCP, Azure and on-prem systems, in formats'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Build the ingestion and processing pipelines: Data arrives from vendor buckets, partners and other clouds, including GCP, Azure and on-prem systems, in formats'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have deep, hands-on AWS experience across identity and access management, networking, storage and compute. You manage all of it as code with Terraform and
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes and CI/CD.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You've run production workloads on Kubernetes, for example on EKS, including autoscaling, resource tuning and batch jobs across GPU and CPU nodes.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes and CI/CD.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: deploy it through CI/CD.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Infrastructure: Terraform, Kubernetes and CI/CD.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: check data before they overwrite it. You write production Python yourself and know SQL databases well.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Languages: Terraform, Python for data processing and quality checks and TypeScript for platform services and portals.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Terraform, Python for data processing and quality checks and TypeScript for platform services and portals.'
+      alternative_group: null
+    - context: preferred
+      evidence: Enough TypeScript to choose the portal stack and review contractors' code.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: check data before they overwrite it. You write production Python yourself and know SQL databases well.
+      alternative_group: null
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'Compute: Batch Ray jobs on the GPU and CPU clusters Humanoid shares across teams.'
+      alternative_group: null
+    - context: preferred
+      evidence: Distributed processing with Ray or Spark, and GPU media processing such as decoding and face blurring.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Distributed processing with Ray or Spark, and GPU media processing such as decoding and face blurring.
+      alternative_group: alt1
+  - name: MCAP
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Robotics or physical AI data, including formats such as MCAP, LeRobot and HDF5.
+      alternative_group: null
+  - name: LeRobot
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Robotics or physical AI data, including formats such as MCAP, LeRobot and HDF5.
+      alternative_group: null
+  - name: HDF5
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Robotics or physical AI data, including formats such as MCAP, LeRobot and HDF5.
+      alternative_group: null
+  - name: Cloudflare
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud: AWS, in the data team''s own account, and Cloudflare R2 for storage, with backups on AWS.'
+      alternative_group: null
+    - context: preferred
+      evidence: Cloudflare R2, Workers and D1.
+      alternative_group: null
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: one engineer run a platform. You choose tools such as Prometheus or CloudWatch to fit what you're watching.
+      alternative_group: alt2
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Keep it running: Set up monitoring, alerting and incident response that work when you''re the only internal platform engineer. Keep an immutable copy of every'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: You've secured systems that outside parties use, with least-privilege and short-lived access, secrets management, audit logs, and personal data handled under
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Run quality checks at scale: Operate the pipelines that check every delivery against its project specification. Run cheap programmatic checks on everything and'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You're a strong data engineer. You've built batch and streaming pipelines with validation, schema and format handling, restartable jobs, and backfills that
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11813808'
+  url: https://builtin.com/job/cloud-infrastructure-engineer/11813808
+  scraped_date: '2026-12-05'
+  raw_file: 11813808_Humanoid_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T16:16:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 31f3bed12b7aabc37b6a375c640da3102967dd84e90452af0b381ece7c852b8a
+  extracted_at: '2026-12-05T13:00:37Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

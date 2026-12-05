@@ -1,0 +1,164 @@
+company:
+  name: GEICO
+  focus: Auto insurance provider offering coverage to millions of customers
+position:
+  title: Senior Analytics Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This role is responsible for developing and maintaining data delivery solutions that support operational data reporting, including datasets, extracts, reports,
+  - validation, user acceptance testing, deployment, and post-implementation support. This includes writing code that builds datasets, metrics, and data needed for
+  - '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+  family: data_delivery
+  support_activity: null
+  primary_output: Datasets, extracts, reports and dashboards for operational reporting
+  consumer: Business partners and stakeholders across business functions
+  tags:
+  - tag: modeling_and_metrics
+    evidence: validation, user acceptance testing, deployment, and post-implementation support. This includes writing code that builds datasets, metrics, and data needed for
+  - tag: warehousing_and_lakehouse
+    evidence: '- Demonstrate a strong foundation in modern data architecture concepts such as data warehouses, data marts, data lakes, lakehouses, and related data delivery'
+  - tag: ingestion_and_integration
+    evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+  - tag: quality_and_reliability
+    evidence: '- Conduct root cause analysis and performance tuning for data pipelines, queries, and reporting datasets.'
+  - tag: migration
+    evidence: '- Support the migration of existing SAS solutions to technologies used widely at GEICO, such as dbt and Power BI.'
+  duties:
+  - action: design
+    object: data models and delivery solutions
+    evidence: '- Design efficient, scalable data models and data delivery solutions for complex projects, with guidance from architecture and leadership teams as needed.'
+  - action: build
+    object: automated ETL/ELT pipelines for reporting
+    evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+  - action: develop
+    object: SQL queries and data pipelines
+    evidence: '- Apply advanced SQL skills to write, debug, optimize, and maintain queries and data pipelines.'
+  - action: support
+    object: SAS migration to dbt and Power BI
+    evidence: '- Support the migration of existing SAS solutions to technologies used widely at GEICO, such as dbt and Power BI.'
+  - action: maintain
+    object: daily maintenance processes
+    evidence: '- Perform and automate daily maintenance processes.'
+  - action: assist
+    object: data and database migrations
+    evidence: '- Assist with data and database migrations, testing, and validation.'
+  - action: tune
+    object: pipeline and query performance
+    evidence: '- Conduct root cause analysis and performance tuning for data pipelines, queries, and reporting datasets.'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Provide technical guidance and mentorship to junior engineers and other team members as needed.'
+  - action: support
+    object: testing and deployment
+    evidence: within various business functions in support of GEICO’s operational data reporting. As a member of an agile team, the incumbent assists with testing,
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Apply advanced SQL skills to write, debug, optimize, and maintain queries and data pipelines.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+      alternative_group: alt1
+    - context: required
+      evidence: '- Must be proficient developing data pipelines utilizing dbt, GitHub and Airflow, or similar technologies'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Proficiently execute all phases of development for automated data delivery processes supporting reporting and dashboards using ETL/ELT tools such as dbt,'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Must be proficient developing data pipelines utilizing dbt, GitHub and Airflow, or similar technologies'
+      alternative_group: null
+  - name: GitHub
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Must be proficient developing data pipelines utilizing dbt, GitHub and Airflow, or similar technologies'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Support the migration of existing SAS solutions to technologies used widely at GEICO, such as dbt and Power BI.'
+      alternative_group: null
+  - name: SAS
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Support the migration of existing SAS solutions to technologies used widely at GEICO, such as dbt and Power BI.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Work closely with cross-functional teams to design, develop, and implement data models and architectures that support client projects and initiatives.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: '- Relevant work experience of 5+ years required'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11887435'
+  url: https://builtin.com/job/senior-analytics-data-engineer/11887435
+  scraped_date: '2026-12-05'
+  raw_file: 11887435_GEICO_Senior_Analytics_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T19:26:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Tampa, Florida, USA
+  - Lakeland, Florida, USA
+  - Chicago, Illinois, USA
+  - Bethesda, Maryland, USA
+  - Melville, New York, USA
+  - New York, New York, USA
+  - Getzville, New York, USA
+  - Virginia Beach, Virginia, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4c119beef15dc541e916ac9b56e5800c475d5e8f61033deb75332cbb24983ff0
+  extracted_at: '2026-12-05T13:01:47Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

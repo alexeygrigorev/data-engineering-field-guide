@@ -1,0 +1,160 @@
+company:
+  name: Consumer Edge
+  focus: consumer data and insights-as-a-service analytics
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We’re hiring a Staff Data Engineer to set the technical direction for identity and audience data in our data products. You’ll design how our data connects
+  - '- Build data pipelines. Build and run the production pipelines behind our data products.'
+  - '- Own identity data. Design identity data models and matching logic, and keep them accurate, auditable, and current.'
+  family: data_delivery
+  support_activity: null
+  primary_output: identity and audience data models and production pipelines for data products
+  consumer: data science, product teams, external partners, data products
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Own identity data. Design identity data models and matching logic, and keep them accurate, auditable, and current.'
+  - tag: ingestion_and_integration
+    evidence: '- Build partner data mappings. Build and maintain identifier mappings with external partners, and report match quality and coverage.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build data pipelines. Build and run the production pipelines behind our data products.'
+  - tag: quality_and_reliability
+    evidence: '- Set the quality bar. Create data quality frameworks, monitoring, and anomaly detection for pipelines that carry billions of rows.'
+  - tag: governance_and_security
+    evidence: '- Build privacy in. Build consent, opt-out, deletion, and access controls into identity data, working with legal and security.'
+  - tag: streaming
+    evidence: '- Streaming pipelines with Kafka or Pub/Sub'
+  - tag: ai_assisted_coding
+    evidence: '- Comfort using AI coding tools such as Claude Code, Cursor, or Codex as an everyday part of your work'
+  duties:
+  - action: design and own
+    object: identity data models and matching logic
+    evidence: '- Own identity data. Design identity data models and matching logic, and keep them accurate, auditable, and current.'
+  - action: build
+    object: partner identifier mappings
+    evidence: '- Build partner data mappings. Build and maintain identifier mappings with external partners, and report match quality and coverage.'
+  - action: build
+    object: production pipelines for data products
+    evidence: '- Build data pipelines. Build and run the production pipelines behind our data products.'
+  - action: build in
+    object: consent, opt-out, deletion and access controls
+    evidence: '- Build privacy in. Build consent, opt-out, deletion, and access controls into identity data, working with legal and security.'
+  - action: create
+    object: data quality frameworks and anomaly detection
+    evidence: '- Set the quality bar. Create data quality frameworks, monitoring, and anomaly detection for pipelines that carry billions of rows.'
+  - action: lead
+    object: design reviews and build-versus-buy decisions
+    evidence: '- Set technical direction. Lead design reviews and build-versus-buy decisions, and mentor data engineers through design and code reviews.'
+  - action: build
+    object: AI agent harnesses and guardrails
+    evidence: '- Lead how the team builds with AI. Work AI-first every day, and build the agent harnesses, shared skills, and guardrails that make AI-generated work safe to'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and Python, with deep BigQuery or Snowflake experience and a modern stack such as dbt and Airflow'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Streaming pipelines with Kafka or Pub/Sub'
+      alternative_group: alt3
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Streaming pipelines with Kafka or Pub/Sub'
+      alternative_group: alt3
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Comfort using AI coding tools such as Claude Code, Cursor, or Codex as an everyday part of your work'
+      alternative_group: alt2
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Comfort using AI coding tools such as Claude Code, Cursor, or Codex as an everyday part of your work'
+      alternative_group: alt2
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Comfort using AI coding tools such as Claude Code, Cursor, or Codex as an everyday part of your work'
+      alternative_group: alt2
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years in data engineering or backend data systems, including production pipelines on high-volume data (consumer data is a plus)'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12142954'
+  url: https://builtin.com/job/staff-data-engineer/12142954
+  scraped_date: '2026-12-05'
+  raw_file: 12142954_Consumer_Edge_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-22'
+  valid_through: '2026-12-22T07:22:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f5dc0f2bb3dc3ee34aa61137af0a429ce72fdbcf48f73eb79c0e03ee155700df
+  extracted_at: '2026-12-05T13:07:00Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

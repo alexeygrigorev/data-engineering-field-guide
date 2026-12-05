@@ -1,0 +1,136 @@
+company:
+  name: Five9
+  focus: AI-powered cloud contact center software
+position:
+  title: Senior Director, GTM Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Director of Data Engineering to build and run the data foundation that the rest of Five9’s GTM Data and Analytics team works
+  - through. Reporting to the Vice President, GTM Data and Analytics, this leader will own the pipelines, integrations, and data models that bring third-party data,
+  - internal systems, and product data together into one foundation of truth for Marketing, Sales, Partner, and Product.
+  - '- Build and lead a high-caliber data engineering team — including the Principal Data Engineer, who serves as the team’s technical architect.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Unified GTM data foundation of pipelines, integrations, and data models
+  consumer: Marketing, Sales, Partner, and Product teams and analytics
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build resilient, well-monitored integration pipelines — so upstream changes are detected and handled without breaking downstream reporting.'
+  - tag: modeling_and_metrics
+    evidence: '- Design data models that are robust and adaptable — stable enough for executive reporting, flexible enough to support new questions without a rebuild.'
+  - tag: quality_and_reliability
+    evidence: '- Set data quality standards and monitoring across the foundation — testing, freshness checks, and anomaly detection so problems are caught before the business'
+  - tag: governance_and_security
+    evidence: '- Wrap every layer of the foundation in SOX-compliant security — access controls, change management, segregation of duties, and audit trails across ingestion,'
+  - tag: ai_ml_data
+    evidence: '- Build resources that let users answer data questions through AI — governed data sets, metadata, and interfaces designed so technical and non-technical users'
+  - tag: ai_assisted_coding
+    evidence: resources that AI tools can query accurately, and using AI assistants to accelerate development and testing.
+  duties:
+  - action: build
+    object: unified GTM data foundation
+    evidence: '- Build the unified GTM data foundation — integrated, well-modeled data sets that stitch many sources together into a single source of truth for every GTM'
+  - action: design
+    object: adaptable data models
+    evidence: '- Design data models that are robust and adaptable — stable enough for executive reporting, flexible enough to support new questions without a rebuild.'
+  - action: set
+    object: data quality standards and monitoring
+    evidence: '- Set data quality standards and monitoring across the foundation — testing, freshness checks, and anomaly detection so problems are caught before the business'
+  - action: own
+    object: third-party data integrations
+    evidence: '- Own third-party data sets and the integrations that deliver them — purchased data such as intent, firmographic, contact, and technographic sources, along with'
+  - action: resolve
+    object: entities across external and internal sources
+    evidence: '- Resolve entities across external and internal sources — accounts, contacts, and partners reconciled into one consistent view.'
+  - action: integrate
+    object: internal CRM and product data
+    evidence: '- Own internal and product data sets for GTM use — CRM, marketing, customer success, partner, financial, and product usage data integrated into the foundation.'
+  - action: build
+    object: AI-queryable self-service resources
+    evidence: '- Build resources that let users answer data questions through AI — governed data sets, metadata, and interfaces designed so technical and non-technical users'
+  - action: apply
+    object: SOX-compliant security controls
+    evidence: '- Wrap every layer of the foundation in SOX-compliant security — access controls, change management, segregation of duties, and audit trails across ingestion,'
+  - action: manage
+    object: infrastructure as code
+    evidence: '- Manage data infrastructure as code with Terraform — so environments, permissions, and changes are versioned, reviewable, and auditable.'
+  - action: lead
+    object: data engineering team
+    evidence: '- Build and lead a high-caliber data engineering team — including the Principal Data Engineer, who serves as the team’s technical architect.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency in SQL and Python, required.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert proficiency in SQL and Python, required.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience managing data infrastructure as code with Terraform, required.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Deep experience with cloud data warehouses, transformation frameworks, orchestration, and data quality tooling, and with designing data models for analytical'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with cloud data warehouses, transformation frameworks, orchestration, and data quality tooling, and with designing data models for analytical'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build resilient, well-monitored integration pipelines — so upstream changes are detected and handled without breaking downstream reporting.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a senior leadership role with broad technical scope. The Senior Director, Data Engineering will build data sets that are robust enough to trust and
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 12+ years of experience in data engineering, including significant time leading data engineering teams in B2B SaaS or enterprise technology.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in computer science, engineering, or a related discipline, or equivalent practical experience; advanced degree preferred.'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12380152'
+  url: https://builtin.com/job/senior-director-gtm-data-engineering/12380152
+  scraped_date: '2026-12-05'
+  raw_file: 12380152_Five9_Senior_Director_GTM_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T20:13:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 261a79a7174b88ada4afb3d4bd787e464538eb644510312fa591d3dc51971d16
+  extracted_at: '2026-12-05T13:14:53Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

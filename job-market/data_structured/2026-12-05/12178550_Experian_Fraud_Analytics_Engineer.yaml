@@ -1,0 +1,197 @@
+company:
+  name: Experian
+  focus: Global data and analytics company serving financial and other markets
+position:
+  title: Fraud Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Build scalable backend services and data pipelines in Python, transforming large datasets into clean, usable inputs for analytics workflows'
+  - '- Develop and operate platforms that support code execution, data workflows, and the end-to-end analytics modeling lifecycle'
+  - You'll help to develop the analytics ecosystem that enables fraud attribute development, model building, and model deployment . Examples include identifying
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Analytics platform and data pipelines supporting fraud modeling lifecycle
+  consumer: fraud analysts and data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Handle large-scale data ingestion, transformation, and aggregation, and create data visualizations and summaries that communicate findings'
+  - tag: quality_and_reliability
+    evidence: '- Monitor, troubleshoot, and resolve data pipeline issues; guide ongoing improvements to system reliability and performance'
+  - tag: ai_ml_data
+    evidence: '- Support model development environments by ensuring feature engineering, model training, evaluation, and deployment workflows'
+  - tag: self_service_platform
+    evidence: '- Develop and operate platforms that support code execution, data workflows, and the end-to-end analytics modeling lifecycle'
+  duties:
+  - action: build
+    object: backend services and data pipelines
+    evidence: '- Build scalable backend services and data pipelines in Python, transforming large datasets into clean, usable inputs for analytics workflows'
+  - action: develop
+    object: analytics execution and workflow platforms
+    evidence: '- Develop and operate platforms that support code execution, data workflows, and the end-to-end analytics modeling lifecycle'
+  - action: implement
+    object: CI/CD pipelines and infrastructure as code
+    evidence: '- Implement CI/CD pipelines and manage infrastructure as code to promote automated, reliable deployments'
+  - action: improve
+    object: AWS and on-premises analytics environments
+    evidence: '- Improve analytics environments across AWS and on-premises systems, applying security and encryption best practices throughout'
+  - action: monitor
+    object: data pipeline issues and reliability
+    evidence: '- Monitor, troubleshoot, and resolve data pipeline issues; guide ongoing improvements to system reliability and performance'
+  - action: support
+    object: feature engineering and model deployment workflows
+    evidence: '- Support model development environments by ensuring feature engineering, model training, evaluation, and deployment workflows'
+  - action: handle
+    object: large-scale data ingestion, transformation and aggregation
+    evidence: '- Handle large-scale data ingestion, transformation, and aggregation, and create data visualizations and summaries that communicate findings'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build scalable backend services and data pipelines in Python, transforming large datasets into clean, usable inputs for analytics workflows'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+  - name: Polars
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+  - name: NumPy
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+  - name: Pandas
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python—including PySpark, Polars, NumPy, and Pandas—with familiarity in Java'
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in UNIX/Linux environments and scripting (e.g., Bash)'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical experience with AWS services (e.g., EC2, EMR, Airflow) and cloud security practices'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Improve analytics environments across AWS and on-premises systems, applying security and encryption best practices throughout'
+      alternative_group: null
+  - name: EC2
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical experience with AWS services (e.g., EC2, EMR, Airflow) and cloud security practices'
+      alternative_group: null
+  - name: EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical experience with AWS services (e.g., EC2, EMR, Airflow) and cloud security practices'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Practical experience with AWS services (e.g., EC2, EMR, Airflow) and cloud security practices'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD pipelines, automated deployments, and Infrastructure as Code'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Implement CI/CD pipelines and manage infrastructure as code to promote automated, reliable deployments'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD pipelines, automated deployments, and Infrastructure as Code'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with data structures, object-oriented programming, and system design principles'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Monitor, troubleshoot, and resolve data pipeline issues; guide ongoing improvements to system reliability and performance'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with containerization and orchestration tools'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with containerization and orchestration tools'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in data science, analytics, or a related field'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Statistics, Applied Mathematics, Econometrics, or another quantitative discipline — or an equivalent combination of education and'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12178550'
+  url: https://builtin.com/job/fraud-analytics-engineer/12178550
+  scraped_date: '2026-12-05'
+  raw_file: 12178550_Experian_Fraud_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-11'
+  valid_through: '2026-12-11T08:11:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 72a77c58da80e59bcf9223f81b954f0b2e2bd6d87af4bac4e604442c81885ae6
+  extracted_at: '2026-12-05T13:12:18Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

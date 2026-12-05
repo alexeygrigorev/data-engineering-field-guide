@@ -1,0 +1,180 @@
+company:
+  name: CreateFuture
+  focus: AI-native digital consultancy building products and data solutions for clients
+position:
+  title: Principal Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - CreateFuture operates above the delivery line as well as within it. You'll define how we solve the hardest data engineering problems across our client base,
+  - '- Leading the technical design and execution of large-scale data migrations — moving high-volume transactional and event data from on-premises or legacy cloud'
+  - data integrity standards, and Lakehouse design
+  - '- Building CreateFuture''s data engineering playbook: reusable patterns, accelerators, and reference architectures that reduce time-to-value on new engagements'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Client data platforms, migrations and reference architecture patterns
+  consumer: Clients across multiple industries and CreateFuture's data practice engineers
+  tags:
+  - tag: migration
+    evidence: '- Leading the technical design and execution of large-scale data migrations — moving high-volume transactional and event data from on-premises or legacy cloud'
+  - tag: streaming
+    evidence: '- Architecting real-time and near-real-time data pipelines for clients with demanding latency and correctness requirements'
+  - tag: warehousing_and_lakehouse
+    evidence: data integrity standards, and Lakehouse design
+  - tag: quality_and_reliability
+    evidence: '- Designing and enforcing data integrity frameworks across critical data domains — including reconciliation between source and target systems, anomaly'
+  - tag: client_implementation
+    evidence: '- You''ve spent a significant part of your career in a consultancy, professional services, or client-facing delivery environment — you know how to build trust'
+  - tag: governance_and_security
+    evidence: '- Overseeing the implementation of regulatory and compliance reporting pipelines where relevant to a client''s sector'
+  duties:
+  - action: define
+    object: data engineering architecture patterns
+    evidence: data integrity standards, and Lakehouse design
+  - action: lead
+    object: large-scale data migrations
+    evidence: '- Leading the technical design and execution of large-scale data migrations — moving high-volume transactional and event data from on-premises or legacy cloud'
+  - action: architect
+    object: real-time data pipelines
+    evidence: '- Architecting real-time and near-real-time data pipelines for clients with demanding latency and correctness requirements'
+  - action: design
+    object: data integrity frameworks
+    evidence: '- Designing and enforcing data integrity frameworks across critical data domains — including reconciliation between source and target systems, anomaly'
+  - action: oversee
+    object: regulatory reporting pipelines
+    evidence: '- Overseeing the implementation of regulatory and compliance reporting pipelines where relevant to a client''s sector'
+  - action: build
+    object: reusable patterns and reference architectures
+    evidence: '- Building CreateFuture''s data engineering playbook: reusable patterns, accelerators, and reference architectures that reduce time-to-value on new engagements'
+  - action: review
+    object: technical designs from engineers
+    evidence: '- Reviewing and signing off technical designs produced by Lead and Senior engineers across active engagements'
+  - action: mentor
+    object: Lead and Senior Data Engineers
+    evidence: '- Mentoring and growing Lead and Senior Data Engineers — through code review, pairing, architecture sessions, and career conversations'
+  - action: scope
+    object: engagements and architecture proposals
+    evidence: '- Shaping and leading technical responses to opportunities — scoping complex engagements, writing architecture proposals, and presenting to senior client'
+  - action: select
+    object: cloud data services
+    evidence: other platforms) — selecting the right tool for each problem rather than defaulting to a stack
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Mastery of Python, SQL, and Spark — and strong opinions on how they should be used in production data pipelines'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Mastery of Python, SQL, and Spark — and strong opinions on how they should be used in production data pipelines'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Mastery of Python, SQL, and Spark — and strong opinions on how they should be used in production data pipelines'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep experience with dbt, Airflow, or equivalent orchestration — including how to build pipelines that are testable, observable, and operationally sound'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Deep experience with dbt, Airflow, or equivalent orchestration — including how to build pipelines that are testable, observable, and operationally sound'
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- You have deep experience with streaming architectures — Kinesis, Kafka/MSK, Flink, or Spark Streaming — and know when each is the right choice'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- You have deep experience with streaming architectures — Kinesis, Kafka/MSK, Flink, or Spark Streaming — and know when each is the right choice'
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- You have deep experience with streaming architectures — Kinesis, Kafka/MSK, Flink, or Spark Streaming — and know when each is the right choice'
+      alternative_group: alt2
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: '- Working with cloud data services (e.g. S3, Glue, Lambda, Athena, Redshift, RDS, Kinesis, MSK, Lake Formation, Step Functions, MWAA, or their equivalents on'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Working with cloud data services (e.g. S3, Glue, Lambda, Athena, Redshift, RDS, Kinesis, MSK, Lake Formation, Step Functions, MWAA, or their equivalents on'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: platform (AWS strongly preferred)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Comfortable with infrastructure-as-code (Terraform, AWS CDK) and treating data platform infrastructure as a first-class engineering concern'
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data quality engineering — not just validation rules, but how to build systems that detect and surface integrity issues before they'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- You can design across the full data engineering stack — from ingestion and streaming through to warehousing, serving, and cost optimisation — on a major cloud'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11808483'
+  url: https://builtin.com/job/principal-data-engineer/11808483
+  scraped_date: '2026-12-05'
+  raw_file: 11808483_CreateFuture_Principal_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T11:36:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 14c8b522dba7c7abc4744c427506cf60a24e5d6ea22d47deca60a1ced9e61e2e
+  extracted_at: '2026-12-05T13:00:21Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,214 @@
+company:
+  name: Swap Commerce
+  focus: AI-native agentic commerce platform for cross-border retail operations
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a curious, detail-oriented Senior Data Engineer to join the Data Platform & Analytics team as we scale our data stack at Swap. You’ll build
+  - the data systems the whole business relies on, from the pipelines behind finance and board reporting to the products our merchants use, and help shape where the
+  - Own our replication pipelines to ensure we have first-class observability, latency and alerting capabilities.
+  - Work with Finance, Product and Engineering teams to turn their needs into trustworthy, well-understood data.
+  family: data_delivery
+  support_activity: null
+  primary_output: Trustworthy data pipelines, data platform services and an API data layer
+  consumer: finance, product and engineering teams, and merchants
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Own our replication pipelines to ensure we have first-class observability, latency and alerting capabilities.
+  - tag: quality_and_reliability
+    evidence: Driving best practices to ensure our data is trustworthy and reliable as we scale together to deliver best in class products for Swap.
+  - tag: ai_ml_data
+    evidence: MCP servers or other agent-facing data access
+  - tag: ai_assisted_coding
+    evidence: Steer AI coding agents to deliver pipelines, models and services, and build the guardrails (tests, CI checks, documentation, conventions) that let agents and
+  - tag: warehousing_and_lakehouse
+    evidence: 'A cloud data warehouse in production (we use BigQuery): cost and performance tuning, access control and PII masking.'
+  duties:
+  - action: own
+    object: data API layer
+    evidence: Own the strategy and implementation of our API layer, enabling our products to access the data they need.
+  - action: shape
+    object: data platform technical direction
+    evidence: Input and influence the technical direction of the data platform at Swap, ensuring we're always prepared for future business opportunities.
+  - action: own
+    object: replication pipelines with observability
+    evidence: Own our replication pipelines to ensure we have first-class observability, latency and alerting capabilities.
+  - action: drive
+    object: data trust and reliability practices
+    evidence: Driving best practices to ensure our data is trustworthy and reliable as we scale together to deliver best in class products for Swap.
+  - action: steer
+    object: AI coding agents and their guardrails
+    evidence: Steer AI coding agents to deliver pipelines, models and services, and build the guardrails (tests, CI checks, documentation, conventions) that let agents and
+  - action: translate
+    object: stakeholder needs into trustworthy data
+    evidence: Work with Finance, Product and Engineering teams to turn their needs into trustworthy, well-understood data.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python, including testing data pipelines. We use dlt and Dagster, and experience with Airflow or a similar orchestrator carries over.
+      alternative_group: null
+  - name: dlt
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: Strong Python, including testing data pipelines. We use dlt and Dagster, and experience with Airflow or a similar orchestrator carries over.
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Strong Python, including testing data pipelines. We use dlt and Dagster, and experience with Airflow or a similar orchestrator carries over.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Strong Python, including testing data pipelines. We use dlt and Dagster, and experience with Airflow or a similar orchestrator carries over.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'A cloud data warehouse in production (we use BigQuery): cost and performance tuning, access control and PII masking.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Infrastructure as code (we use Terraform) and a good grasp of how services are deployed and scaled. We run on GKE with Helm and Argo CD. Kubernetes experience
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure as code (we use Terraform) and a good grasp of how services are deployed and scaled. We run on GKE with Helm and Argo CD. Kubernetes experience
+      alternative_group: null
+  - name: GKE
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Infrastructure as code (we use Terraform) and a good grasp of how services are deployed and scaled. We run on GKE with Helm and Argo CD. Kubernetes experience
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Infrastructure as code (we use Terraform) and a good grasp of how services are deployed and scaled. We run on GKE with Helm and Argo CD. Kubernetes experience
+      alternative_group: null
+  - name: Argo CD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Infrastructure as code (we use Terraform) and a good grasp of how services are deployed and scaled. We run on GKE with Helm and Argo CD. Kubernetes experience
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience in a continuously deployed codebase, with several engineers merging to main daily and CI that catches problems before release. We use GitHub Actions;
+      alternative_group: null
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: Experience in a continuously deployed codebase, with several engineers merging to main daily and CI that catches problems before release. We use GitHub Actions;
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: preferred
+      evidence: a Python API or service (such as FastAPI) with monitoring and runbooks
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Event pipelines (Pub/Sub, Kafka or similar) and schema-first design such as protobuf
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Event pipelines (Pub/Sub, Kafka or similar) and schema-first design such as protobuf
+      alternative_group: alt1
+  - name: protobuf
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Event pipelines (Pub/Sub, Kafka or similar) and schema-first design such as protobuf
+      alternative_group: null
+  - name: MCP
+    group: other
+    mentions:
+    - context: preferred
+      evidence: MCP servers or other agent-facing data access
+      alternative_group: null
+  - name: Lightdash
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Lightdash or another BI layer on dbt; returns, shipping, carrier or cross-border commerce data, or Shopify.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Lightdash or another BI layer on dbt; returns, shipping, carrier or cross-border commerce data, or Shopify.
+      alternative_group: null
+  - name: Shopify
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Lightdash or another BI layer on dbt; returns, shipping, carrier or cross-border commerce data, or Shopify.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Driving best practices to ensure our data is trustworthy and reliable as we scale together to deliver best in class products for Swap.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years experience working as a data engineer in customer-facing product environments.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12878928'
+  url: https://builtin.com/job/senior-data-engineer/12878928
+  scraped_date: '2026-12-05'
+  raw_file: 12878928_Swap_Commerce_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T21:44:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4ac452cc5fbb4ad036a55611ccfb956a43b5e8995facae320b05ce6167742f27
+  extracted_at: '2026-12-05T13:24:29Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

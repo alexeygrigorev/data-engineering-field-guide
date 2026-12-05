@@ -1,0 +1,161 @@
+company:
+  name: LightBox
+  focus: Data and workflow solutions for commercial real estate and location intelligence
+position:
+  title: Engineering - Data Platform - Senior Software Engineer
+  role_type: other
+  role_evidence:
+  - As Senior Engineer - AI Platform, you will build the self-service infrastructure and developer-facing tooling that makes LightBox's AI capabilities accessible
+  - This role sits at the intersection of platform engineering and applied AI. You won't just be writing CRUD endpoints; you'll be building the connective tissue
+  - '- Experience building developer-facing tools, SDKs, or internal platforms that other engineers consume.'
+  family: null
+  support_activity: null
+  primary_output: Self-service AI platform infrastructure and developer-facing tooling
+  consumer: internal teams and external partners building on AI capabilities
+  tags:
+  - tag: ai_ml_data
+    evidence: that AI models and agents can be composed, deployed, and consumed by both internal teams and external partners.
+  - tag: self_service_platform
+    evidence: As Senior Engineer - AI Platform, you will build the self-service infrastructure and developer-facing tooling that makes LightBox's AI capabilities accessible
+  - tag: operational_data_serving
+    evidence: '- Design and implement API gateways, model routing layers, and service infrastructure that connect fine-tuned CRE models with production applications.'
+  - tag: quality_and_reliability
+    evidence: '- Build observability and monitoring infrastructure for AI workloads: latency tracking, quality metrics, cost attribution, and usage analytics.'
+  duties:
+  - action: design
+    object: API gateways and model routing infrastructure
+    evidence: '- Design and implement API gateways, model routing layers, and service infrastructure that connect fine-tuned CRE models with production applications.'
+  - action: develop
+    object: internal AI developer tooling
+    evidence: '- Develop internal developer tooling - prompt management interfaces, evaluation dashboards, trace viewers - that accelerate the team''s ability to ship and'
+  - action: implement
+    object: AI integration patterns for workflow apps
+    evidence: '- Implement integration patterns for embedding AI capabilities into LightBox''s existing workflow applications, ensuring seamless user experiences.'
+  - action: build
+    object: observability and monitoring for AI workloads
+    evidence: '- Build observability and monitoring infrastructure for AI workloads: latency tracking, quality metrics, cost attribution, and usage analytics.'
+  - action: optimize
+    object: knowledge retrieval and caching layers
+    evidence: '- Contribute to the platform''s knowledge retrieval and caching layers, optimizing for both accuracy and performance at scale.'
+  - action: collaborate
+    object: model serving infrastructure with ML engineers
+    evidence: '- Collaborate with ML engineers on model serving infrastructure, helping bridge the gap between training outputs and production deployment.'
+  - action: participate
+    object: architecture decisions and design reviews
+    evidence: '- Participate in architecture decisions and technical design reviews, bringing a pragmatic full-stack perspective to the team''s work.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Production experience building APIs, microservices, and platform infrastructure in Python and/or TypeScript/Node.js.'
+      alternative_group: alt1
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Production experience building APIs, microservices, and platform infrastructure in Python and/or TypeScript/Node.js.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of cloud infrastructure (AWS or GCP), containerization (Docker, Kubernetes), and CI/CD pipelines.'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of cloud infrastructure (AWS or GCP), containerization (Docker, Kubernetes), and CI/CD pipelines.'
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of cloud infrastructure (AWS or GCP), containerization (Docker, Kubernetes), and CI/CD pipelines.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of cloud infrastructure (AWS or GCP), containerization (Docker, Kubernetes), and CI/CD pipelines.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of cloud infrastructure (AWS or GCP), containerization (Docker, Kubernetes), and CI/CD pipelines.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Familiarity with LLM integration patterns: API-based model consumption, prompt engineering, retrieval-augmented generation, and tool/function calling.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong fundamentals in distributed systems, data modeling, and API design.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build observability and monitoring infrastructure for AI workloads: latency tracking, quality metrics, cost attribution, and usage analytics.'
+      alternative_group: null
+  - name: LiteLLM
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with model serving frameworks (LiteLLM, OpenRoute, AWS BedRock) and inference optimization.'
+      alternative_group: alt3
+  - name: AWS BedRock
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with model serving frameworks (LiteLLM, OpenRoute, AWS BedRock) and inference optimization.'
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: Engineering - Data Platform - Senior Software Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of software engineering experience with a strong full-stack foundation (backend-leaning preferred).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11912870'
+  url: https://builtin.com/job/engineering-data-platform-senior-software-engineer/11912870
+  scraped_date: '2026-12-05'
+  raw_file: 11912870_LightBox_Engineering_Data_Platform_Senior_Software_Engineer.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T14:33:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f4edc08ed7ea5fba76a20f23a57b0af3de7c237d5e3d849d313a92b6a4e71205
+  extracted_at: '2026-12-05T13:04:22Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

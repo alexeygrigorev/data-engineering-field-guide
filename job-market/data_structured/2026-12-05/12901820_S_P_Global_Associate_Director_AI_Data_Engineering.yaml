@@ -1,0 +1,226 @@
+company:
+  name: S&P Global
+  focus: financial data and intelligence products and services
+position:
+  title: Associate Director, AI & Data Engineering
+  role_type: other
+  role_evidence:
+  - We are looking for a hands-on product leader who uses AI as a core way of working. In this role you will own a product line (or multiple product lines) of data
+  - '- Own outcomes. Define the product vision, outcome-based goals, and roadmap for your products. Set clear success measures and criteria for when to scale,'
+  - '- Prototype and build. Turn ideas and client conversations into working prototypes and early releases in days, using AI tools alongside engineering partners.'
+  - This is a technical product role for someone who builds, experiments, and shares what works, and who can also align senior stakeholders around a clear vision.
+  family: null
+  support_activity: null
+  primary_output: AI-enabled product line from discovery through delivery and operations
+  consumer: clients, business stakeholders, leadership
+  tags:
+  - tag: ai_ml_data
+    evidence: '- Design human-and-agent workflows. Decide where AI agents add the most value. Define their scope, data and tool access, guardrails, escalation paths, and human'
+  - tag: ai_assisted_coding
+    evidence: '- AI tooling: Practical use of LLM and agent tools in daily work, including AI-assisted development tools.'
+  duties:
+  - action: own
+    object: product vision and roadmap
+    evidence: '- Own outcomes. Define the product vision, outcome-based goals, and roadmap for your products. Set clear success measures and criteria for when to scale,'
+  - action: build
+    object: working prototypes and early releases
+    evidence: '- Prototype and build. Turn ideas and client conversations into working prototypes and early releases in days, using AI tools alongside engineering partners.'
+  - action: design
+    object: human-and-agent AI workflows
+    evidence: '- Design human-and-agent workflows. Decide where AI agents add the most value. Define their scope, data and tool access, guardrails, escalation paths, and human'
+  - action: set
+    object: AI evaluation and quality standards
+    evidence: '- Drive quality and evaluation. Set evaluation standards for accuracy, safety, latency, and cost. Ensure AI solutions are monitored and continuously improved in'
+  - action: partner
+    object: data quality and governance with platform engineers
+    evidence: '- Build on a trusted data foundation. Work closely with data and platform engineers on data quality, governance, access controls, and reusable platform'
+  - action: govern
+    object: privacy, compliance and auditability of AI use
+    evidence: '- Govern responsibly. Partner with security, legal, and risk teams on privacy, compliance, auditability, and cost controls for AI use.'
+  - action: coach
+    object: AI-enabled ways of working
+    evidence: '- Lead adoption. Coach teams on AI-enabled ways of working, share reusable assets and best practices, and contribute to a strong product community.'
+  - action: manage
+    object: product funding and resources
+    evidence: '- Manage business investments effectively. Prioritize and allocate funding and resources across your products, back small bets with clear business cases, and'
+  skills:
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Experience: 12+ years in product management, data or AI platforms, or technical leadership, including 2+ years delivering AI/ML or LLM-based solutions into'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Data platforms: Hands-on familiarity with Databricks and Microsoft Fabric (essential), and with Snowflake, plus cloud concepts on Azure and AWS (including'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Data platforms: Hands-on familiarity with Databricks and Microsoft Fabric (essential), and with Snowflake, plus cloud concepts on Azure and AWS (including'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Data platforms: Hands-on familiarity with Databricks and Microsoft Fabric (essential), and with Snowflake, plus cloud concepts on Azure and AWS (including'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: '- Data platforms: Hands-on familiarity with Databricks and Microsoft Fabric (essential), and with Snowflake, plus cloud concepts on Azure and AWS (including'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: '- Data platforms: Hands-on familiarity with Databricks and Microsoft Fabric (essential), and with Snowflake, plus cloud concepts on Azure and AWS (including'
+      alternative_group: null
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Data integration and preparation: Familiarity with tools such as Informatica and Alteryx, and with data pipelines, modelling, data quality, and governance.'
+      alternative_group: null
+  - name: Alteryx
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Data integration and preparation: Familiarity with tools such as Informatica and Alteryx, and with data pipelines, modelling, data quality, and governance.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Analytics and BI: Experience with Power BI and/or Tableau to define KPIs and build outcome dashboards with BI engineers.'
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Analytics and BI: Experience with Power BI and/or Tableau to define KPIs and build outcome dashboards with BI engineers.'
+      alternative_group: alt1
+  - name: BlueOptima
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Engineering and productivity analytics: Awareness of tools such as BlueOptima and BloomFilter, and of how engineering and delivery data is measured.'
+      alternative_group: null
+  - name: BloomFilter
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: '- Engineering and productivity analytics: Awareness of tools such as BlueOptima and BloomFilter, and of how engineering and delivery data is measured.'
+      alternative_group: null
+  - name: Jira
+    group: other
+    mentions:
+    - context: required
+      evidence: experience with agile methods and tools such as Jira or Azure DevOps.
+      alternative_group: alt2
+  - name: Azure DevOps
+    group: other
+    mentions:
+    - context: required
+      evidence: experience with agile methods and tools such as Jira or Azure DevOps.
+      alternative_group: alt2
+  - name: LangGraph
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with agent and orchestration frameworks (e.g., LangGraph, AutoGen, Azure AI Foundry, Copilot Studio).'
+      alternative_group: alt3
+  - name: AutoGen
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with agent and orchestration frameworks (e.g., LangGraph, AutoGen, Azure AI Foundry, Copilot Studio).'
+      alternative_group: alt3
+  - name: Azure AI Foundry
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with agent and orchestration frameworks (e.g., LangGraph, AutoGen, Azure AI Foundry, Copilot Studio).'
+      alternative_group: alt3
+  - name: Copilot Studio
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with agent and orchestration frameworks (e.g., LangGraph, AutoGen, Azure AI Foundry, Copilot Studio).'
+      alternative_group: alt3
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GitHub Copilot or similar AI-assisted tooling, and with connecting AI agents to enterprise data (e.g., via MCP).'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GitHub Copilot or similar AI-assisted tooling, and with connecting AI agents to enterprise data (e.g., via MCP).'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Responsible AI awareness: Working knowledge of AI risk, data privacy, and data governance frameworks.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: '- Data integration and preparation: Familiarity with tools such as Informatica and Alteryx, and with data pipelines, modelling, data quality, and governance.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Experience: 12+ years in product management, data or AI platforms, or technical leadership, including 2+ years delivering AI/ML or LLM-based solutions into'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: AI/ML or LLM-based solutions
+    requirement: required
+    evidence: '- Experience: 12+ years in product management, data or AI platforms, or technical leadership, including 2+ years delivering AI/ML or LLM-based solutions into'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Education: Bachelor''s degree in Computer Science, Engineering, Information Systems, Business, or a related field, or equivalent experience.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12901820'
+  url: https://builtin.com/job/associate-director-ai-data-engineering/12901820
+  scraped_date: '2026-12-05'
+  raw_file: 12901820_S_P_Global_Associate_Director_AI_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T01:35:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7a464423e92834ac9b9ade20483ebf4d31df838dd171f5e57d36251d27c784b7
+  extracted_at: '2026-12-05T13:24:05Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,255 @@
+company:
+  name: OrderYOYO
+  focus: provides restaurants branded websites, mobile apps and marketing solutions
+position:
+  title: Senior Data & AI Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Join OrderYOYO’s Data team to build the data pipelines and lakehouse that power executive reporting and merchant insights across our platform, and automate how
+  - Databricks or Synapse engineers who can quickly develop deep Fabric expertise are encouraged to apply. This is a hands-on engineering role, not a pure
+  - • Design, build and operate production-grade data solutions in Microsoft Fabric across Lakehouse, Warehouse, notebooks, pipelines and related platform
+  - • 8+ years of relevant data experience, including substantial recent hands-on data engineering or data-platform engineering responsibility in production
+  family: data_delivery
+  support_activity: null
+  primary_output: Production data pipelines, lakehouse platform and AI-driven data products
+  consumer: executives, Finance, Product, analytics and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Strong experience designing and implementing incremental data ingestion patterns, including approaches such as CDC, change tracking or watermarks, with
+  - tag: warehousing_and_lakehouse
+    evidence: • Strong understanding of lakehouse architecture and Delta-based data engineering, including partitioning, schema evolution, file optimisation and performance
+  - tag: modeling_and_metrics
+    evidence: • Experience with analytical and semantic data modelling, ideally with Power BI/Fabric semantic models, including performance optimisation, governance and
+  - tag: quality_and_reliability
+    evidence: '• Run the platform in production: monitoring, alerting, incident triage, root-cause analysis, data-quality checks, lineage and runbooks.'
+  - tag: migration
+    evidence: • Lead migrations from legacy to modern platforms with metric parity, stakeholder sign-off, change control and safe decommissioning.
+  - tag: ai_ml_data
+    evidence: we deliver finance data and AI-driven data products to the rest of the business.
+  - tag: governance_and_security
+    evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+  duties:
+  - action: build
+    object: production data solutions in Microsoft Fabric
+    evidence: • Design, build and operate production-grade data solutions in Microsoft Fabric across Lakehouse, Warehouse, notebooks, pipelines and related platform
+  - action: build
+    object: production pipelines in Python and PySpark
+    evidence: • Build and run production pipelines in Fabric, Python and PySpark that are tested and maintainable, not just notebooks.
+  - action: design
+    object: scalable ingestion and transformation patterns
+    evidence: • Design ingestion and transformation patterns that scale across multiple source systems, databases and business domains while controlling source impact,
+  - action: manage
+    object: Fabric capacity, cost and legacy layers
+    evidence: • Manage Fabric capacity and cost, and retire redundant legacy layers.
+  - action: lead
+    object: legacy-to-modern platform migrations
+    evidence: • Lead migrations from legacy to modern platforms with metric parity, stakeholder sign-off, change control and safe decommissioning.
+  - action: run
+    object: platform monitoring, incidents and data quality
+    evidence: '• Run the platform in production: monitoring, alerting, incident triage, root-cause analysis, data-quality checks, lineage and runbooks.'
+  - action: evolve
+    object: governed semantic models and metric definitions
+    evidence: • Support and evolve governed semantic models and reusable metric definitions, working closely with analytics and business stakeholders to ensure performance,
+  - action: build
+    object: AI capabilities (RAG, Azure OpenAI, agents)
+    evidence: '• Build AI into the platform and our delivery: RAG, Azure OpenAI and agents, with prompt and version management.'
+  - action: deliver
+    object: applied data science models
+    evidence: • Deliver applied data science such as churn, recommendations, personalisation, fraud or risk models, and show the results.
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Deep hands-on Microsoft Fabric, or strong Synapse, Databricks or Delta experience with a clear path to Fabric.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: • Design, build and operate production-grade data solutions in Microsoft Fabric across Lakehouse, Warehouse, notebooks, pipelines and related platform
+      alternative_group: null
+  - name: Azure Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Deep hands-on Microsoft Fabric, or strong Synapse, Databricks or Delta experience with a clear path to Fabric.
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Deep hands-on Microsoft Fabric, or strong Synapse, Databricks or Delta experience with a clear path to Fabric.
+      alternative_group: alt3
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: • Strong understanding of lakehouse architecture and Delta-based data engineering, including partitioning, schema evolution, file optimisation and performance
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Expert SQL and T-SQL, including complex modelling and tuning.
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Expert SQL and T-SQL, including complex modelling and tuning.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Production-grade Python or PySpark.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: • Production-grade Python or PySpark.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: • Diagnose and resolve production issues across SQL, Spark, pipelines and semantic models, including performance degradation, data failures and
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Strong experience designing and implementing incremental data ingestion patterns, including approaches such as CDC, change tracking or watermarks, with
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: • Design ingestion and transformation patterns that scale across multiple source systems, databases and business domains while controlling source impact,
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: • Experience with analytical and semantic data modelling, ideally with Power BI/Fabric semantic models, including performance optimisation, governance and
+      alternative_group: null
+    - context: preferred
+      evidence: • Strong Power BI/Fabric experience, including Direct Lake, DAX, semantic model performance tuning, incremental refresh and capacity considerations.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: • Experience with analytical and semantic data modelling, ideally with Power BI/Fabric semantic models, including performance optimisation, governance and
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Our data platform runs in a Microsoft Azure cloud environment, and we’re moving it to Microsoft Fabric. We value transferable experience: strong Azure'
+      alternative_group: null
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+      alternative_group: null
+  - name: Microsoft OneLake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+      alternative_group: null
+  - name: Microsoft Entra ID
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+      alternative_group: null
+  - name: Azure Key Vault
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Azure platform fundamentals including Azure SQL, ADLS/OneLake, Entra ID, managed identities, RBAC and Key Vault.
+      alternative_group: null
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '• Build AI into the platform and our delivery: RAG, Azure OpenAI and agents, with prompt and version management.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Infrastructure-as-Code experience with Terraform, Bicep or equivalent tooling.
+      alternative_group: alt2
+  - name: Bicep
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Infrastructure-as-Code experience with Terraform, Bicep or equivalent tooling.
+      alternative_group: alt2
+  - name: DAX
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: • Strong Power BI/Fabric experience, including Direct Lake, DAX, semantic model performance tuning, incremental refresh and capacity considerations.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '• Run the platform in production: monitoring, alerting, incident triage, root-cause analysis, data-quality checks, lineage and runbooks.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '• Run the platform in production: monitoring, alerting, incident triage, root-cause analysis, data-quality checks, lineage and runbooks.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: ORDERYOYO – Senior Data & AI Platform Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: • 8+ years of relevant data experience, including substantial recent hands-on data engineering or data-platform engineering responsibility in production
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12097616'
+  url: https://builtin.com/job/senior-data-ai-platform-engineer/12097616
+  scraped_date: '2026-12-05'
+  raw_file: 12097616_OrderYOYO_Senior_Data_AI_Platform_Engineer.yaml
+  role_class: adjacent
+  title_rule: A5-ml-data-platform
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T18:24:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - NLD
+  - Amsterdam, North Holland, NLD
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b396146e6803569fc6087aa6f352c77e086369735ab94802c4983fdf42d27735
+  extracted_at: '2026-12-05T13:06:06Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

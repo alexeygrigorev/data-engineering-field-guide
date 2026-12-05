@@ -1,0 +1,192 @@
+company:
+  name: Hearst Magazines
+  focus: media company publishing magazines and websites across brands and platforms
+position:
+  title: Lead Engineer, Audience Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - You’ll be the technical owner of one or more applications in this ecosystem, designing scalable backend services, building data pipelines, and integrating with
+  - '- Lead the design and implementation of backend services and pipelines supporting contextual and audience targeting, taxonomy creation, and data ingestion.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Audience targeting and contextual intelligence backend services and data pipelines
+  consumer: advertising product teams, data scientists, publishing platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Lead the design and implementation of backend services and pipelines supporting contextual and audience targeting, taxonomy creation, and data ingestion.'
+  - tag: streaming
+    evidence: '- Architect APIs, data models, and streaming workflows for real-time classification, recommendations, and audience insights.'
+  - tag: ai_ml_data
+    evidence: '- Partner with product managers and data scientists to evolve contextual AI and embedding models for privacy-safe, high-performance targeting.'
+  - tag: ai_assisted_coding
+    evidence: '- Use modern AI development tools (e.g., GitHub Copilot, Codex, Claude) to accelerate delivery and improve code quality.'
+  - tag: quality_and_reliability
+    evidence: '- Implement observability using Datadog, Sentry, and other monitoring tools.'
+  duties:
+  - action: design
+    object: backend services and pipelines
+    evidence: '- Lead the design and implementation of backend services and pipelines supporting contextual and audience targeting, taxonomy creation, and data ingestion.'
+  - action: architect
+    object: APIs, data models and streaming workflows
+    evidence: '- Architect APIs, data models, and streaming workflows for real-time classification, recommendations, and audience insights.'
+  - action: build
+    object: Python applications with PostgreSQL and Redis
+    evidence: '- Build and maintain Python-based (Quart/FastAPI) applications integrated with PostgreSQL, Redis, and event-driven architectures (AWS SNS/SQS).'
+  - action: integrate
+    object: core platform services for identity and analytics
+    evidence: '- Integrate with core platform services for identity, metadata, and analytics to ensure seamless interoperability.'
+  - action: manage
+    object: multi-cloud infrastructure
+    evidence: '- Design and manage multi-cloud infrastructure (primarily AWS, with GCP integrations for ML/data workflows).'
+  - action: implement
+    object: CI/CD, testing and deployment pipelines
+    evidence: '- Implement robust CI/CD, testing, and deployment pipelines.'
+  - action: implement
+    object: observability and monitoring
+    evidence: '- Implement observability using Datadog, Sentry, and other monitoring tools.'
+  - action: partner
+    object: evolution of contextual AI and embedding models
+    evidence: '- Partner with product managers and data scientists to evolve contextual AI and embedding models for privacy-safe, high-performance targeting.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 8+ years of software engineering experience, with strong Python backend and full-stack development skills.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency in PostgreSQL (including pgvector) and Redis for performance and caching.'
+      alternative_group: null
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency in PostgreSQL (including pgvector) and Redis for performance and caching.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience cloud-based development, primarily AWS (S3, RDS, SNS/SQS, Lambda); exposure to GCP (Pub/Sub, BigQuery).'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience cloud-based development, primarily AWS (S3, RDS, SNS/SQS, Lambda); exposure to GCP (Pub/Sub, BigQuery).'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience cloud-based development, primarily AWS (S3, RDS, SNS/SQS, Lambda); exposure to GCP (Pub/Sub, BigQuery).'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience cloud-based development, primarily AWS (S3, RDS, SNS/SQS, Lambda); exposure to GCP (Pub/Sub, BigQuery).'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Docker, Kubernetes, and modern CI/CD workflows.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Docker, Kubernetes, and modern CI/CD workflows.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with Docker, Kubernetes, and modern CI/CD workflows.'
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement observability using Datadog, Sentry, and other monitoring tools.'
+      alternative_group: null
+  - name: Sentry
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Implement observability using Datadog, Sentry, and other monitoring tools.'
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Collaborate with and guide frontend engineers on full-stack development using React and modern web frameworks.'
+      alternative_group: null
+  - name: GraphQL
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GraphQL, Elasticsearch.'
+      alternative_group: null
+  - name: Elasticsearch
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GraphQL, Elasticsearch.'
+      alternative_group: null
+  - name: AI-assisted coding tools
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Comfortable using AI-assisted development tools for productivity, testing, and documentation.'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Engineer, Audience Data Platform
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of software engineering experience, with strong Python backend and full-stack development skills.'
+  - min_years: 3
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 3–5 years leading technical design or architecture for scalable, data-intensive applications.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12330316'
+  url: https://builtin.com/job/lead-engineer-audience-data-platform/12330316
+  scraped_date: '2026-12-05'
+  raw_file: 12330316_Hearst_Magazines_Lead_Engineer_Audience_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T03:24:48+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 55d025a8e0d4c846cbbc0e71c3fed9360f066aa22525fe3e46cee15f9287c625
+  extracted_at: '2026-12-05T13:14:31Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

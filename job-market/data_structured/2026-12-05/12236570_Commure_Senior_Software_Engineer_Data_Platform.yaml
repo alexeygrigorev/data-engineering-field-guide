@@ -1,0 +1,293 @@
+company:
+  name: Commure
+  focus: AI-native healthcare operating system for clinical and revenue cycle workflows
+position:
+  title: Senior Software Engineer, Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - 'We''re hiring a Senior Software Engineer to own Commure''s data warehouse platform end-to-end. You''ll design, build, and operate every layer of the stack:'
+  - broad scope. You'll make architectural calls, write the code that matters most, and establish the patterns and conventions on the data platform.
+  - 'Own the data warehouse platform end-to-end: CDC pipelines, data lake, query layer, transformation layer, and the analytics-facing tooling that sits on top.'
+  - Collaborate with product and analytics teams on schema contracts, ingestion patterns, and self-serve tooling so they can build on the platform with confidence.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: End-to-end data warehouse platform with CDC, lakehouse, query and analytics layers
+  consumer: Product, analytics and other internal teams building on the platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and operate CDC pipelines with Debezium (and Kafka, Redpanda, or an equivalent streaming backbone) that move data from operational databases into the
+  - tag: warehousing_and_lakehouse
+    evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+  - tag: streaming
+    evidence: Design and operate CDC pipelines with Debezium (and Kafka, Redpanda, or an equivalent streaming backbone) that move data from operational databases into the
+  - tag: modeling_and_metrics
+    evidence: 'Build the transformation layer with dbt: modeling standards, tests, documentation, and a semantic layer that gives every team a single source of truth for'
+  - tag: self_service_platform
+    evidence: Collaborate with product and analytics teams on schema contracts, ingestion patterns, and self-serve tooling so they can build on the platform with confidence.
+  - tag: governance_and_security
+    evidence: Partner with Security and Compliance on PHI/PII handling, access controls, lineage, and auditability so the platform meets HIPAA and SOC 2 bar by default.
+  - tag: quality_and_reliability
+    evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+  - tag: ai_ml_data
+    evidence: 'Experience powering AI/ML workloads: feature stores, training-set curation, embedding pipelines, or retrieval systems.'
+  duties:
+  - action: own
+    object: data warehouse platform end-to-end
+    evidence: 'Own the data warehouse platform end-to-end: CDC pipelines, data lake, query layer, transformation layer, and the analytics-facing tooling that sits on top.'
+  - action: design and operate
+    object: CDC pipelines
+    evidence: Design and operate CDC pipelines with Debezium (and Kafka, Redpanda, or an equivalent streaming backbone) that move data from operational databases into the
+  - action: architect
+    object: object-storage data lake with open table format
+    evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+  - action: run and scale
+    object: MPP query and serving layer
+    evidence: Run and scale StarRocks (or adjacent MPP/lakehouse engines) as the query and serving layer - schema design, materialized views, ingestion patterns, tuning, and
+  - action: build
+    object: dbt transformation and semantic layer
+    evidence: 'Build the transformation layer with dbt: modeling standards, tests, documentation, and a semantic layer that gives every team a single source of truth for'
+  - action: stand up
+    object: orchestration, CI/CD and data-quality tooling
+    evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+  - action: partner on
+    object: PHI/PII access controls and lineage
+    evidence: Partner with Security and Compliance on PHI/PII handling, access controls, lineage, and auditability so the platform meets HIPAA and SOC 2 bar by default.
+  - action: collaborate on
+    object: schema contracts and self-serve tooling
+    evidence: Collaborate with product and analytics teams on schema contracts, ingestion patterns, and self-serve tooling so they can build on the platform with confidence.
+  skills:
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'The core stack today: Debezium for CDC, StarRocks as our MPP query and serving engine, and dbt for transformation and modeling. This is a hands-on IC role with'
+      alternative_group: null
+    - context: preferred
+      evidence: Direct experience with Debezium, StarRocks, and dbt in production.
+      alternative_group: null
+  - name: StarRocks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'The core stack today: Debezium for CDC, StarRocks as our MPP query and serving engine, and dbt for transformation and modeling. This is a hands-on IC role with'
+      alternative_group: null
+    - context: preferred
+      evidence: Direct experience with Debezium, StarRocks, and dbt in production.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'The core stack today: Debezium for CDC, StarRocks as our MPP query and serving engine, and dbt for transformation and modeling. This is a hands-on IC role with'
+      alternative_group: null
+    - context: preferred
+      evidence: Direct experience with Debezium, StarRocks, and dbt in production.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design and operate CDC pipelines with Debezium (and Kafka, Redpanda, or an equivalent streaming backbone) that move data from operational databases into the
+      alternative_group: alt1
+  - name: Redpanda
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design and operate CDC pipelines with Debezium (and Kafka, Redpanda, or an equivalent streaming backbone) that move data from operational databases into the
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+      alternative_group: alt2
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+      alternative_group: alt2
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Architect the data lake on object storage using an open table format (Iceberg, Delta Lake, or Hudi) with Parquet, enabling both batch and streaming workloads
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Stand up orchestration (Airflow, Dagster, or similar) and the CI/CD, observability, and data-quality tooling that make the platform trustworthy day-to-day.
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: lakehouse query engine (StarRocks, ClickHouse, Trino, Snowflake, Databricks), and dbt.
+      alternative_group: alt4
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: lakehouse query engine (StarRocks, ClickHouse, Trino, Snowflake, Databricks), and dbt.
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: lakehouse query engine (StarRocks, ClickHouse, Trino, Snowflake, Databricks), and dbt.
+      alternative_group: alt4
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: lakehouse query engine (StarRocks, ClickHouse, Trino, Snowflake, Databricks), and dbt.
+      alternative_group: alt4
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Fluent in SQL, schema design, query optimization, and reasoning about cost and latency trade-offs on large datasets.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Fluent in SQL, schema design, query optimization, and reasoning about cost and latency trade-offs on large datasets.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience running production data infrastructure (orchestration, observability, on-call, data quality, and incident response).
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with HIPAA-regulated data (PHI handling, de-identification, and access governance).
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Partner with Security and Compliance on PHI/PII handling, access controls, lineage, and auditability so the platform meets HIPAA and SOC 2 bar by default.
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience across the modern data stack: CDC (Debezium or equivalent), streaming (Kafka, Redpanda), data lake formats (Iceberg, Delta, Hudi), an MPP or'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: alt5
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: alt5
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: alt5
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: alt6
+  - name: Pulumi
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: alt6
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience across multiple clouds (AWS, GCP, Azure), infrastructure-as-code (Terraform, Pulumi) and Kubernetes controllers.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years of software engineering experience, with significant time building or operating data platforms at scale.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Platform
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of software engineering experience, with significant time building or operating data platforms at scale.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12236570'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/12236570
+  scraped_date: '2026-12-05'
+  raw_file: 12236570_Commure_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:13:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - Los Angeles, California, USA
+  - Mountain View, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9ee8386abfcd37079ad91ffab322046fb514fdad2e411e3c2270a1ab4f7be586
+  extracted_at: '2026-12-05T13:11:10Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

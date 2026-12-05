@@ -1,0 +1,290 @@
+company:
+  name: Turner & Townsend
+  focus: Project and cost management consultancy with a digital services division
+position:
+  title: AI and Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As an AI & Data Engineer, you will build the data foundations and the AI solutions that help our clients, project and cost management teams work faster and
+  - '- Design and implement a data platform that ingests data from internal business systems, project and cost management tools, and structured documents such as'
+  - '- Build and maintain data pipelines using ELT/ETL patterns and orchestration with data quality controls, reconciliation logic and auditability.'
+  family: mixed
+  support_activity: null
+  primary_output: Governed data platform and pipelines plus AI agents and automation solutions
+  consumer: Internal project, cost management teams and business leaders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design and implement a data platform that ingests data from internal business systems, project and cost management tools, and structured documents such as'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and govern master and reference data (projects, clients, locations, cost codes) to support consistent business definitions, dimensional modelling and'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+  - tag: quality_and_reliability
+    evidence: '- Build and maintain data pipelines using ELT/ETL patterns and orchestration with data quality controls, reconciliation logic and auditability.'
+  - tag: governance_and_security
+    evidence: '- Apply security, privacy and responsible AI by design, including Microsoft Entra ID permissions, data loss prevention and sensitivity labels, protection'
+  - tag: ai_ml_data
+    evidence: '- Prepare AI-ready data of trusted company knowledge, including SharePoint, internal knowledge platforms, using retrieval-augmented generation (RAG), APIs and'
+  duties:
+  - action: design
+    object: data platform
+    evidence: '- Design and implement a data platform that ingests data from internal business systems, project and cost management tools, and structured documents such as'
+  - action: build
+    object: ELT/ETL pipelines
+    evidence: '- Build and maintain data pipelines using ELT/ETL patterns and orchestration with data quality controls, reconciliation logic and auditability.'
+  - action: govern
+    object: master and reference data
+    evidence: '- Develop and govern master and reference data (projects, clients, locations, cost codes) to support consistent business definitions, dimensional modelling and'
+  - action: support
+    object: Power BI semantic models and dashboards
+    evidence: '- Support in the design and delivery of Power BI semantic models, dashboards and reports with appropriate row-level security, performance tuning and adoption'
+  - action: build
+    object: AI agents
+    evidence: '- Design, build, test and deploy AI agents, and extend their skills with connectors and Model Context Protocol (MCP) integrations.'
+  - action: prepare
+    object: AI-ready data for RAG
+    evidence: '- Prepare AI-ready data of trusted company knowledge, including SharePoint, internal knowledge platforms, using retrieval-augmented generation (RAG), APIs and'
+  - action: evaluate
+    object: AI agent quality
+    evidence: '- Evaluate AI agent quality: build test sets, measure accuracy and reliability, design human-in-the-loop review steps, and monitor performance in production.'
+  - action: apply
+    object: security, privacy and responsible AI
+    evidence: '- Apply security, privacy and responsible AI by design, including Microsoft Entra ID permissions, data loss prevention and sensitivity labels, protection'
+  - action: manage
+    object: solution lifecycle
+    evidence: '- Manage the solution lifecycle, including source control, separate development, test and production environments, release management, documentation and support'
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+      alternative_group: alt1
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+      alternative_group: alt1
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+      alternative_group: alt1
+  - name: Azure Synapse Analytics
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Delivery experience with Microsoft Fabric, Azure Data Factory, Azure SQL, Azure Synapse Analytics, or equivalent cloud data platforms such as Databricks.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills; experience with Spark/ PySpark notebooks is highly desirable.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills; experience with Spark/ PySpark notebooks is highly desirable.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Strong SQL and Python skills; experience with Spark/ PySpark notebooks is highly desirable.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines using ELT/ETL patterns and orchestration with data quality controls, reconciliation logic and auditability.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and maintain data pipelines using ELT/ETL patterns and orchestration with data quality controls, reconciliation logic and auditability.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid grounding in dimensional modelling, data warehousing and lakehouse concepts, and master and reference data management.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience integrating data from finance, ERP, project management and other operational systems through APIs, databases and flat files, including Excel-based'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Sound understanding of data quality, testing and reconciliation controls for business-critical reporting.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Support in the design and delivery of Power BI semantic models, dashboards and reports with appropriate row-level security, performance tuning and adoption'
+      alternative_group: null
+  - name: Power Automate
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with Power Platform (Power Automate, Dataverse) and with exposing data to AI agents through APIs or Model Context Protocol (MCP) servers.'
+      alternative_group: null
+  - name: Dataverse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Power Platform (Power Automate, Dataverse) and with exposing data to AI agents through APIs or Model Context Protocol (MCP) servers.'
+      alternative_group: null
+  - name: Microsoft Entra ID
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Apply security, privacy and responsible AI by design, including Microsoft Entra ID permissions, data loss prevention and sensitivity labels, protection'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: alt2
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: alt2
+  - name: GitHub
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: null
+  - name: Azure AI Search
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: null
+  - name: Azure Functions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Git, Azure DevOps or GitHub, CI/CD and automated testing; knowledge of Azure AI Search, Azure Functions and Microsoft Purview.'
+      alternative_group: null
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Hands-on use of large language model (LLM) tools and APIs, and a genuine drive to apply AI to real business processes.'
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Practical command of LLM engineering techniques such as prompt design, retrieval-augmented generation (RAG), tool / function calling, structured outputs and'
+      alternative_group: null
+  - name: Model Context Protocol
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Experience with Power Platform (Power Automate, Dataverse) and with exposing data to AI agents through APIs or Model Context Protocol (MCP) servers.'
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: against prompt injections, and compliance with GDPR, the EU AI Act and client confidentiality requirements.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: 7
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Approximately 5-7 years of hands-on experience in data engineering, analytics engineering, or enterprise reporting delivery.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12317441'
+  url: https://builtin.com/job/ai-and-data-engineer/12317441
+  scraped_date: '2026-12-05'
+  raw_file: 12317441_Turner_Townsend_AI_and_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T17:43:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6de43fc6c11c8216a1652b045509e8ff5abab4a33de0f891a8b744f233e929db
+  extracted_at: '2026-12-05T13:17:06Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

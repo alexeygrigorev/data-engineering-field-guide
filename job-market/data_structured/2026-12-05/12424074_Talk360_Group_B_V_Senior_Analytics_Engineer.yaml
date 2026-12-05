@@ -1,0 +1,144 @@
+company:
+  name: Talk360 Group B.V.
+  focus: global communications platform for international calling
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Data Modelling & Pipelines: Build and maintain scalable, reliable data models that expose high-quality data for analysis and reporting'
+  - Grow our dbt project with new, tested and documented models, keeping one agreed definition for every metric
+  family: data_delivery
+  support_activity: null
+  primary_output: Tested and documented dbt models and trusted warehouse metrics
+  consumer: business teams and analysts relying on self-serve reporting
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Grow our dbt project with new, tested and documented models, keeping one agreed definition for every metric
+  - tag: warehousing_and_lakehouse
+    evidence: Decide what each new data source needs and model it for the warehouse
+  - tag: quality_and_reliability
+    evidence: build the monitoring and alerting that catches data quality issues before they reach the business
+  - tag: ai_ml_data
+    evidence: Name, describe and define our data clearly and consistently, so that colleagues and AI tools can ask questions of it
+  - tag: ai_assisted_coding
+    evidence: We expect you to use AI tools to write and review SQL and dbt code, draft tests and documentation
+  duties:
+  - action: build
+    object: scalable data models
+    evidence: Build and maintain scalable, reliable data models that expose high-quality data for analysis and reporting
+  - action: extend
+    object: existing dbt project
+    evidence: Grow our dbt project with new, tested and documented models, keeping one agreed definition for every metric
+  - action: automate
+    object: manual reporting routines
+    evidence: Replace manual routines and hand-built reports with reliable, automatic reporting that teams can check and trust
+  - action: translate
+    object: stakeholder needs into solutions
+    evidence: Work closely with teams across the business to understand what they need, challenge it where it helps, and translate it into technical solutions
+  - action: set
+    object: warehouse standards and conventions
+    evidence: Set the standards and conventions that keep the warehouse maintainable as we grow
+  - action: build
+    object: data quality monitoring
+    evidence: build the monitoring and alerting that catches data quality issues before they reach the business
+  - action: document
+    object: AI-ready data definitions
+    evidence: Name, describe and define our data clearly and consistently, so that colleagues and AI tools can ask questions of it and get the right answer
+  - action: coach
+    object: colleagues in self-serve analytics
+    evidence: coach colleagues to explore it themselves in Omni
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You have solid SQL and dbt experience
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You have solid SQL and dbt experience, including extending and maintaining an existing dbt project
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Transformation: dbt Cloud'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Data warehouse: BigQuery'
+      alternative_group: null
+  - name: Stitch
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: 'Ingestion: Stitch'
+      alternative_group: null
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Visualisation: Omni, replacing Tableau and QuickSight'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: 'Visualisation: Omni, replacing Tableau and QuickSight'
+      alternative_group: null
+  - name: QuickSight
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: 'Visualisation: Omni, replacing Tableau and QuickSight'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You are familiar with Git fundamentals
+      alternative_group: null
+  - name: AI coding tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: You use AI tools in your analytics work and you have good habits for checking what they produce
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: now we are looking for a Staff level Analytics Engineer to carry the build forward
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12424074'
+  url: https://builtin.com/job/analytics-engineer/12424074
+  scraped_date: '2026-12-05'
+  raw_file: 12424074_Talk360_Group_B_V_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T22:53:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Amsterdam, North Holland, NLD
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 124d8d19f97afa5f91c64240da70567b688c614531d5253cfbe0b3bf604bd94d
+  extracted_at: '2026-12-05T13:19:22Z'
+  attempts: 2
+  normalization_notes:
+  - skill name 'dbt Cloud' mapped to 'dbt'
+  - duplicate skill entry 'dbt' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

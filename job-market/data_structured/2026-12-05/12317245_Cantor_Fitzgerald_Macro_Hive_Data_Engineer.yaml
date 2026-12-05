@@ -1,0 +1,168 @@
+company:
+  name: Cantor Fitzgerald
+  focus: financial market research and analytics platform serving quant and client tools
+position:
+  title: Macro Hive - Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Data Engineer, you will play a pivotal role in constructing the data foundation for our AI and quant model initiatives. Your responsibilities will
+  - '- Design and implement a scalable bronze/silver/gold data architecture to support our AI and quant models.'
+  - '- Collaborate with data scientists and analysts to understand their data needs and provide model-ready datasets.'
+  family: data_delivery
+  support_activity: null
+  primary_output: market and economic data pipelines and bronze/silver/gold data architecture
+  consumer: data scientists, analysts, quant models, dashboards and agent tools
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain market, economic, research, news, and internal data pipelines, as well as Fenics/BGC data integration.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and implement a scalable bronze/silver/gold data architecture to support our AI and quant models.'
+  - tag: quality_and_reliability
+    evidence: '- Establish and monitor data quality gates to ensure data integrity and accuracy.'
+  - tag: governance_and_security
+    evidence: '- Implement data lineage tracking, user entitlements, and permissions management systems.'
+  - tag: ai_ml_data
+    evidence: As a Data Engineer, you will play a pivotal role in constructing the data foundation for our AI and quant model initiatives. Your responsibilities will
+  - tag: modeling_and_metrics
+    evidence: '- Develop and manage instrument, ticker, country, client, source, and theme metadata for effective data categorization and retrieval.'
+  duties:
+  - action: build
+    object: market, economic, news and internal data pipelines
+    evidence: '- Build and maintain market, economic, research, news, and internal data pipelines, as well as Fenics/BGC data integration.'
+  - action: design
+    object: bronze/silver/gold data architecture
+    evidence: '- Design and implement a scalable bronze/silver/gold data architecture to support our AI and quant models.'
+  - action: monitor
+    object: data quality gates
+    evidence: '- Establish and monitor data quality gates to ensure data integrity and accuracy.'
+  - action: manage
+    object: instrument and source metadata systems
+    evidence: '- Develop and manage instrument, ticker, country, client, source, and theme metadata for effective data categorization and retrieval.'
+  - action: create
+    object: APIs and tables for agent tools and quant models
+    evidence: '- Create APIs and tables for seamless integration with agent tools, dashboards, and quant models.'
+  - action: implement
+    object: data lineage and permissions management
+    evidence: '- Implement data lineage tracking, user entitlements, and permissions management systems.'
+  - action: optimize
+    object: data pipeline performance
+    evidence: '- Monitor and optimize data pipelines for performance and efficiency, ensuring smooth data flow.'
+  - action: provide
+    object: model-ready datasets to data scientists and analysts
+    evidence: '- Collaborate with data scientists and analysts to understand their data needs and provide model-ready datasets.'
+  - action: ensure
+    object: data security and privacy compliance
+    evidence: '- Ensure data security and privacy compliance, adhering to industry standards and regulations.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python and SQL, with experience in production-level ETL/ELT processes.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.'
+      alternative_group: alt1
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- In-depth knowledge of cloud data stack technologies, such as Azure, Databricks, Delta Lake, or Snowflake.'
+      alternative_group: alt1
+  - name: kdb+
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with ticker-level data processing, having worked with kdb+ or similar systems is an advantage.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish and monitor data quality gates to ensure data integrity and accuracy.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data lineage tracking, user entitlements, and permissions management systems.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Create APIs and tables for seamless integration with agent tools, dashboards, and quant models.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of relevant work experience in data engineering or a similar role.'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: '- A bachelor''s degree in Computer Science, Engineering, or a related field is preferred.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12317245'
+  url: https://builtin.com/job/macro-hive-data-engineer/12317245
+  scraped_date: '2026-12-05'
+  raw_file: 12317245_Cantor_Fitzgerald_Macro_Hive_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T17:33:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 56a079257bb1940fa63d6cac82552a0574382f579f9a45bfc496e16e669ac2c7
+  extracted_at: '2026-12-05T13:13:25Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

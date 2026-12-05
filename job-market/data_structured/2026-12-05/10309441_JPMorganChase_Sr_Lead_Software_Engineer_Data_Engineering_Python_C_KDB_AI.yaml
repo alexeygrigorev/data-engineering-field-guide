@@ -1,0 +1,156 @@
+company:
+  name: JPMorganChase
+  focus: Global financial services and investment banking firm
+position:
+  title: Sr Lead Software Engineer – Data Engineering, Python/C++/KDB/AI
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and optimize real-time data processing pipelines and applications ensuring reliability and performance for mission-critical financial systems.
+  - Collaborate with research and trading teams worldwide to onboard new datasets efficiently and consistently, supporting global business needs.
+  - Build and support robust tools and frameworks for quantitative research and production trading, including scalable APIs and analytics libraries.
+  family: data_delivery
+  support_activity: null
+  primary_output: Real-time data pipelines, datasets, and analytics tools for trading and research
+  consumer: Trading, research and quantitative teams
+  tags:
+  - tag: streaming
+    evidence: Design, build, and optimize real-time data processing pipelines and applications ensuring reliability and performance for mission-critical financial systems.
+  - tag: ingestion_and_integration
+    evidence: Collaborate with research and trading teams worldwide to onboard new datasets efficiently and consistently, supporting global business needs.
+  - tag: ai_ml_data
+    evidence: Leverage AI technologies and techniques to enhance data engineering workflows, automate SDLC processes, and deliver advanced analytics capabilities for trading and research.
+  - tag: quality_and_reliability
+    evidence: Hands-on experience delivering system design, application development, testing, and operational stability for analytics-driven teams.
+  duties:
+  - action: build
+    object: real-time data processing pipelines
+    evidence: Design, build, and optimize real-time data processing pipelines and applications ensuring reliability and performance for mission-critical financial systems.
+  - action: onboard
+    object: new datasets for global teams
+    evidence: Collaborate with research and trading teams worldwide to onboard new datasets efficiently and consistently, supporting global business needs.
+  - action: build
+    object: analytics tools, APIs and libraries
+    evidence: Build and support robust tools and frameworks for quantitative research and production trading, including scalable APIs and analytics libraries.
+  - action: apply
+    object: AI in data engineering and SDLC workflows
+    evidence: Leverage AI technologies and techniques to enhance data engineering workflows, automate SDLC processes, and deliver advanced analytics capabilities for trading and research.
+  - action: lead
+    object: technical initiatives across analytics teams
+    evidence: Lead technical initiatives across global analytics teams, providing guidance and direction to engineers, contractors, and vendors in a high-velocity environment.
+  - action: mentor
+    object: team members and engineering standards
+    evidence: Mentor and develop team members, manage book of work, and drive continuous improvement in SDLC, testing, and coding standards across distributed teams.
+  - action: serve
+    object: as subject matter expert
+    evidence: Serve as a subject matter expert in Python, KDB/Q, data engineering, and AI, contributing to firmwide best practices and technical excellence.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong expertise in any of Python/KDB/C++, for real-time data processing, application development, or data engineering.
+      alternative_group: alt1
+  - name: KDB/Q
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong expertise in any of Python/KDB/C++, for real-time data processing, application development, or data engineering.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Serve as a subject matter expert in Python, KDB/Q, data engineering, and AI, contributing to firmwide best practices and technical excellence.
+      alternative_group: null
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong expertise in any of Python/KDB/C++, for real-time data processing, application development, or data engineering.
+      alternative_group: alt1
+  - name: AI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Working knowledge of AI technologies (machine learning, generative AI, etc.) to support data engineering, analytics, or SDLC automation.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Proficiency in automation and continuous delivery methods; advanced understanding of agile methodologies (CI/CD, Application Resiliency, Security).
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: AWS experience; practical cloud native/cloud experience is a plus.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform and Kubernetes for managing production environments in public cloud.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Terraform and Kubernetes for managing production environments in public cloud.
+      alternative_group: null
+  - name: FIX
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Strong knowledge and experience in FIX, Market Data, Analytics, OMS, and equities trading in global markets are assets.
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Knowledge of machine learning, statistical techniques, and related libraries.
+      alternative_group: null
+  - name: Agile
+    group: other
+    mentions:
+    - context: required
+      evidence: Proficiency in automation and continuous delivery methods; advanced understanding of agile methodologies (CI/CD, Application Resiliency, Security).
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Sr Lead Software Engineer – Data Engineering, Python/C++/KDB/AI
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of applied experience in software engineering, in large-scale, fast-paced financial environments.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Academic background in Computer Science, Computer Engineering, Mathematics, or a related technical field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10309441'
+  url: https://builtin.com/job/sr-lead-software-engineer-data-engineering-python-c-kdb-ai/10309441
+  scraped_date: '2026-12-05'
+  raw_file: 10309441_JPMorganChase_Sr_Lead_Software_Engineer_Data_Engineering_Python_C_KDB_AI.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-17'
+  valid_through: '2026-09-16T00:14:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0c2e5b79e8a77db928fb0f7428ec78853596f1aabcc410ab6af32092a897283a
+  extracted_at: '2026-12-05T12:30:28Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

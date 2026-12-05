@@ -1,0 +1,173 @@
+company:
+  name: Solenix
+  focus: Engineering and consulting services for the space market
+position:
+  title: Earth Explorer Spacecraft Operations Data Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - We are looking for a Spacecraft Operations Data Engineer to support our client ESOC. You will join the Earth Observation Mission Operations team and provide
+  - ● Maintain and update the Operational Database for Flying Earth Observation missions, ensuring data integrity and implementing updates based on change requests
+  - ● Initiate and coordinate the deployment of databases and other operational items under configuration control to the operational system environments
+  - ● Support testing and validation of the Mission Control System (MCS), making sure systems are operational and meet mission requirements● Participation in the
+  family: null
+  support_activity: mixed
+  primary_output: Maintained and deployed operational mission databases and automation tools
+  consumer: Flight control team and Earth observation mission operations
+  tags:
+  - tag: quality_and_reliability
+    evidence: ● Maintain and update the Operational Database for Flying Earth Observation missions, ensuring data integrity and implementing updates based on change requests
+  - tag: migration
+    evidence: ● Initiate and coordinate the deployment of databases and other operational items under configuration control to the operational system environments
+  duties:
+  - action: maintain
+    object: operational mission database
+    evidence: ● Maintain and update the Operational Database for Flying Earth Observation missions, ensuring data integrity and implementing updates based on change requests
+  - action: support
+    object: Mission Control System testing and validation
+    evidence: ● Support testing and validation of the Mission Control System (MCS), making sure systems are operational and meet mission requirements● Participation in the
+  - action: coordinate
+    object: database deployments to operational environments
+    evidence: ● Initiate and coordinate the deployment of databases and other operational items under configuration control to the operational system environments
+  - action: report
+    object: operational database status
+    evidence: ● Deliver status reports on the Operational Database, including updates on change requests and the development or maintenance of database support tools
+  - action: document
+    object: operational documentation
+    evidence: ● Develop and maintain operational documentation under configuration control
+  - action: develop
+    object: automation for database management
+    evidence: ● Develop automated solutions as needed, ensuring efficient and accurate database management and deployment, aligned with service delivery assignments
+  - action: maintain
+    object: operational tools in Python, Java, Bash
+    evidence: ● Maintain and update operational tools used for interacting with and deploying the Database and other mission components, primarily developed in Python, Java,
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: ● Maintain and update operational tools used for interacting with and deploying the Database and other mission components, primarily developed in Python, Java,
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: ● Maintain and update operational tools used for interacting with and deploying the Database and other mission components, primarily developed in Python, Java,
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: ● Strong command of Bash and tcsh shells for system navigation, monitoring processes, diagnosing issues, and implementing fixes● Basic understanding of space
+      alternative_group: null
+  - name: tcsh
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: ● Strong command of Bash and tcsh shells for system navigation, monitoring processes, diagnosing issues, and implementing fixes● Basic understanding of space
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: ● Proficiency with Git for version control, including experience with GitLab workflows and collaboration in a team development environment
+      alternative_group: null
+  - name: GitLab
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: ● Proficiency with Git for version control, including experience with GitLab workflows and collaboration in a team development environment
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: ● Hands-on experience with Linux server administration, particularly with SUSE and Debian-based systems
+      alternative_group: null
+  - name: SCOS-2000
+    group: other
+    mentions:
+    - context: preferred
+      evidence: ● Familiarity with complex control systems, preferably SCOS-2000, EGOS-CC or EPOCH IPS
+      alternative_group: alt1
+  - name: EGOS-CC
+    group: other
+    mentions:
+    - context: preferred
+      evidence: ● Familiarity with complex control systems, preferably SCOS-2000, EGOS-CC or EPOCH IPS
+      alternative_group: alt2
+  - name: EPOCH IPS
+    group: other
+    mentions:
+    - context: preferred
+      evidence: ● Familiarity with complex control systems, preferably SCOS-2000, EGOS-CC or EPOCH IPS
+      alternative_group: alt3
+  - name: MariaDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: ● Knowledge of Spacecraft operations with experience at ESOC or EumetsatFamiliarity with MariaDB or other SQL languages along with knowledge of MySQL server
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: ● Knowledge of Spacecraft operations with experience at ESOC or EumetsatFamiliarity with MariaDB or other SQL languages along with knowledge of MySQL server
+      alternative_group: alt2
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: ● Knowledge of Spacecraft operations with experience at ESOC or EumetsatFamiliarity with MariaDB or other SQL languages along with knowledge of MySQL server
+      alternative_group: alt2
+  - name: MS Office
+    group: other
+    mentions:
+    - context: required
+      evidence: ● Knowledge of MS Office tool
+      alternative_group: null
+  - name: Packet Utilization Standard (PUS)
+    group: other
+    mentions:
+    - context: required
+      evidence: communication protocols, including knowledge of data packets, their structure, and transfer mechanisms, with a particular focus on the Packet Utilization
+      alternative_group: null
+  - name: DABYS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: ● Knowledge of Database Management and version control systems, particularly DABYS 3.0+.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: ● University degree or equivalent education in Computer Science, Electronic Engineering, Aerospace Engineering or Telecommunications Engineering
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12612933'
+  url: https://builtin.com/job/earth-explorer-spacecraft-operations-data-engineer/12612933
+  scraped_date: '2026-12-05'
+  raw_file: 12612933_Solenix_Earth_Explorer_Spacecraft_Operations_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T21:32:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b673866d2309d95e55882bf43ae9da859ee073c2c21679ef8d715141701cb119
+  extracted_at: '2026-12-05T13:19:55Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

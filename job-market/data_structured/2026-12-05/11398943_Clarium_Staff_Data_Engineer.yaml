@@ -1,0 +1,239 @@
+company:
+  name: Clarium
+  focus: AI-powered hospital supply chain visibility platform
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We're adding a Senior Data Engineer to our data engineering team. In this role you'll build, improve, and maintain the pipelines and data models our product
+  - Build and maintain pipelines on AWS that store, transform, and prepare hospital supply chain data for use by our product and AI agents
+  - Model and standardize data from different hospital systems, including ERPs, into consistent, reusable models
+  family: data_delivery
+  support_activity: null
+  primary_output: Pipelines and data models for hospital supply chain data
+  consumer: Product team, AI agents, AI team
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and maintain pipelines on AWS that store, transform, and prepare hospital supply chain data for use by our product and AI agents
+  - tag: modeling_and_metrics
+    evidence: Model and standardize data from different hospital systems, including ERPs, into consistent, reusable models
+  - tag: warehousing_and_lakehouse
+    evidence: Optimize the performance and cost of the queries and pipelines you build across Postgres and Snowflake
+  - tag: quality_and_reliability
+    evidence: Write well-tested, documented pipeline code with data quality checks, and contribute to code reviews and technical discussions
+  - tag: governance_and_security
+    evidence: Apply governance practices for sensitive hospital data, including access controls, lineage, and auditability
+  - tag: ai_ml_data
+    evidence: Build and maintain pipelines on AWS that store, transform, and prepare hospital supply chain data for use by our product and AI agents
+  duties:
+  - action: build
+    object: AWS pipelines for hospital supply chain data
+    evidence: Build and maintain pipelines on AWS that store, transform, and prepare hospital supply chain data for use by our product and AI agents
+  - action: model
+    object: standardized data models from hospital systems
+    evidence: Model and standardize data from different hospital systems, including ERPs, into consistent, reusable models
+  - action: optimize
+    object: query and pipeline performance and cost
+    evidence: Optimize the performance and cost of the queries and pipelines you build across Postgres and Snowflake
+  - action: write
+    object: tested, documented pipeline code with quality checks
+    evidence: Write well-tested, documented pipeline code with data quality checks, and contribute to code reviews and technical discussions
+  - action: partner
+    object: with integration, AI and product engineers on data models
+    evidence: Partner with data integration engineers, the AI team, and product engineers to turn requests, including ambiguous ones, into durable data models instead of
+  - action: apply
+    object: governance practices for sensitive hospital data
+    evidence: Apply governance practices for sensitive hospital data, including access controls, lineage, and auditability
+  - action: deliver
+    object: work from design through production
+    evidence: Take work from design through production, making the technical decisions within your own area of work
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Strong SQL: you can write complex analytical queries and read a query plan to explain why something is slow'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python for production data work, including pipeline code, transformation logic, and testing
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with relational databases and data warehouses, including schema design and performance tuning (Postgres and Snowflake strongly preferred)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with relational databases and data warehouses, including schema design and performance tuning (Postgres and Snowflake strongly preferred)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Production experience running data workloads on AWS (for example S3, RDS, Lambda, EKS)
+      alternative_group: null
+    - context: responsibility
+      evidence: Build and maintain pipelines on AWS that store, transform, and prepare hospital supply chain data for use by our product and AI agents
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: Production experience running data workloads on AWS (for example S3, RDS, Lambda, EKS)
+      alternative_group: null
+  - name: RDS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Production experience running data workloads on AWS (for example S3, RDS, Lambda, EKS)
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Production experience running data workloads on AWS (for example S3, RDS, Lambda, EKS)
+      alternative_group: null
+  - name: EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Production experience running data workloads on AWS (for example S3, RDS, Lambda, EKS)
+      alternative_group: null
+  - name: ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Need to Know: SQL · Python · Postgres · Snowflake · AWS (S3, RDS, Lambda, ECS)'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data pipeline and orchestration tooling such as Airflow, Dagster, Prefect, Temporal, Hatch, AWS Step Functions; we care more about
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data pipeline and orchestration tooling such as Airflow, Dagster, Prefect, Temporal, Hatch, AWS Step Functions; we care more about
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data pipeline and orchestration tooling such as Airflow, Dagster, Prefect, Temporal, Hatch, AWS Step Functions; we care more about
+      alternative_group: alt1
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data pipeline and orchestration tooling such as Airflow, Dagster, Prefect, Temporal, Hatch, AWS Step Functions; we care more about
+      alternative_group: alt1
+  - name: AWS Step Functions
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with data pipeline and orchestration tooling such as Airflow, Dagster, Prefect, Temporal, Hatch, AWS Step Functions; we care more about
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and deployment automation (Terraform, CDK, CI/CD for data infrastructure)
+      alternative_group: alt2
+  - name: CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and deployment automation (Terraform, CDK, CI/CD for data infrastructure)
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: Terraform or CDK · dbt · Kafka · Kubernetes · CI/CD for data infrastructure'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: Terraform or CDK · dbt · Kafka · Kubernetes · CI/CD for data infrastructure'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Nice to Know: Terraform or CDK · dbt · Kafka · Kubernetes · CI/CD for data infrastructure'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Infrastructure-as-code and deployment automation (Terraform, CDK, CI/CD for data infrastructure)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Apply governance practices for sensitive hospital data, including access controls, lineage, and auditability
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: Streaming and event-driven architectures, or data quality and observability tooling
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: mentioned
+      evidence: Streaming and event-driven architectures, or data quality and observability tooling
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: depends on. This is a senior individual contributor role. You'll make the technical decisions within your own work and deliver working systems, with the focus
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of relevant industry experience in data or software engineering, including time owning pipelines or systems in production
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11398943'
+  url: https://builtin.com/job/staff-data-engineer/11398943
+  scraped_date: '2026-12-05'
+  raw_file: 11398943_Clarium_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-28'
+  valid_through: '2026-10-28T16:26:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 94b7f060cf89af03607fe7df34d4a4c2592ae7da01ccf3d658d10f9c13286301
+  extracted_at: '2026-12-05T12:54:24Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

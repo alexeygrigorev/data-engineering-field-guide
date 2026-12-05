@@ -1,0 +1,128 @@
+company:
+  name: ParentPay Group
+  focus: EdTech operating system providing payments, engagement and school management tools
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - you will design, develop and maintain reusable, analytics-ready data models that support reporting, business intelligence and decision-making
+  - You will take ownership of data engineering work from investigation and design through development, testing, deployment and documentation
+  family: data_delivery
+  support_activity: null
+  primary_output: Analytics-ready warehouse data models and transformation logic
+  consumer: BI colleagues, reporting teams and business stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build and maintain fact and dimension models with clear grain, keys, relationships, business definitions and historical data handling.
+  - tag: warehousing_and_lakehouse
+    evidence: Design and develop well-structured, reusable and analytics-ready data models within the data warehouse.
+  - tag: ingestion_and_integration
+    evidence: Design efficient and maintainable data transformation and loading processes, including incremental load or refresh approaches where appropriate.
+  - tag: quality_and_reliability
+    evidence: Reconcile source data with warehouse outputs, identifying and resolving data-quality or logic issues.
+  - tag: governance_and_security
+    evidence: Document data models, transformation logic, assumptions and known limitations clearly and consistently.
+  duties:
+  - action: design
+    object: warehouse data models
+    evidence: Design and develop well-structured, reusable and analytics-ready data models within the data warehouse.
+  - action: build
+    object: fact and dimension models
+    evidence: Build and maintain fact and dimension models with clear grain, keys, relationships, business definitions and historical data handling.
+  - action: develop
+    object: SQL transformations
+    evidence: Develop complex SQL queries, stored procedures and views to transform and combine data from multiple sources.
+  - action: investigate
+    object: undocumented source systems
+    evidence: Investigate unfamiliar or poorly documented source systems to understand relationships, business rules and data-quality considerations.
+  - action: design
+    object: load and refresh processes
+    evidence: Design efficient and maintainable data transformation and loading processes, including incremental load or refresh approaches where appropriate.
+  - action: reconcile
+    object: source data against warehouse outputs
+    evidence: Reconcile source data with warehouse outputs, identifying and resolving data-quality or logic issues.
+  - action: align
+    object: models with BI requirements
+    evidence: Work with BI colleagues to understand reporting, semantic model and Power BI requirements, ensuring warehouse models are practical for downstream use.
+  - action: document
+    object: models and transformation logic
+    evidence: Document data models, transformation logic, assumptions and known limitations clearly and consistently.
+  - action: apply
+    object: testing and development standards
+    evidence: Apply testing, source control and development standards to ensure solutions are robust, maintainable and scalable.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL Server experience, including advanced SQL development, stored procedures, views and performance-aware query design.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Good understanding of dimensional modelling concepts, including facts, dimensions, grain, keys and relationships.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design efficient and maintainable data transformation and loading processes, including incremental load or refresh approaches where appropriate.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Understanding of data quality, testing, documentation and maintainable engineering practices.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience designing and developing data warehouse models for reporting and analytics.
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of source control, deployment processes and data engineering development standards.
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience supporting Power BI reporting, semantic models or other BI and analytics platforms.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11248100'
+  url: https://builtin.com/job/analytics-engineer/11248100
+  scraped_date: '2026-12-05'
+  raw_file: 11248100_ParentPay_Group_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T18:36:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6d9903e7a84eaad3d19ae231057d2deb26268fec644e8475ef8cf3e3d4aa0718
+  extracted_at: '2026-12-05T12:48:11Z'
+  attempts: 3

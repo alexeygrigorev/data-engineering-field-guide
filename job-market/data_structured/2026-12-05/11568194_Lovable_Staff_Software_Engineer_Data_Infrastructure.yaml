@@ -1,0 +1,184 @@
+company:
+  name: Lovable
+  focus: AI-powered software creation platform for consumer-built apps
+position:
+  title: Staff Software Engineer, Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - 'TL;DR: Build the data infrastructure the Lovable agent runs on: ingestion, storage and query for millions of small tenants instead of one large one. You''ll join'
+  - Build ingestion that accepts events from millions of Lovable apps, treats every producer as untrusted, and keeps one tenant's bad traffic from slowing or
+  - 'Build the runtime for agent-written connectors: isolated execution, credentials, scheduling, retries and state.'
+  - Run what you build, including observability, freshness and recovery.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Multi-tenant data infrastructure for ingestion, storage and querying
+  consumer: Lovable agent and apps built by customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build ingestion that accepts events from millions of Lovable apps, treats every producer as untrusted, and keeps one tenant's bad traffic from slowing or
+  - tag: warehousing_and_lakehouse
+    evidence: Build managed analytical storage for every user, including schema management, partitioning, and compaction of a constant stream of small writes.
+  - tag: streaming
+    evidence: 'Streaming & orchestration: Pub/Sub, Temporal'
+  - tag: operational_data_serving
+    evidence: Make queries fast when you can't keep compute warm for every tenant.
+  - tag: quality_and_reliability
+    evidence: Run what you build, including observability, freshness and recovery.
+  - tag: ai_ml_data
+    evidence: Expose data, metadata and tools to the Lovable agent so it can build software on customers' data.
+  - tag: ai_assisted_coding
+    evidence: You work with AI agents end to end. Your output is the systems you build, not the code you type by hand.
+  duties:
+  - action: build
+    object: multi-tenant event ingestion
+    evidence: Build ingestion that accepts events from millions of Lovable apps, treats every producer as untrusted, and keeps one tenant's bad traffic from slowing or
+  - action: build
+    object: managed analytical storage
+    evidence: Build managed analytical storage for every user, including schema management, partitioning, and compaction of a constant stream of small writes.
+  - action: optimize
+    object: query performance across tenants
+    evidence: Make queries fast when you can't keep compute warm for every tenant.
+  - action: build
+    object: runtime for agent-written connectors
+    evidence: 'Build the runtime for agent-written connectors: isolated execution, credentials, scheduling, retries and state.'
+  - action: reduce
+    object: cost per tenant via metering and isolation
+    evidence: Make cost per tenant measurable, then drive it down, through metering, limits and workload isolation.
+  - action: expose
+    object: data and metadata to the agent
+    evidence: Expose data, metadata and tools to the Lovable agent so it can build software on customers' data.
+  - action: operate
+    object: observability, freshness and recovery
+    evidence: Run what you build, including observability, freshness and recovery.
+  skills:
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Go, Rust, Python, SQL'
+      alternative_group: null
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Go, Rust, Python, SQL'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Go, Rust, Python, SQL'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Languages: Go, Rust, Python, SQL'
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Data: ClickHouse, BigQuery, Parquet on object storage'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Data: ClickHouse, BigQuery, Parquet on object storage'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Data: ClickHouse, BigQuery, Parquet on object storage'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'Streaming & orchestration: Pub/Sub, Temporal'
+      alternative_group: null
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Streaming & orchestration: Pub/Sub, Temporal'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud: GCP, Cloudflare, AWS'
+      alternative_group: null
+  - name: Cloudflare
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud: GCP, Cloudflare, AWS'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud: GCP, Cloudflare, AWS'
+      alternative_group: null
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'DevOps & tooling: GitHub Actions, Grafana, OTEL, Terraform'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'DevOps & tooling: GitHub Actions, Grafana, OTEL, Terraform'
+      alternative_group: null
+  - name: OTEL
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'DevOps & tooling: GitHub Actions, Grafana, OTEL, Terraform'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'DevOps & tooling: GitHub Actions, Grafana, OTEL, Terraform'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Software Engineer, Data Infrastructure
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11568194'
+  url: https://builtin.com/job/data-infrastructure-engineer/11568194
+  scraped_date: '2026-12-05'
+  raw_file: 11568194_Lovable_Staff_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T09:24:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Stockholm, Stockholm County, SWE
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c6fbce0dbd72cc42507584a53f2dc8389e44e94dd8aca49078569d8d38b0269a
+  extracted_at: '2026-12-05T12:56:18Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

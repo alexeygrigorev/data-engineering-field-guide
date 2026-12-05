@@ -1,0 +1,160 @@
+company:
+  name: Trade Republic Bank GmbH
+  focus: European savings and investing platform serving millions of customers
+position:
+  title: Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Build the data platform: Build and evolve the data systems data users love. That includes our query experience, conversational analytics, dashboarding,'
+  - integrations with tools like n8n, and the Airflow orchestration layer. Design simple interfaces that hide the complexity of the data platform underneath.
+  - 'Trade Republic is known for shipping fast and strong, and at the core of this is the Data Platform: making every employee and every system self-serve with data.'
+  - As part of Data Systems, you'll build the analytics platform people across the company rely on every day. The aim is minimum cognitive load and maximum business
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A self-serve analytics data platform for company-wide data consumers
+  consumer: Hundreds of internal data consumers across the company
+  tags:
+  - tag: self_service_platform
+    evidence: 'Trade Republic is known for shipping fast and strong, and at the core of this is the Data Platform: making every employee and every system self-serve with data.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- A solid understanding of how data platforms work (query engines, orchestration, lakehouse storage). You build on top of the infrastructure rather than run it.'
+  - tag: quality_and_reliability
+    evidence: safely and observable. Define and monitor SLOs and error budgets for customer-facing services. Lead blameless post-incident reviews and automate safety
+  duties:
+  - action: build and evolve
+    object: self-serve data platform components
+    evidence: '- Build the data platform: Build and evolve the data systems data users love. That includes our query experience, conversational analytics, dashboarding,'
+  - action: build
+    object: Airflow orchestration layer and tool integrations
+    evidence: integrations with tools like n8n, and the Airflow orchestration layer. Design simple interfaces that hide the complexity of the data platform underneath.
+  - action: define and monitor
+    object: SLOs and error budgets
+    evidence: safely and observable. Define and monitor SLOs and error budgets for customer-facing services. Lead blameless post-incident reviews and automate safety
+  - action: lead
+    object: blameless post-incident reviews
+    evidence: safely and observable. Define and monitor SLOs and error budgets for customer-facing services. Lead blameless post-incident reviews and automate safety
+  - action: shape
+    object: platform roadmap and technology choices
+    evidence: '- Own the data platform: Shape the roadmap end-to-end. Work with product managers to understand user needs, balance cost, latency and user experience, pick the'
+  - action: explain
+    object: trade-offs to leadership
+    evidence: right tech, and clearly explain trade-offs to leadership.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Kyuubi
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: integrations with tools like n8n, and the Airflow orchestration layer. Design simple interfaces that hide the complexity of the data platform underneath.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: n8n
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: integrations with tools like n8n, and the Airflow orchestration layer. Design simple interfaces that hide the complexity of the data platform underneath.
+      alternative_group: null
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'The toolbox we use (and you probably know): Python, Spark, Kyuubi, Iceberg, Airflow, dbt, n8n, Kubernetes, AWS, Grafana. Experience with every single item is'
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: React and frontend experience.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: safely and observable. Define and monitor SLOs and error budgets for customer-facing services. Lead blameless post-incident reviews and automate safety
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 3+ years building backend or platform services'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11937135'
+  url: https://builtin.com/job/data-platform-engineer/11937135
+  scraped_date: '2026-12-05'
+  raw_file: 11937135_Trade_Republic_Bank_GmbH_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-28'
+  valid_through: '2026-11-27T16:41:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 117d308c8a8bf330832e68f3aa20f18d7b3354836923592c3038fb1ed558282d
+  extracted_at: '2026-12-05T13:03:04Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

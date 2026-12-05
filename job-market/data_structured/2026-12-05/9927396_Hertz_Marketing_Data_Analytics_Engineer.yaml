@@ -1,0 +1,200 @@
+company:
+  name: Hertz
+  focus: Worldwide vehicle rental services across multiple brands
+position:
+  title: Marketing Data Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and build the marketing data foundation from scratch, including tracking architecture, event schemas, identity strategy, and data flows across martech and enterprise platforms.
+  - Define data pipelines between martech platforms and enterprise solutions (Salesforce, COGNOS, Databricks).
+  family: data_delivery
+  support_activity: null
+  primary_output: Marketing single-source-of-truth data foundation, pipelines and insight products
+  consumer: Marketing channel owners and commercial stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Platform integrations: Build robust connectors/APIs for GA4, GMP (CM360/DV360/SA360), Meta and other platforms.'
+  - tag: modeling_and_metrics
+    evidence: Define and maintain the marketing KPI dictionary and data model; steward the single source of truth.
+  - tag: quality_and_reliability
+    evidence: Model clean tables/views, implement data quality checks and documentation
+  - tag: governance_and_security
+    evidence: 'Governance and compliance: Ensure GDPR/Consent compliance, maintain audit trails, partner with legal on risk mitigation'
+  duties:
+  - action: design and build
+    object: marketing data foundation and tracking architecture
+    evidence: Design and build the marketing data foundation from scratch, including tracking architecture, event schemas, identity strategy, and data flows across martech and enterprise platforms.
+  - action: deploy and audit
+    object: event and conversion tags
+    evidence: 'Tagging and implementation: Deploy and audit events, conversions, and consent, server-side GTM evaluation'
+  - action: build
+    object: platform connectors and APIs
+    evidence: 'Platform integrations: Build robust connectors/APIs for GA4, GMP (CM360/DV360/SA360), Meta and other platforms.'
+  - action: define
+    object: data pipelines between martech and enterprise systems
+    evidence: Define data pipelines between martech platforms and enterprise solutions (Salesforce, COGNOS, Databricks).
+  - action: model
+    object: clean tables and views
+    evidence: 'Data engineering: Model clean tables/views, implement data quality checks and documentation'
+  - action: deliver
+    object: dashboards and automated reporting
+    evidence: 'Dashboards and reporting: Deliver looker studio and Tableau dashboards, automate recurring reporting'
+  - action: deploy
+    object: MMM and attribution tooling
+    evidence: 'Attribution and MMM: Deploy open source MMM (Meta Robyn, Google Meridian), design holdouts'
+  - action: ensure
+    object: GDPR and consent compliance
+    evidence: 'Governance and compliance: Ensure GDPR/Consent compliance, maintain audit trails'
+  - action: troubleshoot
+    object: tracking and data issues
+    evidence: 'Troubleshooting and enablement: Act as a single point of contact for data/tracking issues, triage quickly'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: strong SQL, experience with BigQuery or equivalent
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: at least one scripting language (Python or R)
+      alternative_group: alt1
+  - name: R
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: at least one scripting language (Python or R)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: strong SQL, experience with BigQuery or equivalent
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Unify with Databricks, COGNOS and Salesforce
+      alternative_group: null
+  - name: GA4
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise in GTM/GA4/GMP/Meta tracking
+      alternative_group: null
+  - name: CM360
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: BigQuery, Python/R, GA4, CM360/DV360/SA360, Meta
+      alternative_group: null
+  - name: DV360
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: BigQuery, Python/R, GA4, CM360/DV360/SA360, Meta
+      alternative_group: null
+  - name: SA360
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: BigQuery, Python/R, GA4, CM360/DV360/SA360, Meta
+      alternative_group: null
+  - name: Meta
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise in GTM/GA4/GMP/Meta tracking
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands on APIs
+      alternative_group: null
+  - name: Salesforce
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: integrated views (GA4, Salesforce, Databricks, COGNOS)
+      alternative_group: null
+  - name: COGNOS
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Salesforce, COGNOS, Databricks
+      alternative_group: null
+  - name: Looker Studio
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Proficiency with dashboarding (Looker studio/Tableau)
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Proficiency with dashboarding (Looker studio/Tableau)
+      alternative_group: alt2
+  - name: GTM
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expertise in GTM/GA4/GMP/Meta tracking
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: implement data quality checks and documentation
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Governance and compliance: Ensure GDPR/Consent compliance, maintain audit trails'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 6
+    max_years: 8
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 6-8 years in analytics/data engineering or marketing analytics engineering roles
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Degree in Computer Science, Analytics or Data Science
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9927396'
+  url: https://builtin.com/job/marketing-data-analytics-engineer/9927396
+  scraped_date: '2026-12-05'
+  raw_file: 9927396_Hertz_Marketing_Data_Analytics_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-15'
+  valid_through: '2026-09-14T00:13:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Middlesex, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 211cd1760f54327f676f2f473ea15da9484ea9d79bee8e4934961988b168dd71
+  extracted_at: '2026-12-05T12:25:08Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,248 @@
+company:
+  name: Ontrac Solutions
+  focus: Technology consulting for infrastructure modernisation and business transformation
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Architect, build, and launch production GCP data platforms across transactional (AlloyDB/PostgreSQL) and analytical (BigQuery) workloads under aggressive'
+  - This project moves legacy regulatory operations and licensing workflows onto a single cloud platform built around the citizens who use it. It consolidates
+  family: mixed
+  support_activity: null
+  primary_output: Production GCP data platform serving transactional and analytical workloads
+  consumer: citizens and regulatory business users
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Architect, build, and launch production GCP data platforms across transactional (AlloyDB/PostgreSQL) and analytical (BigQuery) workloads under aggressive'
+  - tag: migration
+    evidence: '- Deep GCP and data expertise in at least one core domain: BigQuery data warehouse modernisation; zero-downtime database migration (relational or NoSQL, legacy'
+  - tag: streaming
+    evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+  - tag: operational_data_serving
+    evidence: '- Architect, build, and launch production GCP data platforms across transactional (AlloyDB/PostgreSQL) and analytical (BigQuery) workloads under aggressive'
+  - tag: ai_assisted_coding
+    evidence: (Gemini, Claude, Cursor) fluently every day.
+  duties:
+  - action: architect and build
+    object: GCP data platforms
+    evidence: '- Architect, build, and launch production GCP data platforms across transactional (AlloyDB/PostgreSQL) and analytical (BigQuery) workloads under aggressive'
+  - action: own
+    object: delivery workstream
+    evidence: '- Take ownership of a workstream: break complex architectures into pieces, delegate execution tasks, enforce code and schema quality, and unblock critical-path'
+  - action: enforce
+    object: code and schema quality
+    evidence: '- Take ownership of a workstream: break complex architectures into pieces, delegate execution tasks, enforce code and schema quality, and unblock critical-path'
+  - action: unblock
+    object: critical-path delivery risks
+    evidence: '- Take ownership of a workstream: break complex architectures into pieces, delegate execution tasks, enforce code and schema quality, and unblock critical-path'
+  - action: tune
+    object: BigQuery schemas and queries
+    evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+  - action: build
+    object: streaming and CDC pipelines
+    evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Architect, build, and launch production GCP data platforms across transactional (AlloyDB/PostgreSQL) and analytical (BigQuery) workloads under aggressive'
+      alternative_group: null
+    - context: required
+      evidence: '- Deep GCP and data expertise in at least one core domain: BigQuery data warehouse modernisation; zero-downtime database migration (relational or NoSQL, legacy'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: for PostgreSQL, and BigQuery for analytics.
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+    - context: required
+      evidence: to AlloyDB or BigQuery); big data and streaming (Spark, Beam, Hadoop migration, Pub/Sub, Kafka); or petabyte-scale backup and DR.
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: separate systems onto Google Cloud Platform (GCP). The full project stack is a Java and Spring Boot backend, a React frontend with Material UI (MUI), AlloyDB
+      alternative_group: null
+  - name: Cloud Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+    - context: required
+      evidence: to AlloyDB or BigQuery); big data and streaming (Spark, Beam, Hadoop migration, Pub/Sub, Kafka); or petabyte-scale backup and DR.
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+    - context: required
+      evidence: to AlloyDB or BigQuery); big data and streaming (Spark, Beam, Hadoop migration, Pub/Sub, Kafka); or petabyte-scale backup and DR.
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert SQL and strong production coding in Python, Java, Scala, or Go. Java familiarity is a plus given the Spring Boot workstreams. You use AI coding tools'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: alt3
+    - context: required
+      evidence: '- Expert SQL and strong production coding in Python, Java, Scala, or Go. Java familiarity is a plus given the Spring Boot workstreams. You use AI coding tools'
+      alternative_group: alt4
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Expert SQL and strong production coding in Python, Java, Scala, or Go. Java familiarity is a plus given the Spring Boot workstreams. You use AI coding tools'
+      alternative_group: alt5
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: alt3
+    - context: required
+      evidence: '- Expert SQL and strong production coding in Python, Java, Scala, or Go. Java familiarity is a plus given the Spring Boot workstreams. You use AI coding tools'
+      alternative_group: alt4
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Cloud SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Spanner
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Bigtable
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: '- Databases and analytics: BigQuery (star/snowflake schema, slot/query tuning), AlloyDB for PostgreSQL, Cloud SQL, Spanner, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Dataproc
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: '- Pipelines and streaming: Cloud Dataflow (Apache Beam), Dataproc (Spark/Hive), Pub/Sub, Kafka, Cloud Composer (Airflow), CDC and zero-downtime migration'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: to AlloyDB or BigQuery); big data and streaming (Spark, Beam, Hadoop migration, Pub/Sub, Kafka); or petabyte-scale backup and DR.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: '- Engineering and ops: Python, Java, Scala, or Go; expert SQL; Terraform and CI/CD; Cloud Monitoring, capacity planning, PB-scale backup/DR; Gemini, Claude,'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years in data engineering, backend or distributed software engineering, or cloud consulting, working with autonomy and delivery ownership.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12889714'
+  url: https://builtin.com/job/staff-data-engineer/12889714
+  scraped_date: '2026-12-05'
+  raw_file: 12889714_Ontrac_Solutions_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T23:40:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a5b7a3770563a3b2df35e5e3c4acc3038d421c58b8adfa0a71a9046a26bee7b5
+  extracted_at: '2026-12-05T13:24:20Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

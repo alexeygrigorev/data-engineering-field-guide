@@ -1,0 +1,192 @@
+company:
+  name: Darktrace
+  focus: AI-driven cybersecurity threat detection and response
+position:
+  title: Data Platform Architect
+  role_type: data_engineering
+  role_evidence:
+  - responsible for the technical design, evolution and scalability of Darktrace's Enterprise Data platform
+  - set the standards that engineers and partners build to
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Target-state architecture and standards for the enterprise data platform on Fabric
+  consumer: data engineers, analytics engineers, governance teams, partners, business users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: design scalable ingestion, storage, processing and serving layers for batch and streaming data
+  - tag: modeling_and_metrics
+    evidence: work with Analytics Engineers on semantic model, metric and ontology standards
+  - tag: warehousing_and_lakehouse
+    evidence: evolve our medallion approach
+  - tag: streaming
+    evidence: design scalable ingestion, storage, processing and serving layers for batch and streaming data
+  - tag: governance_and_security
+    evidence: covering RBAC, row-level security, secrets management, Entra-based least-privilege access
+  - tag: self_service_platform
+    evidence: define reusable patterns for data products, Fabric Data Agents and conversational analytics
+  - tag: ai_ml_data
+    evidence: curated datasets, semantic models and AI Data Agents surfaced through our Data & Insight Marketplace
+  - tag: ai_assisted_coding
+    evidence: apply AI-assisted engineering from day one
+  duties:
+  - action: define
+    object: target-state platform architecture
+    evidence: define and maintain the target-state architecture for our Enterprise Data platform
+  - action: design
+    object: ingestion, storage, processing and serving layers
+    evidence: design scalable ingestion, storage, processing and serving layers for batch and streaming data
+  - action: shape
+    object: Azure foundations and engineering workflow
+    evidence: shape the Azure foundations and engineering workflow around the platform, including landing zones, private networking, infrastructure-as-code
+  - action: design
+    object: conceptual, logical and physical data models
+    evidence: design conceptual, logical and physical data models that reflect business meaning and domain ownership
+  - action: embed
+    object: security and governance by design
+    evidence: embed security and governance by design, covering RBAC, row-level security, secrets management
+  - action: define
+    object: reusable data product and agent patterns
+    evidence: define reusable patterns for data products, Fabric Data Agents and conversational analytics
+  - action: provide
+    object: technical leadership via reviews and mentoring
+    evidence: provide technical leadership to engineers and partners through pragmatic design reviews, mentoring and clear engineering standards
+  - action: manage
+    object: platform cost and capacity
+    evidence: cost efficiency through Fabric capacity management and FinOps practices
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: built on Microsoft Fabric
+      alternative_group: null
+    - context: required
+      evidence: deep knowledge of the Microsoft Fabric suite
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You will be experienced with Azure services, CI/CD, Git-based deployment and infrastructure automation
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: CI/CD with Azure DevOps and Git across Dev, Test and Prod
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: CI/CD, Git-based deployment and infrastructure automation
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You will be experienced with Azure services, CI/CD, Git-based deployment and infrastructure automation
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: SQL, Python and PySpark
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: SQL, Python and PySpark
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: SQL, Python and PySpark
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: Delta Lake
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Power BI and semantic models
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: strong data modelling skills across conceptual, logical, physical and dimensional models
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: solid understanding of security, RBAC, identity and governance in a data platform context
+      alternative_group: null
+  - name: Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with Purview, DataOps, MLOps and FinOps
+      alternative_group: null
+  - name: Entra ID
+    group: governance_and_security
+    mentions:
+    - context: team_stack
+      evidence: Entra ID, Purview and RBAC
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: exposure to Databricks or Snowflake, or experience migrating from legacy platforms such as Synapse would also be beneficial
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: exposure to Databricks or Snowflake, or experience migrating from legacy platforms such as Synapse would also be beneficial
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12481670'
+  url: https://builtin.com/job/data-platform-architect/12481670
+  scraped_date: '2026-12-05'
+  raw_file: 12481670_Darktrace_Data_Platform_Architect.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T20:21:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Cambridge, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4e18af8b7de4b64c773792973ba93343e1c35e95599ea96addd169b21476d14c
+  extracted_at: '2026-12-05T13:17:47Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

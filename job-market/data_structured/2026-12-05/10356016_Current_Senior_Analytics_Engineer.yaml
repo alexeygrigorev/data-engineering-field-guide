@@ -1,0 +1,172 @@
+company:
+  name: Current
+  focus: U.S. fintech providing banking services to underserved consumers
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build core data models and data marts in the Data Warehouse.
+  - Design and build data transformation pipelines, dimensional models, data marts and data aggregation layers in dbt, Airflow and Bigquery.
+  - You will build Data Warehouse and Data Models at Current.
+  family: data_delivery
+  support_activity: null
+  primary_output: Dimensional models, data marts and transformation pipelines in the warehouse
+  consumer: data analysts, data scientists, business teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build core data models and data marts in the Data Warehouse.
+  - tag: warehousing_and_lakehouse
+    evidence: Build data warehousing and data modeling strategy and roadmap.
+  - tag: quality_and_reliability
+    evidence: Implement framework and processes for data reconciliation and quality management.
+  - tag: ingestion_and_integration
+    evidence: Partner with data engineers to build data integrations, robust tools and infrastructure.
+  duties:
+  - action: build
+    object: data warehouse and modeling strategy
+    evidence: Build data warehousing and data modeling strategy and roadmap.
+  - action: build
+    object: core data models and data marts
+    evidence: Build core data models and data marts in the Data Warehouse.
+  - action: design
+    object: transformation pipelines in dbt, Airflow and BigQuery
+    evidence: Design and build data transformation pipelines, dimensional models, data marts and data aggregation layers in dbt, Airflow and Bigquery.
+  - action: support
+    object: Looker reporting and Looker data models
+    evidence: Support Looker as a primary data reporting and analytics tool and build core data models in Looker to easily do sophisticated data analysis
+  - action: partner
+    object: business teams' analytics needs
+    evidence: Work closely with Banking, Product, Marketing, Finance, Credit, Risk and other teams to support their analytics and modeling needs in Looker.
+  - action: implement
+    object: data reconciliation and quality processes
+    evidence: Implement framework and processes for data reconciliation and quality management.
+  - action: build
+    object: data trust and confidence
+    evidence: Build trust and confidence in the data that you and your team will transform/produce.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong expertise in SQL and performance tuning.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programing experience in Python, Scala or other language(s)
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Programing experience in Python, Scala or other language(s)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Design and build data transformation pipelines, dimensional models, data marts and data aggregation layers in dbt, Airflow and Bigquery.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience modeling data in dbt and Looker.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficient in dimensional modeling concepts to power meaningful analytics.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Fluent in building data transformation pipelines, dimensional models and data marts. using one or more ETL or Transformation tools(Preferred: dbt)'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Design and build data transformation pipelines, dimensional models, data marts and data aggregation layers in dbt, Airflow and Bigquery.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design and build data transformation pipelines, dimensional models, data marts and data aggregation layers in dbt, Airflow and Bigquery.
+      alternative_group: null
+    - context: preferred
+      evidence: 'Experience working with one or more MPP databases(Prefered: Bigquery, etc).'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '3+ year of experience building meaningful metrics, reports and dashboards in BI/reporting tools like (Preferred: Looker).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with services in cloud environment(s) like AWS or GCP.
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with services in cloud environment(s) like AWS or GCP.
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Focus on data quality, integrity and security
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: SENIOR ANALYTICS ENGINEER
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 6+ years of experience working as a data engineer or analytics engineer.
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '3+ year of experience building meaningful metrics, reports and dashboards in BI/reporting tools like (Preferred: Looker).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10356016'
+  url: https://builtin.com/job/senior-analytics-engineer/10356016
+  scraped_date: '2026-12-05'
+  raw_file: 10356016_Current_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-18'
+  valid_through: '2026-09-17T00:09:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d8539303fa1f152c18bded52588dfa9965b84f8fdaae4086597ec035c2f3623d
+  extracted_at: '2026-12-05T12:30:51Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

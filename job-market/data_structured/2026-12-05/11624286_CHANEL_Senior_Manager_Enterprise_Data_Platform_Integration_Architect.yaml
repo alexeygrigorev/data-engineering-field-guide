@@ -1,0 +1,141 @@
+company:
+  name: CHANEL
+  focus: Luxury fashion and beauty brand
+position:
+  title: Senior Manager, Enterprise Data Platform & Integration Architect
+  role_type: data_engineering
+  role_evidence:
+  - '- Own the target-state technical architecture across Microsoft Fabric/FDP and Azure iPaaS/middleware, creating one EDM direction across data platform,'
+  - '- Maintain architecture decision records and establish reusable EDM implementation patterns and guardrails aligned with Enterprise Architecture and Global'
+  - '- This role is currently positioned as a senior individual contributor with enterprise and platform decision accountability'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Target-state enterprise data platform and integration architecture, patterns and standards
+  consumer: EDM delivery teams, platform teams, BI & Analytics, application teams, delivery partners
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: by direct Microsoft Fabric implementation exposure. Experience should include lakehouse and warehouse patterns, data pipelines, workspace and environment
+  - tag: governance_and_security
+    evidence: '- Strong understanding of data quality, lineage, metadata, access controls, reconciliation, and resilience as technical control requirements'
+  - tag: quality_and_reliability
+    evidence: automated testing, monitoring, logging, and operational support practices
+  duties:
+  - action: own
+    object: target-state platform and integration architecture
+    evidence: '- Own the target-state technical architecture across Microsoft Fabric/FDP and Azure iPaaS/middleware, creating one EDM direction across data platform,'
+  - action: define
+    object: reusable implementation patterns and guardrails
+    evidence: '- Maintain architecture decision records and establish reusable EDM implementation patterns and guardrails aligned with Enterprise Architecture and Global'
+  - action: review
+    object: team and partner solution designs
+    evidence: '- Review and challenge designs produced by internal teams and delivery partners; confirm that solutions entering EDM-controlled platforms meet architecture and'
+  - action: maintain
+    object: architecture decision records
+    evidence: '- Maintain architecture decision records and establish reusable EDM implementation patterns and guardrails aligned with Enterprise Architecture and Global'
+  - action: maintain
+    object: platform capability roadmap
+    evidence: '- Maintain the technical capability roadmap for Fabric/FDP and Azure iPaaS/middleware, providing architecture, dependency, capacity, cost, risk, and sequencing'
+  - action: assess
+    object: platform capacity, licensing and cost optimization
+    evidence: '- Assess platform capacity, consumption, licensing, vendor delivery capacity, resilience, technical debt, and cost-optimization opportunities to inform'
+  - action: translate
+    object: governance standards into technical patterns
+    evidence: '- Partner with Data Governance to translate standards for quality, lineage, access, control, and accountability into implementable technical patterns'
+  - action: define
+    object: lifecycle-management and CI/CD expectations
+    evidence: '- Define lifecycle-management expectations across source control, CI/CD, infrastructure as code, configuration management, environment promotion, automated'
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Demonstrated architecture experience with Microsoft Fabric and Azure data services, or deep experience with comparable modern cloud data platforms supported'
+      alternative_group: null
+    - context: preferred
+      evidence: years in a lead architecture or enterprise solution-design capacity. Hands-on experience architecting Microsoft Fabric solutions is strongly preferred
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Demonstrated architecture experience with Microsoft Fabric and Azure data services, or deep experience with comparable modern cloud data platforms supported'
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data quality, lineage, metadata, access controls, reconciliation, and resilience as technical control requirements'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data quality, lineage, metadata, access controls, reconciliation, and resilience as technical control requirements'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of platform lifecycle management, including source control, CI/CD, infrastructure code, configuration management, environment promotion,'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep knowledge of Azure integration capabilities and enterprise integration patterns, including APIs, messaging/events, orchestration, error handling,'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: by direct Microsoft Fabric implementation exposure. Experience should include lakehouse and warehouse patterns, data pipelines, workspace and environment
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: '- This role is currently positioned as a senior individual contributor with enterprise and platform decision accountability'
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of progressive experience across data architecture, integration architecture, cloud data platforms, or related engineering disciplines, including 3+'
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of progressive experience across data architecture, integration architecture, cloud data platforms, or related engineering disciplines, including 3+'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Engineering, Information Systems, or a related field, or equivalent practical experience'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11624286'
+  url: https://builtin.com/job/senior-manager-enterprise-data-platform-integration-architect/11624286
+  scraped_date: '2026-12-05'
+  raw_file: 11624286_CHANEL_Senior_Manager_Enterprise_Data_Platform_Integration_Architect.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-10-12'
+  valid_through: '2026-11-11T21:29:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 60a0b5add2a8bbe65dcd1d1d72f4f2ce408532076261b60dd03ff03c5a5ac587
+  extracted_at: '2026-12-05T12:57:16Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

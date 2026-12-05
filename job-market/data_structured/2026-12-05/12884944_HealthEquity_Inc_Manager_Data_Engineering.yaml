@@ -1,0 +1,224 @@
+company:
+  name: HealthEquity, Inc.
+  focus: Health savings accounts and healthcare financial services for consumers
+position:
+  title: Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - The Manager, Data Engineering leads the strategy, delivery, and operational performance of enterprise data integrations that securely connect internal
+  - platforms, clients, partners, third-party providers, and cloud data environments. In this role, you will split your time between hands-on data engineering and
+  - managerial activities. This role is accountable for building a scalable, reliable, and governed integration ecosystem that enables business operations,
+  - analytics, automation, and AI capabilities. The Manager leads a team of technical professionals, modernizes legacy integration patterns, establishes engineering
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Enterprise data integration ecosystem connecting platforms, clients, partners, and cloud data environments
+  consumer: Business operations, analytics, automation, and AI teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Own the strategy, roadmap, architecture, and operational health of enterprise data integration capabilities.'
+  - tag: quality_and_reliability
+    evidence: '- Establish performance measures for availability, data quality, processing success, latency, incident recovery, and service health.'
+  - tag: governance_and_security
+    evidence: '- Partner with Data Governance and Information Security to protect sensitive customer, financial, healthcare, and enterprise data.'
+  - tag: ai_ml_data
+    evidence: '- Establish secure integration patterns for connecting AI solutions and agents with enterprise systems and data.'
+  duties:
+  - action: own
+    object: enterprise data integration strategy and architecture
+    evidence: '- Own the strategy, roadmap, architecture, and operational health of enterprise data integration capabilities.'
+  - action: modernize
+    object: legacy and point-to-point integrations
+    evidence: '- Modernize legacy and point-to-point integrations toward scalable API, event-driven, cloud, and reusable integration patterns.'
+  - action: establish
+    object: integration engineering standards
+    evidence: '- Establish standards for integration architecture, data quality, observability, documentation, testing, security, and lifecycle management, ensuring solutions'
+  - action: build
+    object: secure AI integration patterns
+    evidence: '- Establish secure integration patterns for connecting AI solutions and agents with enterprise systems and data.'
+  - action: establish
+    object: operational performance measures
+    evidence: '- Establish performance measures for availability, data quality, processing success, latency, incident recovery, and service health.'
+  - action: drive
+    object: root-cause resolution and platform modernization
+    evidence: '- Drive root-cause resolution, technical-debt reduction, platform modernization, and continuous improvement.'
+  - action: lead
+    object: team of integration and data engineers
+    evidence: '- Lead, coach, and develop a high-performing team of integration and data engineering professionals, establishing clear accountability, performance'
+  - action: protect
+    object: sensitive enterprise data
+    evidence: '- Partner with Data Governance and Information Security to protect sensitive customer, financial, healthcare, and enterprise data.'
+  skills:
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Boomi
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with cloud and data technologies such as Azure, Databricks, Snowflake, Fivetran, Kafka, Azure Data Factory, Boomi, or equivalent platforms.'
+      alternative_group: alt1
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Advanced knowledge of Relational Database Management Systems (e.g., Oracle, SQL Server, PostgreSQL).'
+      alternative_group: alt2
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Advanced knowledge of Relational Database Management Systems (e.g., Oracle, SQL Server, PostgreSQL).'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Advanced knowledge of Relational Database Management Systems (e.g., Oracle, SQL Server, PostgreSQL).'
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expertise in SQL, dbt, python, spark, terraform, data modeling, data quality, governance, security, and integration architecture.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of enterprise integration patterns, including APIs, ETL/ELT, CDC, event-driven architecture, streaming, batch processing, and data pipelines.'
+      alternative_group: alt3
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of enterprise integration patterns, including APIs, ETL/ELT, CDC, event-driven architecture, streaming, batch processing, and data pipelines.'
+      alternative_group: alt3
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of enterprise integration patterns, including APIs, ETL/ELT, CDC, event-driven architecture, streaming, batch processing, and data pipelines.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of enterprise integration patterns, including APIs, ETL/ELT, CDC, event-driven architecture, streaming, batch processing, and data pipelines.'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: The Manager, Data Engineering leads the strategy, delivery, and operational performance of enterprise data integrations that securely connect internal
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 8+ years of progressive experience in data integration, data engineering, application integration, or related technology disciplines.'
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 2+ years demonstrated experience leading technical teams and complex enterprise platforms or initiatives.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree in Computer Science, Information Systems, Engineering, Data Management, or related field, or equivalent experience.'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12884944'
+  url: https://builtin.com/job/manager-data-engineering/12884944
+  scraped_date: '2026-12-05'
+  raw_file: 12884944_HealthEquity_Inc_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T22:42:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: adc9d6ee067a4452feb4cfea123b9d32e9b4bfcebd5a982e9163ae77b7c0be20
+  extracted_at: '2026-12-05T13:23:19Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

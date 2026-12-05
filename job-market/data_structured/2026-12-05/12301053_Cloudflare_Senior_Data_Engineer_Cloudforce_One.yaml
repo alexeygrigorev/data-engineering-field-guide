@@ -1,0 +1,216 @@
+company:
+  name: Cloudflare
+  focus: Global network providing web performance, security, and threat intelligence services
+position:
+  title: Senior Data Engineer, Cloudforce One
+  role_type: data_engineering
+  role_evidence:
+  - 'As a Data Engineer, you will build the data foundation that makes this possible: designing and operating the scalable pipelines, analytical data stores, and'
+  - customers can use to better protect themselves - for example, by turning our threat indicators into real-time WAF rules. We own data pipelines that power
+  - data marts that turn raw Cloudflare telemetry into trusted, well-modeled datasets for threat researchers, data scientists, analysts, and customers.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable pipelines, analytical data stores, and data marts of threat telemetry
+  consumer: Threat researchers, data scientists, analysts, and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Build and evolve our data stores in Apache Iceberg (R2) and the curated data marts that serve Threat Events, Trust & Safety initiatives, and Threat'
+  - tag: modeling_and_metrics
+    evidence: '- Model datasets deliberately - choosing grain, partitioning, and schema evolution strategies that keep data correct, queryable, and cost-efficient.'
+  - tag: quality_and_reliability
+    evidence: '- Build data quality checks, reconciliation, and monitoring that catch problems before they reach analysts, detections, or customers.'
+  - tag: governance_and_security
+    evidence: '- Treat privacy and data minimization as design requirements from the start.'
+  - tag: ai_ml_data
+    evidence: '- Partner with data scientists to turn exploratory analysis into repeatable, production-quality data products and ML-ready datasets.'
+  duties:
+  - action: build
+    object: batch data pipelines on Airflow and Spark
+    evidence: '- Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse'
+  - action: evolve
+    object: Iceberg data stores and curated data marts
+    evidence: '- Build and evolve our data stores in Apache Iceberg (R2) and the curated data marts that serve Threat Events, Trust & Safety initiatives, and Threat'
+  - action: model
+    object: datasets with grain, partitioning, schema evolution
+    evidence: '- Model datasets deliberately - choosing grain, partitioning, and schema evolution strategies that keep data correct, queryable, and cost-efficient.'
+  - action: optimize
+    object: SQL against ClickHouse analytical data
+    evidence: '- Write and optimize SQL against large-scale analytical data in ClickHouse, balancing completeness, performance, and cost.'
+  - action: ensure
+    object: retryable, resumable, backfillable pipelines
+    evidence: '- Make pipelines safe to retry, resume, and backfill, so downstream consumers receive exactly the data we intend to publish.'
+  - action: implement
+    object: data quality checks and monitoring
+    evidence: '- Build data quality checks, reconciliation, and monitoring that catch problems before they reach analysts, detections, or customers.'
+  - action: enable
+    object: Threat Intelligence and Trust & Safety partner datasets
+    evidence: '- Enable Threat Intelligence and Trust & Safety partners with the data they need for tooling and investigations, translating ad hoc requests into reusable'
+  - action: deliver
+    object: production data products and ML-ready datasets
+    evidence: '- Partner with data scientists to turn exploratory analysis into repeatable, production-quality data products and ML-ready datasets.'
+  - action: raise
+    object: engineering bar via review, testing, CI/CD
+    evidence: '- Raise the team''s engineering bar through code review, testing, CI/CD, and documentation.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python for data engineering, including testing and maintainable, well-structured code.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, including window functions, query optimization, and performance tuning on large datasets.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Apache Airflow in production, including Kubernetes-hosted deployments.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with distributed data processing (e.g. Spark or similar) at large scale.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with Apache Airflow in production, including Kubernetes-hosted deployments.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Iceberg (or a comparable open table format) on object storage such as R2 or S3.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and evolve our data stores in Apache Iceberg (R2) and the curated data marts that serve Threat Events, Trust & Safety initiatives, and Threat'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Iceberg (or a comparable open table format) on object storage such as R2 or S3.'
+      alternative_group: alt1
+  - name: R2
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Iceberg (or a comparable open table format) on object storage such as R2 or S3.'
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with ClickHouse or a comparable columnar analytical database.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Write and optimize SQL against large-scale analytical data in ClickHouse, balancing completeness, performance, and cost.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD, version control, and containerized deployments.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Raise the team''s engineering bar through code review, testing, CI/CD, and documentation.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proven experience building analytical data stores and data marts, including data modeling, partitioning, and schema evolution.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build data quality checks, reconciliation, and monitoring that catch problems before they reach analysts, detections, or customers.'
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Trino/Presto or other distributed query engines.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD, version control, and containerized deployments.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with CI/CD, version control, and containerized deployments.'
+      alternative_group: null
+  - name: ai_assisted_coding
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience using AI-assisted development tools as part of your workflow.'
+      alternative_group: null
+  - name: REST APIs
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Solid understanding of how the Internet works (DNS, HTTP, TLS, BGP).'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer, Cloudforce One
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of experience designing, building, and operating scalable production data pipelines.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12301053'
+  url: https://builtin.com/job/senior-data-engineer-cloudforce-one/12301053
+  scraped_date: '2026-12-05'
+  raw_file: 12301053_Cloudflare_Senior_Data_Engineer_Cloudforce_One.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T00:13:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1fc2a1f64a28194a1733d4d8b37b2f4a87503620fd57d867cf69e02e286487ef
+  extracted_at: '2026-12-05T13:15:29Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

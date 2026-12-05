@@ -1,0 +1,197 @@
+company:
+  name: Salesforce
+  focus: AI CRM software, including the Slack collaboration platform
+position:
+  title: Staff Data Engineer - Slack
+  role_type: data_engineering
+  role_evidence:
+  - questions to the right metric definitions and tables. As a Staff Data Engineer, you set the technical direction for how Slack defines, computes, governs, and
+  - '- Design and scale data models and pipelines that turn billions of records into trusted datasets with measurable quality, predictable SLAs, and freshness'
+  - The Metrics Foundations team sits within Slack's Data Engineering organization in Data & Insights, building the trusted datasets and metrics that power
+  - This is a senior individual contributor role with organization-wide scope and multi-quarter impact.
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted metrics datasets, semantic layer, and metric-serving APIs
+  consumer: Product, Analytics, Marketing, Sales, Operations teams and AI agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+  - tag: ingestion_and_integration
+    evidence: '- Set the architecture and roadmap for the metrics platform, from ingestion and canonical datasets to the semantic layer and serving, making clear tradeoffs'
+  - tag: governance_and_security
+    evidence: '- Lead metric certification, governance, and design reviews, and mentor senior engineers, using AI-assisted development to deliver faster without compromising'
+  - tag: quality_and_reliability
+    evidence: govern metrics with consistent quality and clear service level agreements (SLAs).
+  - tag: ai_ml_data
+    evidence: Increasingly, AI agents and developer tools consume these metrics alongside people, so you build the trusted, machine-readable foundation that maps business
+  - tag: ai_assisted_coding
+    evidence: '- Lead metric certification, governance, and design reviews, and mentor senior engineers, using AI-assisted development to deliver faster without compromising'
+  - tag: operational_data_serving
+    evidence: '- Evolve the semantic layer and build the APIs and tools that let people and AI agents navigate metric definitions, lineage, and ownership, and draft accurate'
+  duties:
+  - action: set
+    object: metrics platform architecture and roadmap
+    evidence: '- Set the architecture and roadmap for the metrics platform, from ingestion and canonical datasets to the semantic layer and serving, making clear tradeoffs'
+  - action: design
+    object: data models and pipelines for trusted datasets
+    evidence: '- Design and scale data models and pipelines that turn billions of records into trusted datasets with measurable quality, predictable SLAs, and freshness'
+  - action: evolve
+    object: semantic layer and metric APIs
+    evidence: '- Evolve the semantic layer and build the APIs and tools that let people and AI agents navigate metric definitions, lineage, and ownership, and draft accurate'
+  - action: lead
+    object: metric certification and governance
+    evidence: '- Lead metric certification, governance, and design reviews, and mentor senior engineers, using AI-assisted development to deliver faster without compromising'
+  - action: mentor
+    object: senior engineers
+    evidence: '- Lead metric certification, governance, and design reviews, and mentor senior engineers, using AI-assisted development to deliver faster without compromising'
+  - action: define
+    object: shared metric definitions and SLAs
+    evidence: govern metrics with consistent quality and clear service level agreements (SLAs).
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have deep SQL expertise, strong Python skills, and working proficiency in Go, Java, or Scala, with a record of architecting scalable, cost-efficient data'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have deep SQL expertise, strong Python skills, and working proficiency in Go, Java, or Scala, with a record of architecting scalable, cost-efficient data'
+      alternative_group: null
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have deep SQL expertise, strong Python skills, and working proficiency in Go, Java, or Scala, with a record of architecting scalable, cost-efficient data'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have deep SQL expertise, strong Python skills, and working proficiency in Go, Java, or Scala, with a record of architecting scalable, cost-efficient data'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You have deep SQL expertise, strong Python skills, and working proficiency in Go, Java, or Scala, with a record of architecting scalable, cost-efficient data'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You have hands-on experience with Spark, Trino, Airflow, Iceberg, and Snowflake, and with dimensional and star/snowflake modeling.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You have 10+ years of software or data engineering experience, including 6+ years hands-on with data architecture, data modeling, and metadata management.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- You have experience with semantic layers, metrics platforms, data catalogs, or lineage tools such as dbt, sqlmesh, Datahub, Cube, or LookML.'
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Lead metric certification, governance, and design reviews, and mentor senior engineers, using AI-assisted development to deliver faster without compromising'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- You have experience with semantic layers, metrics platforms, data catalogs, or lineage tools such as dbt, sqlmesh, Datahub, Cube, or LookML.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Set the architecture and roadmap for the metrics platform, from ingestion and canonical datasets to the semantic layer and serving, making clear tradeoffs'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer - Slack
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- You have 10+ years of software or data engineering experience, including 6+ years hands-on with data architecture, data modeling, and metadata management.'
+  - min_years: 6
+    max_years: null
+    scope: specific_skill
+    subject: data architecture, data modeling, metadata management
+    requirement: required
+    evidence: '- You have 10+ years of software or data engineering experience, including 6+ years hands-on with data architecture, data modeling, and metadata management.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- A related technical degree required.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11995090'
+  url: https://builtin.com/job/staff-data-engineer-slack/11995090
+  scraped_date: '2026-12-05'
+  raw_file: 11995090_Salesforce_Staff_Data_Engineer_Slack.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T20:01:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ddfc4e1d831671a1402c4dd374d5acaf566ada08b585cbf1a2e5043d2ba22d61
+  extracted_at: '2026-12-05T13:04:15Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,164 @@
+company:
+  name: Headway
+  focus: Building software to make mental healthcare accessible and insurance-covered
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable data pipelines and infrastructure to support internal stakeholders and core business functions
+  - As a Senior Data Engineer, you'll help shape the future of our data architecture. You'll work cross-functionally to design and implement robust data pipelines,
+  - Identify and lead platform projects that enable better self-service and standardization across teams and pods, reducing bottlenecks and empowering stakeholders
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data pipelines, platform infrastructure, and governance standards
+  consumer: 'Internal stakeholders: Finance, Analytics, Product, Data Science'
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain scalable data pipelines and infrastructure to support internal stakeholders and core business functions
+  - tag: quality_and_reliability
+    evidence: Define, develop, and refine data governance, monitoring, and quality standards across the company — including ensuring that data generated or surfaced by AI
+  - tag: governance_and_security
+    evidence: define and uphold data governance standards, and ensure our platform is built to meet the growing needs of the business.
+  - tag: self_service_platform
+    evidence: Identify and lead platform projects that enable better self-service and standardization across teams and pods, reducing bottlenecks and empowering stakeholders
+  - tag: ai_ml_data
+    evidence: Define, develop, and refine data governance, monitoring, and quality standards across the company — including ensuring that data generated or surfaced by AI
+  - tag: ai_assisted_coding
+    evidence: Find practical ways to leverage AI in data engineering workflows, and help shape how Headway employees interact with our data through AI-powered tools, ensuring
+  duties:
+  - action: build
+    object: scalable data pipelines and infrastructure
+    evidence: Design, build, and maintain scalable data pipelines and infrastructure to support internal stakeholders and core business functions
+  - action: define
+    object: data governance, monitoring, and quality standards
+    evidence: Define, develop, and refine data governance, monitoring, and quality standards across the company — including ensuring that data generated or surfaced by AI
+  - action: lead
+    object: platform projects enabling self-service
+    evidence: Identify and lead platform projects that enable better self-service and standardization across teams and pods, reducing bottlenecks and empowering stakeholders
+  - action: partner
+    object: with Product and Engineering on data practices
+    evidence: Partner with Product and Engineering to advocate for best practices in data engineering and ensure data needs are addressed early in the product lifecycle
+  - action: evolve
+    object: Headway's data architecture
+    evidence: Work cross-functionally with Analytics, Data Science, and Infrastructure to continuously evolve Headway's data architecture
+  - action: own
+    object: technical decisions across the data platform
+    evidence: Own and drive technical decisions across the data platform, contributing to everything from performance optimization to infrastructure-as-code
+  - action: leverage
+    object: AI in data engineering workflows
+    evidence: Find practical ways to leverage AI in data engineering workflows, and help shape how Headway employees interact with our data through AI-powered tools, ensuring
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python and SQL
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Experience with tools and services that encompass a modern data platform stack, such as Snowflake, dbt, Airflow, Fivetran, and Terraform
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: mentioned
+      evidence: Experience with tools and services that encompass a modern data platform stack, such as Snowflake, dbt, Airflow, Fivetran, and Terraform
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: Experience with tools and services that encompass a modern data platform stack, such as Snowflake, dbt, Airflow, Fivetran, and Terraform
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: Experience with tools and services that encompass a modern data platform stack, such as Snowflake, dbt, Airflow, Fivetran, and Terraform
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Experience with tools and services that encompass a modern data platform stack, such as Snowflake, dbt, Airflow, Fivetran, and Terraform
+      alternative_group: alt1
+  - name: Metabase
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with visualization tools like Metabase or Jupyter Notebooks is a plus!
+      alternative_group: alt2
+  - name: Jupyter Notebooks
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with visualization tools like Metabase or Jupyter Notebooks is a plus!
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: define and uphold data governance standards, and ensure our platform is built to meet the growing needs of the business.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define, develop, and refine data governance, monitoring, and quality standards across the company — including ensuring that data generated or surfaced by AI
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: A forward-thinking approach to AI, with hands-on experience using it to improve your own workflows and a clear-eyed sense of what’s feasible today versus what
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 6+ years of experience as a data engineer, with a track record of building scalable systems and solving complex data problems in a fast-paced tech environment
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11816494'
+  url: https://builtin.com/job/senior-data-engineer/11816494
+  scraped_date: '2026-12-05'
+  raw_file: 11816494_Headway_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T17:30:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Seattle, Washington, USA
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4a0721e0893f037d88a33c256057c12573aaabe1d727e57ac2615dab20bde538
+  extracted_at: '2026-12-05T13:00:45Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

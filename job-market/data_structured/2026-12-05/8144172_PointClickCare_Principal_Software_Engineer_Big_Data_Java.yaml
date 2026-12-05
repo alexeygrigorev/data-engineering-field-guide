@@ -1,0 +1,188 @@
+company:
+  name: PointClickCare
+  focus: Healthcare software for long-term and post-acute care providers
+position:
+  title: Principal Software Engineer - Big Data & Java
+  role_type: data_engineering
+  role_evidence:
+  - designing, developing, and maintaining large scale Data Platform and data pipelines based on microservices architecture
+  - Engineer and optimize data pipelines using solutions like Apache Hudi, Apache Trino, Azure ADLS
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Large-scale data platform and batch/streaming data pipelines
+  consumer: product, analytics, and AI teams across the organization
+  tags:
+  - tag: streaming
+    evidence: Advance ongoing modernization efforts, deepening adoption of event-driven architectures and cloud-native technologies
+  - tag: quality_and_reliability
+    evidence: Embed data quality in processing pipelines by defining schema contracts, implementing transformation tests and data assertions
+  - tag: governance_and_security
+    evidence: Drive adoption of best practices in data governance, observability, and performance tuning for data workloads
+  - tag: warehousing_and_lakehouse
+    evidence: Proven experience with Lakehouse architectures and related technologies, including Apache Hudi
+  - tag: ai_ml_data
+    evidence: Collaborate cross-functionally with product, analytics, and AI teams to ensure data is a strategic asset
+  duties:
+  - action: lead design of
+    object: Java microservices distributed systems
+    evidence: Lead and guide the design and implementation of scalable distributed systems based on Java microservices
+  - action: engineer and optimize
+    object: batch and streaming data pipelines
+    evidence: Engineer and optimize data pipelines using solutions like Apache Hudi, Apache Trino, Azure ADLS
+  - action: advance
+    object: event-driven architecture modernization
+    evidence: Advance ongoing modernization efforts, deepening adoption of event-driven architectures and cloud-native technologies
+  - action: embed
+    object: data quality checks and schema contracts
+    evidence: automating checks for freshness, completeness, and accuracy across batch and streaming paths before production deployment
+  - action: establish
+    object: pipeline observability, SLAs and alerting
+    evidence: Establish robust observability for data pipelines by implementing metrics, logging, and distributed tracing for streaming jobs
+  - action: drive adoption of
+    object: governance and performance best practices
+    evidence: Drive adoption of best practices in data governance, observability, and performance tuning for data workloads
+  - action: mentor
+    object: other team members
+    evidence: requiring the ability to enhance and implement batch and real-time data solutions already in progress, mentor other team members
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: scalable distributed systems based on Java microservices
+      alternative_group: null
+  - name: Apache Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: including Apache Hudi, Azure ADLS Gen2, HDFS, and other big data technologies
+      alternative_group: null
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: other big data technologies (Trino, Databricks, Spark)
+      alternative_group: alt2
+  - name: Azure ADLS
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: using solutions like Apache Hudi, Apache Trino, Azure ADLS
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Practical experience with cloud platforms (AWS, Azure, or GCP)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Practical experience with cloud platforms (AWS, Azure, or GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Practical experience with cloud platforms (AWS, Azure, or GCP)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: validation frameworks (e.g., dbt, Great Expectations)
+      alternative_group: alt3
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: validation frameworks (e.g., dbt, Great Expectations)
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: other big data technologies (Trino, Databricks, Spark)
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: other big data technologies (Trino, Databricks, Spark)
+      alternative_group: alt2
+  - name: HDFS
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: including Apache Hudi, Azure ADLS Gen2, HDFS
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Fluency in data quality practices and CI/CD integration
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Solid foundation in data governance and performance optimization
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Fluency in data quality practices and CI/CD integration
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Operational excellence in observability, with experience implementing metrics, logging, tracing, and alerting
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Software Engineer - Big Data & Java
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: at least 10 years of professional experience in software or data engineering
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: data pipelines
+    requirement: required
+    evidence: including a minimum of 4 years focused on data pipelines (batch and streaming)
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8144172'
+  url: https://builtin.com/job/principal-software-data-engineer/8144172
+  scraped_date: '2026-12-05'
+  raw_file: 8144172_PointClickCare_Principal_Software_Engineer_Big_Data_Java.yaml
+  role_class: core
+  title_rule: C4-etl-bigdata
+  date_posted: '2026-08-02'
+  valid_through: '2026-09-01T00:12:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 96ef61341936e15294c11b70a2769363beb851cedaac67ffa238beb47041dc4a
+  extracted_at: '2026-12-05T12:17:39Z'
+  attempts: 2

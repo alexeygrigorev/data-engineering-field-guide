@@ -1,0 +1,159 @@
+company:
+  name: Root
+  focus: Technology-driven auto insurance
+position:
+  title: Senior Security Engineer - Data Security
+  role_type: data_engineering_support
+  role_evidence:
+  - You will partner closely with Data Platform, Analytics, Engineering, Security Operations, and GRC teams to protect policyholder and corporate data in
+  - This is a hands-on, highly collaborative role. You will establish secure patterns and standards, influence technical decisions, automate repeatable workflows,
+  - and help teams adopt practical controls that enable secure use of data for business and analytics purposes.
+  - '- Partner with Data Platform and Analytics teams to embed security controls into data pipelines, warehouses, data lakes, reporting platforms, and machine'
+  family: null
+  support_activity: governance_and_quality_enablement
+  primary_output: Data security standards, controls, and governance embedded in data platforms
+  consumer: Data platform, analytics, and engineering teams
+  tags:
+  - tag: governance_and_security
+    evidence: cloud-native environments. Your responsibilities will include data discovery and classification, encryption and key management, data obfuscation and
+  - tag: quality_and_reliability
+    evidence: '- Establish secure backup, recovery, and resilience requirements for critical data.'
+  - tag: ai_assisted_coding
+    evidence: '- Automate security workflows using scripting, APIs, policy-as-code, and approved AI-assisted tools while protecting confidential and regulated information.'
+  duties:
+  - action: establish
+    object: data security strategy and roadmap
+    evidence: '- Help establish the data security strategy and roadmap for sensitive policyholder, customer, employee, and corporate data.'
+  - action: define
+    object: standards for classification, encryption, masking
+    evidence: '- Establish standards for data classification, encryption, key management, masking, tokenization, anonymization, pseudonymization, retention, deletion, and'
+  - action: design
+    object: data access governance controls
+    evidence: '- Design and improve data access governance, including least privilege, RBAC/ABAC, privileged access, row-level controls, column-level controls, and periodic'
+  - action: embed
+    object: security controls in pipelines and warehouses
+    evidence: '- Partner with Data Platform and Analytics teams to embed security controls into data pipelines, warehouses, data lakes, reporting platforms, and machine'
+  - action: improve
+    object: visibility into sensitive data stores and flows
+    evidence: '- Improve visibility into sensitive data stores, data flows, third-party transfers, and access patterns through discovery, monitoring, DLP, and related security'
+  - action: automate
+    object: security workflows
+    evidence: '- Automate security workflows using scripting, APIs, policy-as-code, and approved AI-assisted tools while protecting confidential and regulated information.'
+  - action: develop
+    object: playbooks and reference architectures
+    evidence: '- Develop playbooks, reference architectures, and reusable patterns that improve consistency and reduce operational overhead.'
+  - action: participate in
+    object: security on-call rotation
+    evidence: '- Participate in the Security Engineering on-call rotation, triaging alerts and security issues during business hours and responding to after-hours escalations'
+  - action: coach
+    object: teams on secure data handling
+    evidence: '- Coach engineering and analytics teams on secure data handling and help raise the organization’s overall data security maturity.'
+  skills:
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: de-identification, fine-grained access controls, secure data sharing, retention and deletion, backup protection, monitoring, and data loss prevention.
+      alternative_group: null
+  - name: RBAC/ABAC
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Design and improve data access governance, including least privilege, RBAC/ABAC, privileged access, row-level controls, column-level controls, and periodic'
+      alternative_group: null
+  - name: Encryption
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with several of the following: IAM, RBAC/ABAC, encryption, KMS/HSM, data classification, DLP, data discovery, access reviews, tokenization,'
+      alternative_group: null
+  - name: KMS/HSM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with several of the following: IAM, RBAC/ABAC, encryption, KMS/HSM, data classification, DLP, data discovery, access reviews, tokenization,'
+      alternative_group: null
+  - name: IAM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with several of the following: IAM, RBAC/ABAC, encryption, KMS/HSM, data classification, DLP, data discovery, access reviews, tokenization,'
+      alternative_group: null
+  - name: DLP
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: masking, retention, deletion, backup security, and audit logging.
+      alternative_group: null
+  - name: Policy-as-code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with infrastructure-as-code, CI/CD security, policy-as-code, or security automation.'
+      alternative_group: null
+  - name: CI/CD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with infrastructure-as-code, CI/CD security, policy-as-code, or security automation.'
+      alternative_group: null
+  - name: Scripting
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Automate security workflows using scripting, APIs, policy-as-code, and approved AI-assisted tools while protecting confidential and regulated information.'
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with AI-assisted engineering tools such as GitHub Copilot, Claude, Codex, or comparable platforms.'
+      alternative_group: null
+  - name: Cloud data services
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with major cloud providers and cloud-native data services.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are seeking a Senior Security Engineer to lead our Data Security domain and help define how the organization protects sensitive data at scale. In this role,
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: data security
+    requirement: required
+    evidence: '- 5+ years of experience in data security, cloud security, security engineering, privacy engineering, or a related technical field.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12319691'
+  url: https://builtin.com/job/senior-security-engineer-data-security/12319691
+  scraped_date: '2026-12-05'
+  raw_file: 12319691_Root_Senior_Security_Engineer_Data_Security.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T19:50:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6f7be4c173162f2bb342962c944b232cee93c889e97e1046c51d0eb74aea968b
+  extracted_at: '2026-12-05T13:17:20Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

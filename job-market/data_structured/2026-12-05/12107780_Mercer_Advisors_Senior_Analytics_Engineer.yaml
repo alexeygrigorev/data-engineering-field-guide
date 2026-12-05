@@ -1,0 +1,178 @@
+company:
+  name: Mercer Advisors
+  focus: Fee-only wealth management and financial planning for families
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - rely on. Reporting to the VP, Client Data & Analytics, you co-design and co-own the transformation and semantic layers that turn raw data from our platforms
+  - '- Design, build, and maintain dbt models on Microsoft Fabric that transform raw source data into clean, well-documented staging, intermediate, and mart layers,'
+  - '- Co-own the Power BI semantic layer, including certified semantic models, shared measures, and row-level security, so key metrics are defined once and reused'
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed, tested transformation and semantic data models and metrics
+  consumer: Wealth advisors, client service teams, analysts, firm leaders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Co-own the Power BI semantic layer, including certified semantic models, shared measures, and row-level security, so key metrics are defined once and reused'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain dbt models on Microsoft Fabric that transform raw source data into clean, well-documented staging, intermediate, and mart layers,'
+  - tag: quality_and_reliability
+    evidence: '- Establish and enforce data quality standards by writing dbt tests, source freshness checks, and data contracts with upstream producers, and by setting up'
+  - tag: governance_and_security
+    evidence: '- Work with the Information Security, Compliance, and Technology teams to apply appropriate access controls, privacy protections, and auditability to client and'
+  - tag: ai_ml_data
+    evidence: '- Document models, metrics, and lineage with clear business definitions so analysts, business users, and AI-enabled tools can find, understand, and correctly'
+  duties:
+  - action: build
+    object: dbt transformation models
+    evidence: '- Design, build, and maintain dbt models on Microsoft Fabric that transform raw source data into clean, well-documented staging, intermediate, and mart layers,'
+  - action: co-own
+    object: Power BI semantic layer
+    evidence: '- Co-own the Power BI semantic layer, including certified semantic models, shared measures, and row-level security, so key metrics are defined once and reused'
+  - action: establish
+    object: data quality standards and tests
+    evidence: '- Establish and enforce data quality standards by writing dbt tests, source freshness checks, and data contracts with upstream producers, and by setting up'
+  - action: maintain
+    object: CI/CD and Git workflows for analytics
+    evidence: '- Introduce and maintain software engineering practices for analytics, including Git-based workflows, pull request reviews, automated CI/CD for dbt and Fabric'
+  - action: document
+    object: models, metrics, and lineage
+    evidence: '- Document models, metrics, and lineage with clear business definitions so analysts, business users, and AI-enabled tools can find, understand, and correctly'
+  - action: optimize
+    object: transformation and semantic model performance
+    evidence: '- Optimize performance and cost of transformations and semantic models through sound incremental loading, partitioning, and query design.'
+  - action: apply
+    object: access controls and privacy protections
+    evidence: '- Work with the Information Security, Compliance, and Technology teams to apply appropriate access controls, privacy protections, and auditability to client and'
+  - action: mentor
+    object: analysts and engineers
+    evidence: '- Review the work of other team members, mentor analysts and engineers on modeling and engineering best practices, and contribute to the team''s standards,'
+  - action: troubleshoot
+    object: data issues and root causes
+    evidence: '- Troubleshoot and resolve data issues, perform root cause analysis, and communicate impact and status clearly to technical and non-technical audiences.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL skills, including query optimization and dimensional modeling (facts, dimensions, slowly changing dimensions).'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python for scripting, automation, and data validation.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with dbt in production, including modular model design, testing, documentation, macros, incremental models, and deployment practices.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and maintain dbt models on Microsoft Fabric that transform raw source data into clean, well-documented staging, intermediate, and mart layers,'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL skills, including query optimization and dimensional modeling (facts, dimensions, slowly changing dimensions).'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Fabric (Lakehouse or Warehouse, Data Factory or pipelines, OneLake) or a comparable cloud data platform such as Snowflake,'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Design, build, and maintain dbt models on Microsoft Fabric that transform raw source data into clean, well-documented staging, intermediate, and mart layers,'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Fabric (Lakehouse or Warehouse, Data Factory or pipelines, OneLake) or a comparable cloud data platform such as Snowflake,'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Fabric (Lakehouse or Warehouse, Data Factory or pipelines, OneLake) or a comparable cloud data platform such as Snowflake,'
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Fabric (Lakehouse or Warehouse, Data Factory or pipelines, OneLake) or a comparable cloud data platform such as Snowflake,'
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Strong Power BI experience, including semantic model design, DAX, row-level security, and governance of shared datasets; familiarity with a metrics or'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Git, pull request workflows, and CI/CD pipelines (for example Azure DevOps or GitHub Actions).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Working knowledge of Git, pull request workflows, and CI/CD pipelines (for example Azure DevOps or GitHub Actions).'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience establishing data quality, testing, and observability practices, and a clear point of view on how to scale them.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of data privacy, security, and governance principles; experience with sensitive or regulated data is preferred.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Job Summary:'
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Five or more years of experience in analytics engineering, data engineering, or business intelligence development, with a track record of delivering'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in computer science, engineering, data science, statistics, information systems, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12107780'
+  url: https://builtin.com/job/senior-analytics-engineer/12107780
+  scraped_date: '2026-12-05'
+  raw_file: 12107780_Mercer_Advisors_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T16:15:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6f4ef1d1190b60390b6345ba12154395ea054156f842316643bd843b31e3c26e
+  extracted_at: '2026-12-05T13:06:22Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

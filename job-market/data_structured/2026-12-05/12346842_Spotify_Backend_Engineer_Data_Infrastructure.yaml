@@ -1,0 +1,157 @@
+company:
+  name: Spotify
+  focus: Audio streaming platform with an analytics-focused data infrastructure organization
+position:
+  title: Backend Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - Build, maintain, and improve Java backend services, libraries, and data ingestion pipelines that power Spotify's analytics platform.
+  - Help expand our data infrastructure platform to support new products, teams, and use cases across Spotify.
+  - Build internal tools and shared services that make it easier for engineers to integrate with and use our analytics infrastructure.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Analytics platform services and data ingestion pipelines
+  consumer: Internal engineering teams and analytics products
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, maintain, and improve Java backend services, libraries, and data ingestion pipelines that power Spotify's analytics platform.
+  - tag: quality_and_reliability
+    evidence: Contribute to the reliability, performance, and scalability of our distributed systems, including monitoring, troubleshooting, and improving production
+  - tag: self_service_platform
+    evidence: Build internal tools and shared services that make it easier for engineers to integrate with and use our analytics infrastructure.
+  duties:
+  - action: build and maintain
+    object: backend services and ingestion pipelines
+    evidence: Build, maintain, and improve Java backend services, libraries, and data ingestion pipelines that power Spotify's analytics platform.
+  - action: operate
+    object: Apache Druid analytics database
+    evidence: Operate and deploy Apache Druid, our distributed analytics database, enabling teams to deliver fast, reliable, interactive data experiences.
+  - action: expand
+    object: data infrastructure platform
+    evidence: Help expand our data infrastructure platform to support new products, teams, and use cases across Spotify.
+  - action: build
+    object: internal tools and shared services
+    evidence: Build internal tools and shared services that make it easier for engineers to integrate with and use our analytics infrastructure.
+  - action: improve
+    object: reliability and scalability of production systems
+    evidence: Contribute to the reliability, performance, and scalability of our distributed systems, including monitoring, troubleshooting, and improving production
+  - action: develop
+    object: agentic workflows for on-call automation
+    evidence: Develop agentic workflows that both automate on-call operations and accelerate how teams build data analytics features on top of our platform.
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You're comfortable programming in Java and enjoy building reliable, maintainable backend applications.
+      alternative_group: null
+  - name: Apache Druid
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Operate and deploy Apache Druid, our distributed analytics database, enabling teams to deliver fast, reliable, interactive data experiences.
+      alternative_group: null
+    - context: preferred
+      evidence: plus.
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You're curious about analytical databases and technologies such as Apache Druid, ClickHouse, Pinot, BigQuery, or Snowflake. Experience with Apache Druid is a
+      alternative_group: alt1
+  - name: Pinot
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You're curious about analytical databases and technologies such as Apache Druid, ClickHouse, Pinot, BigQuery, or Snowflake. Experience with Apache Druid is a
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You're curious about analytical databases and technologies such as Apache Druid, ClickHouse, Pinot, BigQuery, or Snowflake. Experience with Apache Druid is a
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: You're curious about analytical databases and technologies such as Apache Druid, ClickHouse, Pinot, BigQuery, or Snowflake. Experience with Apache Druid is a
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: You've worked with, or are interested in learning, infrastructure technologies such as Kubernetes, Terraform, and cloud platforms like Google Cloud Platform or
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: You've worked with, or are interested in learning, infrastructure technologies such as Kubernetes, Terraform, and cloud platforms like Google Cloud Platform or
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: You've worked with, or are interested in learning, infrastructure technologies such as Kubernetes, Terraform, and cloud platforms like Google Cloud Platform or
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: AWS.
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You understand data modeling, database design, and how data is organized and queried to support different use cases.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: You care about building reliable services and have experience with monitoring, troubleshooting, and improving systems in production.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: You have 3+ years of experience developing backend services or working with distributed data systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12346842'
+  url: https://builtin.com/job/backend-engineer-data-infrastructure/12346842
+  scraped_date: '2026-12-05'
+  raw_file: 12346842_Spotify_Backend_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T20:17:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Toronto, Ontario, CAN
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: aa467c86f1a86d1478e882b3586382bc13d0441d9fef4fdfc17405b22d08fd75
+  extracted_at: '2026-12-05T13:22:34Z'
+  attempts: 4
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

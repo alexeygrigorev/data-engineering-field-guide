@@ -1,0 +1,184 @@
+company:
+  name: Cloaked, Inc.
+  focus: Consumer privacy services masking identity data and removing records from brokers
+position:
+  title: Analytics Engineer, Semantic Layer
+  role_type: data_engineering
+  role_evidence:
+  - We're looking for an Analytics Engineer to own the semantic layer at Cloaked - the governed set of metrics, entities, and relationships behind every dashboard,
+  - Design, build, and maintain the semantic layer, including metric definitions, dimensions, joins, and entity relationships across product, subscription, and
+  - Write clean, tested, version-controlled SQL and transformation code with data quality checks and clear documentation
+  - This is a builder's role. You'll turn ambiguous business questions into durable, well-tested definitions that both people and AI agents can rely on, working
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed semantic layer of certified metrics, dimensions, and models for company-wide analytics
+  consumer: Product, Growth, Finance, and CX teams, analysts, and AI agents querying data
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design, build, and maintain the semantic layer, including metric definitions, dimensions, joins, and entity relationships across product, subscription, and
+  - tag: governance_and_security
+    evidence: Partner with stakeholders to resolve conflicting metric definitions and document the agreed source of truth
+  - tag: quality_and_reliability
+    evidence: Write clean, tested, version-controlled SQL and transformation code with data quality checks and clear documentation
+  - tag: ai_ml_data
+    evidence: Build and curate certified metrics and queries that power AI-assisted, natural-language data querying, and improve answer accuracy over time
+  - tag: ai_assisted_coding
+    evidence: 'AI-forward: you use AI tooling (Claude, ChatGPT, and others) fluently to ship faster, and you''re excited to structure data that AI agents query directly.'
+  duties:
+  - action: design and maintain
+    object: semantic layer with metrics and entity relationships
+    evidence: Design, build, and maintain the semantic layer, including metric definitions, dimensions, joins, and entity relationships across product, subscription, and
+  - action: build
+    object: BI models, explores, and dashboards
+    evidence: Build and maintain BI artifacts - models, explores, and dashboards - on top of the semantic layer for teams across the company
+  - action: curate
+    object: certified metrics powering AI natural-language querying
+    evidence: Build and curate certified metrics and queries that power AI-assisted, natural-language data querying, and improve answer accuracy over time
+  - action: resolve
+    object: conflicting metric definitions with stakeholders
+    evidence: Partner with stakeholders to resolve conflicting metric definitions and document the agreed source of truth
+  - action: write
+    object: tested, version-controlled SQL and transformations
+    evidence: Write clean, tested, version-controlled SQL and transformation code with data quality checks and clear documentation
+  - action: collaborate on
+    object: upstream data models with data engineering
+    evidence: Work closely with data engineering on upstream models, and with analysts on how the layer gets used
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and solid dimensional data modeling skills
+      alternative_group: null
+    - context: responsibility
+      evidence: Write clean, tested, version-controlled SQL and transformation code with data quality checks and clear documentation
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and solid dimensional data modeling skills
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt or a similar transformation framework, Git-based workflows, and code review
+      alternative_group: null
+    - context: mentioned
+      evidence: Hands-on experience building semantic models in a tool like Looker (LookML), Omni, PDux, dbt Semantic Layer, or Cube (we care more about the modeling
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with dbt or a similar transformation framework, Git-based workflows, and code review
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience building semantic models in a tool like Looker (LookML), Omni, PDux, dbt Semantic Layer, or Cube (we care more about the modeling
+      alternative_group: alt1
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience building semantic models in a tool like Looker (LookML), Omni, PDux, dbt Semantic Layer, or Cube (we care more about the modeling
+      alternative_group: alt1
+  - name: PDux
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience building semantic models in a tool like Looker (LookML), Omni, PDux, dbt Semantic Layer, or Cube (we care more about the modeling
+      alternative_group: alt1
+  - name: Cube
+    group: analytics_and_bi
+    mentions:
+    - context: mentioned
+      evidence: Hands-on experience building semantic models in a tool like Looker (LookML), Omni, PDux, dbt Semantic Layer, or Cube (we care more about the modeling
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Familiarity with cloud data platforms (AWS/Athena, Snowflake, Gecko, BigQuery, or similar)
+      alternative_group: alt2
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Familiarity with cloud data platforms (AWS/Athena, Snowflake, Gecko, BigQuery, or similar)
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Familiarity with cloud data platforms (AWS/Athena, Snowflake, Gecko, BigQuery, or similar)
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Familiarity with cloud data platforms (AWS/Athena, Snowflake, Gecko, BigQuery, or similar)
+      alternative_group: alt2
+  - name: Gecko
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Familiarity with cloud data platforms (AWS/Athena, Snowflake, Gecko, BigQuery, or similar)
+      alternative_group: alt2
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'AI-forward: you use AI tooling (Claude, ChatGPT, and others) fluently to ship faster, and you''re excited to structure data that AI agents query directly.'
+      alternative_group: alt3
+  - name: ChatGPT
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'AI-forward: you use AI tooling (Claude, ChatGPT, and others) fluently to ship faster, and you''re excited to structure data that AI agents query directly.'
+      alternative_group: alt3
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3-5 years of experience in analytics engineering, BI engineering, or a closely related role
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11727125'
+  url: https://builtin.com/job/analytics-engineer-semantic-layer/11727125
+  scraped_date: '2026-12-05'
+  raw_file: 11727125_Cloaked_Inc_Analytics_Engineer_Semantic_Layer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T19:03:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2986f45f15a26c4b0a254e01d4d59f8c682bbf3be8875e6e96c5f966204f26a2
+  extracted_at: '2026-12-05T13:02:33Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

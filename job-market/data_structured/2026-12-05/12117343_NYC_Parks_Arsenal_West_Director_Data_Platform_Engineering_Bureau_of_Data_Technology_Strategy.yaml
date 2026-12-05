@@ -1,0 +1,143 @@
+company:
+  name: NYC Parks Arsenal West
+  focus: City public health department building an enterprise population health data platform
+position:
+  title: Director, Data Platform Engineering, Bureau of Data Technology & Strategy
+  role_type: data_engineering
+  role_evidence:
+  - -Develop, manage, and build integration pipelines across environments to support multiple agency initiatives.
+  - -Design and implement CI/CD-enabled data pipelines to automate and manage the promotion of updates across development, staging, and production environments.
+  - -Oversee development of datalake integration processes.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise Data Platform pipelines, datalake integration, access governance
+  consumer: agency initiatives and citywide population health surveillance programs
+  tags:
+  - tag: ingestion_and_integration
+    evidence: -Develop, manage, and build integration pipelines across environments to support multiple agency initiatives.
+  - tag: quality_and_reliability
+    evidence: -Design and implement CI/CD-enabled data pipelines to automate and manage the promotion of updates across development, staging, and production environments.
+  - tag: governance_and_security
+    evidence: -Design and implement mechanisms for managing access and permissions for EDP resources.
+  - tag: warehousing_and_lakehouse
+    evidence: -Oversee development of datalake integration processes.
+  duties:
+  - action: build
+    object: integration pipelines
+    evidence: -Develop, manage, and build integration pipelines across environments to support multiple agency initiatives.
+  - action: implement
+    object: CI/CD-enabled data pipelines
+    evidence: -Design and implement CI/CD-enabled data pipelines to automate and manage the promotion of updates across development, staging, and production environments.
+  - action: design
+    object: access and permission mechanisms
+    evidence: -Design and implement mechanisms for managing access and permissions for EDP resources.
+  - action: oversee
+    object: datalake integration processes
+    evidence: -Oversee development of datalake integration processes.
+  - action: advise
+    object: datalake governance and permissioning
+    evidence: -Advise and implement governance and permissioning in datalake environment.
+  - action: lead
+    object: stakeholder communication and coordination
+    evidence: -Lead communication, planning, and coordination among stakeholders for projects.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: -5 or more years of Python experience
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: -5 or more years of SQL development experience
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: -Design and implement CI/CD-enabled data pipelines to automate and manage the promotion of updates across development, staging, and production environments.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: -Develop, manage, and build integration pipelines across environments to support multiple agency initiatives.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: -Advise and implement governance and permissioning in datalake environment.
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: Director, Data Platform Engineering, Bureau of Data Technology & Strategy
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python
+    requirement: preferred
+    evidence: -5 or more years of Python experience
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: preferred
+    evidence: -5 or more years of SQL development experience
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: business intelligence
+    requirement: preferred
+    evidence: -5 or more years of business intelligence experience
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: system administration
+    requirement: preferred
+    evidence: -3 or more years of system admin experience
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: datalake
+    requirement: preferred
+    evidence: -3 or more years of datalake experience
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: cloud development
+    requirement: preferred
+    evidence: -3 or more years of cloud development work
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: 1. A baccalaureate degree from an accredited college and five years of full-time professional satisfactory experience acquired within the last fifteen years, in
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12117343'
+  url: https://builtin.com/job/director-data-platform-engineering-bureau-data-technology-strategy/12117343
+  scraped_date: '2026-12-05'
+  raw_file: 12117343_NYC_Parks_Arsenal_West_Director_Data_Platform_Engineering_Bureau_of_Data_Technology_Strategy.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T01:32:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6150cb944515468c992e3c3bf3453e65ff64090ef024a2f4854ba68bf160e7dc
+  extracted_at: '2026-12-05T13:10:19Z'
+  attempts: 4
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

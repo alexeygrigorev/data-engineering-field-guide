@@ -1,0 +1,245 @@
+company:
+  name: World Wide Technology
+  focus: Technology solutions and services for enterprise and public sector clients
+position:
+  title: Senior Data Engineer (HCM/HR Analytics)
+  role_type: data_engineering
+  role_evidence:
+  - Senior Data Engineer (HCM/HR Analytics)
+  - The role's primary focus will be on architecting and maintaining our data pipeline and ETL processes, building integrations, and developing complex data models
+  - '- Support our Analytics partners embedded in the business, providing data to analysts across the company.'
+  family: data_delivery
+  support_activity: null
+  primary_output: HR analytics data pipelines, integrations, and data models
+  consumer: analysts and business stakeholders across the company
+  tags:
+  - tag: ingestion_and_integration
+    evidence: The role's primary focus will be on architecting and maintaining our data pipeline and ETL processes, building integrations, and developing complex data models
+  - tag: modeling_and_metrics
+    evidence: '- Design, create, and implement complex data models (including canonical, conceptual, logical, and physical models).'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Expertise in Data Engineering and implement multiple end-to-end DW projects in Big Data environment.'
+  - tag: quality_and_reliability
+    evidence: '- Support and debug issues in production environment and be part of production support, across several reporting toolsets.'
+  duties:
+  - action: maintain
+    object: data pipelines and ETL processes
+    evidence: The role's primary focus will be on architecting and maintaining our data pipeline and ETL processes, building integrations, and developing complex data models
+  - action: build
+    object: source integrations
+    evidence: The role's primary focus will be on architecting and maintaining our data pipeline and ETL processes, building integrations, and developing complex data models
+  - action: develop
+    object: complex data models
+    evidence: '- Design, create, and implement complex data models (including canonical, conceptual, logical, and physical models).'
+  - action: build
+    object: ETL infrastructure for varied data sources
+    evidence: '- Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using SQL and “big data”'
+  - action: support
+    object: production reporting environments
+    evidence: '- Support and debug issues in production environment and be part of production support, across several reporting toolsets.'
+  - action: tune
+    object: physical database models and SQL
+    evidence: '- Implement physical database models and tune SQL.'
+  - action: provide
+    object: data to company analysts
+    evidence: '- Support our Analytics partners embedded in the business, providing data to analysts across the company.'
+  - action: mentor
+    object: team members
+    evidence: '- Mentor team member'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience in analytics, SQL, and/or ETL development.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills: Java, Scala, Python.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills: Java, Scala, Python.'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming skills: Java, Scala, Python.'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience in analytics, SQL, and/or ETL development.'
+      alternative_group: null
+  - name: MuleSoft
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 3+ years’ experience using API platforms such as MuleSoft / APIGee and ELT platform such as Matillion or Informatica.'
+      alternative_group: alt2
+  - name: Apigee
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 3+ years’ experience using API platforms such as MuleSoft / APIGee and ELT platform such as Matillion or Informatica.'
+      alternative_group: alt2
+  - name: Matillion
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 3+ years’ experience using API platforms such as MuleSoft / APIGee and ELT platform such as Matillion or Informatica.'
+      alternative_group: alt3
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 3+ years’ experience using API platforms such as MuleSoft / APIGee and ELT platform such as Matillion or Informatica.'
+      alternative_group: alt3
+  - name: Oracle Data Integrator
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on development experience using an ETL tool; Oracle Data Integrator preferred.'
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 5+ years’ experience building large scale data sources in Oracle or equivalent relational database.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with any of the cloud warehousing products e.g. Databricks, Snowflake, Redshift, etc.'
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with any of the cloud warehousing products e.g. Databricks, Snowflake, Redshift, etc.'
+      alternative_group: alt4
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with any of the cloud warehousing products e.g. Databricks, Snowflake, Redshift, etc.'
+      alternative_group: alt4
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of dimensional modeling, data lakes, and data vault.'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of dimensional modeling, data lakes, and data vault.'
+      alternative_group: null
+  - name: BI Publisher
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on development experience with Oracle Cloud reporting and data replication; Business Intelligence Cloud Connector Console, BI Publisher, and OTBI'
+      alternative_group: null
+  - name: OTBI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on development experience with Oracle Cloud reporting and data replication; Business Intelligence Cloud Connector Console, BI Publisher, and OTBI'
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with BI reporting tools like Tableau, Power BI.'
+      alternative_group: alt5
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with BI reporting tools like Tableau, Power BI.'
+      alternative_group: alt5
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expertise with CI/CD pipeline and integration tools e.g., Jenkins, GIT.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expertise with CI/CD pipeline and integration tools e.g., Jenkins, GIT.'
+      alternative_group: alt6
+  - name: Jenkins
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Expertise with CI/CD pipeline and integration tools e.g., Jenkins, GIT.'
+      alternative_group: alt6
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with cloud environments Azure.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer (HCM/HR Analytics)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in analytics, SQL, and/or ETL development.'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Oracle
+    requirement: required
+    evidence: '- 5+ years’ experience building large scale data sources in Oracle or equivalent relational database.'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: API and ELT platforms
+    requirement: required
+    evidence: '- 3+ years’ experience using API platforms such as MuleSoft / APIGee and ELT platform such as Matillion or Informatica.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree – Computer Science or a minimum of 5 years’ progressive experience in a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11363699'
+  url: https://builtin.com/job/senior-data-engineer/11363699
+  scraped_date: '2026-12-05'
+  raw_file: 11363699_World_Wide_Technology_Senior_Data_Engineer_HCM_HR_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T21:29:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 96e9d7be85f47dd63ab5e694cedd110d270c78dffece2ab951debea275e8f696
+  extracted_at: '2026-12-05T12:52:57Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

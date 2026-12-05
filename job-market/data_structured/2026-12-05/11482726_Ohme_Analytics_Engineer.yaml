@@ -1,0 +1,150 @@
+company:
+  name: Ohme
+  focus: smart EV charging hardware and software platform
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for an Analytics Engineer to join our data team. Your remit is to build and run a scalable, secure analytics platform that the whole of Ohme can
+  - and how confidently teams act on what the data says. You will take end to end ownership of our analytics pipeline from data lake to semantic layer, with real
+  - '- The Snowflake warehouse and the dbt project behind it: its data models, engineering standards and cost, shared with the Lead Analytics Engineer.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Snowflake warehouse and dbt models with semantic layer
+  consumer: analysts, business users and AI tooling
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- You think in models, not just queries. Strong SQL and a solid grasp of dimensional modelling (star schemas, facts and dimensions, slowly changing dimensions),'
+  - tag: warehousing_and_lakehouse
+    evidence: '- The Snowflake warehouse and the dbt project behind it: its data models, engineering standards and cost, shared with the Lead Analytics Engineer.'
+  - tag: quality_and_reliability
+    evidence: '- Data quality and reliability: how we test, monitor and alert, and how we respond when data is wrong or late.'
+  - tag: governance_and_security
+    evidence: '- You’ve run a warehouse with a budget in mind. Hands-on experience with Snowflake, including its security features (RBAC, column-level security, dynamic data'
+  - tag: ai_ml_data
+    evidence: '- The warehouse as a product for its consumers: analysts, business users and the AI tooling that increasingly depends on clean, documented data.'
+  - tag: ai_assisted_coding
+    evidence: '- You build with AI tooling. Comfortable with tools such as Claude Code or Cursor, and curious about how they change analytics engineering workflows.'
+  duties:
+  - action: own
+    object: Snowflake warehouse and dbt project
+    evidence: '- The Snowflake warehouse and the dbt project behind it: its data models, engineering standards and cost, shared with the Lead Analytics Engineer.'
+  - action: own
+    object: data quality testing and monitoring
+    evidence: '- Data quality and reliability: how we test, monitor and alert, and how we respond when data is wrong or late.'
+  - action: build
+    object: analytics pipeline to semantic layer
+    evidence: and how confidently teams act on what the data says. You will take end to end ownership of our analytics pipeline from data lake to semantic layer, with real
+  - action: reduce
+    object: warehouse cost and waste
+    evidence: '- Making Ohme’s data cheaper to run than the business grows. Every data asset carries a visible cost and an owner, and you build the processes that find and'
+  - action: monitor
+    object: spend, freshness and tests
+    evidence: '- Catching problems before anyone downstream does. Observability across spend, freshness and tests, so a stale dashboard or a broken model is something the data'
+  - action: set
+    object: engineering standards and code reviews
+    evidence: '- Raising the standard of how we build. Your code reviews and the engineering standards you help set shape how every model is written, not just the ones you'
+  - action: build
+    object: AI routines and workflows
+    evidence: '- Multiplying the team with AI. Routines, agents and workflows that take on the repetitive parts of analytics engineering, so the team’s time goes on judgement'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You think in models, not just queries. Strong SQL and a solid grasp of dimensional modelling (star schemas, facts and dimensions, slowly changing dimensions),'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- You think in models, not just queries. Strong SQL and a solid grasp of dimensional modelling (star schemas, facts and dimensions, slowly changing dimensions),'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- The Snowflake warehouse and the dbt project behind it: its data models, engineering standards and cost, shared with the Lead Analytics Engineer.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You’ve run a warehouse with a budget in mind. Hands-on experience with Snowflake, including its security features (RBAC, column-level security, dynamic data'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- You know the semantic layer matters. Familiarity with LookML, Omni, the dbt Semantic Layer or similar, and an understanding that a warehouse is only as useful'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud data platforms, preferably AWS. Terraform and Python are a plus.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud data platforms, preferably AWS. Terraform and Python are a plus.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud data platforms, preferably AWS. Terraform and Python are a plus.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Catching problems before anyone downstream does. Observability across spend, freshness and tests, so a stale dashboard or a broken model is something the data'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Data quality and reliability: how we test, monitor and alert, and how we respond when data is wrong or late.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- You’ve run a warehouse with a budget in mind. Hands-on experience with Snowflake, including its security features (RBAC, column-level security, dynamic data'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11482726'
+  url: https://builtin.com/job/analytics-engineer/11482726
+  scraped_date: '2026-12-05'
+  raw_file: 11482726_Ohme_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-02'
+  valid_through: '2026-11-01T16:10:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9d65e0b75302ea9741f36fb001e8c0d83f27928ccc0543fbfee1dd76d8449ac7
+  extracted_at: '2026-12-05T12:55:07Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,228 @@
+company:
+  name: LPL Financial
+  focus: Wealth management and brokerage services for financial advisors and institutions
+position:
+  title: VPII, Data Engineering Manager
+  role_type: data_engineering
+  role_evidence:
+  - The VPII, Data Engineering Manager will lead a team and provide the day-to-day technical and delivery leadership needed to move complex programs forward. The
+  - '- Set and execute the engineering roadmap for enterprise data orchestration, data observability, batch modernization, and migration of legacy workloads to the'
+  - '- Direct the end-to-end design, delivery, testing, deployment, reliability, and production support of large-scale data pipelines, databases, platforms, and'
+  - '- Build team capability through hiring, coaching, succession planning, vendor management, and development of junior engineering talent; create an operating'
+  family: mixed
+  support_activity: null
+  primary_output: Enterprise data orchestration, observability, and modernized data platform pipelines
+  consumer: business teams and internal data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Set and execute the engineering roadmap for enterprise data orchestration, data observability, batch modernization, and migration of legacy workloads to the'
+  - tag: quality_and_reliability
+    evidence: '- Establish engineering standards for data quality, lineage, observability, infrastructure as code, testing, deployment, resiliency, and operational support.'
+  - tag: migration
+    evidence: on legacy capabilities, including DIS and LPL SQL.
+  - tag: operational_data_serving
+    evidence: '- Direct the end-to-end design, delivery, testing, deployment, reliability, and production support of large-scale data pipelines, databases, platforms, and'
+  duties:
+  - action: own
+    object: engineering roadmap for orchestration and modernization
+    evidence: '- Set and execute the engineering roadmap for enterprise data orchestration, data observability, batch modernization, and migration of legacy workloads to the'
+  - action: direct
+    object: large-scale data pipelines and platforms
+    evidence: '- Direct the end-to-end design, delivery, testing, deployment, reliability, and production support of large-scale data pipelines, databases, platforms, and'
+  - action: guide
+    object: architecture and design decisions
+    evidence: '- Provide sufficient technical depth to challenge designs, guide architecture decisions, review engineering trade-offs, unblock teams, and ensure solutions are'
+  - action: modernize
+    object: legacy ETL patterns and technologies
+    evidence: '- Modernize inconsistent and legacy patterns across Informatica, SQL Server and stored procedures, .NET, and proprietary technologies while reducing dependency'
+  - action: establish
+    object: engineering standards for quality and operations
+    evidence: '- Establish engineering standards for data quality, lineage, observability, infrastructure as code, testing, deployment, resiliency, and operational support.'
+  - action: build
+    object: team capability through hiring and coaching
+    evidence: '- Build team capability through hiring, coaching, succession planning, vendor management, and development of junior engineering talent; create an operating'
+  - action: evaluate
+    object: emerging data technologies for adoption
+    evidence: '- Evaluate emerging data technologies and recommend adoption based on business value, architectural fit, operational risk, and total cost of ownership'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Production experience delivering end-to-end workflows in AWS, including infrastructure as code with Terraform and orchestration using Airflow or comparable'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Production experience delivering end-to-end workflows in AWS, including infrastructure as code with Terraform and orchestration using Airflow or comparable'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Production experience delivering end-to-end workflows in AWS, including infrastructure as code with Terraform and orchestration using Airflow or comparable'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in Python, Java, SQL, or .NET, with the ability to participate credibly in architecture discussions, technical designs, and code reviews.'
+      alternative_group: alt2
+    - context: required
+      evidence: '- Experience leading through both modern and legacy data environments, including SQL, relational and NoSQL databases, ETL and batch processing, event-driven'
+      alternative_group: null
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Modernize inconsistent and legacy patterns across Informatica, SQL Server and stored procedures, .NET, and proprietary technologies while reducing dependency'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience leading through both modern and legacy data environments, including SQL, relational and NoSQL databases, ETL and batch processing, event-driven'
+      alternative_group: null
+  - name: Glue
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: EC2
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: API Gateway
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AWS services such as Glue, Lambda, EC2, RDS, DynamoDB, S3, and API Gateway, as well as Confluent Kafka and Snowflake.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in Python, Java, SQL, or .NET, with the ability to participate credibly in architecture discussions, technical designs, and code reviews.'
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency in Python, Java, SQL, or .NET, with the ability to participate credibly in architecture discussions, technical designs, and code reviews.'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience leading through both modern and legacy data environments, including SQL, relational and NoSQL databases, ETL and batch processing, event-driven'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience leading through both modern and legacy data environments, including SQL, relational and NoSQL databases, ETL and batch processing, event-driven'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish engineering standards for data quality, lineage, observability, infrastructure as code, testing, deployment, resiliency, and operational support.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish engineering standards for data quality, lineage, observability, infrastructure as code, testing, deployment, resiliency, and operational support.'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: The VPII, Data Engineering Manager will lead a team and provide the day-to-day technical and delivery leadership needed to move complex programs forward. The
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 10+ years of progressive data engineering or data-platform experience, including at least 5 years leading technical teams and delivery in complex enterprise'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 10+ years of progressive data engineering or data-platform experience, including at least 5 years leading technical teams and delivery in complex enterprise'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Engineering, Information Systems, or a related quantitative discipline, or equivalent professional experience.'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12038749'
+  url: https://builtin.com/job/vpii-data-engineering-manager/12038749
+  scraped_date: '2026-12-05'
+  raw_file: 12038749_LPL_Financial_VPII_Data_Engineering_Manager.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T19:13:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Austin, Texas, USA
+  - New York, New York, USA
+  - San Diego, California, USA
+  - Fort Mill, South Carolina, USA
+  - Charlotte, North Carolina, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 12097499a163c6b2a349e4a99755a25492690387039bb4e3af97ce10dd20052a
+  extracted_at: '2026-12-05T13:05:02Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

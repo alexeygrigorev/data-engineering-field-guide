@@ -1,0 +1,196 @@
+company:
+  name: JPMorganChase
+  focus: Global banking and financial services
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - contributor, you are responsible for maintaining critical data pipelines and architectures across multiple technical areas within various business functions in
+  - '- Design, build, and operate production-grade data pipelines that ingest, clean, transform, and aggregate data from disparate sources to deliver trusted data'
+  - You will design and build resilient, well-governed data products and pipelines that enable end-to-end lineage, high-quality analytics, and scenario generation
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted resiliency data products and production pipelines
+  consumer: Resiliency, risk and control stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and operate production-grade data pipelines that ingest, clean, transform, and aggregate data from disparate sources to deliver trusted data'
+  - tag: modeling_and_metrics
+    evidence: '- Evolve logical and physical data models that create a comprehensive view of user flows, system dependencies, resiliency signals, and risk measures, and'
+  - tag: quality_and_reliability
+    evidence: '- Implement and continuously improve data quality management, metadata management, and data governance practices to increase reliability, explainability, and'
+  - tag: governance_and_security
+    evidence: auditability, and enable data lineage and traceability across sources, transformations, and curated outputs
+  - tag: streaming
+    evidence: '- Work with modern architectures and patterns (including microservices, event-driven designs, cloud-based data platforms, and Lambda/Kappa patterns) to support'
+  - tag: ai_assisted_coding
+    evidence: productivity, GitHub Copilot for assisted development, subject to firm approval, policy, and applicable control requirements and Claude Code for assisted
+  - tag: migration
+    evidence: '- Practical experience with data modeling, data integration/ETL processes, and interoperability across multiple business systems, including data migration and'
+  - tag: ai_ml_data
+    evidence: develop new models that support prediction and decisioning where appropriate
+  duties:
+  - action: build
+    object: production data pipelines
+    evidence: '- Design, build, and operate production-grade data pipelines that ingest, clean, transform, and aggregate data from disparate sources to deliver trusted data'
+  - action: evolve
+    object: logical and physical data models
+    evidence: '- Evolve logical and physical data models that create a comprehensive view of user flows, system dependencies, resiliency signals, and risk measures, and'
+  - action: translate
+    object: business and control requirements into designs
+    evidence: '- Translate business, risk, and control requirements into implementable technical designs and a pragmatic delivery plan, partnering with architects, data'
+  - action: improve
+    object: data quality, metadata and governance practices
+    evidence: '- Implement and continuously improve data quality management, metadata management, and data governance practices to increase reliability, explainability, and'
+  - action: optimize
+    object: database performance and operations
+    evidence: '- Leverage SQL heavily and apply a strong understanding of NoSQL and other database technologies, managing and optimizing databases for performance and'
+  - action: apply
+    object: automation and engineering best practices
+    evidence: '- Follow embed automation and engineering best practices (version control, CI/CD, code review, testing, and documentation) to improve stability and delivery,'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL, hands-on programming experience in Python, and experience with data query paradigms including SQL and NoSQL;'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL, hands-on programming experience in Python, and experience with data query paradigms including SQL and NoSQL;'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Need to have Modern tooling expectations for this role include: Python programming for data engineering, orchestration, automation, and developer'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Practical experience with data modeling, data integration/ETL processes, and interoperability across multiple business systems, including data migration and'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with database technologies such as PostgreSQL, MySQL, and MongoDB, including performance optimization and operational management'
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with database technologies such as PostgreSQL, MySQL, and MongoDB, including performance optimization and operational management'
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Experience with database technologies such as PostgreSQL, MySQL, and MongoDB, including performance optimization and operational management'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Familiar with big data and analytics engines/platforms such as Apache Spark and Hadoop, and with open-source analytics/query engines for big data'
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Familiar with big data and analytics engines/platforms such as Apache Spark and Hadoop, and with open-source analytics/query engines for big data'
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in SQL, hands-on programming experience in Python, and experience with data query paradigms including SQL and NoSQL;'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Understand modern distributed systems patterns including APIs and distributed event streaming, and can operate effectively in cloud-based and event-driven'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Follow embed automation and engineering best practices (version control, CI/CD, code review, testing, and documentation) to improve stability and delivery,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing, or partnering closely on, data quality, metadata, and governance controls that increase reliability and auditability'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience implementing, or partnering closely on, data quality, metadata, and governance controls that increase reliability and auditability'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: auditability, and enable data lineage and traceability across sources, transformations, and curated outputs
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: productivity, GitHub Copilot for assisted development, subject to firm approval, policy, and applicable control requirements and Claude Code for assisted
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: development, subject to firm approval, policy, and applicable control requirements
+      alternative_group: null
+  - name: GraphQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with GraphQL is a plus'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of relevant experience in data engineering, analytics engineering, or data platform engineering roles, with demonstrated delivery across the data'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: '- A degree (or equivalent practical experience) in Computer Science, Information Systems, Data Science, or a related field is preferred (per provided job'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11410976'
+  url: https://builtin.com/job/lead-data-engineer/11410976
+  scraped_date: '2026-12-05'
+  raw_file: 11410976_JPMorganChase_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-05'
+  valid_through: '2026-11-04T14:52:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f70fbcb27e98c59202ffd31b59cb8ae10cecb4fc4afe1ee636517fbb79ebb675
+  extracted_at: '2026-12-05T12:54:05Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,118 @@
+company:
+  name: Jump Trading Group
+  focus: Proprietary trading and research firm applying technology to global financial markets
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own and evolve the firm's instrument and security master, ensuring accurate, well-modeled reference data across asset classes
+  - Design and maintain data models for core reference, fundamental, and market datasets (including index and exchange data)
+  - provide a scalable, centralized, validated representation of data for consumers to utilize
+  family: data_delivery
+  support_activity: null
+  primary_output: Validated core reference, market, and fundamental datasets and security master
+  consumer: quantitative researchers, traders, and other internal teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design and maintain data models for core reference, fundamental, and market datasets (including index and exchange data)
+  - tag: quality_and_reliability
+    evidence: implement appropriate solutions and controls to identify and resolve issues during daily processing
+  - tag: ingestion_and_integration
+    evidence: Review and understand various datasets leveraging vendor documentation, liaising with external vendors as needed
+  - tag: ai_ml_data
+    evidence: Partner with quantitative researchers and traders to deliver core data in forms optimized for research and trading workflows
+  duties:
+  - action: build
+    object: centralized validated datasets
+    evidence: provide a scalable, centralized, validated representation of data for consumers to utilize
+  - action: own
+    object: instrument and security master
+    evidence: Own and evolve the firm's instrument and security master, ensuring accurate, well-modeled reference data across asset classes
+  - action: design
+    object: data models for core datasets
+    evidence: Design and maintain data models for core reference, fundamental, and market datasets (including index and exchange data)
+  - action: monitor
+    object: daily data processing issues
+    evidence: implement appropriate solutions and controls to identify and resolve issues during daily processing
+  - action: understand
+    object: vendor datasets and documentation
+    evidence: Review and understand various datasets leveraging vendor documentation, liaising with external vendors as needed to better understand data
+  - action: partner
+    object: researchers and traders data needs
+    evidence: Partner with quantitative researchers and traders to deliver core data in forms optimized for research and trading workflows
+  - action: mentor
+    object: data quality and design standards
+    evidence: Provide technical leadership and mentorship, setting standards for data quality, testing, and system design across the Core Data team
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: At least 7 years of software engineering experience, with strong proficiency in Python
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience working within a Linux environment
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Understanding of data modeling in modern quant/prop shops
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: setting standards for data quality, testing, and system design across the Core Data team
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: At least 7 years of software engineering experience, with strong proficiency in Python
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: reference data or security master systems
+    requirement: required
+    evidence: At least 5 years working on reference data or security master systems in an engineering capacity
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10963846'
+  url: https://builtin.com/job/core-data-engineer/10963846
+  scraped_date: '2026-12-05'
+  raw_file: 10963846_Jump_Trading_Group_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-01'
+  valid_through: '2026-10-01T18:34:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d870e1fa52f400264d331ccf9690776150cf52f9659c297a7e205d4cb83eb0f2
+  extracted_at: '2026-12-05T12:42:19Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

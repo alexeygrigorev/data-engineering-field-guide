@@ -1,0 +1,272 @@
+company:
+  name: EXL
+  focus: Consulting firm with data and analytics practice serving enterprise clients
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, develop, and maintain scalable data pipelines and data products supporting analytics, reporting, AI, and operational use cases.
+  - Build and optimize ETL/ELT frameworks for large-scale data ingestion, transformation, validation, and consumption.
+  - Create scalable data models, data marts, semantic layers, and curated datasets that support enterprise analytics initiatives.
+  family: data_delivery
+  support_activity: null
+  primary_output: Cloud data platforms, pipelines, and curated datasets for client engagements
+  consumer: client stakeholders, analytics and reporting teams, AI use cases
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and optimize ETL/ELT frameworks for large-scale data ingestion, transformation, validation, and consumption.
+  - tag: modeling_and_metrics
+    evidence: Create scalable data models, data marts, semantic layers, and curated datasets
+  - tag: warehousing_and_lakehouse
+    evidence: Develop and manage cloud-native data platforms leveraging Snowflake, AWS, Apache Airflow and modern data architectures.
+  - tag: quality_and_reliability
+    evidence: Ensure high standards of data quality, reliability, governance, and observability throughout the data lifecycle.
+  - tag: client_implementation
+    evidence: Collaborate directly with client stakeholders to gather requirements, define roadmaps, and develop scalable technical solutions.
+  - tag: streaming
+    evidence: Experience with streaming and real-time data processing frameworks.
+  - tag: ai_ml_data
+    evidence: Exposure to AI/ML data pipelines and feature engineering workflows.
+  - tag: governance_and_security
+    evidence: Experience with data governance, data quality frameworks, and metadata management.
+  duties:
+  - action: build
+    object: scalable data pipelines and data products
+    evidence: Design, develop, and maintain scalable data pipelines and data products supporting analytics, reporting, AI, and operational use cases.
+  - action: develop
+    object: ETL/ELT frameworks
+    evidence: Build and optimize ETL/ELT frameworks for large-scale data ingestion, transformation, validation, and consumption.
+  - action: manage
+    object: cloud-native data platforms
+    evidence: Develop and manage cloud-native data platforms leveraging Snowflake, AWS, Apache Airflow and modern data architectures.
+  - action: create
+    object: data models, semantic layers and curated datasets
+    evidence: Create scalable data models, data marts, semantic layers, and curated datasets that support enterprise analytics initiatives.
+  - action: optimize
+    object: SQL workloads and query performance
+    evidence: Optimize SQL workloads, transformation logic, and query performance to improve scalability and cost efficiency.
+  - action: establish
+    object: reusable engineering frameworks and best practices
+    evidence: Establish reusable engineering frameworks, accelerators, and best practices to improve delivery consistency across projects.
+  - action: orchestrate
+    object: data workflows in Airflow
+    evidence: Build and orchestrate data workflows using Airflow and other workflow scheduling platforms.
+  - action: collaborate
+    object: with client stakeholders on requirements and roadmaps
+    evidence: Collaborate directly with client stakeholders to gather requirements, define roadmaps, and develop scalable technical solutions.
+  - action: lead
+    object: engineering teams delivering data solutions
+    evidence: Demonstrated experience leading engineering teams and coordinating with client and internal stakeholders.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on expertise in SQL, Python, and PySpark.
+      alternative_group: null
+    - context: responsibility
+      evidence: Optimize SQL workloads, transformation logic, and query performance
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on expertise in SQL, Python, and PySpark.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong hands-on expertise in SQL, Python, and PySpark.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Extensive experience working with Snowflake, Databricks, or similar cloud-native data platforms.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Develop and maintain Snowflake-based data ecosystems, leveraging advanced features for performance optimization
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Extensive experience working with Snowflake, Databricks, or similar cloud-native data platforms.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with workflow orchestration tools such as Apache Airflow or equivalent scheduling frameworks.
+      alternative_group: null
+    - context: responsibility
+      evidence: Build and orchestrate data workflows using Airflow and other workflow scheduling platforms.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud ecosystems including AWS, Azure, or GCP.
+      alternative_group: alt2
+    - context: responsibility
+      evidence: Develop and manage cloud-native data platforms leveraging Snowflake, AWS, Apache Airflow
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud ecosystems including AWS, Azure, or GCP.
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with cloud ecosystems including AWS, Azure, or GCP.
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven experience building and supporting large-scale ETL/ELT data pipelines.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proven experience building and supporting large-scale ETL/ELT data pipelines.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong understanding of data warehousing concepts, dimensional modeling, and modern Lakehouse architectures.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience implementing Medallion Architecture and enterprise-grade data modeling practices.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Big Data technologies including Spark, Hadoop, Hive, HBase, Kafka, or related platforms.
+      alternative_group: alt3
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Big Data technologies including Spark, Hadoop, Hive, HBase, Kafka, or related platforms.
+      alternative_group: alt3
+  - name: Hive
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Big Data technologies including Spark, Hadoop, Hive, HBase, Kafka, or related platforms.
+      alternative_group: alt3
+  - name: HBase
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Big Data technologies including Spark, Hadoop, Hive, HBase, Kafka, or related platforms.
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Big Data technologies including Spark, Hadoop, Hive, HBase, Kafka, or related platforms.
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with visualization tools such as Tableau, Power BI, or Looker.
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with visualization tools such as Tableau, Power BI, or Looker.
+      alternative_group: alt4
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with visualization tools such as Tableau, Power BI, or Looker.
+      alternative_group: alt4
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with DataOps, CI/CD, Infrastructure as Code, and DevOps practices.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with data governance, data quality frameworks, and metadata management.
+      alternative_group: null
+    - context: responsibility
+      evidence: Ensure high standards of data quality, reliability, governance, and observability
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Ensure high standards of data quality, reliability, governance, and observability throughout the data lifecycle.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with data governance, data quality frameworks, and metadata management.
+      alternative_group: null
+  - name: feature engineering
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Exposure to AI/ML data pipelines and feature engineering workflows.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Position: Senior Data Engineer'
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience in Data Engineering, Big Data Engineering, or Cloud Data Platform development.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's or Master's degree in Computer Science, Engineering, Analytics, Mathematics, Information Systems, or related disciplines.
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10548705'
+  url: https://builtin.com/job/lead-data-engineer/10548705
+  scraped_date: '2026-12-05'
+  raw_file: 10548705_EXL_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-05'
+  valid_through: '2026-09-04T20:37:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 99fe81c3fc2bf632b8d2c6fa5904c6cfc8d667e88127ebacd9f4b1b3d1ffa608
+  extracted_at: '2026-12-05T12:39:03Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

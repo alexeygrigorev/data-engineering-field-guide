@@ -1,0 +1,184 @@
+company:
+  name: Cognyte
+  focus: Investigative analytics software for security and intelligence agencies
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will design, develop, and operate large-scale data pipelines and services that process massive volumes of structured and unstructured data in both cloud
+  - '- Design, develop, and maintain large-scale data ingestion, transformation, and enrichment pipelines.'
+  - • Partner with customers, integration teams, and solution architects to deliver successful implementations.
+  - "\uFEFFWe are looking for a talented and hands-on Data Engineer to join our Delivery team. This role is ideal for engineers who are passionate about building scalable"
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Large-scale data pipelines, processing services, and customer data platform implementations
+  consumer: Law enforcement and intelligence agency customers, integration teams, solution architects
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, develop, and maintain large-scale data ingestion, transformation, and enrichment pipelines.'
+  - tag: modeling_and_metrics
+    evidence: • Develop and optimize data models for analytics, search, graph, and operational workloads.
+  - tag: streaming
+    evidence: • Build and operate distributed data processing services using technologies such as Java, Python, Kafka, and related ecosystems.
+  - tag: quality_and_reliability
+    evidence: • Monitor, troubleshoot, and optimize platform performance, reliability, and scalability.
+  - tag: client_implementation
+    evidence: • Partner with customers, integration teams, and solution architects to deliver successful implementations.
+  duties:
+  - action: build
+    object: ingestion, transformation, and enrichment pipelines
+    evidence: '- Design, develop, and maintain large-scale data ingestion, transformation, and enrichment pipelines.'
+  - action: operate
+    object: distributed data processing services
+    evidence: • Build and operate distributed data processing services using technologies such as Java, Python, Kafka, and related ecosystems.
+  - action: design
+    object: scalable data architectures
+    evidence: • Design scalable, resilient, and high-performance data architectures.
+  - action: develop
+    object: data models for analytics, search, graph, and operational workloads
+    evidence: • Develop and optimize data models for analytics, search, graph, and operational workloads.
+  - action: deploy
+    object: applications on Kubernetes environments
+    evidence: • Deploy and manage applications across Kubernetes-based environments.
+  - action: support
+    object: hybrid and on-premises cloud deployments
+    evidence: • Work with cloud-native services in AWS and/or GCP while supporting hybrid and on-premises deployments.
+  - action: deliver
+    object: customer implementations with integration teams and architects
+    evidence: • Partner with customers, integration teams, and solution architects to deliver successful implementations.
+  - action: monitor
+    object: platform performance, reliability, and scalability
+    evidence: • Monitor, troubleshoot, and optimize platform performance, reliability, and scalability.
+  - action: contribute
+    object: infrastructure automation and CI/CD processes
+    evidence: • Contribute to infrastructure automation, CI/CD processes, and platform engineering initiatives.
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong programming experience in Java and/or Python.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: • Build and operate distributed data processing services using technologies such as Java, Python, Kafka, and related ecosystems.
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong programming experience in Java and/or Python.
+      alternative_group: alt1
+    - context: responsibility
+      evidence: • Build and operate distributed data processing services using technologies such as Java, Python, Kafka, and related ecosystems.
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: • Build and operate distributed data processing services using technologies such as Java, Python, Kafka, and related ecosystems.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Hands-on experience with Kubernetes and containerized applications (Docker).
+      alternative_group: null
+    - context: preferred
+      evidence: "\uFEFF• Experience designing and operating multi-cluster Kubernetes environments."
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Hands-on experience with Kubernetes and containerized applications (Docker).
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Work with cloud-native services in AWS and/or GCP while supporting hybrid and on-premises deployments.
+      alternative_group: alt3
+    - context: required
+      evidence: • Experience working with AWS, GCP, or other public cloud platforms.
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Work with cloud-native services in AWS and/or GCP while supporting hybrid and on-premises deployments.
+      alternative_group: alt3
+    - context: required
+      evidence: • Experience working with AWS, GCP, or other public cloud platforms.
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: (AWS/GCP/Azure) and on-premises environments. The ideal candidate combines strong software engineering skills with infrastructure expertise, including
+      alternative_group: alt3
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Experience with SQL and NoSQL databases.
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience with SQL and NoSQL databases.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: • Contribute to infrastructure automation, CI/CD processes, and platform engineering initiatives.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: • Develop and optimize data models for analytics, search, graph, and operational workloads.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: • 5+ years of experience in Data Engineering, Software Engineering, or Platform Engineering.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11378210'
+  url: https://builtin.com/job/data-engineer/11378210
+  scraped_date: '2026-12-05'
+  raw_file: 11378210_Cognyte_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-25'
+  valid_through: '2026-10-25T18:45:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d8484ad889b3ca89d645a076f69d99ac8f134e7cceb3091634037b25bc420fb5
+  extracted_at: '2026-12-05T12:53:08Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

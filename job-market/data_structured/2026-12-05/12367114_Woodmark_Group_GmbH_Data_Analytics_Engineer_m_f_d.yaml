@@ -1,0 +1,145 @@
+company:
+  name: Woodmark Group GmbH
+  focus: Consulting firm for AI, data and analytics services
+position:
+  title: Data Analytics Engineer (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - '- DevOps is practiced throughout: As part of a DevOps team, you will independently develop data sources and data pipelines to ensure effective data provision'
+  - '- Visualizing requirements: Based on customer requirements, you will create and maintain analytical data models and dashboards to ensure they meet the latest'
+  family: data_delivery
+  support_activity: null
+  primary_output: Analytical data models, dashboards and data pipelines for client use cases
+  consumer: Clients and their business stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Implementing analytical data models, e.g., in Data Vault 2.0 using native SQL, dbt Core, or Python'
+  - tag: ingestion_and_integration
+    evidence: '- DevOps is practiced throughout: As part of a DevOps team, you will independently develop data sources and data pipelines to ensure effective data provision'
+  - tag: client_implementation
+    evidence: your clients to ensure professional expectation management and client satisfaction,
+  - tag: quality_and_reliability
+    evidence: '- Ensuring data integrity and quality: To ensure high-performance use of reports and dashboards, you will create modular data models that simultaneously ensure'
+  - tag: governance_and_security
+    evidence: '- Applying data protection and security policies and adhering to best practices in this area'
+  duties:
+  - action: build
+    object: analytical data models and dashboards
+    evidence: '- Visualizing requirements: Based on customer requirements, you will create and maintain analytical data models and dashboards to ensure they meet the latest'
+  - action: ensure
+    object: data integrity and quality in data models
+    evidence: '- Ensuring data integrity and quality: To ensure high-performance use of reports and dashboards, you will create modular data models that simultaneously ensure'
+  - action: develop
+    object: data sources and data pipelines
+    evidence: '- DevOps is practiced throughout: As part of a DevOps team, you will independently develop data sources and data pipelines to ensure effective data provision'
+  - action: apply
+    object: data protection and security policies
+    evidence: '- Applying data protection and security policies and adhering to best practices in this area'
+  - action: manage
+    object: client expectations
+    evidence: your clients to ensure professional expectation management and client satisfaction,
+  skills:
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Using data analysis tools such as Tableau, AWS QuickSight, KNIME, AWS Glue'
+      alternative_group: alt1
+  - name: AWS QuickSight
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Using data analysis tools such as Tableau, AWS QuickSight, KNIME, AWS Glue'
+      alternative_group: alt1
+  - name: KNIME
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Using data analysis tools such as Tableau, AWS QuickSight, KNIME, AWS Glue'
+      alternative_group: alt1
+  - name: AWS Glue
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Using data analysis tools such as Tableau, AWS QuickSight, KNIME, AWS Glue'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Using data analysis tools such as Tableau, AWS QuickSight, KNIME, AWS Glue'
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Implementing analytical data models, e.g., in Data Vault 2.0 using native SQL, dbt Core, or Python'
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Implementing analytical data models, e.g., in Data Vault 2.0 using native SQL, dbt Core, or Python'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Implementing analytical data models, e.g., in Data Vault 2.0 using native SQL, dbt Core, or Python'
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Implementing analytical data models, e.g., in Data Vault 2.0 using native SQL, dbt Core, or Python'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Working with different data structures (relational, JSON, XML) and their storage formats in layered models (3NF, Data Vault, Star Schema) and possesses an'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 'What you bring to the tableProject experience: You have at least two years of experience in developing data sources and pipelines, data modeling and analysis,'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12367114'
+  url: https://builtin.com/job/data-analytics-engineer-m-f-d/12367114
+  scraped_date: '2026-12-05'
+  raw_file: 12367114_Woodmark_Group_GmbH_Data_Analytics_Engineer_m_f_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T11:10:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  - Berlin, Berlin, DEU
+  - Manica, MOZ
+  - Grasbrunn, Bavaria, DEU
+  - Düsseldorf, North-Rhine-Westphalia, DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f60b4ae608fdd942dd666056b037c37293fa206f3b4760cefa6f2a73e0b5d216
+  extracted_at: '2026-12-05T13:14:33Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

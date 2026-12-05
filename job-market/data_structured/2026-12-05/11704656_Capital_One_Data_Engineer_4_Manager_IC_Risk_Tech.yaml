@@ -1,0 +1,268 @@
+company:
+  name: Capital One
+  focus: financial services company building risk management technology
+position:
+  title: Data Engineer 4 (Manager IC) Risk Tech
+  role_type: data_engineering
+  role_evidence:
+  - '- Independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers'
+  - '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - '- Collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of'
+  family: data_delivery
+  support_activity: null
+  primary_output: cloud data pipelines and platforms for risk management solutions
+  consumer: GRC team and internal risk partners
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- At least 2 years of experience in data pipeline design and development'
+  - tag: warehousing_and_lakehouse
+    evidence: including Databricks and Snowflake
+  - tag: streaming
+    evidence: '- 4+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  - tag: modeling_and_metrics
+    evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - tag: governance_and_security
+    evidence: '- Implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations'
+  - tag: quality_and_reliability
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - tag: ai_ml_data
+    evidence: products, working toward the common goal of transforming risk management with technology. We build data-driven tools that use machine learning to prevent risks
+  duties:
+  - action: design and build
+    object: scalable data pipelines and platforms
+    evidence: '- Design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under'
+  - action: deliver
+    object: cloud data solutions and applications
+    evidence: '- Independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers'
+  - action: architect
+    object: common data engineering design patterns
+    evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+  - action: implement
+    object: data security standards and access controls
+    evidence: '- Implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations'
+  - action: develop
+    object: technical solutions across agile teams
+    evidence: '- Collaborate with and across Agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies'
+  - action: mentor
+    object: members of the data community
+    evidence: communities, and mentoring other members of the data community
+  - action: communicate
+    object: technical concepts to stakeholders
+    evidence: '- Serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+    - context: responsibility
+      evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience with SQL'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+    - context: responsibility
+      evidence: '- Utilize programming languages such as Python and Spark, along with open-source relational and NoSQL databases, and cloud-based data warehousing platforms'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: including Databricks and Snowflake
+      alternative_group: null
+    - context: preferred
+      evidence: '- 4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt3
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt4
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt4
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt5
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt5
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt5
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt6
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt6
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt6
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 4 years of experience in application development (Internship experience does not apply)'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: distributed data
+    requirement: required
+    evidence: '- At least 2 years of experience in distributed data'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: SQL
+    requirement: required
+    evidence: '- At least 2 years of experience with SQL'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Python, Java, or Scala
+    requirement: required
+    evidence: '- At least 2 years of experience with one programming language (Python, Java, or Scala)'
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 2 years of experience in data pipeline design and development'
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 7
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: streaming data pipelines
+    requirement: preferred
+    evidence: '- 4+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics,'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11704656'
+  url: https://builtin.com/job/data-engineer-4-manager-ic-risk-tech/11704656
+  scraped_date: '2026-12-05'
+  raw_file: 11704656_Capital_One_Data_Engineer_4_Manager_IC_Risk_Tech.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T18:23:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - McLean, Virginia, USA
+  - Richmond, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 36d475c92811fe395b9ada4df1ee9ec8ce6da1752fafed1ea3ef218e6ce120d1
+  extracted_at: '2026-12-05T13:00:00Z'
+  attempts: 5
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

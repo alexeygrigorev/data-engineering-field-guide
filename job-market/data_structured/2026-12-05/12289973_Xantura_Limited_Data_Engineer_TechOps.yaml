@@ -1,0 +1,172 @@
+company:
+  name: Xantura Limited
+  focus: Data platform helping local authorities prevent social issues like homelessness
+position:
+  title: Data Engineer - TechOps
+  role_type: data_engineering_support
+  role_evidence:
+  - As a Data Engineer within Technical Operations (TechOps), you will help keep Xantura's live data services reliable, accurate and running effectively.
+  - This is a hands-on operational Data Engineering role. You will work with SQL Server, Azure Data Factory, data pipelines and client datasets to investigate
+  - issues, maintain data flows, resolve data quality problems and support the day-to-day operation of the OneView platform.
+  - '- Improve monitoring, logging and alerting so problems are caught early.'
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Reliable, accurate operation of live data services and pipelines
+  consumer: Platform, Engineering, QA, Customer Success and client users of the OneView platform
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Monitor and support Azure Data Factory pipelines, investigate failures and safely rerun processes.'
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain ETL/ELT processes for client data.'
+  - tag: migration
+    evidence: data processes and help improve and automate the way TechOps operates
+  duties:
+  - action: monitor
+    object: orchestration pipelines
+    evidence: '- Monitor and support Azure Data Factory pipelines, investigate failures and safely rerun processes.'
+  - action: maintain
+    object: ETL/ELT processes for client data
+    evidence: '- Build and maintain ETL/ELT processes for client data.'
+  - action: trace
+    object: data issues via SQL
+    evidence: '- Use SQL to trace data through each stage, find root causes and make controlled corrections.'
+  - action: resolve
+    object: data-quality issues and routine loads
+    evidence: '- Investigate data-quality issues and support routine data loads, validation and cohort generation.'
+  - action: resolve
+    object: support tickets and production issues
+    evidence: '- Resolve support tickets and production issues, working with Platform, Engineering, QA and Customer Success.'
+  - action: improve
+    object: monitoring, logging and alerting
+    evidence: '- Improve monitoring, logging and alerting so problems are caught early.'
+  - action: support
+    object: production releases with testing
+    evidence: '- Support production releases with validation and smoke testing.'
+  - action: automate
+    object: manual processes and runbooks
+    evidence: '- Automate manual processes with Python, SQL and Azure tooling, and keep runbooks up to date.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Use SQL to trace data through each stage, find root causes and make controlled corrections.'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Monitor and support Azure Data Factory pipelines, investigate failures and safely rerun processes.'
+      alternative_group: null
+    - context: required
+      evidence: • Experience with ETL/ELT, data pipelines and Azure Data Factory or a comparable orchestration platform.
+      alternative_group: alt1
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Strong SQL Server skills, including complex queries, joins, stored procedures, query troubleshooting and understanding database schemas and relationships.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Experience with ETL/ELT, data pipelines and Azure Data Factory or a comparable orchestration platform.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Experience with ETL/ELT, data pipelines and Azure Data Factory or a comparable orchestration platform.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Automate manual processes with Python, SQL and Azure tooling, and keep runbooks up to date.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Understanding of data quality, validation and reconciliation.
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Knowledge of Azure DevOps, Git, CI/CD pipelines or infrastructure as code.
+      alternative_group: alt2
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: • Knowledge of Azure DevOps, Git, CI/CD pipelines or infrastructure as code.
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: • Knowledge of Azure DevOps, Git, CI/CD pipelines or infrastructure as code.
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: • Experience working with APIs, JSON, Power BI or similar reporting tools.
+      alternative_group: alt3
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: • Experience working with APIs, JSON, Power BI or similar reporting tools.
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Automate manual processes with Python, SQL and Azure tooling, and keep runbooks up to date.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: • Around 3+ years of professional experience in Data Engineering, SQL development, data operations or a similar technical role.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12289973'
+  url: https://builtin.com/job/data-engineer-techops/12289973
+  scraped_date: '2026-12-05'
+  raw_file: 12289973_Xantura_Limited_Data_Engineer_TechOps.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T14:20:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7d7e1e72f5b840873cc8be28f4423bf662437951867211f5eb6617f2a4d8f03c
+  extracted_at: '2026-12-05T13:12:17Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

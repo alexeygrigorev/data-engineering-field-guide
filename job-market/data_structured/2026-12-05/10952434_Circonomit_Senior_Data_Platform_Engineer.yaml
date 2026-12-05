@@ -1,0 +1,140 @@
+company:
+  name: Circonomit
+  focus: Decision platform for industrial production planning
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'I need someone to take the data platform and own it end to end: decide what it needs, build it, keep it running.'
+  - Experience building, extending, and maintaining ETL pipelines across heterogeneous sources, including ERP exports, Excel, and CSV.
+  - Our models decide what gets produced when, on which machine, and at what stock level. Every one of them runs on the data you would own.
+  family: data_delivery
+  support_activity: null
+  primary_output: End-to-end data platform serving queryable multi-tenant production data
+  consumer: product UI, optimization solver, internal team, customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Experience building, extending, and maintaining ETL pipelines across heterogeneous sources, including ERP exports, Excel, and CSV.
+  - tag: modeling_and_metrics
+    evidence: Our data models and query paths have to serve both.
+  - tag: quality_and_reliability
+    evidence: each tenant's data reliably isolated
+  - tag: ai_assisted_coding
+    evidence: AI tooling budget
+  duties:
+  - action: own
+    object: the data platform end to end
+    evidence: 'I need someone to take the data platform and own it end to end: decide what it needs, build it, keep it running.'
+  - action: build
+    object: ETL pipelines from ERP, Excel and CSV sources
+    evidence: Experience building, extending, and maintaining ETL pipelines across heterogeneous sources, including ERP exports, Excel, and CSV.
+  - action: design
+    object: data models and query paths for UI and solver
+    evidence: Our data models and query paths have to serve both.
+  - action: optimize
+    object: PostgreSQL performance and multi-tenancy
+    evidence: 'Production PostgreSQL experience: multi-tenancy, migrations, and performance optimization.'
+  - action: maintain
+    object: CI/CD pipelines
+    evidence: Experience setting up and maintaining CI/CD pipelines for reliable production deployments.
+  - action: ensure
+    object: tenant data isolation
+    evidence: with each tenant's data reliably isolated
+  - action: operate
+    object: analytical query layer over millions of records
+    evidence: Users need to explore millions of records without the UI slowing down, even while an optimization model runs over the same underlying data.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python skills. TypeScript experience is a plus.
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: TypeScript experience is a plus.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep SQL knowledge and experience with analytical data processing
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Production PostgreSQL experience: multi-tenancy, migrations, and performance optimization.'
+      alternative_group: null
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: We use Parquet, Arrow, and DuckDB.
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: We use Parquet, Arrow, and DuckDB.
+      alternative_group: null
+  - name: Arrow
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: We use Parquet, Arrow, and DuckDB.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building, extending, and maintaining ETL pipelines across heterogeneous sources
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience setting up and maintaining CI/CD pipelines for reliable production deployments.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years working on production backend or data-intensive systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10952434'
+  url: https://builtin.com/job/senior-software-engineer-data/10952434
+  scraped_date: '2026-12-05'
+  raw_file: 10952434_Circonomit_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-01'
+  valid_through: '2026-10-01T13:17:28+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Cologne, Nordrhein-Westfalen, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2c64c0b6b753f8aef847862652ad8f831bc7bd7d0caab35f55d595145ec8b258
+  extracted_at: '2026-12-05T12:42:29Z'
+  attempts: 1

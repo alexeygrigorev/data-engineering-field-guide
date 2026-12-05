@@ -1,0 +1,195 @@
+company:
+  name: Castleton Tower Consulting, LLC
+  focus: Consulting for investment firms on data infrastructure modernization and AI readiness
+position:
+  title: Senior Consultant, Data Engineering & Analytics
+  role_type: data_engineering
+  role_evidence:
+  - Lead the design and implementation of scalable data platforms (data warehouses, data lakes) and end-to-end data pipelines
+  - You'll architect data warehouses, build production pipelines, and develop quantitative tools that directly support investment decisions.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data platforms, pipelines and analytical tools for investment clients
+  consumer: client investment teams
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: Lead the design and implementation of scalable data platforms (data warehouses, data lakes) and end-to-end data pipelines
+  - tag: ingestion_and_integration
+    evidence: end-to-end data pipelines
+  - tag: modeling_and_metrics
+    evidence: Deep understanding of data modeling and data warehousing principles
+  - tag: client_implementation
+    evidence: Collaborate with client investment teams to translate investment process requirements into robust, automated tools and data products
+  - tag: governance_and_security
+    evidence: Ensure efficient delivery and adherence to data governance and integrity standards
+  - tag: ai_ml_data
+    evidence: helping them modernize their data infrastructure and build AI-ready foundations.
+  duties:
+  - action: lead design and build
+    object: data platforms and pipelines
+    evidence: Lead the design and implementation of scalable data platforms (data warehouses, data lakes) and end-to-end data pipelines
+  - action: develop
+    object: production Python/Spark transformation code
+    evidence: Develop and optimize production-grade code (Python/Spark) for data transformation and financial analysis
+  - action: build
+    object: analytical applications and dashboards
+    evidence: Build customized analytical applications, dashboards, and quantitative investment tools
+  - action: ensure
+    object: governance and data integrity standards
+    evidence: Ensure efficient delivery and adherence to data governance and integrity standards
+  - action: translate
+    object: client investment requirements into tools
+    evidence: Collaborate with client investment teams to translate investment process requirements into robust, automated tools and data products
+  - action: provide
+    object: technical and project leadership
+    evidence: Provide technical and project leadership across engagements
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (Pandas, NumPy, Scikit-learn) and advanced SQL query optimization
+      alternative_group: null
+    - context: responsibility
+      evidence: Develop and optimize production-grade code (Python/Spark) for data transformation and financial analysis
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (Pandas, NumPy, Scikit-learn) and advanced SQL query optimization
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Develop and optimize production-grade code (Python/Spark) for data transformation and financial analysis
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with at least one major cloud platform (AWS, GCP, or Azure) and associated data services (Snowflake, Databricks)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with at least one major cloud platform (AWS, GCP, or Azure) and associated data services (Snowflake, Databricks)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with at least one major cloud platform (AWS, GCP, or Azure) and associated data services (Snowflake, Databricks)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with at least one major cloud platform (AWS, GCP, or Azure) and associated data services (Snowflake, Databricks)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: Work with best-in-class tools (Snowflake, Databricks, dbt, Dagster, cloud infrastructure, etc.)
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with at least one major cloud platform (AWS, GCP, or Azure) and associated data services (Snowflake, Databricks)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: Work with best-in-class tools (Snowflake, Databricks, dbt, Dagster, cloud infrastructure, etc.)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Work with best-in-class tools (Snowflake, Databricks, dbt, Dagster, cloud infrastructure, etc.)
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: Work with best-in-class tools (Snowflake, Databricks, dbt, Dagster, cloud infrastructure, etc.)
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with data pipeline orchestration tools (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data pipeline orchestration tools (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data pipeline orchestration tools (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Pandas
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (Pandas, NumPy, Scikit-learn) and advanced SQL query optimization
+      alternative_group: null
+  - name: NumPy
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (Pandas, NumPy, Scikit-learn) and advanced SQL query optimization
+      alternative_group: null
+  - name: Scikit-learn
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (Pandas, NumPy, Scikit-learn) and advanced SQL query optimization
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep understanding of data modeling and data warehousing principles
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Consultant, Data Engineering & Analytics
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 7+ years of hands-on experience in a technical or analytical role (Quant, Quant Dev, Data Scientist, or Data Engineer). Minimum of 5 years for highly exceptional candidates
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '8139775'
+  url: https://builtin.com/job/senior-consultant-data-engineering-analytics/8139775
+  scraped_date: '2026-12-05'
+  raw_file: 8139775_Castleton_Tower_Consulting_LLC_Senior_Consultant_Data_Engineering_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-01-08'
+  valid_through: '2026-02-07T12:51:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 355053e962899bad25fd8e1a8f9f434eae54699acf8b6486dbfddee68c561b13
+  extracted_at: '2026-12-05T12:17:13Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,121 @@
+company:
+  name: Intropic
+  focus: financial intelligence and data for investment decisions
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain performant PostgreSQL queries and datastores for financial data.
+  - Design, build, and maintain well-tested and production-ready Python HTTP APIs and pipelines.
+  - Aggregate data from 3rd party and internally sourced data into a lake of financial ownership information.
+  family: data_delivery
+  support_activity: null
+  primary_output: financial ownership data lake, pipelines and APIs serving clients and analysts
+  consumer: internal researchers and external clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Aggregate data from 3rd party and internally sourced data into a lake of financial ownership information.
+  - tag: modeling_and_metrics
+    evidence: Design, build, and maintain performant PostgreSQL queries and datastores for financial data.
+  - tag: operational_data_serving
+    evidence: Python HTTP APIs backing the web UI and programmatic consumption
+  - tag: quality_and_reliability
+    evidence: Experience ensuring data quality, integrity, and performance
+  duties:
+  - action: build
+    object: PostgreSQL queries and datastores for financial data
+    evidence: Design, build, and maintain performant PostgreSQL queries and datastores for financial data.
+  - action: build
+    object: Python HTTP APIs and pipelines
+    evidence: Design, build, and maintain well-tested and production-ready Python HTTP APIs and pipelines.
+  - action: own
+    object: features from conception to deployment
+    evidence: Use automated testing to build and own features from conception to deployment.
+  - action: aggregate
+    object: 3rd party and internal data into the lake
+    evidence: Aggregate data from 3rd party and internally sourced data into a lake of financial ownership information.
+  - action: collaborate
+    object: with team to convert researcher and client needs into features
+    evidence: You will collaborate with the team to understand Researcher and Client needs and convert them into working features.
+  - action: work
+    object: with clients to expand product features
+    evidence: Work directly with clients to expand product features with a focus on how our data can produce investment alpha.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL / data processing experience
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python HTTP, API development, automated testing and data pipeline design.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: The tech stack consists of our PostgreSQL data store
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with PostgreSQL query performance optimisation
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: incoming pipelines as AWS Stepfunctions / Lambdas
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience ensuring data quality, integrity, and performance
+      alternative_group: null
+  - name: Bloomberg
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with financial data sources (e.g., Bloomberg, Refinitiv)
+      alternative_group: alt1
+  - name: Refinitiv
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with financial data sources (e.g., Bloomberg, Refinitiv)
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10664013'
+  url: https://builtin.com/job/data-engineer-index-data-processing/10664013
+  scraped_date: '2026-12-05'
+  raw_file: 10664013_Intropic_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-13'
+  valid_through: '2026-09-12T16:38:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6ed933b8d58d4f6e2c59021ad8ba135b5b5389dc0b4fb7a429eb01bc3d171b5a
+  extracted_at: '2026-12-05T12:37:11Z'
+  attempts: 1

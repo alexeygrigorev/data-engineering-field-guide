@@ -1,0 +1,170 @@
+company:
+  name: Splice
+  focus: Creative platform offering sounds, samples, plugins, and AI tools for music creators
+position:
+  title: Data Engineer II (Remote US)
+  role_type: data_engineering
+  role_evidence:
+  - Build and maintain data models in SQLMesh, including incremental strategies, testing, and documentation
+  - Extend and maintain pipelines powering creator payouts and GAAP-compliant revenue reporting across Splice's product lines
+  - engineers here carry features from technical design through delivery, monitoring, and documentation
+  family: data_delivery
+  support_activity: null
+  primary_output: Warehouse pipelines and data models for payouts, revenue reporting, and analytics
+  consumer: finance teams, product analysts, and internal teams across Splice
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build and maintain data models in SQLMesh, including incremental strategies, testing, and documentation
+  - tag: warehousing_and_lakehouse
+    evidence: Improve query performance and reduce compute costs in BigQuery
+  - tag: quality_and_reliability
+    evidence: Participate in on-call rotation; triage and resolve incidents including ETL failures, data unavailability, and core metric breakage
+  - tag: ingestion_and_integration
+    evidence: Contribute to ingestion platform work and product analytics infrastructure
+  - tag: ai_ml_data
+    evidence: data reliability for customer-facing features like recommendations
+  duties:
+  - action: build
+    object: SQLMesh data models
+    evidence: Build and maintain data models in SQLMesh, including incremental strategies, testing, and documentation
+  - action: maintain
+    object: payout and revenue pipelines
+    evidence: Extend and maintain pipelines powering creator payouts and GAAP-compliant revenue reporting across Splice's product lines
+  - action: modernize
+    object: legacy pipeline jobs
+    evidence: Modernize legacy pipeline jobs in Python and SQLMesh, reducing technical debt over time
+  - action: resolve
+    object: ETL incidents on-call
+    evidence: Participate in on-call rotation; triage and resolve incidents including ETL failures, data unavailability, and core metric breakage
+  - action: improve
+    object: platform observability
+    evidence: Improve observability across the platform so failures are caught early and resolved quickly
+  - action: optimize
+    object: BigQuery query performance and costs
+    evidence: Improve query performance and reduce compute costs in BigQuery
+  - action: build
+    object: pipeline support for new revenue streams
+    evidence: Build pipeline support for new revenue streams as Splice launches them
+  - action: contribute
+    object: ingestion platform and analytics infrastructure
+    evidence: Contribute to ingestion platform work and product analytics infrastructure
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in SQL — window functions, CTEs, query optimization, execution plan analysis
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python for pipeline logic, data transformation, and testing (maintainable code, not just scripts)
+      alternative_group: null
+    - context: team_stack
+      evidence: Our stack; BigQuery, SQLMesh, Python, Dagster- is distinct from Splice's web engineering stack
+      alternative_group: null
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: Our stack; BigQuery, SQLMesh, Python, Dagster- is distinct from Splice's web engineering stack
+      alternative_group: null
+    - context: responsibility
+      evidence: Build and maintain data models in SQLMesh, including incremental strategies, testing, and documentation
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with a modern transformation framework — SQLMesh, dbt, or equivalent
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with a cloud data warehouse (we use BigQuery); understands partitioning, clustering, and cost management
+      alternative_group: null
+    - context: team_stack
+      evidence: Our stack; BigQuery, SQLMesh, Python, Dagster- is distinct from Splice's web engineering stack
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with at least one workflow orchestrator (Dagster, Airflow, Prefect, or equivalent)
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Our stack; BigQuery, SQLMesh, Python, Dagster- is distinct from Splice's web engineering stack
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with at least one workflow orchestrator (Dagster, Airflow, Prefect, or equivalent)
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with at least one workflow orchestrator (Dagster, Airflow, Prefect, or equivalent)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: triage and resolve incidents including ETL failures
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Demonstrated ability to build observable, reliable data systems — alerting, dashboards, and data quality checks
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Improve observability across the platform so failures are caught early and resolved quickly
+      alternative_group: null
+  seniority:
+    level: mid
+    evidence: This is a mid-level, high-ownership role
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of hands-on data engineering experience in a production environment
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10693597'
+  url: https://builtin.com/job/data-engineer-ii-remote-us/10693597
+  scraped_date: '2026-12-05'
+  raw_file: 10693597_Splice_Data_Engineer_II_Remote_US.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-15'
+  valid_through: '2026-09-14T01:22:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 706ef2bbab3d28ebf666a49ccafac4b5d7bcfca8a159b9a7f31a5bcb7c9d46ff
+  extracted_at: '2026-12-05T12:37:43Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

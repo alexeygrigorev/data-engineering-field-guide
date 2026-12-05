@@ -1,0 +1,138 @@
+company:
+  name: Procter & Gamble
+  focus: consumer goods brands
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Architect, build, and maintain scalable data pipelines. This includes integrating with existing data sources and applying software engineering practices to'
+  - '- Develop and maintain robust, automated data pipelines that feed real-time and batch data to AI agents for reasoning and tool use, ensuring data quality and'
+  - '- Architect and build intelligent production solutions to identified opportunities utilising the optimal data engineering tool-set; with a focus on Agentic AI.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and AI-agent solutions for business teams
+  consumer: business stakeholders and business units
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Architect, build, and maintain scalable data pipelines. This includes integrating with existing data sources and applying software engineering practices to'
+  - tag: ai_ml_data
+    evidence: '- Develop and maintain robust, automated data pipelines that feed real-time and batch data to AI agents for reasoning and tool use, ensuring data quality and'
+  - tag: quality_and_reliability
+    evidence: ensure data reliability, security and quality.
+  - tag: ai_assisted_coding
+    evidence: '- Demonstrable experience/understanding of Large Language Models (LLMs) and ideally familiarity with agentic frameworks and libraries'
+  duties:
+  - action: build
+    object: scalable data pipelines
+    evidence: '- Architect, build, and maintain scalable data pipelines. This includes integrating with existing data sources and applying software engineering practices to'
+  - action: develop
+    object: automated pipelines feeding AI agents
+    evidence: '- Develop and maintain robust, automated data pipelines that feed real-time and batch data to AI agents for reasoning and tool use, ensuring data quality and'
+  - action: prototype
+    object: AI-based proof of concepts
+    evidence: '- Lead the conceptualization and rapid prototyping of AI-based proof of concepts; demonstrate value, fail fast.'
+  - action: deploy
+    object: AI agents as microservices
+    evidence: '- Package and deploy AI agents as scalable and secure microservices using containers (Docker) and API frameworks (e.g., FastAPI, Flask), ensuring they can be'
+  - action: manage
+    object: CI/CD pipelines
+    evidence: '- Implement and manage CI/CD pipelines using tools like GitHub Actions to automate the testing, containerization, and deployment of AI agents, data pipelines,'
+  - action: implement
+    object: monitoring and alerts for agents
+    evidence: '- Implement comprehensive monitoring to track agent performance, decision accuracy, tool usage, and resource consumption, creating automated alerts and'
+  - action: collaborate
+    object: cloud environment provisioning
+    evidence: '- Collaborate with Cloud/Infrastructure teams to provision and configure the necessary environments development, including cloud resources, container'
+  - action: integrate
+    object: agent capabilities into business workflows
+    evidence: '- Work directly with business units to integrate agent-driven capabilities into their workflows and applications, helping to measure and communicate the'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Experience with SQL for complex data querying and manipulation.'
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of CI/CD automation, specifically using GitHub Actions, to build, test, and deploy code and infrastructure.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with containerization (Docker) and deploying applications as APIs using frameworks like FastAPI or Flask.'
+      alternative_group: null
+  - name: FastAPI
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with containerization (Docker) and deploying applications as APIs using frameworks like FastAPI or Flask.'
+      alternative_group: alt1
+  - name: Flask
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience with containerization (Docker) and deploying applications as APIs using frameworks like FastAPI or Flask.'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Azure'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of CI/CD automation, specifically using GitHub Actions, to build, test, and deploy code and infrastructure.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: ensure data reliability, security and quality.
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: Entry Level
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- You have a Bachelor''s or Master''s degree in a quantitative field such as Computer Science, Engineering, Maths, Statistics, Operations Research or Analytics.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12238495'
+  url: https://builtin.com/job/data-engineer/12238495
+  scraped_date: '2026-12-05'
+  raw_file: 12238495_Procter_Gamble_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:19:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Elmbridge, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 965bd2d1b9f6a6d9299eb9040fe0079e4ab8d324ecc88f210aae0256b4f978e1
+  extracted_at: '2026-12-05T13:10:25Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

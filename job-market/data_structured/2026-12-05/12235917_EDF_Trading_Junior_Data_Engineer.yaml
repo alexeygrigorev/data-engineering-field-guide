@@ -1,0 +1,209 @@
+company:
+  name: EDF Trading
+  focus: Energy trading across power, gas, LNG, LPG, oil and environmental products
+position:
+  title: Junior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - analyse it. This includes market data ingestion and cataloguing, real-time data processing and data governance. The role will focus on building and maintaining
+  - '- Develop and maintain data ingestion and transformation workflows and supporting data platform solutions, using established technologies and standards (e.g.,'
+  - '- Support the implementation of a modern data platform by collaborating with the broader Data team and contributing to the development of a data lakehouse'
+  - '- Collaborate with analytics and business teams to understand data requirements and support data modelling activities.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data lakehouse platform and ingestion/transformation pipelines
+  consumer: analytics and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop and maintain data ingestion and transformation workflows and supporting data platform solutions, using established technologies and standards (e.g.,'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Support the implementation of a modern data platform by collaborating with the broader Data team and contributing to the development of a data lakehouse'
+  - tag: quality_and_reliability
+    evidence: '- Contribute to data quality efforts by implementing validation checks, schema enforcement, and basic error handling within pipelines.'
+  - tag: governance_and_security
+    evidence: '- Follow established governance and security standards, including access control and data handling best practices.'
+  - tag: modeling_and_metrics
+    evidence: '- Collaborate with analytics and business teams to understand data requirements and support data modelling activities.'
+  duties:
+  - action: contribute to
+    object: data lakehouse platform
+    evidence: '- Support the implementation of a modern data platform by collaborating with the broader Data team and contributing to the development of a data lakehouse'
+  - action: develop and maintain
+    object: ingestion and transformation workflows
+    evidence: '- Develop and maintain data ingestion and transformation workflows and supporting data platform solutions, using established technologies and standards (e.g.,'
+  - action: implement
+    object: data validation and quality checks
+    evidence: '- Contribute to data quality efforts by implementing validation checks, schema enforcement, and basic error handling within pipelines.'
+  - action: support
+    object: data modelling with business teams
+    evidence: '- Collaborate with analytics and business teams to understand data requirements and support data modelling activities.'
+  - action: follow
+    object: governance and security standards
+    evidence: '- Follow established governance and security standards, including access control and data handling best practices.'
+  - action: troubleshoot
+    object: data issues and platform monitoring
+    evidence: '- Work with senior engineers to troubleshoot data issues and support platform monitoring and maintenance.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- SQL Skills: Working knowledge of SQL for querying and manipulating data.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Programming: Beginner to intermediate experience with Python, SQL, or similar languages used in data processing.'
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Foundational Data Concepts: Basic understanding of data engineering concepts such as ETL/ELT pipelines, data modelling, and data storage formats.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Foundational Data Concepts: Basic understanding of data engineering concepts such as ETL/ELT pipelines, data modelling, and data storage formats.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Foundational Data Concepts: Basic understanding of data engineering concepts such as ETL/ELT pipelines, data modelling, and data storage formats.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Data Processing Tools: Exposure to tools such as Apache Spark, dbt, or similar (academic or project experience acceptable).'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Processing Tools: Exposure to tools such as Apache Spark, dbt, or similar (academic or project experience acceptable).'
+      alternative_group: alt2
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Version Control: Familiarity with Git and basic collaborative development workflows.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud & Storage Concepts: Basic understanding of cloud platforms (e.g., Azure, AWS, GCP) and object storage concepts.'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud & Storage Concepts: Basic understanding of cloud platforms (e.g., Azure, AWS, GCP) and object storage concepts.'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Cloud & Storage Concepts: Basic understanding of cloud platforms (e.g., Azure, AWS, GCP) and object storage concepts.'
+      alternative_group: alt3
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Parquet, Apache Iceberg, Delta lake), while ensuring appropriate logging, monitoring and data lineage are in place.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Parquet, Apache Iceberg, Delta lake), while ensuring appropriate logging, monitoring and data lineage are in place.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Parquet, Apache Iceberg, Delta lake), while ensuring appropriate logging, monitoring and data lineage are in place.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with orchestration tools such as Airflow or Dagster.'
+      alternative_group: alt4
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with orchestration tools such as Airflow or Dagster.'
+      alternative_group: alt4
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with vendor platforms such as Databricks or Microsoft Fabric would be a big advantage.'
+      alternative_group: alt5
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with vendor platforms such as Databricks or Microsoft Fabric would be a big advantage.'
+      alternative_group: alt5
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Understanding of streaming concepts (e.g., Kafka) is a plus.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Basic knowledge of data governance, quality, and security principles.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Parquet, Apache Iceberg, Delta lake), while ensuring appropriate logging, monitoring and data lineage are in place.
+      alternative_group: null
+  seniority:
+    level: junior
+    evidence: Junior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12235917'
+  url: https://builtin.com/job/junior-data-engineer/12235917
+  scraped_date: '2026-12-05'
+  raw_file: 12235917_EDF_Trading_Junior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:10:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 62f67bc2383c1ca63685ce23afeae105d010eaa3efd1617f54dfb1499fecb73a
+  extracted_at: '2026-12-05T13:10:48Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  - duplicate skill entry 'SQL' merged
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

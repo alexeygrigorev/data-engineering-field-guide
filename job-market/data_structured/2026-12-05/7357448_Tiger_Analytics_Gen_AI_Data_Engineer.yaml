@@ -1,0 +1,242 @@
+company:
+  name: Tiger Analytics
+  focus: Advanced analytics and AI consulting for enterprise clients
+position:
+  title: Gen AI Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Strong experience in building robust data pipelines for document ingestion, indexing, and retrieval to support scalable RAG solutions.
+  - Proven track record of architecting data platforms capable of processing petabytes of data and supporting real-time and batch ingestion processes.
+  - Proficient in infrastructure and architecture for optimal extraction, transformation, and loading of data from various data sources.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines and platforms feeding RAG and analytics systems
+  consumer: analytics teams and RAG/GenAI applications
+  tags:
+  - tag: ingestion_and_integration
+    evidence: 'Batch/Realtime Pipelines: Experience in building and deploying various pipelines.'
+  - tag: warehousing_and_lakehouse
+    evidence: with deep expertise in designing and building distributed data systems and large-scale data warehouses.
+  - tag: ai_ml_data
+    evidence: building robust data pipelines for document ingestion, indexing, and retrieval to support scalable RAG solutions
+  - tag: quality_and_reliability
+    evidence: Proven ability to monitor system performance, reliability, and security, and optimize them as needed.
+  - tag: governance_and_security
+    evidence: In-depth understanding of security best practices in cloud environments.
+  - tag: streaming
+    evidence: supporting real-time and batch ingestion processes
+  duties:
+  - action: build
+    object: data pipelines for ingestion and retrieval
+    evidence: Strong experience in building robust data pipelines for document ingestion, indexing, and retrieval to support scalable RAG solutions.
+  - action: architect
+    object: large-scale data platforms
+    evidence: Proven track record of architecting data platforms capable of processing petabytes of data and supporting real-time and batch ingestion processes.
+  - action: curate
+    object: data from traditional and non-traditional sources
+    evidence: Hands-on experience in curating and collecting data from a variety of traditional and non-traditional sources.
+  - action: integrate
+    object: external databases, APIs and knowledge graphs
+    evidence: Experience in integrating external databases, APIs, and knowledge graphs into RAG systems to improve contextualization and response generation.
+  - action: evaluate
+    object: RAG workflow experiments
+    evidence: Conduct experiments to evaluate the effectiveness of RAG workflows, analyze results, and iterate to achieve optimal performance.
+  - action: develop
+    object: data persistence and retrieval methods
+    evidence: Ability to develop and maintain multiple forms of data persistence and retrieval methods (RDMBS, Vector Databases, buckets, graph databases, knowledge graphs, etc.).
+  - action: monitor
+    object: system performance and reliability
+    evidence: Proven ability to monitor system performance, reliability, and security, and optimize them as needed.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Programming Languages: Proficiency in Python, SQL, and PySpark.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Programming Languages: Proficiency in Python, SQL, and PySpark.'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Programming Languages: Proficiency in Python, SQL, and PySpark.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehousing: Experience with Snowflake, NOSQL and Neo4j.'
+      alternative_group: null
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Data Warehousing: Experience with Snowflake, NOSQL and Neo4j.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Data Pipelines: Proficiency with Apache Airflow.'
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Airflow DAGs, AutoSys, and CronJobs.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with AWS (S3, RDS, Lambda, AWS batch, SageMaker processing Job, CloudFormation, etc.) or GCP
+      alternative_group: alt1
+    - context: preferred
+      evidence: 'Cloud Technologies: Experience with AWS, especially SageMaker, Lambda, OpenSearch.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with AWS (S3, RDS, Lambda, AWS batch, SageMaker processing Job, CloudFormation, etc.) or GCP
+      alternative_group: alt1
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Familiarity with AWS (S3, RDS, Lambda, AWS batch, SageMaker processing Job, CloudFormation, etc.)
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: GCP (Vertex AI RAG, Data pipeline, Bigquery, GKE)
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Operating Systems: Experience with Linux.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Version Control: Experience with GitHub.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Engineering Practices: Skills in testing, deployment automation, DevOps/SysOps.'
+      alternative_group: null
+    - context: preferred
+      evidence: 'CI/CD: Expertise in continuous integration and deployment using Jenkins and GitHub Actions.'
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Big Data Technologies: Experience with Hadoop and Spark.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Big Data Technologies: Experience with Hadoop and Spark.'
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: 'Data Visualization: Proficiency with Streamlit and dashboards.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 'APIs: Experience in building and maintaining internal APIs.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Infrastructure as Code: Advanced skills in Terraform and CloudFormation.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containerization: Knowledge of Docker and Kubernetes.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containerization: Knowledge of Docker and Kubernetes.'
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Cloud Technologies: Experience with AWS, especially SageMaker, Lambda, OpenSearch.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience in building ontologies in the knowledge retrieval space, schema-level constructs (including higher-level classes, punning, property inheritance)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Proficient in infrastructure and architecture for optimal extraction, transformation, and loading of data from various data sources.
+      alternative_group: null
+  - name: Vector Databases
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Vector Databases: Proficiency in managing vector databases.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of experience in data engineering, platform engineering, or related fields
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '7357448'
+  url: https://builtin.com/job/gen-ai-data-engineer/7357448
+  scraped_date: '2026-12-05'
+  raw_file: 7357448_Tiger_Analytics_Gen_AI_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-14'
+  valid_through: '2026-09-13T00:11:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 777a773a9a6727a377cecdb7d97741178598b9a32012455b56b91b6b36b77e72
+  extracted_at: '2026-12-05T12:16:39Z'
+  attempts: 2

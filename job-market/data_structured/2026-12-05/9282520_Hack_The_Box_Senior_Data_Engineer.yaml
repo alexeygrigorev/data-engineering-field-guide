@@ -1,0 +1,282 @@
+company:
+  name: Hack The Box
+  focus: Cybersecurity training and performance platform serving individuals and organizations
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will own and evolve our data pipelines on GCP — building new ones, hardening existing ones, improving data quality, and making clean, trustworthy data available across the organisation.
+  - Your day-to-day will include designing ELT/ETL processes on BigQuery and ClickHouse, building real-time pipelines on Pub/Sub and Kafka with Dataflow
+  family: data_delivery
+  support_activity: null
+  primary_output: Streaming and batch data pipelines and data models powering analytics and ML
+  consumer: analytics teams, ML/AI engineers, stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You'll consume and build REST APIs, integrate with third-party SaaS sources
+  - tag: streaming
+    evidence: Design and build batch and streaming pipelines on Dataflow, Pub/Sub, and Kafka feeding BigQuery, Bigtable, and ClickHouse
+  - tag: warehousing_and_lakehouse
+    evidence: designing ELT/ETL processes on BigQuery and ClickHouse
+  - tag: modeling_and_metrics
+    evidence: Model data for analytics and for ML — including feature pipelines that serve both training and low-latency online inference
+  - tag: quality_and_reliability
+    evidence: Continuously improve data quality, reliability, observability, and cost efficiency
+  - tag: ai_ml_data
+    evidence: Partner with ML engineers on feature stores, drift monitoring, and retraining workflows
+  - tag: migration
+    evidence: Help drive the migration off Snowflake onto our GCP-native stack
+  duties:
+  - action: build
+    object: batch and streaming pipelines
+    evidence: Design and build batch and streaming pipelines on Dataflow, Pub/Sub, and Kafka feeding BigQuery, Bigtable, and ClickHouse
+  - action: drive
+    object: Snowflake migration
+    evidence: Help drive the migration off Snowflake onto our GCP-native stack — and retire shadow pipelines along the way
+  - action: own
+    object: Airflow orchestration layer
+    evidence: Own the orchestration layer in Airflow, including SLAs, retries, and data quality gates
+  - action: model
+    object: analytics and ML data
+    evidence: Model data for analytics and for ML — including feature pipelines that serve both training and low-latency online inference
+  - action: partner
+    object: ML feature workflows
+    evidence: Partner with ML engineers on feature stores, drift monitoring, and retraining workflows
+  - action: translate
+    object: stakeholder requirements
+    evidence: Capture requirements from stakeholders and translate them into pragmatic, well-scoped data products
+  - action: improve
+    object: data quality and observability
+    evidence: Continuously improve data quality, reliability, observability, and cost efficiency
+  - action: integrate
+    object: new data sources
+    evidence: Identify new data sources worth acquiring and integrate them cleanly
+  skills:
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience with GCP data services — BigQuery is a must
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with GCP data services — BigQuery is a must
+      alternative_group: null
+  - name: Bigtable
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Pub/Sub, Dataflow, Bigtable, Cloud Composer are strong pluses
+      alternative_group: null
+  - name: Cloud Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: 'Cloud & warehouse: GCP, BigQuery, Bigtable, Cloud Storage'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Pub/Sub, Dataflow, Bigtable, Cloud Composer are strong pluses
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: building real-time pipelines on Pub/Sub and Kafka with Dataflow
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience with streaming pipelines on Dataflow/Beam, Flink, or Spark Structured Streaming
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience with streaming pipelines on Dataflow/Beam, Flink, or Spark Structured Streaming
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience with streaming pipelines on Dataflow/Beam, Flink, or Spark Structured Streaming
+      alternative_group: alt1
+  - name: Dataflow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Production experience with streaming pipelines on Dataflow/Beam, Flink, or Spark Structured Streaming
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with ClickHouse or another columnar OLAP engine in production
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration experience with Airflow (or Prefect/Dagster)
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration experience with Airflow (or Prefect/Dagster)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration experience with Airflow (or Prefect/Dagster)
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Comfortable with dbt or equivalent transformation frameworks
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid SQL and strong Python — you write production-quality code, not just notebooks
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Solid SQL and strong Python — you write production-quality code, not just notebooks
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong data modelling and warehouse architecture skills (dimensional modelling, event-driven, lakehouse patterns)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience migrating off legacy warehouses (Snowflake, Redshift, Synapse) onto cloud-native stacks is a plus
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience migrating off legacy warehouses (Snowflake, Redshift, Synapse) onto cloud-native stacks is a plus
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Docker & Kubernetes experience
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Docker & Kubernetes experience
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: CI/CD mindset, infrastructure-as-code sensibility, and a bias for simple, observable systems
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 'Bonus: CDC tooling (Datastream, Debezium), Vertex AI / Feature Store'
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: 'Bonus: CDC tooling (Datastream, Debezium), Vertex AI / Feature Store'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: You'll consume and build REST APIs, integrate with third-party SaaS sources
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Modelling & quality: dbt, data quality gates'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Your day-to-day will include designing ELT/ETL processes on BigQuery and ClickHouse
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Your day-to-day will include designing ELT/ETL processes on BigQuery and ClickHouse
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Continuously improve data quality, reliability, observability, and cost efficiency
+      alternative_group: null
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Containers & CI/CD: Docker, Kubernetes, GitHub Actions / equivalent'
+      alternative_group: null
+  - name: Cloud Composer
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Pub/Sub, Dataflow, Bigtable, Cloud Composer are strong pluses
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9282520'
+  url: https://builtin.com/job/senior-data-engineer/9282520
+  scraped_date: '2026-12-05'
+  raw_file: 9282520_Hack_The_Box_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-18'
+  valid_through: '2026-09-17T00:10:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Palaio Faliro, Attica, GRC
+  - Warsaw, Masovian, POL
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ea43ce286b6ff72b59cef6c196929b5a3c74c502cfc3e3f06271762202914dd4
+  extracted_at: '2026-12-05T12:21:30Z'
+  attempts: 1

@@ -1,0 +1,195 @@
+company:
+  name: Nebius
+  focus: Full-stack AI cloud infrastructure provider
+position:
+  title: Senior Software Engineer (Data Platform, C++)
+  role_type: data_engineering
+  role_evidence:
+  - Design and implement new functionality in YTsaurus core (C++) with production reliability in mind.
+  - 'Build and evolve platform-level capabilities: platform architecture and operating model—multi-cluster growth, shared primitives'
+  - the team building and operating Nebius Data Platform — a distributed storage and a processing platform
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Core features and platform capabilities for a distributed data platform
+  consumer: internal teams building pipelines, analytics and ML workloads
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: MapReduce, YQL for SQL-like data processing, and SPYT (Spark over YTsaurus) for modern data engineering.
+  - tag: self_service_platform
+    evidence: 'Improve end-to-end platform experience for internal (and external-facing) users: APIs, guardrails, debugging workflows, and automation.'
+  - tag: operational_data_serving
+    evidence: 'Dynamic Tables: low-latency NoSQL KV with distributed ACID transactions for OLTP-style workloads and feature stores.'
+  - tag: quality_and_reliability
+    evidence: 'Own production quality: incident response / on-call rotation, root cause analysis, and turning learnings into durable fixes.'
+  - tag: governance_and_security
+    evidence: Design and ship complete, trustworthy audit trails for data changes (who/what/when)
+  - tag: streaming
+    evidence: instead of running separate HDFS/Kafka/HBase-style systems, we provide storage, compute, and analytics capabilities inside one platform.
+  - tag: ai_ml_data
+    evidence: large-scale ML/LLM training datasets and compute.
+  - tag: migration
+    evidence: Roll out sharded YTsaurus masters (incl. Kubernetes operator support) and build automatic balancing of metadata across master cells
+  duties:
+  - action: design
+    object: YTsaurus core functionality in C++
+    evidence: Design and implement new functionality in YTsaurus core (C++) with production reliability in mind.
+  - action: build
+    object: platform-level capabilities and architecture
+    evidence: 'Build and evolve platform-level capabilities: platform architecture and operating model—multi-cluster growth, shared primitives'
+  - action: improve
+    object: platform developer experience
+    evidence: 'Improve end-to-end platform experience for internal (and external-facing) users: APIs, guardrails, debugging workflows, and automation.'
+  - action: own
+    object: production quality and on-call
+    evidence: 'Own production quality: incident response / on-call rotation, root cause analysis, and turning learnings into durable fixes.'
+  - action: roll out
+    object: sharded YTsaurus masters
+    evidence: Roll out sharded YTsaurus masters (incl. Kubernetes operator support) and build automatic balancing of metadata across master cells
+  - action: optimize
+    object: CHYT interactive SQL performance
+    evidence: Make CHYT interactive SQL faster and more predictable at high load via performance work like data-skipping / min-max-style indexes
+  - action: harden
+    object: Parquet-on-S3 workloads
+    evidence: Scale and harden Parquet-on-S3 for native YTsaurus workloads by tackling replication/movement
+  - action: ship
+    object: audit trails for data changes
+    evidence: Design and ship complete, trustworthy audit trails for data changes (who/what/when) across heterogeneous storage and compute paths.
+  skills:
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong C++ skills (you’ll write core code).
+      alternative_group: null
+    - context: responsibility
+      evidence: Design and implement new functionality in YTsaurus core (C++) with production reliability in mind.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python and/or Go
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Services & tooling: Go and Python (microservices, utilities, integration tests)'
+      alternative_group: alt2
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working knowledge of Python and/or Go
+      alternative_group: alt1
+    - context: team_stack
+      evidence: 'Services & tooling: Go and Python (microservices, utilities, integration tests)'
+      alternative_group: alt2
+  - name: YTsaurus
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design and implement new functionality in YTsaurus core (C++) with production reliability in mind.
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with Big Data systems (YTsaurus/Hadoop/Spark/ClickHouse/Kafka-like ecosystems).
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Roll out sharded YTsaurus masters (incl. Kubernetes operator support)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Scale and harden Parquet-on-S3 for native YTsaurus workloads
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Scale and harden Parquet-on-S3 for native YTsaurus workloads
+      alternative_group: null
+  - name: Distributed Systems
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience developing and/or operating high-load, distributed services.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: ability to use SSH, read logs/metrics/traces, and debug distributed systems behavior.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: 'Orchestracto: workflow orchestration deeply integrated with the platform (Airflow-like, but platform-native).'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer (Data Platform, C++)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of software engineering experience.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '8549077'
+  url: https://builtin.com/job/senior-software-engineer-data-platform-c/8549077
+  scraped_date: '2026-12-05'
+  raw_file: 8549077_Nebius_Senior_Software_Engineer_Data_Platform_C.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Amsterdam, Noord-Holland, NLD
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 68d8b94179ed6e21ce10df3e4ce6c0a4463491e68d374decb503af22b8d76799
+  extracted_at: '2026-12-05T12:19:10Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

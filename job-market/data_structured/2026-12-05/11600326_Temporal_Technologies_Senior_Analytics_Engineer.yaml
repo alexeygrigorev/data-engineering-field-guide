@@ -1,0 +1,180 @@
+company:
+  name: Temporal Technologies
+  focus: Workflow orchestration platform for developers
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Analytics Engineer will help build the reusable analytical models, tools, and systems to power decisions across Temporal. This role reports to the
+  - enable both people and agents to reliably answer their analytical questions. You will architect and implement the data layer that sits between our landed source
+  - Build and maintain reusable analytical data products across Temporal's business domains.
+  - Design and maintain core parts of the Omni semantic layer and certified Topics, with clear definitions for measures, dimensions, joins, and time handling.
+  family: data_delivery
+  support_activity: null
+  primary_output: Reusable analytical data products, semantic models, and data marts
+  consumer: Business teams across the company, analysts, data science, AI agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define canonical entities, shared dimensions, purpose-built marts, metric components, explicit grains, keys, lineage, and history behavior.
+  - tag: warehousing_and_lakehouse
+    evidence: Working proficiency in Python to build and maintain jobs that create and alter tables in the data lake.
+  - tag: self_service_platform
+    evidence: Help qualified contributors outside Data Engineering and Analytics create tables, models, notebooks, and workbooks through controlled sandboxes, templates,
+  - tag: governance_and_security
+    evidence: Topic creation, and enablement. Along with helping to align our business logic across marts and dashboards, you will create clear technical governance and
+  - tag: quality_and_reliability
+    evidence: Establish and improve standards for modeling, metric implementation, documentation, and change management. Build automated checks for freshness, completeness,
+  - tag: ai_ml_data
+    evidence: Partner with Data Science and Applied AI on feature tables, prediction outputs, model consumption, and monitoring.
+  duties:
+  - action: build
+    object: reusable analytical data products
+    evidence: Build and maintain reusable analytical data products across Temporal's business domains.
+  - action: define
+    object: canonical entities, dimensions and marts
+    evidence: Define canonical entities, shared dimensions, purpose-built marts, metric components, explicit grains, keys, lineage, and history behavior.
+  - action: maintain
+    object: semantic layer and certified Topics
+    evidence: Design and maintain core parts of the Omni semantic layer and certified Topics, with clear definitions for measures, dimensions, joins, and time handling.
+  - action: establish
+    object: modeling and metric standards
+    evidence: Establish and improve standards for modeling, metric implementation, documentation, and change management. Build automated checks for freshness, completeness,
+  - action: build
+    object: automated data quality checks
+    evidence: Establish and improve standards for modeling, metric implementation, documentation, and change management. Build automated checks for freshness, completeness,
+  - action: reduce
+    object: duplicated metric logic
+    evidence: Reduce duplicated or conflicting logic across source tables, marts, Omni workbooks, dashboards, notebooks, and analytical agents.
+  - action: partner
+    object: with platform team on reliability and cost
+    evidence: Partner with Data Platform and Trust on deployment, orchestration, observability, access controls, performance, cost, and production reliability.
+  - action: enable
+    object: self-service contributions from other teams
+    evidence: Help qualified contributors outside Data Engineering and Analytics create tables, models, notebooks, and workbooks through controlled sandboxes, templates,
+  - action: document
+    object: data product contracts and metadata
+    evidence: Make important data products understandable and usable for people and analytical agents through documented contracts, metadata, ownership, quality status, and
+  - action: contribute
+    object: to design and code reviews
+    evidence: Contribute to architecture decisions, design reviews, code reviews, and coaching while remaining hands on in SQL/code, modeling, testing, and documentation.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL experience, including the ability to reason about correctness, performance, and maintainability.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Working proficiency in Python to build and maintain jobs that create and alter tables in the data lake.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with data transformation frameworks such as DBT, SQLMesh, etc
+      alternative_group: alt1
+  - name: SQLMesh
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with data transformation frameworks such as DBT, SQLMesh, etc
+      alternative_group: alt1
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data mart design experience using modeling techniques such as dimensional and entity centric modeling.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of grain, keys, history, lineage, contracts, and quality controls.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of grain, keys, history, lineage, contracts, and quality controls.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Advanced knowledge of grain, keys, history, lineage, contracts, and quality controls.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Git, review, automated tests, CI/CD, and production ownership.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Git, review, automated tests, CI/CD, and production ownership.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: S3, Athena, Iceberg, Hive, or another open lakehouse architecture.
+      alternative_group: alt2
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: S3, Athena, Iceberg, Hive, or another open lakehouse architecture.
+      alternative_group: alt2
+  - name: Omni
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Omni Analytics, Looker, or a comparable semantic layer.
+      alternative_group: alt3
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Omni Analytics, Looker, or a comparable semantic layer.
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: The Senior Analytics Engineer will help build the reusable analytical models, tools, and systems to power decisions across Temporal. This role reports to the
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11600326'
+  url: https://builtin.com/job/senior-analytics-engineer/11600326
+  scraped_date: '2026-12-05'
+  raw_file: 11600326_Temporal_Technologies_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-09'
+  valid_through: '2026-11-08T19:02:31+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a3585355ac27908653c31328de0fea1addf1c6479882a2b3bbf4170b83ab8fa5
+  extracted_at: '2026-12-05T12:57:04Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

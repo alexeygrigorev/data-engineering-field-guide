@@ -1,0 +1,205 @@
+company:
+  name: Bridgeway Benefit Technologies
+  focus: Benefit technologies software provider
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Bridgeway is seeking a Data Engineer to build and maintain our data lakehouse infrastructure. This role involves working closely with analysts, engineers, and
+  - '- Build, implement, and operate ELT pipelines, including workflow orchestration, scheduling, and monitoring, to ensure reliable and scalable execution.'
+  - '- Develop and maintain components of a scalable lakehouse architecture, including a medallion (bronze/silver/gold) data model optimized for analytics and AI/ML'
+  family: data_delivery
+  support_activity: null
+  primary_output: Lakehouse data pipelines and medallion data models for analytics and AI/ML
+  consumer: analysts, engineers, and business stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Develop and maintain components of a scalable lakehouse architecture, including a medallion (bronze/silver/gold) data model optimized for analytics and AI/ML'
+  - tag: ingestion_and_integration
+    evidence: '- Build, implement, and operate ELT pipelines, including workflow orchestration, scheduling, and monitoring, to ensure reliable and scalable execution.'
+  - tag: quality_and_reliability
+    evidence: '- Apply established data quality, testing, and observability practices, and proactively monitor and resolve data and automation issues to ensure platform'
+  - tag: governance_and_security
+    evidence: '- Implement data security and compliance controls, including role-based access controls for security, encryption, masking, and governance best practices to'
+  - tag: ai_ml_data
+    evidence: '- Support AI/ML use cases through well-structured data models, feature availability, and platform integrations using tools such as AI Search, Foundation Model'
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain components of a scalable lakehouse architecture, including a medallion (bronze/silver/gold) data model optimized for analytics and AI/ML'
+  - tag: ai_assisted_coding
+    evidence: '- Experience using generative AI tools such as Claude and Copilot to improve productivity and deliver high-quality outcomes'
+  duties:
+  - action: develop
+    object: medallion lakehouse data model
+    evidence: '- Develop and maintain components of a scalable lakehouse architecture, including a medallion (bronze/silver/gold) data model optimized for analytics and AI/ML'
+  - action: build and operate
+    object: ELT pipelines with orchestration
+    evidence: '- Build, implement, and operate ELT pipelines, including workflow orchestration, scheduling, and monitoring, to ensure reliable and scalable execution.'
+  - action: apply
+    object: data quality, testing, and observability
+    evidence: '- Apply established data quality, testing, and observability practices, and proactively monitor and resolve data and automation issues to ensure platform'
+  - action: implement
+    object: data security and governance controls
+    evidence: '- Implement data security and compliance controls, including role-based access controls for security, encryption, masking, and governance best practices to'
+  - action: optimize
+    object: data workflow and storage performance
+    evidence: '- Contribute to optimizing the performance of data workflows and storage for cost efficiency and speed.'
+  - action: support
+    object: AI/ML use cases via data models
+    evidence: '- Support AI/ML use cases through well-structured data models, feature availability, and platform integrations using tools such as AI Search, Foundation Model'
+  - action: maintain
+    object: data pipelines with CI/CD
+    evidence: '- Develop and maintain data pipelines using version control and CI/CD best practices in a collaborative engineering environment.'
+  - action: partner with
+    object: stakeholders on data needs
+    evidence: '- Partner with engineers, analysts, and stakeholders to meet data needs; balance cost, performance, simplicity, and time-to-value and document solutions in line'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience with analytical SQL (ANSI SQL/T-SQL/Spark SQL) and Python for data engineering, including pipeline construction, transformation logic,'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience with analytical SQL (ANSI SQL/T-SQL/Spark SQL) and Python for data engineering, including pipeline construction, transformation logic,'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience building and operating data pipelines in Databricks, including exposure to data modeling, governance, and CI/CD deployment patterns.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build, implement, and operate ELT pipelines, including workflow orchestration, scheduling, and monitoring, to ensure reliable and scalable execution.'
+      alternative_group: null
+  - name: Lakeflow Connect
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Streaming and ingestion tools, such as Lakeflow Connect, AUTO CDC, Fivetran, or Azure Data Factory preferred.'
+      alternative_group: alt1
+  - name: AUTO CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Streaming and ingestion tools, such as Lakeflow Connect, AUTO CDC, Fivetran, or Azure Data Factory preferred.'
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Streaming and ingestion tools, such as Lakeflow Connect, AUTO CDC, Fivetran, or Azure Data Factory preferred.'
+      alternative_group: alt1
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Streaming and ingestion tools, such as Lakeflow Connect, AUTO CDC, Fivetran, or Azure Data Factory preferred.'
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform; Azure DevOps; GitHub Copilot or Claude Code knowledge is a plus.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Terraform; Azure DevOps; GitHub Copilot or Claude Code knowledge is a plus.'
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Terraform; Azure DevOps; GitHub Copilot or Claude Code knowledge is a plus.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Terraform; Azure DevOps; GitHub Copilot or Claude Code knowledge is a plus.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain data pipelines using version control and CI/CD best practices in a collaborative engineering environment.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Apply established data quality, testing, and observability practices, and proactively monitor and resolve data and automation issues to ensure platform'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Implement data security and compliance controls, including role-based access controls for security, encryption, masking, and governance best practices to'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience building and operating data pipelines in Databricks, including exposure to data modeling, governance, and CI/CD deployment patterns.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 3+ years of hands-on data engineering experience required.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Databricks pipelines
+    requirement: required
+    evidence: '- 2+ years of experience building and operating data pipelines in Databricks, including exposure to data modeling, governance, and CI/CD deployment patterns.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: SQL and Python
+    requirement: required
+    evidence: '- 2+ years of experience with analytical SQL (ANSI SQL/T-SQL/Spark SQL) and Python for data engineering, including pipeline construction, transformation logic,'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in Computer Science, Information Technology, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12327563'
+  url: https://builtin.com/job/data-engineer/12327563
+  scraped_date: '2026-12-05'
+  raw_file: 12327563_Bridgeway_Benefit_Technologies_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T01:24:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8fbe83b655519d869f197ade214ead2c2a4636fab62fac1d43a7dccecf5c808d
+  extracted_at: '2026-12-05T13:16:30Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

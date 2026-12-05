@@ -1,0 +1,199 @@
+company:
+  name: Nearform
+  focus: Digital consultancy building AI-enabled solutions for enterprises
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Data Engineer at Nearform your main task will be designing, building, and maintaining scalable data platforms, pipelines, and warehouses using SQL,
+  - '- Designing, building, and optimizing data pipelines and ETL processes for large-scale data ingestion and transformation.'
+  - '- Developing and maintaining data platforms and warehousing solutions to support analytics and business intelligence needs.'
+  - '- Collaborating with data scientists, analysts, and stakeholders to understand business needs and translate them into data engineering solutions.'
+  family: mixed
+  support_activity: null
+  primary_output: Scalable data platforms, pipelines and warehouses for client projects
+  consumer: clients, data scientists, analysts and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Designing, building, and optimizing data pipelines and ETL processes for large-scale data ingestion and transformation.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Developing and maintaining data platforms and warehousing solutions to support analytics and business intelligence needs.'
+  - tag: modeling_and_metrics
+    evidence: '- Deep understanding of ETL processes, data modeling, and schema design.'
+  - tag: quality_and_reliability
+    evidence: '- Ensuring data quality, governance, and compliance across all systems.'
+  - tag: governance_and_security
+    evidence: '- Familiarity with data governance, security, and compliance best practices.'
+  - tag: client_implementation
+    evidence: '- Collaborating with client teams.'
+  duties:
+  - action: build
+    object: data pipelines and ETL processes
+    evidence: '- Designing, building, and optimizing data pipelines and ETL processes for large-scale data ingestion and transformation.'
+  - action: develop
+    object: data platforms and warehousing solutions
+    evidence: '- Developing and maintaining data platforms and warehousing solutions to support analytics and business intelligence needs.'
+  - action: implement
+    object: scalable data storage solutions
+    evidence: '- Implementing scalable data storage solutions and ensuring high availability and performance.'
+  - action: optimize
+    object: data processing workflow performance
+    evidence: '- Enhancing performance in data processing workflows for maximum speed and scalability.'
+  - action: collaborate
+    object: with data scientists and stakeholders on requirements
+    evidence: '- Collaborating with data scientists, analysts, and stakeholders to understand business needs and translate them into data engineering solutions.'
+  - action: ensure
+    object: data quality, governance and compliance
+    evidence: '- Ensuring data quality, governance, and compliance across all systems.'
+  - action: support
+    object: CI/CD for data pipeline deployments
+    evidence: '- Supporting CI/CD processes for data pipeline deployments and implementing best practices in DevOps for data workflows.'
+  - action: conduct
+    object: code reviews and version control best practices
+    evidence: '- Conducting code reviews and enforcing best practices in version control, automation, and testing.'
+  - action: support
+    object: technical leaders in project delivery
+    evidence: '- Working with and supporting Technical Leaders in project execution and timely delivery.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience in SQL, Python, and Spark for large-scale data processing.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience in SQL, Python, and Spark for large-scale data processing.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience in SQL, Python, and Spark for large-scale data processing.'
+      alternative_group: alt1
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with distributed data processing frameworks (Spark, Hadoop, or similar).'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Databricks experience'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong expertise in data warehousing technologies (e.g., Snowflake, Redshift, BigQuery, or similar).'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong expertise in data warehousing technologies (e.g., Snowflake, Redshift, BigQuery, or similar).'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong expertise in data warehousing technologies (e.g., Snowflake, Redshift, BigQuery, or similar).'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of ETL processes, data modeling, and schema design.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of ETL processes, data modeling, and schema design.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong experience with cloud-based data solutions (AWS, Azure, GCP) and data lake architectures.'
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong experience with cloud-based data solutions (AWS, Azure, GCP) and data lake architectures.'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong experience with cloud-based data solutions (AWS, Azure, GCP) and data lake architectures.'
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with automation, CI/CD for data pipelines, and Infrastructure as Code (IaC).'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: '- Experience with automation, CI/CD for data pipelines, and Infrastructure as Code (IaC).'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of versioning control tools - e.g. Git.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Familiarity with data governance, security, and compliance best practices.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: '- Significant experience delivering at a Senior Engineer level, specialising in Data engineering. Our Seniors typically have at least 6 years’ commercial'
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Significant experience delivering at a Senior Engineer level, specialising in Data engineering. Our Seniors typically have at least 6 years’ commercial'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12410500'
+  url: https://builtin.com/job/senior-data-engineer/12410500
+  scraped_date: '2026-12-05'
+  raw_file: 12410500_Nearform_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T12:40:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ac96000594b1c4782f29048bafd99f9ffcd39a23af047e99e99188eec3ae2735
+  extracted_at: '2026-12-05T13:18:27Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

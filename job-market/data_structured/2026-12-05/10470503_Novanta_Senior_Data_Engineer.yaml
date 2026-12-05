@@ -1,0 +1,251 @@
+company:
+  name: Novanta
+  focus: Precision engineered components and sub-systems for healthcare and advanced manufacturing
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and build the transformation layer in Snowflake (raw → staging → conformed → marts) as the governed foundation for all downstream reporting and AI/ML use cases.
+  - migrate legacy SQL views and user-maintained dimensions into versioned, tested dbt models with full lineage
+  - Define conformed dimensions and operational facts across Novanta’s multi-ERP environment using Kimball dimensional modeling principles
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed Snowflake/dbt transformation layer with conformed dimensions and marts
+  consumer: BI report owners, AI/analytics teams, Finance and Operations stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Define conformed dimensions and operational facts across Novanta’s multi-ERP environment using Kimball dimensional modeling principles
+  - tag: warehousing_and_lakehouse
+    evidence: Design and build the transformation layer in Snowflake (raw → staging → conformed → marts)
+  - tag: quality_and_reliability
+    evidence: Implement data quality testing, observability, and lineage (dbt tests, Elementary, or equivalent)
+  - tag: governance_and_security
+    evidence: partner with IT Audit on SOX-relevant controls for financial data flows
+  - tag: ai_ml_data
+    evidence: Design models with downstream AI/ML and agent consumption in mind
+  - tag: migration
+    evidence: Migrate existing SQL views to dbt-style versioned, tested models with full lineage.
+  duties:
+  - action: design and build
+    object: Snowflake transformation layer
+    evidence: Design and build the transformation layer in Snowflake (raw → staging → conformed → marts)
+  - action: migrate
+    object: legacy SQL views into dbt models
+    evidence: Migrate existing SQL views to dbt-style versioned, tested models with full lineage.
+  - action: define
+    object: conformed dimensions and operational facts
+    evidence: Define conformed dimensions and operational facts across Novanta’s multi-ERP environment using Kimball dimensional modeling principles
+  - action: set
+    object: modeling and CI/CD standards
+    evidence: Set modeling, testing, naming, documentation, and CI/CD standards for the team
+  - action: own
+    object: semantic layer and metric definitions
+    evidence: Define and own the semantic layer where applicable (Snowflake Semantic layer, dbt Semantic Layer, Power BI semantic models)
+  - action: implement
+    object: data quality testing and lineage
+    evidence: Implement data quality testing, observability, and lineage (dbt tests, Elementary, or equivalent)
+  - action: partner
+    object: cutover validation with report owners
+    evidence: Partner with report owners and stakeholders to validate semantic equivalence and minimize disruption during cutover
+  - action: support
+    object: AI/ML and agentic data foundations
+    evidence: Partner with the AI/analytics team on feature-table patterns, golden-record exposure, and the data foundations required to support emerging agentic applications
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert SQL—window functions, performance tuning, and incremental load patterns at scale.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficient in Python for data tooling — dbt macros, automation scripts, data quality frameworks, and lightweight API integration.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 3+ years of dbt in production (or an equivalent transformation framework)
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Kimball dimensional modeling — star schemas, conformed dimensions, fact grain decisions, surrogate keys, and SCD Type 1 and Type 2 patterns.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 4+ years building production workloads on a cloud data warehouse (Snowflake strongly preferred; BigQuery, Databricks, or Redshift considered with equivalent depth).
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: (Snowflake strongly preferred; BigQuery, Databricks, or Redshift considered with equivalent depth).
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: (Snowflake strongly preferred; BigQuery, Databricks, or Redshift considered with equivalent depth).
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: (Snowflake strongly preferred; BigQuery, Databricks, or Redshift considered with equivalent depth).
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Production experience with at least one ingestion tool (Fivetran, Airbyte, Informatica, or Matillion)
+      alternative_group: alt2
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Production experience with at least one ingestion tool (Fivetran, Airbyte, Informatica, or Matillion)
+      alternative_group: alt2
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Production experience with at least one ingestion tool (Fivetran, Airbyte, Informatica, or Matillion)
+      alternative_group: alt2
+  - name: Matillion
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Production experience with at least one ingestion tool (Fivetran, Airbyte, Informatica, or Matillion)
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: one orchestrator (dbt Cloud, Airflow, Dagster, or Azure Data Factory).
+      alternative_group: alt3
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: one orchestrator (dbt Cloud, Airflow, Dagster, or Azure Data Factory).
+      alternative_group: alt3
+  - name: Azure Data Factory
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: one orchestrator (dbt Cloud, Airflow, Dagster, or Azure Data Factory).
+      alternative_group: alt3
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on Git and CI/CD for data (GitHub Actions, Azure DevOps Pipelines, or GitLab CI)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Hands-on Git and CI/CD for data (GitHub Actions, Azure DevOps Pipelines, or GitLab CI)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Implement data quality testing, observability, and lineage (dbt tests, Elementary, or equivalent)
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Familiarity with SOX ITGC and IT-audit controls for financial data lineage at a publicly traded company.
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with Power BI semantic models, DAX, and certified dataset patterns.
+      alternative_group: null
+  - name: SAP S/4HANA
+    group: other
+    mentions:
+    - context: required
+      evidence: Direct experience modeling data sourced from at least one major enterprise ERP (Oracle, SAP S/4HANA, SAP ECC, Microsoft Dynamics, or comparable).
+      alternative_group: alt4
+    - context: preferred
+      evidence: Table-level experience with SAP ECC and/or S/4HANA finance and logistics tables
+      alternative_group: null
+  - name: SAP ECC
+    group: other
+    mentions:
+    - context: required
+      evidence: Direct experience modeling data sourced from at least one major enterprise ERP (Oracle, SAP S/4HANA, SAP ECC, Microsoft Dynamics, or comparable).
+      alternative_group: alt4
+  - name: Elementary
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement data quality testing, observability, and lineage (dbt tests, Elementary, or equivalent)
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience supporting AI/ML, RAG, or agentic workloads from a warehouse layer (feature tables, embeddings, semantic metadata).
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: The Senior Data Engineer owns Novanta’s governed transformation layer end-to-end.
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 7+ years in data engineering or analytics engineering, including 4+ years building production workloads on a cloud data warehouse
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: cloud data warehouse
+    requirement: required
+    evidence: including 4+ years building production workloads on a cloud data warehouse
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: dbt
+    requirement: required
+    evidence: 3+ years of dbt in production (or an equivalent transformation framework)
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Computer Science, Information Systems, Data Engineering, or a related quantitative field; equivalent professional experience considered.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10470503'
+  url: https://builtin.com/job/senior-data-engineer/10470503
+  scraped_date: '2026-12-05'
+  raw_file: 10470503_Novanta_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-25'
+  valid_through: '2026-09-24T00:02:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2a62c6f2c85f488b81764e375896c7dba45de69c2e94fb44cbb9be5c684e931f
+  extracted_at: '2026-12-05T12:33:19Z'
+  attempts: 1

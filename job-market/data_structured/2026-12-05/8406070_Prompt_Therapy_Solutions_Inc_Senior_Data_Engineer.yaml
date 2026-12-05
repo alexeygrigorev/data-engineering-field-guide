@@ -1,0 +1,187 @@
+company:
+  name: Prompt Therapy Solutions Inc
+  focus: B2B software for rehab therapy businesses
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the design, development, and iteration of complex data systems — from raw data ingestion through transformation, modeling, and downstream analysis
+  - Develop and evolve well-modeled datasets, complex transformations, and metrics
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, modeled datasets, metrics, and analytics products
+  consumer: Product, Client Success, Growth, Operations teams and external clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: from raw data ingestion through transformation, modeling, and downstream analysis
+  - tag: modeling_and_metrics
+    evidence: Develop and evolve well-modeled datasets, complex transformations, and metrics
+  - tag: quality_and_reliability
+    evidence: Design and implement data quality checks, monitoring, and observability
+  - tag: ai_ml_data
+    evidence: Leverage modern AI and LLM-powered tools (e.g., code assistants, agents, automation frameworks) to accelerate data transformation
+  - tag: ai_assisted_coding
+    evidence: Experience leveraging modern AI and LLM-powered tools (e.g., code assistants, agents, automation frameworks) to accelerate data engineering and analysis workflows
+  duties:
+  - action: own
+    object: end-to-end data systems
+    evidence: Own the design, development, and iteration of complex data systems — from raw data ingestion through transformation, modeling, and downstream analysis
+  - action: build
+    object: modeled datasets and transformations
+    evidence: Develop and evolve well-modeled datasets, complex transformations, and metrics
+  - action: implement
+    object: data quality checks and observability
+    evidence: Design and implement data quality checks, monitoring, and observability to ensure correctness, freshness, and trust in data products
+  - action: perform
+    object: exploratory and hypothesis-driven analysis
+    evidence: Perform exploratory analysis and hypothesis-driven investigations to surface insights and guide both client-facing and internal decision-making
+  - action: use
+    object: AI and LLM-powered tools
+    evidence: Leverage modern AI and LLM-powered tools (e.g., code assistants, agents, automation frameworks) to accelerate data transformation, analysis, and iteration
+  - action: partner
+    object: with stakeholders to define success criteria
+    evidence: Partner with stakeholders across the company to understand client and internal workflows, define success criteria, and deliver data products
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL for data transformation, analysis, and pipeline development
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and SQL for data transformation, analysis, and pipeline development
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with analytics engineering tools such as dbt for data transformations and metabase for building analytics dashboards
+      alternative_group: null
+  - name: Metabase
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with analytics engineering tools such as dbt for data transformations and metabase for building analytics dashboards
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: Amazon Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: alt1
+  - name: AWS Glue
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: AWS DMS
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: Amazon ECS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working in AWS (e.g., S3, Athena, RDS, Redshift, DMS, Glue, ECS, Lambda, or similar services)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working with relational databases and warehouses (e.g., PostgreSQL, Athena, Redshift, Snowflake, BigQuery)
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working with relational databases and warehouses (e.g., PostgreSQL, Athena, Redshift, Snowflake, BigQuery)
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience working with relational databases and warehouses (e.g., PostgreSQL, Athena, Redshift, Snowflake, BigQuery)
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong judgment around data quality, correctness, observability, and maintainability in production data systems
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design and implement data quality checks, monitoring, and observability to ensure correctness, freshness, and trust in data products
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience building data systems, including data pipelines, transformations, and analytical datasets
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8406070'
+  url: https://builtin.com/job/senior-data-engineer/8406070
+  scraped_date: '2026-12-05'
+  raw_file: 8406070_Prompt_Therapy_Solutions_Inc_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:12:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 0da8cefedfb61ffca86ffb6443237b123c959f4a00b19bcfb658b5246df81504
+  extracted_at: '2026-12-05T12:18:13Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

@@ -1,0 +1,126 @@
+company:
+  name: Coinbase
+  focus: crypto and institutional trading exchange platform
+position:
+  title: Staff Data Engineer, Market Data
+  role_type: data_engineering
+  role_evidence:
+  - you'll architect, build, and own the systems that generate, capture, normalize, and distribute real-time market data across Coinbase at low latency
+  - 'Build and operate market data components: feed handlers, normalization, distribution, and venue connectivity.'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Low-latency market data pipeline (ticker plant) feeding trading systems
+  consumer: internal trading systems and institutional trading teams
+  tags:
+  - tag: streaming
+    evidence: Design low-latency, high-throughput systems for real-time market data used by trading systems.
+  - tag: ingestion_and_integration
+    evidence: 'Build and operate market data components: feed handlers, normalization, distribution, and venue connectivity.'
+  - tag: quality_and_reliability
+    evidence: contributing to observability, on-call, and incident response
+  - tag: ai_assisted_coding
+    evidence: Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs
+  duties:
+  - action: build and operate
+    object: market data feed handlers and venue connectivity
+    evidence: 'Build and operate market data components: feed handlers, normalization, distribution, and venue connectivity.'
+  - action: design
+    object: low-latency real-time data systems
+    evidence: Design low-latency, high-throughput systems for real-time market data used by trading systems.
+  - action: improve
+    object: reliability and performance via observability and incident response
+    evidence: Strengthen reliability and performance by contributing to observability, on-call, and incident response.
+  - action: write
+    object: well-tested production code
+    evidence: Write high-quality, well-tested code and raise the quality bar on a lean team.
+  - action: partner with
+    object: engineers, product, and stakeholders
+    evidence: Partner with engineers, product, and cross-functional stakeholders to deliver market data capabilities.
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in low-latency Java (or C++) and high-throughput messaging (Aeron, SBE, or similar).
+      alternative_group: alt1
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in low-latency Java (or C++) and high-throughput messaging (Aeron, SBE, or similar).
+      alternative_group: alt1
+  - name: Aeron
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: high-throughput messaging (Aeron, SBE, or similar)
+      alternative_group: alt2
+  - name: SBE
+    group: other
+    mentions:
+    - context: required
+      evidence: high-throughput messaging (Aeron, SBE, or similar)
+      alternative_group: alt2
+  - name: FIX
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: market data protocols (FIX, ITCH/OUCH, multicast)
+      alternative_group: alt3
+  - name: ITCH/OUCH
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: market data protocols (FIX, ITCH/OUCH, multicast)
+      alternative_group: alt3
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: contributing to observability, on-call, and incident response
+      alternative_group: null
+  - name: generative AI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer, Market Data
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of backend engineering, with experience building and maintaining production low-latency systems.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10786432'
+  url: https://builtin.com/job/staff-data-engineer-market-data/10786432
+  scraped_date: '2026-12-05'
+  raw_file: 10786432_Coinbase_Staff_Data_Engineer_Market_Data.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-21'
+  valid_through: '2026-09-20T00:32:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: cfb9a3619789d84730800b4d1d7fda63f9677f424fed228dd66216b7a826fabf
+  extracted_at: '2026-12-05T12:41:47Z'
+  attempts: 2

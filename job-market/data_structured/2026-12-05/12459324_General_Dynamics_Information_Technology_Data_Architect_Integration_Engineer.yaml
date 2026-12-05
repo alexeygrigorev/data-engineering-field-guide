@@ -1,0 +1,172 @@
+company:
+  name: General Dynamics Information Technology
+  focus: IT and mission services provider to US government and defense
+position:
+  title: Data Architect / Integration Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Lead EHR Integration data architecture area, and provide strategy/vision as well as be hands-on for an integration team.'
+  - '- Translate market activation plans into executable interface and data migration runbooks; manage cutover readiness (mock conversions, dress rehearsals).'
+  - '- Support the program’s OCI migration by providing data architecture support, mapping and patterns required to transition workloads, interfaces, and clinical'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: EHR integration data architecture, interface/migration runbooks, and OCI migration data flows
+  consumer: VA EHR modernization program, deployment markets, analytics teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Lead EHR Integration data architecture area, and provide strategy/vision as well as be hands-on for an integration team.'
+  - tag: migration
+    evidence: '- Translate market activation plans into executable interface and data migration runbooks; manage cutover readiness (mock conversions, dress rehearsals).'
+  - tag: governance_and_security
+    evidence: '- HIPAA.'
+  - tag: quality_and_reliability
+    evidence: '- Troubleshoot integration defects; drive root cause analysis and remediation across EHR vendor, middleware, and downstream systems.'
+  - tag: modeling_and_metrics
+    evidence: '- Develop consolidated metrics and reporting on interface volumes, clinical/operational data dependencies (e.g., pharmacy, lab, imaging), supporting'
+  duties:
+  - action: lead
+    object: EHR integration data architecture
+    evidence: '- Lead EHR Integration data architecture area, and provide strategy/vision as well as be hands-on for an integration team.'
+  - action: support
+    object: integration and shifting government priorities
+    evidence: '- Provide integration support, be able to adapt to shifting priorities per government direction.'
+  - action: design
+    object: enterprise analytics and dashboards
+    evidence: '- Support the design and enablement of enterprise analytics and dashboards that provide alignment and mappings between systems, interfaces, data types, and'
+  - action: develop
+    object: interface metrics and reporting
+    evidence: '- Develop consolidated metrics and reporting on interface volumes, clinical/operational data dependencies (e.g., pharmacy, lab, imaging), supporting'
+  - action: translate
+    object: market activation plans into runbooks
+    evidence: '- Translate market activation plans into executable interface and data migration runbooks; manage cutover readiness (mock conversions, dress rehearsals).'
+  - action: manage
+    object: cutover readiness rehearsals
+    evidence: '- Translate market activation plans into executable interface and data migration runbooks; manage cutover readiness (mock conversions, dress rehearsals).'
+  - action: troubleshoot
+    object: integration defects and remediation
+    evidence: '- Troubleshoot integration defects; drive root cause analysis and remediation across EHR vendor, middleware, and downstream systems.'
+  - action: support
+    object: OCI cloud migration data flows
+    evidence: '- Support the program’s OCI migration by providing data architecture support, mapping and patterns required to transition workloads, interfaces, and clinical'
+  - action: govern
+    object: multi-vendor connectivity standards and SLAs
+    evidence: 'Experience with multi-vendor governance both for solutions that pertain to system connectivity, device connectivity, mobile apps connectivity:'
+  skills:
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Healthcare Interoperability and semantic standards – HL7, CCD, FHIR, DICOM.'
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Healthcare Interoperability and semantic standards – HL7, CCD, FHIR, DICOM.'
+      alternative_group: null
+  - name: DICOM
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Healthcare Interoperability and semantic standards – HL7, CCD, FHIR, DICOM.'
+      alternative_group: null
+  - name: ICD-10
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Medical Ontologies and vocabularies – ICD-10, LOINC, SNOMED-CT etc.'
+      alternative_group: null
+  - name: LOINC
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Medical Ontologies and vocabularies – ICD-10, LOINC, SNOMED-CT etc.'
+      alternative_group: null
+  - name: SNOMED-CT
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Medical Ontologies and vocabularies – ICD-10, LOINC, SNOMED-CT etc.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- API management.'
+      alternative_group: null
+  - name: HIPAA
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- HIPAA.'
+      alternative_group: null
+  - name: OAuth 2.0
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Identity and access management – SMART on FHIR and OAuth 2.0.'
+      alternative_group: null
+  - name: Data Migration
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Understanding of authoritative sources of data, data migration approaches/timelines, challenges.'
+      alternative_group: null
+  - name: Oracle Cloud Infrastructure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Support the program’s OCI migration by providing data architecture support, mapping and patterns required to transition workloads, interfaces, and clinical'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Data Architecture Principles, EHR Optimization, Enterprise Data Architecture
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 5 + years of related experience
+  - min_years: 8
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: '- Bachelors degree and 8 years of experience in related field.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelors degree and 8 years of experience in related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12459324'
+  url: https://builtin.com/job/data-architect-integration-engineer/12459324
+  scraped_date: '2026-12-05'
+  raw_file: 12459324_General_Dynamics_Information_Technology_Data_Architect_Integration_Engineer.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T04:58:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6a426cc5d501cbc4ee46b1a74b45d6578f3329726e030360ad8acfd5c67f2373
+  extracted_at: '2026-12-05T13:17:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

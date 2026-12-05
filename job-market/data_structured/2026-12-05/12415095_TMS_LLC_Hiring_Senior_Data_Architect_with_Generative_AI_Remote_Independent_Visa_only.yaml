@@ -1,0 +1,193 @@
+company:
+  name: TMS LLC
+  focus: Staffing firm placing a contract data architect with a client
+position:
+  title: Hiring | Senior Data Architect (with Generative AI) | Remote | Independent Visa only
+  role_type: data_engineering
+  role_evidence:
+  - Has the candidate personally designed and implemented production-grade data architecture,
+  - • Candidate should have experience designing batch + real-time enterprise data architectures.
+  - • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise batch and real-time data architectures with AI-ready pipelines
+  consumer: Enterprise AI/ML and analytics applications
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • CDC or Debezium and incremental data processing experience is required.
+  - tag: warehousing_and_lakehouse
+    evidence: Does the candidate have enterprise Data Warehouse / Lakehouse experience?
+  - tag: streaming
+    evidence: • Strong experience with real-time analytics, event-driven architecture, and streaming data pipelines.
+  - tag: ai_ml_data
+    evidence: • Experience building AI-ready data pipelines / semantic search / RAG infrastructure will be a major plus.
+  - tag: modeling_and_metrics
+    evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+  duties:
+  - action: design
+    object: enterprise batch and real-time data architectures
+    evidence: • Candidate should have experience designing batch + real-time enterprise data architectures.
+  - action: build
+    object: AI-ready pipelines and RAG infrastructure
+    evidence: • Experience building AI-ready data pipelines / semantic search / RAG infrastructure will be a major plus.
+  - action: implement
+    object: streaming data pipelines and event-driven architectures
+    evidence: including Apache Kafka?
+  - action: build
+    object: ETL/ELT and enterprise warehouse platforms
+    evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+  - action: implement
+    object: CDC and incremental data processing
+    evidence: • CDC or Debezium and incremental data processing experience is required.
+  - action: integrate
+    object: enterprise data with generative AI platforms
+    evidence: Bedrock, Vertex AI, Databricks Mosaic AI, or Snowflake Cortex?
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Must have strong hands-on ETL/ELT, Python, SQL, and Enterprise Data Warehousing experience.
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • CDC or Debezium and incremental data processing experience is required.
+      alternative_group: alt2
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • CDC or Debezium and incremental data processing experience is required.
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: • Hands-on Apache Kafka experience is highly preferred.
+      alternative_group: null
+  - name: Treasure Data
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Treasure Data / Treasure Data CDP experience is a key requirement — please prioritize candidates with real production experience.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience with Snowflake, Databricks, or equivalent cloud data platforms.
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience with Snowflake, Databricks, or equivalent cloud data platforms.
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Strong experience with AWS, Azure, or GCP data engineering services.
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Strong experience with AWS, Azure, or GCP data engineering services.
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: • Strong experience with AWS, Azure, or GCP data engineering services.
+      alternative_group: alt4
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: • AI/Generative AI data engineering experience is strongly required— RAG, vector databases, LangChain/LangGraph, AI Agents, Azure OpenAI, AWS Bedrock, etc.
+      alternative_group: alt5
+  - name: AWS Bedrock
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: • AI/Generative AI data engineering experience is strongly required— RAG, vector databases, LangChain/LangGraph, AI Agents, Azure OpenAI, AWS Bedrock, etc.
+      alternative_group: alt5
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: • AI/Generative AI data engineering experience is strongly required— RAG, vector databases, LangChain/LangGraph, AI Agents, Azure OpenAI, AWS Bedrock, etc.
+      alternative_group: null
+  - name: vector databases
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • AI/Generative AI data engineering experience is strongly required— RAG, vector databases, LangChain/LangGraph, AI Agents, Azure OpenAI, AWS Bedrock, etc.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Warehouse/Lakehouse architecture experience?
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Role: Senior Data Architect (with Generative AI)'
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: We are looking for a 10+ years experienced Senior Data Architect for a contract role.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12415095'
+  url: https://builtin.com/job/hiring-senior-data-architect-generative-ai-remote-independent-visa-only/12415095
+  scraped_date: '2026-12-05'
+  raw_file: 12415095_TMS_LLC_Hiring_Senior_Data_Architect_with_Generative_AI_Remote_Independent_Visa_only.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T18:01:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a99541fd35e9014d24ac8d34178a55db371272a53f6b822b0d5b24f1a55bea18
+  extracted_at: '2026-12-05T13:15:55Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

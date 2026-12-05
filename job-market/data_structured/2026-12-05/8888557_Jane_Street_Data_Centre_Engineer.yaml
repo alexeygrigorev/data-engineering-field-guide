@@ -1,0 +1,98 @@
+company:
+  name: Jane Street
+  focus: Proprietary trading firm operating data and colocation centres
+position:
+  title: Data Centre Engineer
+  role_type: other
+  role_evidence:
+  - Design plans for new equipment deployments using data centre best practices
+  - Install, cable, configure and troubleshoot different types of network and server equipment
+  - Coordinate logistical tasks across locations, including procurement, shipping, moving and keeping inventory of our equipment
+  family: null
+  support_activity: null
+  primary_output: Operational data centre and colocation facilities with deployed, cabled, documented hardware
+  consumer: Network, server, market data and trading teams relying on data centre operations
+  tags: []
+  duties:
+  - action: design
+    object: equipment deployment plans
+    evidence: Design plans for new equipment deployments using data centre best practices
+  - action: coordinate
+    object: equipment logistics and inventory
+    evidence: Coordinate logistical tasks across locations, including procurement, shipping, moving and keeping inventory of our equipment
+  - action: install
+    object: server OS in PXE environment
+    evidence: Install and configure server OS in a PXE environment
+  - action: troubleshoot
+    object: network and server equipment
+    evidence: Install, cable, configure and troubleshoot different types of network and server equipment
+  - action: uphold
+    object: data centre standards
+    evidence: Ensure that all our data centres uphold the highest standards in terms of security, organisation, documentation, safety
+  - action: deploy
+    object: copper and fibre cabling
+    evidence: Ability to design, deploy, test and troubleshoot both copper and fibre cabling
+  skills:
+  - name: Linux
+    group: other
+    mentions:
+    - context: required
+      evidence: Proficiency in a Linux environment
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Scripting skills in Bash or Python are a plus
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Scripting skills in Bash or Python are a plus
+      alternative_group: alt1
+  - name: PXE
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Install and configure server OS in a PXE environment
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: other
+    subject: null
+    requirement: preferred
+    evidence: Ideally 5+ years of experience working in a data centre environment
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '8888557'
+  url: https://builtin.com/job/data-centre-engineer/8888557
+  scraped_date: '2026-12-05'
+  raw_file: 8888557_Jane_Street_Data_Centre_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-01'
+  valid_through: '2026-08-31T00:13:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 068b56edec586bcc54d864f11faecb902caf77b249b419918ceb923627747119
+  extracted_at: '2026-12-05T12:19:35Z'
+  attempts: 2

@@ -1,0 +1,227 @@
+company:
+  name: Beamery
+  focus: talent lifecycle and workforce intelligence data platform for enterprises
+position:
+  title: Senior Data Engineer, Data Foundry
+  role_type: data_engineering
+  role_evidence:
+  - 'hiring a Senior Data Engineer to build and run major parts of the platform: getting customer data from arrival to production automatically, making pipelines'
+  - data scientists. You'll own significant components end to end and help shape the standards the practice follows.
+  - Automate how data flows through Beamery. Build and operate orchestrated, tested pipelines with clear ownership, starting with taking customer data from arrival
+  - Building the data and pipelines our data scientists use to train and fine-tune our own models on unique data about jobs, skills and tasks.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: orchestrated pipelines and modeled, governed workforce data for products, models and agents
+  consumer: product teams, data scientists, analytics and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Automate how data flows through Beamery. Build and operate orchestrated, tested pipelines with clear ownership, starting with taking customer data from arrival
+  - tag: modeling_and_metrics
+    evidence: Model data so others can trust it. Model core workforce data across raw, refined and production layers, with clear contracts for product, data science and
+  - tag: warehousing_and_lakehouse
+    evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+  - tag: streaming
+    evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+  - tag: quality_and_reliability
+    evidence: Build in data quality and governance. Testing, monitoring, alerting, access control, retention and auditability across a multi-tenant platform. This supports
+  - tag: governance_and_security
+    evidence: Get data ready for agents and models. Help build the semantic layer, metadata and APIs our models and agents use, with the same access control and audit as for
+  - tag: ai_ml_data
+    evidence: Building the data and pipelines our data scientists use to train and fine-tune our own models on unique data about jobs, skills and tasks.
+  - tag: ai_assisted_coding
+    evidence: You're AI-native in how you engineer. You know what you're trying to achieve and how to check you've achieved it; agents do much of the building, and tests,
+  duties:
+  - action: build and operate
+    object: orchestrated customer data pipelines
+    evidence: Automate how data flows through Beamery. Build and operate orchestrated, tested pipelines with clear ownership, starting with taking customer data from arrival
+  - action: implement
+    object: lineage, versioning and regression testing for reprocessing
+    evidence: Make data reprocessable. Several stages use LLMs, so rerunning a pipeline doesn't always give the same output. Build in change detection, lineage, versioning
+  - action: model
+    object: core workforce data across layers
+    evidence: Model data so others can trust it. Model core workforce data across raw, refined and production layers, with clear contracts for product, data science and
+  - action: build in
+    object: data quality, governance and access control
+    evidence: Build in data quality and governance. Testing, monitoring, alerting, access control, retention and auditability across a multi-tenant platform. This supports
+  - action: build
+    object: semantic layer, metadata and APIs for models and agents
+    evidence: Get data ready for agents and models. Help build the semantic layer, metadata and APIs our models and agents use, with the same access control and audit as for
+  - action: improve
+    object: pipeline, modelling and testing patterns via review and pairing
+    evidence: Raise the bar. Improve our patterns for pipelines, modelling and testing through review and pairing, and help grow the data engineers around you.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: evals and review prove it. Your Python and SQL are strong.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: evals and review prove it. Your Python and SQL are strong.
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python for pipelines and data science; TypeScript/Node.js for the product back end
+      alternative_group: null
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Prefect for pipeline orchestration
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: dbt for reporting transformations
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Google Cloud: Cloud Storage, BigQuery, Kubernetes (GKE)'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Kafka, PostgreSQL, MongoDB, Elasticsearch
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our stack will change, and you'll help shape it. We're on Google Cloud and prefer managed services. Your ability to learn and choose tools matters more than
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Google Cloud: Cloud Storage, BigQuery, Kubernetes (GKE)'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'You design for correctness: idempotency, change data capture, backfills and reprocessing, schema changes.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: 'hiring a Senior Data Engineer to build and run major parts of the platform: getting customer data from arrival to production automatically, making pipelines'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Data quality, testing and observability, and an understanding of privacy requirements for personal data.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Data quality, testing and observability, and an understanding of privacy requirements for personal data.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Make data reprocessable. Several stages use LLMs, so rerunning a pipeline doesn't always give the same output. Build in change detection, lineage, versioning
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Build in data quality and governance. Testing, monitoring, alerting, access control, retention and auditability across a multi-tenant platform. This supports
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Production experience with orchestration (Prefect, Airflow, Dagster or similar), batch and streaming, on cloud storage and warehouses.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Get data ready for agents and models. Help build the semantic layer, metadata and APIs our models and agents use, with the same access control and audit as for
+      alternative_group: null
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: LLMs from several providers
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer, Data Foundry
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12626233'
+  url: https://builtin.com/job/senior-data-engineer-data-foundry/12626233
+  scraped_date: '2026-12-05'
+  raw_file: 12626233_Beamery_Senior_Data_Engineer_Data_Foundry.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T06:18:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 69455bb4e489508d36218053d987dd3bf3e41d3fceff8c3b6c5a777b1ef51875
+  extracted_at: '2026-12-05T13:20:39Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

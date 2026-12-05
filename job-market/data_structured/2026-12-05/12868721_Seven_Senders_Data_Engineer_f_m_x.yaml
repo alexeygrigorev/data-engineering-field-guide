@@ -1,0 +1,187 @@
+company:
+  name: Seven Senders
+  focus: Cross-border parcel delivery platform for e-commerce
+position:
+  title: Data Engineer (f/m/x)
+  role_type: data_engineering
+  role_evidence:
+  - BI Analysts and our customers work with it. We are looking for a Data Engineer to work alongside our Data Engineering Team Lead and share ownership of our
+  - '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+  - '- Investigate data issues with SQL, trace them back to the source systems and resolve them together with our BI Analysts.'
+  - '- Maintain and improve our data infrastructure, including Airflow on Kubernetes, from upgrades and clean-ups to follow-ups on security audits.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable data pipelines delivering data to Snowflake and Looker
+  consumer: BI Analysts and customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+  - tag: streaming
+    evidence: '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+  - tag: warehousing_and_lakehouse
+    evidence: reaches Snowflake and Looker.
+  - tag: quality_and_reliability
+    evidence: '- Investigate data issues with SQL, trace them back to the source systems and resolve them together with our BI Analysts.'
+  - tag: ai_ml_data
+    evidence: '- Bring your own ideas to improve our systems and take ownership of projects, including machine learning and AI automation work for other teams.'
+  - tag: self_service_platform
+    evidence: '- Handle requests from our stakeholders and add new features to our data platform, weighing cost and efficiency along the way.'
+  duties:
+  - action: build
+    object: streaming and batch data pipelines
+    evidence: '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+  - action: investigate
+    object: data issues back to source systems
+    evidence: '- Investigate data issues with SQL, trace them back to the source systems and resolve them together with our BI Analysts.'
+  - action: maintain
+    object: data infrastructure on Kubernetes
+    evidence: '- Maintain and improve our data infrastructure, including Airflow on Kubernetes, from upgrades and clean-ups to follow-ups on security audits.'
+  - action: handle
+    object: stakeholder requests and platform features
+    evidence: '- Handle requests from our stakeholders and add new features to our data platform, weighing cost and efficiency along the way.'
+  - action: own
+    object: ML and AI automation projects
+    evidence: '- Bring your own ideas to improve our systems and take ownership of projects, including machine learning and AI automation work for other teams.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You write strong SQL and Python; experience with query tuning and database performance is a plus.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- You write strong SQL and Python; experience with query tuning and database performance is a plus.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Our Data Engineering team is part of Business Intelligence and makes sure reliable data flows from our source systems into Snowflake and on to Looker, where our
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure;'
+      alternative_group: alt3
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: experience with dbt, Kubernetes or Kafka is a plus.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: experience with dbt, Kubernetes or Kafka is a plus.
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Maintain and improve our data infrastructure, including Airflow on Kubernetes, from upgrades and clean-ups to follow-ups on security audits.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: experience with dbt, Kubernetes or Kafka is a plus.
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: Our Data Engineering team is part of Business Intelligence and makes sure reliable data flows from our source systems into Snowflake and on to Looker, where our
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- You have practical experience building automations with AI, and experience with machine learning or data modeling is a plus.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Investigate data issues with SQL, trace them back to the source systems and resolve them together with our BI Analysts.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- You have at least 3 years of hands-on experience as a Data Engineer, building and maintaining data pipelines in a professional setting.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12868721'
+  url: https://builtin.com/job/data-engineer-f-m-x/12868721
+  scraped_date: '2026-12-05'
+  raw_file: 12868721_Seven_Senders_Data_Engineer_f_m_x.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T19:56:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 30ed29053d7136d6705281ba036e681b4df121c6236f09ce9d788476867e91ed
+  extracted_at: '2026-12-05T13:25:08Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,152 @@
+company:
+  name: Valarian
+  focus: Secure control infrastructure for running frontier AI in government and enterprise
+position:
+  title: Senior Data Engineer - Ontology & Knowledge Graphs
+  role_type: data_engineering
+  role_evidence:
+  - You will design and build the data foundations that allow ACRA applications and Valarie to understand organisational information. Your work will turn
+  - heterogeneous sources into coherent entities, relationships and queryable data products across graph, relational and NoSQL databases.
+  - '- Build ingestion and transformation pipelines from APIs, databases, documents, files and events into canonical data models.'
+  - '- Own model evolution and migration logic, partnering with DataOps on deployment, backfills and recovery.'
+  family: data_delivery
+  support_activity: null
+  primary_output: 'Knowledge graph data foundations: entities, relationships and queryable data products'
+  consumer: ACRA applications, Valarie AI tools and internal product teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build ingestion and transformation pipelines from APIs, databases, documents, files and events into canonical data models.'
+  - tag: modeling_and_metrics
+    evidence: '- Work with product teams and domain experts to define and evolve ontologies covering organisational entities, relationships, classifications and business'
+  - tag: ai_ml_data
+    evidence: '- Develop efficient queries and data interfaces for applications, retrieval services and AI tools, with traceable results.'
+  - tag: quality_and_reliability
+    evidence: '- Implement automated tests for transformation correctness, semantic constraints, relationship integrity and source-to-target reconciliation.'
+  - tag: governance_and_security
+    evidence: '- Preserve source permissions, classification and retention requirements through derived datasets and graph relationships.'
+  duties:
+  - action: define
+    object: ontologies for organisational entities and rules
+    evidence: '- Work with product teams and domain experts to define and evolve ontologies covering organisational entities, relationships, classifications and business'
+  - action: build
+    object: ingestion and transformation pipelines
+    evidence: '- Build ingestion and transformation pipelines from APIs, databases, documents, files and events into canonical data models.'
+  - action: implement
+    object: entity resolution and deduplication with provenance
+    evidence: '- Implement entity resolution, deduplication and source reconciliation, retaining provenance and handling conflicting or uncertain information.'
+  - action: design
+    object: graph, relational and NoSQL data models
+    evidence: '- Design and maintain graph models, relational schemas and NoSQL structures, choosing representations according to query and consistency requirements.'
+  - action: develop
+    object: queries and data interfaces for applications and AI tools
+    evidence: '- Develop efficient queries and data interfaces for applications, retrieval services and AI tools, with traceable results.'
+  - action: write
+    object: automated tests for transformations and integrity
+    evidence: '- Implement automated tests for transformation correctness, semantic constraints, relationship integrity and source-to-target reconciliation.'
+  - action: preserve
+    object: source permissions and classification in derived datasets
+    evidence: '- Preserve source permissions, classification and retention requirements through derived datasets and graph relationships.'
+  - action: own
+    object: model evolution, migrations and backfills
+    evidence: '- Own model evolution and migration logic, partnering with DataOps on deployment, backfills and recovery.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong production Python engineering and experience building maintainable, tested ingestion and transformation pipelines.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL, including relational modelling, transactions, indexing, migrations and query optimisation.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Build ingestion and transformation pipelines from APIs, databases, documents, files and events into canonical data models.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build ingestion and transformation pipelines from APIs, databases, documents, files and events into canonical data models.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Design and maintain graph models, relational schemas and NoSQL structures, choosing representations according to query and consistency requirements.'
+      alternative_group: null
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Production experience designing, populating and querying a graph database or triple store—for example, Neo4j with Cypher, or an RDF store with SPARQL.'
+      alternative_group: alt1
+  - name: Cypher
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Production experience designing, populating and querying a graph database or triple store—for example, Neo4j with Cypher, or an RDF store with SPARQL.'
+      alternative_group: alt1
+  - name: SPARQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Production experience designing, populating and querying a graph database or triple store—for example, Neo4j with Cypher, or an RDF store with SPARQL.'
+      alternative_group: alt1
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience integrating heterogeneous sources, resolving entity identity and maintaining provenance and lineage.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience handling incremental updates, deletions, schema changes and automated data validation.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Preserve source permissions, classification and retention requirements through derived datasets and graph relationships.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer - Ontology & Knowledge Graphs
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11872337'
+  url: https://builtin.com/job/senior-data-engineer-ontology-knowledge-graphs/11872337
+  scraped_date: '2026-12-05'
+  raw_file: 11872337_Valarian_Senior_Data_Engineer_Ontology_Knowledge_Graphs.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T13:19:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a556fa9f569ef4eaa1f6f6ed7d8011bfff82657ea26229ebd5d7d1a7e86e442a
+  extracted_at: '2026-12-05T13:01:49Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

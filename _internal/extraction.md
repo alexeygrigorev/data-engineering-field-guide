@@ -60,7 +60,7 @@ Unstated values stay `null`, `unknown` or an empty list.
 
 The schema checks the following before a record is written. [Schema](extract_schema.py) · [Prompt](extract_prompt.py)
 
-- the keys, enum values and cross-field rules hold (a family only for data engineering, an alternative group names two or more skills, years in the reply appear in their excerpt)
+- keys, enum values and cross-field rules agree. A lone option needs explicit alternative wording. Values for years appear in their excerpt.
 - every excerpt is a literal, single-line piece of the title or description, at most 200 characters, with no e-mail, phone number or link
 - no skill is listed twice
 
@@ -76,12 +76,14 @@ python _internal/raw_yaml.py check 2026-12-05
 python -m pytest -q _internal/test_extract.py
 python _internal/extract_llm.py plan 2026-12-05                     # counts and stored state
 python _internal/extract_llm.py run 2026-12-05 --ids 12138830 --out .local/smoke   # one real request into staging
-python _internal/extract_llm.py run 2026-12-05 --workers 6
+python _internal/extract_llm.py run 2026-12-05 --workers 6 --numbered-evidence
 python _internal/extract_llm.py validate 2026-12-05 --check-manifest
 python _internal/structured_summary.py 2026-12-05
 ```
 
 The extractor uses `glm-5.3-flash` through the Claude Code CLI with the Z.AI integration. Install `claude` on the machine that runs extraction. Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`. Each call runs with an isolated configuration and tools disabled. The key is passed in the child process environment. [Z.AI integration for Claude Code](https://docs.z.ai/devpack/tool/claude)
+
+`--numbered-evidence` lets the model point to numbered source excerpts. The extractor resolves each reference back to the posting before validation. The record carries a hash of the instructions for that response format. Both modes store literal excerpts in the same schema.
 
 Extraction targets are the primary postings with a description of at least 200 characters (1,216 of 1,249). The 30 cross-posted copies and the 3 short descriptions are listed in the manifest with their reason.
 

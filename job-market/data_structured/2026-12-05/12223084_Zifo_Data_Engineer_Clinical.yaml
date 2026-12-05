@@ -1,0 +1,299 @@
+company:
+  name: Zifo
+  focus: R&D technology solutions provider for pharma, biotech and research industries
+position:
+  title: Data Engineer (Clinical)
+  role_type: data_engineering
+  role_evidence:
+  - Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles (PubMed, CTIS, ClinicalTrials.gov)
+  - Design and implement data models in Amazon Aurora (relational) and GraphDB (knowledge graph)
+  - Build data serving APIs (Python/FastAPI) that expose curated datasets to the Angular frontend
+  family: data_delivery
+  support_activity: null
+  primary_output: Clinical data ingestion pipelines, data models, and serving APIs for trial design
+  consumer: Clinical R&D stakeholders and AI agent/frontend teams at pharma clients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles
+  - tag: modeling_and_metrics
+    evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB (knowledge graph)
+  - tag: ai_ml_data
+    evidence: Develop embedding and vectorization pipelines to prepare extracted clinical text for RAG-based retrieval
+  - tag: quality_and_reliability
+    evidence: Implement data quality validation specific to clinical data
+  - tag: operational_data_serving
+    evidence: Build data serving APIs (Python/FastAPI) that expose curated datasets
+  - tag: client_implementation
+    evidence: Build relationship with clients, internal and partners’ leadership team
+  - tag: governance_and_security
+    evidence: Set up data lineage tracking and audit trails
+  duties:
+  - action: build
+    object: clinical document ingestion pipelines
+    evidence: Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles
+  - action: design
+    object: relational and graph data models
+    evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB (knowledge graph)
+  - action: develop
+    object: embedding and vectorization pipelines
+    evidence: Develop embedding and vectorization pipelines to prepare extracted clinical text for RAG-based retrieval
+  - action: build
+    object: ETL/ELT workflows
+    evidence: Build and maintain ETL/ELT workflows that transform unstructured clinical content into queryable, linked data
+  - action: implement
+    object: clinical data quality validations
+    evidence: Implement data quality validation specific to clinical data
+  - action: build
+    object: data serving APIs
+    evidence: Build data serving APIs (Python/FastAPI) that expose curated datasets to the Angular frontend
+  - action: set up
+    object: data lineage and audit trails
+    evidence: Set up data lineage tracking and audit trails to support regulatory traceability
+  - action: analyze
+    object: business data requirements
+    evidence: Identify and analyze business needs to determine data related requirements
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python, Spark, Java, Scala for building data pipelines
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expertise in Python, Spark, Java, Scala for building data pipelines
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python, Spark, Java, Scala for building data pipelines
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in Python, Spark, Java, Scala for building data pipelines
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expertise in relational databases like SQL & NoSQL
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong understanding of NoSQL databases like MongoDB, Cassandra, and HBase
+      alternative_group: null
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong understanding of NoSQL databases like MongoDB, Cassandra, and HBase
+      alternative_group: null
+  - name: HBase
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong understanding of NoSQL databases like MongoDB, Cassandra, and HBase
+      alternative_group: null
+  - name: Amazon Aurora
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB
+      alternative_group: null
+  - name: GraphDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: Build data serving APIs (Python/FastAPI) that expose curated datasets
+      alternative_group: null
+  - name: LangGraph
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: RAG-based retrieval in LangGraph agentic workflows
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT workflows that transform unstructured clinical content
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT workflows that transform unstructured clinical content
+      alternative_group: null
+  - name: JSON
+    group: other
+    mentions:
+    - context: required
+      evidence: Familiarity with data standards such as FAIR, JSON, OWL and markup languages such YAML
+      alternative_group: null
+  - name: YAML
+    group: other
+    mentions:
+    - context: required
+      evidence: Familiarity with data standards such as FAIR, JSON, OWL and markup languages such YAML
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience in cloud computing platforms like AWS, Azure, and Google Cloud Platform (GCP)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience in cloud computing platforms like AWS, Azure, and Google Cloud Platform (GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience in cloud computing platforms like AWS, Azure, and Google Cloud Platform (GCP)
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience using version control systems like Git for collaborative code development
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Cloudera
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Knime
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience in data focused solutions such as Snowflake, Databricks, Kafka, Cloudera, Knime, Airflow, etc.
+      alternative_group: alt2
+  - name: Scikit-Learn
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI/ML & data science libraries like Scikit-Learn, TensorFlow, PyTorch, HuggingFace
+      alternative_group: alt3
+  - name: TensorFlow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI/ML & data science libraries like Scikit-Learn, TensorFlow, PyTorch, HuggingFace
+      alternative_group: alt3
+  - name: PyTorch
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI/ML & data science libraries like Scikit-Learn, TensorFlow, PyTorch, HuggingFace
+      alternative_group: alt3
+  - name: HuggingFace
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with AI/ML & data science libraries like Scikit-Learn, TensorFlow, PyTorch, HuggingFace
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data visualization solution like Tableau, Power Bi and D3.js
+      alternative_group: alt4
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data visualization solution like Tableau, Power Bi and D3.js
+      alternative_group: alt4
+  - name: D3.js
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with data visualization solution like Tableau, Power Bi and D3.js
+      alternative_group: alt4
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Set up data lineage tracking and audit trails
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Implement data quality validation specific to clinical data
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: any_degree
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Bachelor’s or Master’s degree in data engineering / computer science or related field
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12223084'
+  url: https://builtin.com/job/data-engineer-clinical/12223084
+  scraped_date: '2026-12-05'
+  raw_file: 12223084_Zifo_Data_Engineer_Clinical.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:15:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 94c73f01587193d4fcc3d5279d88bfc3ac5e9623c5b2640b41a2eb38515d3ec1
+  extracted_at: '2026-12-05T13:09:29Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

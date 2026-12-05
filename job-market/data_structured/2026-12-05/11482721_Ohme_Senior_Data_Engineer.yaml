@@ -1,0 +1,205 @@
+company:
+  name: Ohme
+  focus: Smart EV charging hardware and software platform for residential consumers
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Data Engineer, you will take technical ownership of designing, building, and scaling the data-driven services that power Ohme’s core business
+  - '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+  - operations and smart energy platform. You will drive the engineering of high-impact data products, working at the intersection of data engineering, software
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable backend data services, ingestion engines, and data APIs
+  consumer: internal systems and customer-facing features
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+  - tag: operational_data_serving
+    evidence: that expose data across internal systems and customer-facing features.
+  - tag: quality_and_reliability
+    evidence: '- Ensure Quality: Ensure data quality and integrity through rigorous testing and validation processes.'
+  - tag: streaming
+    evidence: '- Any experience with AWS Kinesis / Apache Flink or other real time streaming analytics setup is a bonus.'
+  - tag: warehousing_and_lakehouse
+    evidence: Appsync) and Snowflake
+  duties:
+  - action: design and implement
+    object: backend data services and APIs
+    evidence: '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+  - action: build
+    object: ingestion engines
+    evidence: '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+  - action: automate
+    object: data infrastructure via IaC
+    evidence: '- Automate: Utilize Infrastructure as Code (IaC) tools, especially AWS Cloud Development Kit (CDK), to automate the deployment and management of data'
+  - action: monitor and optimize
+    object: data system performance
+    evidence: '- Optimize: Monitor and optimize the performance of data systems to ensure reliability and efficiency.'
+  - action: ensure
+    object: data quality and integrity
+    evidence: '- Ensure Quality: Ensure data quality and integrity through rigorous testing and validation processes.'
+  - action: collaborate on
+    object: data requirements with stakeholders
+    evidence: '- Collaborate: Work with data engineers, software engineers, the data innovation team, and other stakeholders to understand data requirements and deliver'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: EventBridge
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: API Gateway
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: AppSync
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proven professional experience as a data engineer building data platforms and APIs within AWS (S3, Lambda, Glue, Athena, Eventbridge, DynamoDB, API Gateway,'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Appsync) and Snowflake
+      alternative_group: null
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Possess strong IaC (preferably AWS CDK) and Python skills.'
+      alternative_group: null
+  - name: Infrastructure as Code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Possess strong IaC (preferably AWS CDK) and Python skills.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Possess strong IaC (preferably AWS CDK) and Python skills.'
+      alternative_group: null
+  - name: AWS Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Any experience with AWS Kinesis / Apache Flink or other real time streaming analytics setup is a bonus.'
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Any experience with AWS Kinesis / Apache Flink or other real time streaming analytics setup is a bonus.'
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Ideally, you come from a software engineering background and are familiar with common practices such as environment separation, CICD, TDD, and Agile'
+      alternative_group: null
+  - name: TDD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Ideally, you come from a software engineering background and are familiar with common practices such as environment separation, CICD, TDD, and Agile'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Comfortable working with Git and the command line.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+      alternative_group: null
+  - name: GraphQL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Architect & Build Data Products: Design, implement, and maintain scalable backend data services, ingestion engines, and APIs (REST / GraphQL / Event-driven)'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure Quality: Ensure data quality and integrity through rigorous testing and validation processes.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11482721'
+  url: https://builtin.com/job/senior-data-engineer/11482721
+  scraped_date: '2026-12-05'
+  raw_file: 11482721_Ohme_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-02'
+  valid_through: '2026-11-01T16:10:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a466924a8efbbe0cd0977736d075051b9c7c611047ac74581ebc4b518187deab
+  extracted_at: '2026-12-05T12:55:10Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

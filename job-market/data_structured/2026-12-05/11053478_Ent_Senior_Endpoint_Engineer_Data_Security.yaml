@@ -1,0 +1,167 @@
+company:
+  name: Ent
+  focus: Endpoint and workspace security platform for human and AI-driven work
+position:
+  title: Senior Endpoint Engineer, Data Security
+  role_type: other
+  role_evidence:
+  - 'Build the endpoint data-protection layer of the Ent agent: classify sensitive data on the device, trace how it is created and moved, and enforce policy at the moment of egress.'
+  - 5+ years shipping production systems software in C/C++, including work on an endpoint agent deployed at enterprise scale.
+  - 'Implement or work with team members to the interception plumbing that makes the above possible: Windows minifilters and ETW, macOS Endpoint Security Framework and Network Extensions'
+  family: null
+  support_activity: null
+  primary_output: Endpoint data-protection agent that classifies data and enforces egress policy
+  consumer: security teams, insider-risk reviewers, compliance stakeholders
+  tags:
+  - tag: governance_and_security
+    evidence: classifying sensitive data, tracing how it moves, and enforcing policy at the moment of egress
+  - tag: ai_ml_data
+    evidence: Integrate Ent's on-device small language model into classification and intent decisions
+  duties:
+  - action: build
+    object: endpoint data-protection agent layer
+    evidence: 'Build the endpoint data-protection layer of the Ent agent: classify sensitive data on the device'
+  - action: control
+    object: data exfiltration channels
+    evidence: Instrument and control the full set of exfiltration channels — removable media and USB, printing, clipboard
+  - action: implement
+    object: on-device content inspection and classification
+    evidence: 'Implement on-device content inspection and classification: regular expression and pattern matching, keyword and dictionary matching'
+  - action: integrate
+    object: on-device small language model into classification
+    evidence: Integrate Ent's on-device small language model into classification and intent decisions
+  - action: build
+    object: data lineage and provenance tracking
+    evidence: Build data lineage and provenance tracking that keeps classification attached to content as it is copied
+  - action: build
+    object: OS interception plumbing
+    evidence: Windows minifilters and ETW, macOS Endpoint Security Framework and Network Extensions, Linux fanotify and eBPF
+  - action: measure
+    object: detector precision and quality
+    evidence: build labeled corpora, measure false-positive and false-negative rates per detector, and tune classification quality with evidence
+  - action: budget
+    object: CPU, memory, and I/O for scanning
+    evidence: Keep inspection cost invisible to the user — budget CPU, memory, and I/O for content scanning
+  - action: own
+    object: customer escalations on egress paths
+    evidence: Own customer escalations on missed egress paths, and application-compatibility conflicts, and turn recurring patterns into permanent fixes.
+  skills:
+  - name: C
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years shipping production systems software in C/C++
+      alternative_group: null
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 5+ years shipping production systems software in C/C++
+      alternative_group: null
+  - name: OCR
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: and OCR for image-borne content
+      alternative_group: null
+  - name: eBPF
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Linux fanotify and eBPF, and browser extension hooks
+      alternative_group: null
+  - name: Windows
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Windows minifilters and ETW, macOS Endpoint Security Framework and Network Extensions
+      alternative_group: null
+  - name: macOS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Windows minifilters and ETW, macOS Endpoint Security Framework and Network Extensions
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Linux fanotify and eBPF, and browser extension hooks
+      alternative_group: null
+  - name: Regular Expressions
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: regular expression and pattern matching, keyword and dictionary matching
+      alternative_group: null
+  - name: Encryption
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Encryption, rights management, or key handling on the endpoint
+      alternative_group: null
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: embedding and LLM-based content understanding applied to data protection
+      alternative_group: null
+  - name: Data Lineage
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Implementation experience with data lineage or provenance tracking.
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: regulatory regimes such as GDPR, HIPAA, PCI DSS, CCPA
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Multi-threaded, performance-sensitive engineering against measured latency and throughput budgets.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Endpoint Engineer, Data Security
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years shipping production systems software in C/C++, including work on an endpoint agent deployed at enterprise scale.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11053478'
+  url: https://builtin.com/job/endpoint-engineer-data-security/11053478
+  scraped_date: '2026-12-05'
+  raw_file: 11053478_Ent_Senior_Endpoint_Engineer_Data_Security.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-09-08'
+  valid_through: '2026-10-08T15:13:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 262561fa5ba8212e73924def42c177a7607a88cc16ed5a1ab82bc0995cc0db1a
+  extracted_at: '2026-12-05T12:44:18Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

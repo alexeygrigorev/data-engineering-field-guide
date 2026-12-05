@@ -1,0 +1,223 @@
+company:
+  name: Billigence
+  focus: Boutique data consultancy implementing data and analytics solutions for clients
+position:
+  title: AI/Data Engineer (m/w/d)
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior AI/Data Engineer for an initial 3 months contract, with a strong Google Cloud background to own the technical delivery of an
+  - AI-driven document processing solution for the finance department of our client. You will build the data foundation in BigQuery and bring Gemini-based
+  - extraction of invoices, notices and forms into production. You will prove its accuracy with rigorous evaluation and run it on a secure, automated GCP platform.
+  - '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+  family: data_delivery
+  support_activity: null
+  primary_output: AI-driven invoice and document extraction pipelines on GCP with BigQuery data foundation
+  consumer: client finance and tax departments
+  tags:
+  - tag: ai_ml_data
+    evidence: '- Design and run AI-based document extraction for invoices, financial assessment notices and forms.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Model and secure data in BigQuery, including access controls for sensitive data.'
+  - tag: ingestion_and_integration
+    evidence: '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+  - tag: quality_and_reliability
+    evidence: '- Build evaluation against ground truth and keep it running as prompts and models change.'
+  - tag: governance_and_security
+    evidence: '- Provision infrastructure as code, set up CI/CD, and implement security controls for a regulated environment.'
+  - tag: client_implementation
+    evidence: '- Run workshops with the client''s tax department and write documentation in English.'
+  duties:
+  - action: model and secure
+    object: BigQuery data with access controls
+    evidence: '- Model and secure data in BigQuery, including access controls for sensitive data.'
+  - action: design and run
+    object: AI document extraction for invoices and forms
+    evidence: '- Design and run AI-based document extraction for invoices, financial assessment notices and forms.'
+  - action: build
+    object: evaluation against ground truth
+    evidence: '- Build evaluation against ground truth and keep it running as prompts and models change.'
+  - action: deliver
+    object: application layer and pipelines on Cloud Run, Pub/Sub, Workflows
+    evidence: '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+  - action: provision
+    object: infrastructure as code, CI/CD and security controls
+    evidence: '- Provision infrastructure as code, set up CI/CD, and implement security controls for a regulated environment.'
+  - action: set up
+    object: monitoring and logging
+    evidence: '- Set up monitoring and logging for stable operation.'
+  - action: run
+    object: client workshops and documentation
+    evidence: '- Run workshops with the client''s tax department and write documentation in English.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- BigQuery: SQL, Dataform, authorized views, row-level security and policy tags.'
+      alternative_group: null
+  - name: Dataform
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- BigQuery: SQL, Dataform, authorized views, row-level security and policy tags.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Model and secure data in BigQuery, including access controls for sensitive data.'
+      alternative_group: null
+  - name: Gemini
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Gemini on GCP: via Vertex AI or BigQuery AI functions (e.g. AI.GENERATE_TABLE), structured output, prompt and context design.'
+      alternative_group: null
+  - name: Vertex AI
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Gemini on GCP: via Vertex AI or BigQuery AI functions (e.g. AI.GENERATE_TABLE), structured output, prompt and context design.'
+      alternative_group: alt1
+  - name: BigQuery AI functions
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Gemini on GCP: via Vertex AI or BigQuery AI functions (e.g. AI.GENERATE_TABLE), structured output, prompt and context design.'
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Engineering: Python and Streamlit, Cloud Run, Pub/Sub, Workflows.'
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Engineering: Python and Streamlit, Cloud Run, Pub/Sub, Workflows.'
+      alternative_group: null
+  - name: Cloud Run
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+      alternative_group: null
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+      alternative_group: null
+  - name: Workflows
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: null
+  - name: Cloud Build
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: alt1
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: alt2
+  - name: GitLab CI
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: alt3
+  - name: Workload Identity Federation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Infrastructure and CI/CD: Terraform and CI/CD (Cloud Build, GitHub Actions or GitLab), ideally with Workload Identity Federation.'
+      alternative_group: null
+  - name: Cloud KMS
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Cloud security: working knowledge of CMEK / Cloud KMS, VPC Service Controls and Identity-Aware Proxy (IAP).'
+      alternative_group: null
+  - name: VPC Service Controls
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Cloud security: working knowledge of CMEK / Cloud KMS, VPC Service Controls and Identity-Aware Proxy (IAP).'
+      alternative_group: null
+  - name: Identity-Aware Proxy
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Cloud security: working knowledge of CMEK / Cloud KMS, VPC Service Controls and Identity-Aware Proxy (IAP).'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: We are looking for a Senior AI/Data Engineer for an initial 3 months contract, with a strong Google Cloud background to own the technical delivery of an
+      alternative_group: null
+  - name: Intelligent document processing
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Intelligent document processing (IDP) in production: you have shipped extraction from invoices, official notices or forms — not only chatbots.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Evaluation: ground-truth datasets, field-level accuracy metrics, regression tests when prompts or models change.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are looking for a Senior AI/Data Engineer for an initial 3 months contract, with a strong Google Cloud background to own the technical delivery of an
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12549886'
+  url: https://builtin.com/job/ai-data-engineer-m-w-d/12549886
+  scraped_date: '2026-12-05'
+  raw_file: 12549886_Billigence_AI_Data_Engineer_m_w_d.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-27'
+  valid_through: '2026-12-27T13:55:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - DEU
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 103c3abc8dd33d3a84fe17e4e44c0a34baed022f0bdf50c73e3730d4b1f59211
+  extracted_at: '2026-12-05T13:18:52Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

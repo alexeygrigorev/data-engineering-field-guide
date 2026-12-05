@@ -1,0 +1,191 @@
+company:
+  name: Nevis Wealth
+  focus: AI-powered wealth management platform for financial advisors
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Every firm joining Nevis brings its own systems, schemas and data quirks. Your job is to make that complexity easier to handle: build a Python ingestion'
+  - Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+  - Keep PostgreSQL and Snowflake in sync through reliable real-time streaming and change data capture pipelines.
+  - Own your pipelines in production, from deployment and monitoring to data quality, recovery and secure handling of customer data.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Reusable Python ingestion framework and real-time pipelines for customer data onboarding
+  consumer: internal teams onboarding customer firms; advisors using the platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+  - tag: streaming
+    evidence: Keep PostgreSQL and Snowflake in sync through reliable real-time streaming and change data capture pipelines.
+  - tag: quality_and_reliability
+    evidence: Own your pipelines in production, from deployment and monitoring to data quality, recovery and secure handling of customer data.
+  - tag: client_implementation
+    evidence: 'Every firm joining Nevis brings its own systems, schemas and data quirks. Your job is to make that complexity easier to handle: build a Python ingestion'
+  - tag: ai_ml_data
+    evidence: Make onboarding smarter by using LLMs to map customer schemas and reduce manual integration work.
+  - tag: ai_assisted_coding
+    evidence: You use AI tools daily, with concrete examples of integrating them into your workflow to automate tasks and improve how you build
+  duties:
+  - action: build
+    object: reusable Python ingestion framework
+    evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+  - action: replace
+    object: legacy Java ETL
+    evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+  - action: maintain
+    object: real-time streaming and CDC pipelines
+    evidence: Keep PostgreSQL and Snowflake in sync through reliable real-time streaming and change data capture pipelines.
+  - action: implement
+    object: LLM-based schema mapping
+    evidence: Make onboarding smarter by using LLMs to map customer schemas and reduce manual integration work.
+  - action: own
+    object: production pipelines, monitoring and data quality
+    evidence: Own your pipelines in production, from deployment and monitoring to data quality, recovery and secure handling of customer data.
+  - action: secure
+    object: customer data handling
+    evidence: Own your pipelines in production, from deployment and monitoring to data quality, recovery and secure handling of customer data.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '4+ years in data engineering, building Python and SQL pipelines for complex integrations: unfamiliar sources, inconsistent schemas and incomplete documentation.'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: mentioned
+      evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with PostgreSQL, Snowflake, cloud infrastructure (ideally AWS) and Airflow or similar tools. You own deployment, monitoring and
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Production experience with PostgreSQL, Snowflake, cloud infrastructure (ideally AWS) and Airflow or similar tools. You own deployment, monitoring and
+      alternative_group: null
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with dbt and DuckDB.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Production experience with PostgreSQL, Snowflake, cloud infrastructure (ideally AWS) and Airflow or similar tools. You own deployment, monitoring and
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with streaming and CDC, including schema changes, backfills and recovery after failures.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: Build a reusable Python ingestion framework that makes each new customer integration faster and replaces our legacy Java ETL.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with dbt and DuckDB.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Production experience with PostgreSQL, Snowflake, cloud infrastructure (ideally AWS) and Airflow or similar tools. You own deployment, monitoring and
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience managing infrastructure with Terraform.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Own your pipelines in production, from deployment and monitoring to data quality, recovery and secure handling of customer data.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '4+ years in data engineering, building Python and SQL pipelines for complex integrations: unfamiliar sources, inconsistent schemas and incomplete documentation.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12092029'
+  url: https://builtin.com/job/data-engineer/12092029
+  scraped_date: '2026-12-05'
+  raw_file: 12092029_Nevis_Wealth_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T11:58:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 55738daec6a318cdfd090f0e64e991ecb3ff8d3fa693693373bd7c84631c7451
+  extracted_at: '2026-12-05T13:08:42Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,173 @@
+company:
+  name: Preferred Travel Group
+  focus: Global travel hospitality brands representing independent hotels and resorts
+position:
+  title: Data Engineer III
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a highly organized, proactive, and technically skilled Data Engineer III to design, build, and optimize scalable data solutions that power
+  - '- Design, build, and maintain scalable data pipelines and ETL workflows.'
+  - partnering closely with business stakeholders and engineering teams to deliver reliable, high-quality data.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, integrations, and reporting data for business operations
+  consumer: Business stakeholders and engineering teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with Microsoft Azure, Microsoft Fabric, or similar cloud data platforms.'
+  - tag: quality_and_reliability
+    evidence: '- Monitor, troubleshoot, and improve the reliability and performance of production data processes.'
+  - tag: modeling_and_metrics
+    evidence: '- Strong understanding of data modeling and ETL concepts.'
+  duties:
+  - action: build
+    object: data pipelines and ETL workflows
+    evidence: '- Design, build, and maintain scalable data pipelines and ETL workflows.'
+  - action: develop
+    object: SQL, Python, and Spark data processing solutions
+    evidence: '- Develop and optimize advanced SQL, Python, and Spark solutions for data processing.'
+  - action: support
+    object: API and platform integrations
+    evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+  - action: monitor
+    object: production data process reliability and performance
+    evidence: '- Monitor, troubleshoot, and improve the reliability and performance of production data processes.'
+  - action: gather
+    object: business stakeholder requirements
+    evidence: '- Collaborate with business stakeholders to gather requirements and deliver data solutions.'
+  - action: maintain
+    object: technical documentation and code reviews
+    evidence: '- Participate in code reviews and maintain technical documentation.'
+  - action: mentor
+    object: junior engineers
+    evidence: '- Mentor junior engineers and contribute to engineering best practices.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL development and query optimization experience.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop and optimize advanced SQL, Python, and Spark solutions for data processing.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Experience with Python and modern ETL/orchestration tools.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop and optimize advanced SQL, Python, and Spark solutions for data processing.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and optimize advanced SQL, Python, and Spark solutions for data processing.'
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with Azure Data Factory and Microsoft Fabric.'
+      alternative_group: null
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with Azure Data Factory and Microsoft Fabric.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+      alternative_group: alt1
+  - name: SOAP
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build and support integrations using Azure Data Factory, Microsoft Fabric, and REST/SOAP APIs.'
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with dbt.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Microsoft Azure, Microsoft Fabric, or similar cloud data platforms.'
+      alternative_group: alt2
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience using Git and collaborative software development practices.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data modeling and ETL concepts.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data modeling and ETL concepts.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in data engineering or a related field.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Information Systems, or equivalent experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12243942'
+  url: https://builtin.com/job/data-engineer-iii/12243942
+  scraped_date: '2026-12-05'
+  raw_file: 12243942_Preferred_Travel_Group_Data_Engineer_III.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:36:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e08c9400c14dd6b3ba0117f880cb58d3f377c7e6c48f8fce0e7e4962e6dfa01e
+  extracted_at: '2026-12-05T13:11:10Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

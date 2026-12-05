@@ -1,0 +1,347 @@
+company:
+  name: BECU
+  focus: Nonprofit credit union serving 1.5 million members with financial services
+position:
+  title: Sr Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer is responsible for writing data workflows according to design specifications and completing complex development work.
+  - builds and supports enterprise-class data solutions capabilities through high quality, resilient data pipelines and scalable cloud-based data solutions
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise cloud data pipelines, data models, and reusable data solutions
+  consumer: Business analysts, analytics, governance teams, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: the design and development of complex data workflows, including batch, near real-time, and API-based integrations
+  - tag: warehousing_and_lakehouse
+    evidence: designing, building and supporting enterprise scale operational data stores (ODS), data warehouses and data lake/ Lakehouse solutions
+  - tag: modeling_and_metrics
+    evidence: designs and codes features, automated tests, scripts, and data models
+  - tag: quality_and_reliability
+    evidence: Support monitoring and observability capabilities that improve visibility into pipeline performance, reliability, and operational outcomes
+  - tag: governance_and_security
+    evidence: Support and implement metadata management, master data policies, data quality standards, lineage, and governance practices
+  - tag: ai_ml_data
+    evidence: Experience building AI-ready data products and supporting AI agent architectures
+  - tag: ai_assisted_coding
+    evidence: Utilize automation and AI-assisted development tools, including GitHub Copilot
+  duties:
+  - action: design
+    object: cloud-native data solutions and integration services
+    evidence: Design and develop complex, multi-tier systems including analysis, coding, testing, debugging, and documentation for cloud-native data solutions and integration services.
+  - action: build
+    object: batch, near real-time, and API-based data pipelines
+    evidence: Coordinate, support, and execute the design and development of complex data workflows, including batch, near real-time, and API-based integrations.
+  - action: implement
+    object: metadata, data quality, and lineage practices
+    evidence: Support and implement metadata management, master data policies, data quality standards, lineage, and governance practices within data workflows and pipelines.
+  - action: prototype
+    object: proofs of concept and scalable data solutions
+    evidence: Design and support prototypes, proofs of concept, and scalable data solutions that balance technical excellence with business needs.
+  - action: mentor
+    object: data engineering teams
+    evidence: Support, mentor, organize, and coordinate small to medium-sized teams through design reviews, code reviews, testing efforts, and development activities.
+  - action: improve
+    object: CI/CD and automated testing practices
+    evidence: Contribute to coding standards, CI/CD practices, automated testing, and code quality initiatives
+  - action: support
+    object: monitoring and observability capabilities
+    evidence: Support monitoring and observability capabilities that improve visibility into pipeline performance, reliability, and operational outcomes.
+  - action: document
+    object: technology roadmaps and platform strategies
+    evidence: Partner with Architects, Product Owners, and leadership teams to document technology roadmaps, cloud modernization initiatives, and future-state data platform strategies.
+  - action: use
+    object: AI-assisted development tools
+    evidence: Utilize automation and AI-assisted development tools, including GitHub Copilot and related technologies, to improve productivity and code quality.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Minimum 4 years of experience in coding languages like Python, Scala, Java, SQL.
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Minimum 4 years of experience in coding languages like Python, Scala, Java, SQL.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Minimum 4 years of experience in coding languages like Python, Scala, Java, SQL.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using ETL/ELT, SQL, and cloud data integration tools
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using cloud technologies (platforms like Azure, AWS, GCP)
+      alternative_group: alt1
+    - context: preferred
+      evidence: Experience with using GitHub Copilot or AI-assisted Azure OpenAI, Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using cloud technologies (platforms like Azure, AWS, GCP)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using cloud technologies (platforms like Azure, AWS, GCP)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Modern data platforms ( Microsoft Fabric, Azure Databricks, Big Query, Snowflake)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Modern data platforms ( Microsoft Fabric, Azure Databricks, Big Query, Snowflake)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Modern data platforms ( Microsoft Fabric, Azure Databricks, Big Query, Snowflake)
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Modern data platforms ( Microsoft Fabric, Azure Databricks, Big Query, Snowflake)
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using ETL/ELT, SQL, and cloud data integration tools
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using ETL/ELT, SQL, and cloud data integration tools
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: cloud data integration tools and Azure Services (Air Flow, Azure Data Factory, Azure SQL, Cosmos DB, Event Hubs
+      alternative_group: null
+  - name: Azure Data Factory
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: cloud data integration tools and Azure Services (Air Flow, Azure Data Factory, Azure SQL, Cosmos DB, Event Hubs
+      alternative_group: null
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Azure Services (Air Flow, Azure Data Factory, Azure SQL, Cosmos DB, Event Hubs
+      alternative_group: null
+  - name: Cosmos DB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Azure Services (Air Flow, Azure Data Factory, Azure SQL, Cosmos DB, Event Hubs
+      alternative_group: null
+  - name: Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Azure Services (Air Flow, Azure Data Factory, Azure SQL, Cosmos DB, Event Hubs
+      alternative_group: null
+  - name: Azure Storage
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Event Hubs, Azure Storage, Azure functions, Container apps, API Management
+      alternative_group: null
+  - name: Azure Functions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Azure Storage, Azure functions, Container apps, API Management
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Demonstrated experience using SQL, data modeling, data warehousing, data analysis
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience using Continuous Integration and Continuous Delivery systems and tools such as Azure DevOps and GitHub
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Continuous Delivery systems and tools such as Azure DevOps and GitHub
+      alternative_group: alt2
+  - name: GitHub
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Continuous Delivery systems and tools such as Azure DevOps and GitHub
+      alternative_group: alt2
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience using Git, performing code reviews, pull requests, and following branching standards
+      alternative_group: null
+  - name: GitHub Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with using GitHub Copilot or AI-assisted Azure OpenAI, Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: GitHub Copilot or AI-assisted Azure OpenAI, Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: Azure AI Search
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Azure OpenAI, Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: Copilot Studio
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Azure OpenAI, Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: AI Foundry
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Azure AI Search, Copilot Studio, AI Foundry, MCP integrations
+      alternative_group: null
+  - name: Alation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: data governance tools (Alation, Erwin, Collibra, Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Erwin
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: data governance tools (Alation, Erwin, Collibra, Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: data governance tools (Alation, Erwin, Collibra, Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Azure Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Alation, Erwin, Collibra, Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Infosphere
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Collibra, Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Informatica MDM
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Azure Purview, Infosphere, Informatica MDM
+      alternative_group: alt3
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Support and implement metadata management, master data policies, data quality standards, lineage, and governance practices
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: master data management (MDM), metadata, data quality, data lineage, impact analysis, data cataloging
+      alternative_group: null
+  - name: Test Driven Development
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience in Test Driven Development concepts, methods, and tools
+      alternative_group: null
+  - name: Data Warehousing
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: SQL, data modeling, data warehousing, data analysis including designing, building and supporting
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Sr Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum 5 years of functional experience in data engineering.
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: coding languages like Python, Scala, Java, SQL
+    requirement: required
+    evidence: Minimum 4 years of experience in coding languages like Python, Scala, Java, SQL.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in computer science or related discipline, or equivalent work experience.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10959633'
+  url: https://builtin.com/job/sr-data-engineer/10959633
+  scraped_date: '2026-12-05'
+  raw_file: 10959633_BECU_Sr_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-01'
+  valid_through: '2026-10-01T17:03:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - Texas, USA
+  - Washington, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b433fbabb47c59aa394623968f3221e91402f7c933f23b9ee6696d23b2592894
+  extracted_at: '2026-12-05T12:42:22Z'
+  attempts: 1

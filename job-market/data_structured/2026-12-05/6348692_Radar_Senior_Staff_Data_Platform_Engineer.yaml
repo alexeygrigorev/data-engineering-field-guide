@@ -1,0 +1,184 @@
+company:
+  name: Radar
+  focus: 'Geolocation infrastructure: geofencing SDKs, maps APIs, and AI-enabled solutions'
+position:
+  title: Senior / Staff Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+  - Improve our current data platform via incremental improvements and deploying next generation infra to level up our stack.
+  - we're hiring a Data Platform Engineering team to modernize and level up our data stack
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A modernized internal data platform and lake infrastructure
+  consumer: internal teams and Radar customers
+  tags:
+  - tag: streaming
+    evidence: Our data stack includes Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, MongoDB, and Kubernetes.
+  - tag: warehousing_and_lakehouse
+    evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+  - tag: quality_and_reliability
+    evidence: Most engineers are in the on-call rotation.
+  - tag: ai_ml_data
+    evidence: AI-enabled solutions for marketing, fraud, and operations teams.
+  duties:
+  - action: build
+    object: core data infrastructure
+    evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+  - action: improve
+    object: data platform stack
+    evidence: Improve our current data platform via incremental improvements and deploying next generation infra to level up our stack.
+  - action: replace
+    object: legacy data stack components
+    evidence: (some of these need to be replaced - you'll help figure out what that looks like)
+  - action: incorporate
+    object: customer feedback
+    evidence: Talk to Radar customers and prospects, hear their feedback, incorporate it into your work and make them successful
+  - action: participate in
+    object: on-call rotation
+    evidence: Most engineers are in the on-call rotation.
+  skills:
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Metabase
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+    - context: team_stack
+      evidence: Our primary languages are TypeScript, Rust, and Python.
+      alternative_group: null
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Work on core Radar data infrastructure built with Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, and Mongo
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Our data stack includes Kinesis, S3, Athena, Terraform, Airflow, Parquet, Metabase, Python, Redis, MongoDB, and Kubernetes.
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Our primary languages are TypeScript, Rust, and Python.
+      alternative_group: null
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Our primary languages are TypeScript, Rust, and Python.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+      alternative_group: alt1
+  - name: Clickhouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+      alternative_group: alt1
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Besides experience with some of our current data stack, have experience with several of Snowflake, Clickhouse, Databricks, Dynamo and dbt or similar tools
+      alternative_group: alt1
+  seniority:
+    level: senior
+    evidence: Senior / Staff Data Platform Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '6348692'
+  url: https://builtin.com/job/product-engineer-data-platform/6348692
+  scraped_date: '2026-12-05'
+  raw_file: 6348692_Radar_Senior_Staff_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:09:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d79da2119c9bd68222fca9030f07d50ea61f2b82128f2760c4282e5aedd7becd
+  extracted_at: '2026-12-05T12:14:43Z'
+  attempts: 2

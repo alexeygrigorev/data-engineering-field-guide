@@ -1,0 +1,172 @@
+company:
+  name: JPMorganChase
+  focus: Global financial services firm building internal cloud data platforms
+position:
+  title: Software Engineer III - Cloud Data Platform Engineering (AWS , Terraform & Databricks)
+  role_type: data_engineering
+  role_evidence:
+  - you will be hands-on designing, provisioning, and operating a modern cloud data platform built on AWS and Databricks
+  - Develop and manage Databricks platform capabilities — including workspaces, clusters, policies, jobs, libraries, and integrations — to support production-grade data workloads
+  - Design, build, and maintain cloud infrastructure on AWS using Terraform
+  family: shared_data_platform
+  support_activity: null
+  primary_output: A scalable, secure cloud data platform on AWS and Databricks
+  consumer: data engineers and analytics teams running governed workloads
+  tags:
+  - tag: self_service_platform
+    evidence: Develop and manage Databricks platform capabilities — including workspaces, clusters, policies, jobs, libraries, and integrations
+  - tag: warehousing_and_lakehouse
+    evidence: Experience with data lakehouse architectures using Delta Lake, Apache Spark, or similar open-source frameworks
+  - tag: governance_and_security
+    evidence: Implement security best practices across the platform, including least-privilege access controls, secrets management, encryption
+  - tag: quality_and_reliability
+    evidence: Improve platform reliability through observability tooling — logging, metrics, and tracing — alongside alerting
+  - tag: ai_assisted_coding
+    evidence: Leverage enterprise-authorized AI coding assist tools within the work environment to improve code quality
+  - tag: ai_ml_data
+    evidence: enable reliable, well-governed analytics workloads that drive insight and decision-making across the firm
+  duties:
+  - action: build
+    object: AWS infrastructure as code with Terraform
+    evidence: Design, build, and maintain cloud infrastructure on AWS using Terraform, including networking, security, compute, storage
+  - action: manage
+    object: Databricks platform capabilities
+    evidence: Develop and manage Databricks platform capabilities — including workspaces, clusters, policies, jobs, libraries, and integrations
+  - action: build
+    object: platform provisioning automation
+    evidence: Build automation around platform provisioning and operations using Python or Java
+  - action: create
+    object: CI/CD pipelines for infrastructure deployments
+    evidence: Create and maintain CI/CD pipelines for infrastructure and platform deployments, including Terraform plan/apply workflows
+  - action: implement
+    object: platform security controls
+    evidence: Implement security best practices across the platform, including least-privilege access controls, secrets management, encryption
+  - action: improve
+    object: platform reliability and observability
+    evidence: Improve platform reliability through observability tooling — logging, metrics, and tracing — alongside alerting, incident response practices
+  - action: document
+    object: standards, patterns and runbooks
+    evidence: document standards, patterns, and runbooks for team-wide use
+  - action: use
+    object: AI-assisted coding tools
+    evidence: Leverage enterprise-authorized AI coding assist tools within the work environment to improve code quality, delivery speed, and productivity
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Solid experience with core AWS services relevant to cloud data platforms, such as VPC, IAM, S3, EC2/ECS/EKS, RDS, KMS
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience provisioning AWS infrastructure with Terraform, including modules, remote state
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Working experience with Databricks, including platform administration and/or building and supporting production workloads
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (preferred) or Java, with demonstrated ability to build automation
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python (preferred) or Java, with demonstrated ability to build automation
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with Git-based workflows and CI/CD practices applied to infrastructure and platform delivery
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience with Git-based workflows and CI/CD practices applied to infrastructure and platform delivery
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: such as VPC, IAM, S3, EC2/ECS/EKS, RDS, KMS, CloudWatch, and load balancing
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: such as VPC, IAM, S3, EC2/ECS/EKS, RDS, KMS, CloudWatch, and load balancing
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience with data lakehouse architectures using Delta Lake, Apache Spark, or similar open-source frameworks
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with data lakehouse architectures using Delta Lake, Apache Spark, or similar open-source frameworks
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with AWS-native data services such as Glue, Lake Formation, Redshift, or Athena
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Exposure to data governance practices including cataloging, lineage tracking, and data access control
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Improve platform reliability through observability tooling — logging, metrics, and tracing
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10664511'
+  url: https://builtin.com/job/software-engineer-iii-cloud-data-platform-aws-databricks-terraform/10664511
+  scraped_date: '2026-12-05'
+  raw_file: 10664511_JPMorganChase_Software_Engineer_III_Cloud_Data_Platform_Engineering_AWS_Terraform_Databricks.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-26'
+  valid_through: '2026-11-25T10:55:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 05dbe5d6c7a00a198086a21fcaddbaa03ad3fd9e757b30f06ed186b615ce75c3
+  extracted_at: '2026-12-05T12:37:24Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,234 @@
+company:
+  name: Lazard
+  focus: financial advisory and asset management firm
+position:
+  title: Head of Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - 'Lazard Asset Management (LAM) is seeking a Head of Data Engineering to lead the ground-up modernization of its data landscape. This is a rare build mandate:'
+  - '- Define the target architecture (ingestion, lakehouse storage, transformation, serving, observability) and build a data service platform with well-defined data'
+  - '- Own the multi-year roadmap to retire legacy databases, on-premises infrastructure, and fragile ETL, rebuilding LAM''s data estate on a modern cloud-native'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Governed cloud-native data service platform with reusable data products
+  consumer: investment, distribution, operations teams and internal data builders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Define the target architecture (ingestion, lakehouse storage, transformation, serving, observability) and build a data service platform with well-defined data'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Define the target architecture (ingestion, lakehouse storage, transformation, serving, observability) and build a data service platform with well-defined data'
+  - tag: modeling_and_metrics
+    evidence: models, metadata standards, and data contracts, and own the data engineering toolchains
+  - tag: self_service_platform
+    evidence: self-service via a data catalog, semantic layer, and discoverable data products, replacing shadow pipelines and one-off extracts
+  - tag: quality_and_reliability
+    evidence: '- Stand up and run a new DataOps function that automates critical processes (ingestion, reconciliation, data quality, distribution, reporting) with'
+  - tag: governance_and_security
+    evidence: '- Embed security and governance by design (RBAC/ABAC, classification, encryption, masking, lineage, data quality SLOs); meet financial services regulatory'
+  - tag: migration
+    evidence: '- Execute production-safe migrations (phased cutovers, parallel runs, automated reconciliation, rollback plans) and report progress, value, and risk to'
+  - tag: ai_ml_data
+    evidence: '- Make AI-ready data a platform default (trusted, documented, lineage-tracked datasets for training, backtesting, retrieval, and inference) and enable governed'
+  - tag: streaming
+    evidence: modern architecture (lakehouse and medallion design, streaming and batch, data products, APIs) and platforms such as Snowflake, Databricks, and Collibra
+  duties:
+  - action: define
+    object: end-to-end data strategy
+    evidence: '- Define and own LAM''s end-to-end data strategy, from business priorities and use cases through data products, platforms, and shared infrastructure,'
+  - action: own
+    object: legacy retirement roadmap
+    evidence: '- Own the multi-year roadmap to retire legacy databases, on-premises infrastructure, and fragile ETL, rebuilding LAM''s data estate on a modern cloud-native'
+  - action: execute
+    object: production-safe migrations
+    evidence: '- Execute production-safe migrations (phased cutovers, parallel runs, automated reconciliation, rollback plans) and report progress, value, and risk to'
+  - action: build
+    object: data service platform
+    evidence: '- Define the target architecture (ingestion, lakehouse storage, transformation, serving, observability) and build a data service platform with well-defined data'
+  - action: design
+    object: modular plug-and-play architecture
+    evidence: '- Design a modular, plug-and-play architecture on open standards so tools, vendors, and data sources can be swapped quickly and at low cost; set canonical data'
+  - action: run
+    object: DataOps function
+    evidence: '- Stand up and run a new DataOps function that automates critical processes (ingestion, reconciliation, data quality, distribution, reporting) with'
+  - action: track
+    object: operational KPIs
+    evidence: '- Track and improve operational KPIs (timeliness, accuracy, availability) and report performance to business stakeholders'
+  - action: enable
+    object: governed self-service
+    evidence: self-service via a data catalog, semantic layer, and discoverable data products, replacing shadow pipelines and one-off extracts
+  - action: embed
+    object: security and governance controls
+    evidence: '- Embed security and governance by design (RBAC/ABAC, classification, encryption, masking, lineage, data quality SLOs); meet financial services regulatory'
+  - action: lead
+    object: data engineering team
+    evidence: '- Build, lead, and mentor a high-performing data engineering team, instilling production-first discipline: CI/CD, infrastructure-as-code, automated testing,'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on credibility in Python, SQL, and enterprise orchestration and transformation tooling, with experience running a DataOps function (pipeline automation,'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on credibility in Python, SQL, and enterprise orchestration and transformation tooling, with experience running a DataOps function (pipeline automation,'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: observability, automated data quality testing, infrastructure-as-code such as Terraform)
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building enterprise-scale, cloud-native data platforms (Azure, AWS, or GCP) with full ownership of technology decisions, and deep expertise in'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building enterprise-scale, cloud-native data platforms (Azure, AWS, or GCP) with full ownership of technology decisions, and deep expertise in'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building enterprise-scale, cloud-native data platforms (Azure, AWS, or GCP) with full ownership of technology decisions, and deep expertise in'
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modern architecture (lakehouse and medallion design, streaming and batch, data products, APIs) and platforms such as Snowflake, Databricks, and Collibra
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: modern architecture (lakehouse and medallion design, streaming and batch, data products, APIs) and platforms such as Snowflake, Databricks, and Collibra
+      alternative_group: null
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: modern architecture (lakehouse and medallion design, streaming and batch, data products, APIs) and platforms such as Snowflake, Databricks, and Collibra
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with data mesh or domain-oriented ownership, and with catalog and API tooling (e.g., Collibra, Atlan, Azure API Management)'
+      alternative_group: null
+  - name: Atlan
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data mesh or domain-oriented ownership, and with catalog and API tooling (e.g., Collibra, Atlan, Azure API Management)'
+      alternative_group: alt4
+  - name: Azure API Management
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data mesh or domain-oriented ownership, and with catalog and API tooling (e.g., Collibra, Atlan, Azure API Management)'
+      alternative_group: alt5
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Proven record modernizing legacy data estates (e.g., Oracle, Sybase, PostgreSQL) across multiple business lines at an asset manager, investment bank, or'
+      alternative_group: null
+  - name: Sybase
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Proven record modernizing legacy data estates (e.g., Oracle, Sybase, PostgreSQL) across multiple business lines at an asset manager, investment bank, or'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Proven record modernizing legacy data estates (e.g., Oracle, Sybase, PostgreSQL) across multiple business lines at an asset manager, investment bank, or'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Own the multi-year roadmap to retire legacy databases, on-premises infrastructure, and fragile ETL, rebuilding LAM''s data estate on a modern cloud-native'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: observability, automated data quality testing, infrastructure-as-code such as Terraform)
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: observability, automated data quality testing, infrastructure-as-code such as Terraform)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Build, lead, and mentor a high-performing data engineering team, instilling production-first discipline: CI/CD, infrastructure-as-code, automated testing,'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong command of data security, governance, and regulatory obligations (SEC, FINRA, GDPR, CCPA, records retention)'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Make AI-ready data a platform default (trusted, documented, lineage-tracked datasets for training, backtesting, retrieval, and inference) and enable governed'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: Head of Data Engineering
+  experience:
+  - min_years: 15
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 15+ years in data engineering, platform engineering, or data architecture, including 5+ years in senior leadership'
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 15+ years in data engineering, platform engineering, or data architecture, including 5+ years in senior leadership'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s degree or higher in Computer Science, Engineering, Mathematics, or a related field'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11573924'
+  url: https://builtin.com/job/head-data-engineering/11573924
+  scraped_date: '2026-12-05'
+  raw_file: 11573924_Lazard_Head_of_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T15:11:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dcfe1546621801e76c1f6c3f21d120ecf7c229ff2bc058e54501c5b6ed09a3b2
+  extracted_at: '2026-12-05T12:56:30Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,176 @@
+company:
+  name: Lawhive
+  focus: AI-native law firm supporting partner law firms with an AI platform
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As our Senior Data Engineer, you’ll own our data engineering, including the hands-on work behind every migration. Working with our Head of Data, you’ll make
+  - You’ll sit at the foundation of a small, AI-native data team, building the pipelines our Analytics Engineer and product analytics rely on, so data actually
+  - You’ll own the platform. Pipelines, orchestration, infrastructure, security and governance. You’ll keep BigQuery fast and cost-efficient as volumes grow.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Pipelines and migrations bringing acquired law firms' data onto the platform
+  consumer: Analytics Engineer, product analytics, AI agent
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Data migration and integration. You’ve brought together messy data from very different source systems. The more varied the industries you’ve worked across, the
+  - tag: migration
+    evidence: As our Senior Data Engineer, you’ll own our data engineering, including the hands-on work behind every migration. Working with our Head of Data, you’ll make
+  - tag: warehousing_and_lakehouse
+    evidence: You’ll own the platform. Pipelines, orchestration, infrastructure, security and governance. You’ll keep BigQuery fast and cost-efficient as volumes grow.
+  - tag: governance_and_security
+    evidence: time. You’ll work with Analytics Engineering on a shared model that scales to every firm, with the right access and privacy controls in place.
+  - tag: ai_ml_data
+    evidence: You’ll build data engineering for AI and humans. What you build doesn’t just serve people. It feeds Lawrence, our AI agent for legal work, and makes it better.
+  - tag: quality_and_reliability
+    evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+  - tag: ai_assisted_coding
+    evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+  duties:
+  - action: own
+    object: data engineering including migrations
+    evidence: As our Senior Data Engineer, you’ll own our data engineering, including the hands-on work behind every migration. Working with our Head of Data, you’ll make
+  - action: build
+    object: pipelines for analytics
+    evidence: You’ll sit at the foundation of a small, AI-native data team, building the pipelines our Analytics Engineer and product analytics rely on, so data actually
+  - action: standardise
+    object: migration approach across firms
+    evidence: You’ll make every migration faster than the last. You’ll work out what we can standardise across firms, what needs to stand alone, and how we move faster each
+  - action: build
+    object: shared data model with access and privacy controls
+    evidence: time. You’ll work with Analytics Engineering on a shared model that scales to every firm, with the right access and privacy controls in place.
+  - action: own
+    object: pipelines, orchestration, infrastructure, security and governance
+    evidence: You’ll own the platform. Pipelines, orchestration, infrastructure, security and governance. You’ll keep BigQuery fast and cost-efficient as volumes grow.
+  - action: maintain
+    object: BigQuery performance and cost efficiency
+    evidence: You’ll own the platform. Pipelines, orchestration, infrastructure, security and governance. You’ll keep BigQuery fast and cost-efficient as volumes grow.
+  - action: improve
+    object: AI agent via data engineering
+    evidence: You’ll build data engineering for AI and humans. What you build doesn’t just serve people. It feeds Lawrence, our AI agent for legal work, and makes it better.
+  skills:
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+    - context: required
+      evidence: Modern tech stack. Strong BigQuery (or similar), Python and orchestration (Dagster, Airflow or similar).
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+    - context: required
+      evidence: Modern tech stack. Strong BigQuery (or similar), Python and orchestration (Dagster, Airflow or similar).
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: Elementary
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'Our stack: BigQuery, dbt, Hex, Dagster, K8s, Elementary, Claude Code, GCP and AWS.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Modern tech stack. Strong BigQuery (or similar), Python and orchestration (Dagster, Airflow or similar).
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Modern tech stack. Strong BigQuery (or similar), Python and orchestration (Dagster, Airflow or similar).
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Modern tech stack. Strong BigQuery (or similar), Python and orchestration (Dagster, Airflow or similar).
+      alternative_group: alt1
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Platform engineering. Experience across DevOps, infrastructure, security and governance.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Data migration and integration. You’ve brought together messy data from very different source systems. The more varied the industries you’ve worked across, the
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: As our Senior Data Engineer, you’ll own our data engineering, including the hands-on work behind every migration. Working with our Head of Data, you’ll make
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12097235'
+  url: https://builtin.com/job/senior-data-engineer/12097235
+  scraped_date: '2026-12-05'
+  raw_file: 12097235_Lawhive_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T18:06:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2629cf9a43683650604027806cebd1e30374a532cc9e6edf20b8a21609468477
+  extracted_at: '2026-12-05T13:05:54Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

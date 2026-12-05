@@ -1,0 +1,139 @@
+company:
+  name: Danaher Corporation
+  focus: Scientific informatics software for life sciences R&D and manufacturing data
+position:
+  title: Lead Product Owner, Data Platform
+  role_type: other
+  role_evidence:
+  - '- Own the vision, roadmap and performance of the Data Platform, translating business and technical needs into outcome focused, INVEST compliant requirements'
+  - '- Proven experience as a Product Owner or Product Manager for data or platform products in enterprise software, able to translate technical infrastructure into'
+  - This role combines product ownership with deep fluency in modern data architecture, scientific data modelling and regulated data integrity. You will treat
+  family: null
+  support_activity: null
+  primary_output: Vision, roadmap and requirements for a scientific data platform
+  consumer: scientists, informatics leads, downstream product teams, enterprise customers
+  tags:
+  - tag: governance_and_security
+    evidence: '- Ensure the platform meets ISO 9001, ISO 27001 and GxP expectations, owning ALCOA+ data integrity, tenant isolation, access control, data residency and audit'
+  - tag: ingestion_and_integration
+    evidence: '- Practical knowledge of laboratory integration and ingestion patterns, from instruments and edge collectors (for example OPC UA, AWS Greengrass) to central'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Deep understanding of modern lakehouse architecture, including medallion data tiers, transactional storage engines and change data capture patterns (for'
+  - tag: ai_ml_data
+    evidence: scientific data as a first class product, owning the full supply chain from instrument and edge ingestion, through modelling and governance, to exposure for AI,
+  - tag: quality_and_reliability
+    evidence: '- Establish operational quality practices: defined handling of non conforming payloads (quarantine, alerting, retry, reconciliation), monitoring and runbooks in'
+  duties:
+  - action: own
+    object: data platform vision and roadmap
+    evidence: '- Own the vision, roadmap and performance of the Data Platform, translating business and technical needs into outcome focused, INVEST compliant requirements'
+  - action: define
+    object: product metrics and non-functional requirements
+    evidence: '- Define and track product metrics and non functional requirements, including ingestion latency and throughput, contract adherence, resilience, disaster'
+  - action: drive
+    object: data contract and schema evolution practices
+    evidence: '- Drive data contract and schema evolution practices so that breaking and non breaking changes are managed predictably across lab domains.'
+  - action: manage
+    object: cross-stream dependencies in PI Planning
+    evidence: '- Identify upstream and downstream dependencies ahead of PI Planning, sequence critical path work with Product Owners and engineering leads, and communicate'
+  - action: lead
+    object: discovery and design partner feedback loops
+    evidence: '- Lead discovery with Data Engineers, Informatics Leads, MSAT and Tech Ops, and build design partner feedback loops with enterprise customers to validate'
+  - action: establish
+    object: operational quality practices and runbooks
+    evidence: '- Establish operational quality practices: defined handling of non conforming payloads (quarantine, alerting, retry, reconciliation), monitoring and runbooks in'
+  - action: ensure
+    object: regulatory compliance and data integrity
+    evidence: '- Ensure the platform meets ISO 9001, ISO 27001 and GxP expectations, owning ALCOA+ data integrity, tenant isolation, access control, data residency and audit'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: sandboxes, data replay pipelines and governed sharing to external platforms such as Snowflake, Databricks and Power BI.
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: sandboxes, data replay pipelines and governed sharing to external platforms such as Snowflake, Databricks and Power BI.
+      alternative_group: alt1
+    - context: required
+      evidence: example Databricks and Delta Lake).
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: sandboxes, data replay pipelines and governed sharing to external platforms such as Snowflake, Databricks and Power BI.
+      alternative_group: alt1
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: example Databricks and Delta Lake).
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Deep understanding of modern lakehouse architecture, including medallion data tiers, transactional storage engines and change data capture patterns (for'
+      alternative_group: null
+  - name: OPC UA
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of laboratory integration and ingestion patterns, from instruments and edge collectors (for example OPC UA, AWS Greengrass) to central'
+      alternative_group: alt2
+  - name: AWS Greengrass
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Practical knowledge of laboratory integration and ingestion patterns, from instruments and edge collectors (for example OPC UA, AWS Greengrass) to central'
+      alternative_group: alt2
+  - name: W3C PROV
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: standards (for example W3C PROV).
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Demonstrable experience in regulated GxP environments with ISO 9001 and ISO 27001 controls, including data integrity, ALCOA+ principles, audit trails and'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Product Owner, Data Platform
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12069943'
+  url: https://builtin.com/job/lead-product-owner-data-platform/12069943
+  scraped_date: '2026-12-05'
+  raw_file: 12069943_Danaher_Corporation_Lead_Product_Owner_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-04'
+  valid_through: '2026-12-04T13:21:56+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Woking, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: feef83b92ad31ddb7d344a7095fe8fc12367b4343183266d29a342e32ff5954c
+  extracted_at: '2026-12-05T13:06:40Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

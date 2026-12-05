@@ -1,0 +1,223 @@
+company:
+  name: Pika
+  focus: AI-powered video creation tools for creative expression
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Data Engineer to design, build, and scale the data infrastructure powering Pika’s creative AI platform. As a Data Engineer, you will play a key
+  - role in architecting, implementing, and maintaining our data pipelines and analytics systems, enabling our team to make data-driven decisions and deliver
+  - Design, develop, and maintain scalable data pipelines and ETL workflows
+  - Collaborate with engineering, analytics, and product teams to define data requirements and deliver reliable datasets
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, infrastructure and datasets for analytics and ML
+  consumer: product, engineering, analytics teams and internal business users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, develop, and maintain scalable data pipelines and ETL workflows
+  - tag: warehousing_and_lakehouse
+    evidence: Build, automate, and optimize our data infrastructure for analytics, reporting, and machine learning applications
+  - tag: modeling_and_metrics
+    evidence: Contribute to data modeling efforts and schema design for analytics and product needs
+  - tag: quality_and_reliability
+    evidence: Implement monitoring solutions and proactively resolve data pipeline issues
+  - tag: ai_ml_data
+    evidence: Experience supporting data for machine learning or AI-powered applications
+  duties:
+  - action: build
+    object: scalable data pipelines and ETL workflows
+    evidence: Design, develop, and maintain scalable data pipelines and ETL workflows
+  - action: optimize
+    object: data infrastructure for analytics, reporting and ML
+    evidence: Build, automate, and optimize our data infrastructure for analytics, reporting, and machine learning applications
+  - action: ensure
+    object: data quality, consistency and security
+    evidence: Ensure data quality, consistency, and security across all sources and sinks
+  - action: collaborate
+    object: data requirements and reliable datasets with teams
+    evidence: Collaborate with engineering, analytics, and product teams to define data requirements and deliver reliable datasets
+  - action: implement
+    object: monitoring and pipeline issue resolution
+    evidence: Implement monitoring solutions and proactively resolve data pipeline issues
+  - action: contribute
+    object: data modeling and schema design
+    evidence: Contribute to data modeling efforts and schema design for analytics and product needs
+  - action: optimize
+    object: storage and data processing performance
+    evidence: Optimize storage and data processing performance for growth and efficiency
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong software engineering background with proficiency in Python, SQL, and/or similar languages
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong software engineering background with proficiency in Python, SQL, and/or similar languages
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data pipeline orchestration tools (Airflow, Prefect, Dagster, etc.)
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data pipeline orchestration tools (Airflow, Prefect, Dagster, etc.)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data pipeline orchestration tools (Airflow, Prefect, Dagster, etc.)
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms (AWS/GCP, Redshift, BigQuery, Snowflake, etc.)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms (AWS/GCP, Redshift, BigQuery, Snowflake, etc.)
+      alternative_group: alt3
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: alt4
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms (AWS/GCP, Redshift, BigQuery, Snowflake, etc.)
+      alternative_group: alt5
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms (AWS/GCP, Redshift, BigQuery, Snowflake, etc.)
+      alternative_group: alt5
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud data platforms (AWS/GCP, Redshift, BigQuery, Snowflake, etc.)
+      alternative_group: alt5
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Knowledge of database systems, data modeling, and data warehousing best practices
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, develop, and maintain scalable data pipelines and ETL workflows
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with monitoring, logging, and data quality practices for data workflows
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with real-time or streaming data architectures (Kafka, Kinesis, etc.)
+      alternative_group: alt6
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with real-time or streaming data architectures (Kafka, Kinesis, etc.)
+      alternative_group: alt6
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  - name: Node.js
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  - name: Redis
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: Python, Go, Node.js, Postgres, Redis, Docker, Kubernetes, AWS/GCP
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience as a data engineer or in a similar role designing, building, and maintaining data infrastructure
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11320817'
+  url: https://builtin.com/job/data-engineer/11320817
+  scraped_date: '2026-12-05'
+  raw_file: 11320817_Pika_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-22'
+  valid_through: '2026-10-22T23:05:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7048f02f2650551c8a398be029d87d3d2c51e680ccdddb5f4f202e4f24b91236
+  extracted_at: '2026-12-05T12:52:37Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

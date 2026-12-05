@@ -1,0 +1,135 @@
+company:
+  name: Base Operations
+  focus: security threat intelligence using street-level data and AI
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - that can define, build, and mature the data pipelines, models, and warehouse to help us excel in this objective. This individual should have the technical
+  - Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+  - Design and implement data warehouse solutions and data models to support analytics and reporting needs
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines, models, and warehouse delivering threat intelligence data
+  consumer: security teams, data scientists, analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+  - tag: modeling_and_metrics
+    evidence: Strong SQL skills and experience with data modeling best practices
+  - tag: warehousing_and_lakehouse
+    evidence: Design and implement data warehouse solutions and data models to support analytics and reporting needs
+  - tag: quality_and_reliability
+    evidence: Develop data transformation, validation, and quality monitoring processes to ensure reliable and actionable data
+  - tag: ai_ml_data
+    evidence: Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+  - tag: governance_and_security
+    evidence: Experience implementing data quality and governance practices
+  duties:
+  - action: build
+    object: ETL pipelines
+    evidence: Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+  - action: develop
+    object: data transformation and validation processes
+    evidence: Develop data transformation, validation, and quality monitoring processes to ensure reliable and actionable data
+  - action: design
+    object: data warehouse solutions and data models
+    evidence: Design and implement data warehouse solutions and data models to support analytics and reporting needs
+  - action: establish
+    object: data quality frameworks
+    evidence: Establish data quality frameworks with monitoring, alerting, and remediation processes
+  - action: contribute
+    object: data architecture decisions
+    evidence: Contribute to overall data architecture decisions and lead implementation of data platform improvements
+  - action: integrate
+    object: ML models for data enrichment
+    evidence: Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with data modeling best practices
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency in Python for data engineering tasks
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build, test, and maintain robust ETL pipelines for structured and unstructured data sources, including integration with ML models for data enrichment, with
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with data modeling best practices
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 3+ years implementing and maintaining data warehouses and dimensional data models
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Experience implementing data quality and governance practices
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience implementing data quality and governance practices
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years experience building production data pipelines and working with modern data stack tools
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3+ years implementing and maintaining data warehouses and dimensional data models
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11967491'
+  url: https://builtin.com/job/data-engineer/11967491
+  scraped_date: '2026-12-05'
+  raw_file: 11967491_Base_Operations_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-29'
+  valid_through: '2026-11-28T18:09:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1d3fa93c0777aa3d177e2d91b61676a95ff3b4a7921cd4f50ef2a1a2cbb59004
+  extracted_at: '2026-12-05T13:03:27Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

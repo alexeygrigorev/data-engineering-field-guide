@@ -1,0 +1,266 @@
+company:
+  name: Capital One
+  focus: Technology-driven banking and financial services company
+position:
+  title: Staff Data Engineer (Director, IC)
+  role_type: data_engineering
+  role_evidence:
+  - '- Serve as a technical "force-multiplier," independently owning the end-to-end design and coding of critical data projects while influencing architectural'
+  - Data Engineers are leading experts in their domains, helping devise practical, scalable and reusable data solutions to complex problems. You will drive
+  - developing a roadmap to integrate relevant innovations into the overall data platform
+  - '- Lead strategic alignment and integration decisions across multiple data systems and business units, championing a unified data architecture that supports'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable enterprise data solutions, architecture standards and platform roadmap
+  consumer: Data engineers, data scientists, ML teams and business units across the enterprise
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- At least 3 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - tag: warehousing_and_lakehouse
+    evidence: '- 6+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+  - tag: streaming
+    evidence: '- 6+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  - tag: quality_and_reliability
+    evidence: '- 4+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+  - tag: governance_and_security
+    evidence: enterprise-level decisions and initiatives (e.g., data governance policies, architecture blueprints, data product roadmaps)
+  - tag: ai_ml_data
+    evidence: '- Drive the strategic direction of the data engineering practice by continuously researching and assessing emerging trends in data, AI, and engineering, and'
+  duties:
+  - action: design and code
+    object: critical data projects
+    evidence: '- Serve as a technical "force-multiplier," independently owning the end-to-end design and coding of critical data projects while influencing architectural'
+  - action: lead
+    object: enterprise data architecture alignment
+    evidence: '- Lead strategic alignment and integration decisions across multiple data systems and business units, championing a unified data architecture that supports'
+  - action: own
+    object: data strategy artifacts
+    evidence: enterprise-level decisions and initiatives (e.g., data governance policies, architecture blueprints, data product roadmaps)
+  - action: drive
+    object: data engineering practice strategy
+    evidence: '- Drive the strategic direction of the data engineering practice by continuously researching and assessing emerging trends in data, AI, and engineering, and'
+  - action: devise
+    object: reusable data solutions
+    evidence: Data Engineers are leading experts in their domains, helping devise practical, scalable and reusable data solutions to complex problems. You will drive
+  - action: advise
+    object: data technologies and platforms
+    evidence: Staff Data Engineers are expected to lead through technical contribution. You will operate as a trusted advisor for our key data technologies, platforms and
+  - action: mentor
+    object: junior engineers and talent
+    evidence: standards and mentoring junior engineers to scale the team's capabilities and output
+  - action: share
+    object: knowledge and code samples
+    evidence: capability domains, creating clear and concise communications, code samples, blog posts and other materials to share knowledge both inside and outside the
+  - action: increase adoption
+    object: of modern technologies
+    evidence: '- Build awareness, increase knowledge and drive adoption of modern technologies, sharing consumer and engineering benefits to gain buy-in'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- At least 2 years of experience building applications in AWS'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 5 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 10+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 5 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 10+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 5 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- 10+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- 10+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt7
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt7
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 4+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt7
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt4
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt4
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience with unstructured/semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt5
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience with unstructured/semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt5
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience with unstructured/semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt5
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 7+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt6
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 7+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt6
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 3 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- 4+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer (Director, IC)
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 7 years of experience in data engineering'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data architecture
+    requirement: required
+    evidence: '- At least 3 years of experience in data architecture'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: AWS
+    requirement: required
+    evidence: '- At least 2 years of experience building applications in AWS'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: Python, Java, or Scala
+    requirement: required
+    evidence: '- At least 5 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+  - min_years: 5
+    max_years: null
+    scope: specific_skill
+    subject: data pipelines
+    requirement: required
+    evidence: '- At least 5 years of experience designing and developing data pipelines'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- At least 3 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 10+ years of experience in data engineering'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: public cloud data workloads
+    requirement: preferred
+    evidence: '- 7+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics,'
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12343668'
+  url: https://builtin.com/job/staff-data-engineer-director-ic/12343668
+  scraped_date: '2026-12-05'
+  raw_file: 12343668_Capital_One_Staff_Data_Engineer_Director_IC.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T18:03:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - McLean, Virginia, USA
+  - Richmond, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9a5865143dc0c36677b7cb59e6fae53abb7379eb46ca050984f191fbef887499
+  extracted_at: '2026-12-05T13:16:14Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

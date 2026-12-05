@@ -1,0 +1,99 @@
+company:
+  name: Energy Vault
+  focus: Energy storage and power infrastructure, developing and operating energy assets as an IPP
+position:
+  title: Lead Power Systems Engineer, Data Centers
+  role_type: other
+  role_evidence:
+  - responsible for leading the design of power architecture from grid to data center load
+  - This role owns the design, reliability philosophy, and technical integration of utility interconnections, high-reliability substations, medium- and low-voltage distribution systems
+  family: null
+  support_activity: null
+  primary_output: Power system architecture and designs for data center electrical infrastructure
+  consumer: data center projects, EPCs, utilities, operational teams
+  tags: []
+  duties:
+  - action: define
+    object: overall data center power system architecture
+    evidence: Define and own the overall power system architecture for data centers from utility point of interconnection through IT load.
+  - action: design
+    object: high-reliability substations
+    evidence: Design high-reliability substations aligned with Tier III / Tier IV reliability standards for up to 50MW data centers.
+  - action: lead
+    object: failure and reliability studies
+    evidence: Lead failure modes and effects analysis (FMEA), short-circuit studies, coordination studies, and reliability assessments.
+  - action: design
+    object: on-site or co-located generation assets
+    evidence: 'Design on-site or co-located generation, including: diesel or gas turbine generators; Battery energy storage systems (BESS)'
+  - action: define
+    object: dispatch and islanding control strategies
+    evidence: Define control strategies for dispatch, load-shedding, islanding, resynchronization, and grid interaction.
+  - action: lead
+    object: utility and interconnection engagement
+    evidence: Lead technical engagement with utilities, ISOs/RTOs, and interconnection authorities.
+  - action: maintain
+    object: design standards and reference architectures
+    evidence: Establish and maintain design standards, reference architectures, and technical guidelines across multiple sites or regions.
+  - action: provide
+    object: technical oversight of commissioning
+    evidence: Provide technical oversight during design reviews, FATs, SATs, commissioning, and energization.
+  skills:
+  - name: Power system analysis tools
+    group: other
+    mentions:
+    - context: required
+      evidence: Proficiency with power system analysis tools (e.g., load flow, short-circuit, protection coordination, arc-flash).
+      alternative_group: null
+  - name: Electrical codes and standards
+    group: other
+    mentions:
+    - context: required
+      evidence: Deep understanding of electrical codes, standards, and best practices applicable to data centers.
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Power Systems Engineer, Data Centers
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: specific_skill
+    subject: power system design
+    requirement: required
+    evidence: 8+ years of experience in power system design for mission-critical, industrial, utility-scale, or data center environments.
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: BESS or PV projects
+    requirement: preferred
+    evidence: 3+ years of BESS or PV project experience, preferred.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree in Electrical or Power Systems engineering, Master’s preferred.
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '8501491'
+  url: https://builtin.com/job/lead-power-systems-engineer-data-centers/8501491
+  scraped_date: '2026-12-05'
+  raw_file: 8501491_Energy_Vault_Lead_Power_Systems_Engineer_Data_Centers.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:19:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 45b0e331f20e0b872e2079de6db001dddd9277a014aad366fc233a99b0db2d41
+  extracted_at: '2026-12-05T12:19:59Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

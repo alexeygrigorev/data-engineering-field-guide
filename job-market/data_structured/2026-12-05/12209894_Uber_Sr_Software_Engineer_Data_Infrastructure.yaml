@@ -1,0 +1,161 @@
+company:
+  name: Uber
+  focus: Ride-hailing marketplace with pricing, planning, and simulation infrastructure
+position:
+  title: Sr Software Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - stores, distributed data pipelines, and self-service tooling that support forecasting, simulation, optimization, and financial measurement. Your work will help
+  - data and modeling workflows into reliable, scalable, reusable infrastructure.
+  - '- Drive technical projects end to end: Translate ambiguous requirements into designs, lead implementation and rollout, and own production health through'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared feature stores, distributed data pipelines, and self-service data tooling
+  consumer: Internal engineers and scientists building forecasting, simulation, and planning workflows
+  tags:
+  - tag: ai_ml_data
+    evidence: '- Build scalable data infrastructure: Design and evolve shared feature stores and distributed processing pipelines that support model training, inference,'
+  - tag: self_service_platform
+    evidence: '- Enable self-service: Create reusable frameworks, APIs, and developer tooling that help engineers and scientists onboard features, investigate issues, and'
+  - tag: quality_and_reliability
+    evidence: '- Make data trustworthy: Develop automated validation, monitoring, and alerting to detect freshness, completeness, and correctness issues before they affect'
+  - tag: operational_data_serving
+    evidence: '- Improve data lifecycle operations: Build efficient capabilities for incremental processing, historical backfills, schema evolution, data versioning, and'
+  duties:
+  - action: build
+    object: shared feature stores and distributed pipelines
+    evidence: '- Build scalable data infrastructure: Design and evolve shared feature stores and distributed processing pipelines that support model training, inference,'
+  - action: develop
+    object: data validation, monitoring, and alerting
+    evidence: '- Make data trustworthy: Develop automated validation, monitoring, and alerting to detect freshness, completeness, and correctness issues before they affect'
+  - action: build
+    object: incremental processing, backfill, and versioning capabilities
+    evidence: '- Improve data lifecycle operations: Build efficient capabilities for incremental processing, historical backfills, schema evolution, data versioning, and'
+  - action: create
+    object: reusable frameworks, APIs, and developer tooling
+    evidence: '- Enable self-service: Create reusable frameworks, APIs, and developer tooling that help engineers and scientists onboard features, investigate issues, and'
+  - action: optimize
+    object: data processing, storage, and orchestration performance
+    evidence: '- Optimize performance and cost: Identify bottlenecks in data processing, storage, and orchestration, and improve throughput, resource efficiency, and'
+  - action: own
+    object: production health through on-call and incident response
+    evidence: '- Drive technical projects end to end: Translate ambiguous requirements into designs, lead implementation and rollout, and own production health through'
+  - action: mentor
+    object: engineers through design and code reviews
+    evidence: thoughtful design reviews, code reviews, and technical mentorship.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, Java, Scala, Go, or a comparable language.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, Java, Scala, Go, or a comparable language.'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, Java, Scala, Go, or a comparable language.'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong programming skills in Python, Java, Scala, Go, or a comparable language.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience with data modeling, storage systems, and query-performance optimization.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills and experience with data modeling, storage systems, and query-performance optimization.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Apache Spark or comparable distributed data-processing frameworks.'
+      alternative_group: null
+  - name: Apache Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Apache Hudi or similar data lake technologies supporting incremental updates, schema evolution, and versioned datasets.'
+      alternative_group: null
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with workflow orchestration and distributed computing frameworks such as Ray.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience developing reusable data-quality frameworks, observability systems, or tools for tracing and reconciling data across sources.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience developing reusable data-quality frameworks, observability systems, or tools for tracing and reconciling data across sources.'
+      alternative_group: null
+  - name: feature engineering
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience building feature stores or data infrastructure for machine learning, forecasting, optimization, or simulation.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We’re looking for a Senior Software Engineer with a strong infrastructure background and a focus on data-intensive systems. You’ll build and evolve feature
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of professional experience in software engineering, data infrastructure, or a related technical role.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s or Master’s degree in Computer Science, Engineering, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12209894'
+  url: https://builtin.com/job/sr-software-engineer-data-infrastructure/12209894
+  scraped_date: '2026-12-05'
+  raw_file: 12209894_Uber_Sr_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-12'
+  valid_through: '2026-12-12T22:14:34+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - Seattle, Washington, USA
+  - Sunnyvale, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4b5d55093b52bf36c4f0fd13cbe62ace8cc125fb097dceb491bcde008639b647
+  extracted_at: '2026-12-05T13:09:02Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

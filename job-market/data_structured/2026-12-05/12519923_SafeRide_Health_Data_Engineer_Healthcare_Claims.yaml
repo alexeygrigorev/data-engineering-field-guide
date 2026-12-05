@@ -1,0 +1,151 @@
+company:
+  name: SafeRide Health
+  focus: Non-emergency medical transportation technology and services for healthcare payers
+position:
+  title: Data Engineer - Healthcare Claims
+  role_type: data_engineering
+  role_evidence:
+  - SafeRide Health is seeking a Data Engineer or Senior Data Engineer with Healthcare Claims experience to build the data foundation for our claims capabilities.
+  - '- Extract, cleanse, organize, and model claims-related data for downstream use'
+  - '- Design and implement the claims data model and supporting pipelines'
+  - '- Develop and own the Claims Data Model'
+  family: data_delivery
+  support_activity: null
+  primary_output: Claims data model and pipelines powering claims solutions
+  consumer: Data and AI teams building claims capabilities
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Design and implement the claims data model and supporting pipelines'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Strong data warehousing and data modeling experience, including star-schema modeling and report design'
+  - tag: ai_ml_data
+    evidence: '- Partner with the AI team to develop an end-to-end claims solution using AI-assisted engineering where appropriate'
+  - tag: ai_assisted_coding
+    evidence: '- Partner with the AI team to develop an end-to-end claims solution using AI-assisted engineering where appropriate'
+  - tag: quality_and_reliability
+    evidence: '- Evaluate upstream and downstream data impacts and improve claims accuracy, quality, and scalability'
+  - tag: ingestion_and_integration
+    evidence: '- Extract, cleanse, organize, and model claims-related data for downstream use'
+  duties:
+  - action: extract and model
+    object: claims-related data
+    evidence: '- Extract, cleanse, organize, and model claims-related data for downstream use'
+  - action: design and implement
+    object: claims data model and pipelines
+    evidence: '- Design and implement the claims data model and supporting pipelines'
+  - action: develop
+    object: AI-assisted end-to-end claims solution
+    evidence: '- Partner with the AI team to develop an end-to-end claims solution using AI-assisted engineering where appropriate'
+  - action: evaluate and improve
+    object: claims accuracy and scalability
+    evidence: '- Evaluate upstream and downstream data impacts and improve claims accuracy, quality, and scalability'
+  - action: own
+    object: Claims Data Model
+    evidence: '- Develop and own the Claims Data Model'
+  - action: design
+    object: Claims Solution Architecture
+    evidence: '- Design and implement the Claims Solution Architecture'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 3+ years professional experience with SQL and data modeling'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Use SQL as a primary engineering tool, with Python for automation, validation, and solution development'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency with Python for data engineering, automation, and validation'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Use SQL as a primary engineering tool, with Python for automation, validation, and solution development'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data warehousing and data modeling experience, including star-schema modeling and report design'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design and implement the claims data model and supporting pipelines'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong data warehousing and data modeling experience, including star-schema modeling and report design'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- AWS Data Services (Redshift, Athena, S3, DMS, Glue, SageMaker, etc.)'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- AWS Data Services (Redshift, Athena, S3, DMS, Glue, SageMaker, etc.)'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- AWS Data Services (Redshift, Athena, S3, DMS, Glue, SageMaker, etc.)'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with workflow orchestration tools like Airflow'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Extract, cleanse, organize, and model claims-related data for downstream use'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: SafeRide Health is seeking a Data Engineer or Senior Data Engineer with Healthcare Claims experience to build the data foundation for our claims capabilities.
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: SQL and data modeling
+    requirement: required
+    evidence: '- 3+ years professional experience with SQL and data modeling'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s degree in Computer Science, Engineering, Mathematics, or related technical field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12519923'
+  url: https://builtin.com/job/data-engineer-healthcare-claims/12519923
+  scraped_date: '2026-12-05'
+  raw_file: 12519923_SafeRide_Health_Data_Engineer_Healthcare_Claims.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-26'
+  valid_through: '2026-12-26T18:20:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 631948ed55950048f99fafe3d3e9e0006ab9fafbf97f851e55d2ab3822714a38
+  extracted_at: '2026-12-05T13:21:44Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,203 @@
+company:
+  name: Armanino LLP
+  focus: Accounting and consulting services firm
+position:
+  title: Data & AI Platform Engineer
+  role_type: data_engineering_support
+  role_evidence:
+  - Support day-to-day operations for cloud data platforms (workspace/project setup, access requests, basic configuration, troubleshooting).
+  - Assist teams with onboarding and “how-to” enablement across a core platform (Fabric or Snowflake or Databricks) plus a BI tool (Power BI or Tableau).
+  - This is an early-career engineering role focused on building, operating, and improving cloud data/analytics platforms
+  family: null
+  support_activity: mixed
+  primary_output: Reliable, well-governed cloud data/analytics platforms with runbooks and enablement support
+  consumer: BI and analytics teams using the platforms
+  tags:
+  - tag: quality_and_reliability
+    evidence: Support basic performance triage (query/job failures, refresh issues, common workspace capacity constraints) and escalate effectively when needed.
+  - tag: governance_and_security
+    evidence: Follow and reinforce least-privilege access practices and secure secret handling (e.g., Key Vault/secret scopes where applicable).
+  - tag: warehousing_and_lakehouse
+    evidence: 'A cloud data platform: Snowflake (preferred) or Microsoft Fabric or Databricks'
+  - tag: client_implementation
+    evidence: Assist teams with onboarding and “how-to” enablement across a core platform
+  duties:
+  - action: support
+    object: cloud data platform operations
+    evidence: Support day-to-day operations for cloud data platforms (workspace/project setup, access requests, basic configuration, troubleshooting).
+  - action: maintain
+    object: CI/CD workflows for data assets
+    evidence: Contribute to CI/CD workflows for data and analytics assets (pipelines, jobs, semantic models, reports), under mentorship.
+  - action: assist
+    object: team onboarding and enablement
+    evidence: Assist teams with onboarding and “how-to” enablement across a core platform (Fabric or Snowflake or Databricks) plus a BI tool (Power BI or Tableau).
+  - action: triage
+    object: performance and job failures
+    evidence: Support basic performance triage (query/job failures, refresh issues, common workspace capacity constraints) and escalate effectively when needed.
+  - action: maintain
+    object: operational runbooks
+    evidence: Help build and maintain runbooks (standard operating procedures, known issues, quick fixes, escalation paths).
+  - action: participate
+    object: incident response
+    evidence: Participate in incident response support (triage, notes, follow-ups) and contribute to preventative improvements.
+  - action: implement
+    object: platform guardrails
+    evidence: Help implement and maintain guardrails (naming/tagging conventions, access patterns, basic cost awareness).
+  - action: reinforce
+    object: access and governance practices
+    evidence: Assist with data governance basics (PII handling expectations, row-level access concepts, environment separation).
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'A cloud data platform: Snowflake (preferred) or Microsoft Fabric or Databricks'
+      alternative_group: alt1
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'A cloud data platform: Snowflake (preferred) or Microsoft Fabric or Databricks'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'A cloud data platform: Snowflake (preferred) or Microsoft Fabric or Databricks'
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'A BI platform: Power BI or Tableau'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: 'A BI platform: Power BI or Tableau'
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: CI/CD concepts (Git, branching/PRs, basic pipelines)
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: CI/CD concepts (Git, branching/PRs, basic pipelines)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Basic scripting capability in Python or PowerShell (or willingness to learn quickly).
+      alternative_group: alt3
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Basic scripting capability in Python or PowerShell (or willingness to learn quickly).
+      alternative_group: alt3
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Familiarity with SQL and performance basics (indexes/partitioning concepts, query plans at a high level).
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: mentioned
+      evidence: Any relevant certs (Azure fundamentals, Snowflake, Databricks, etc)
+      alternative_group: null
+  - name: Azure OpenAI
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Demonstrated experience with AI/ML/GenAI enablement (model lifecycle, AI Search, Azure OpenAI integration, or MLOps).
+      alternative_group: null
+  - name: Key Vault
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Follow and reinforce least-privilege access practices and secure secret handling (e.g., Key Vault/secret scopes where applicable).
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Understanding of data governance concepts (PII, RLS/CLS, environment separation).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum 2 years in a data engineering, platform engineering, analytics engineering, or cloud operations role (internships/co-ops count).
+  - min_years: 1
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: Minimum 1 year of representative accounting experience whether implementing systems, or any direct accounting roles.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10606196'
+  url: https://builtin.com/job/data-ai-platform-engineer/10606196
+  scraped_date: '2026-12-05'
+  raw_file: 10606196_Armanino_LLP_Data_AI_Platform_Engineer.yaml
+  role_class: adjacent
+  title_rule: A5-ml-data-platform
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T19:21:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Boise, Idaho, USA
+  - Austin, Texas, USA
+  - Dallas, Texas, USA
+  - Duluth, Georgia, USA
+  - Atlanta, Georgia, USA
+  - Irvine, California, USA
+  - Denver, Colorado, USA
+  - Chicago, Illinois, USA
+  - St Louis, Missouri, USA
+  - Brunswick, Georgia, USA
+  - Pasadena, California, USA
+  - Nashville, Tennessee, USA
+  - Boca Raton, Florida, USA
+  - San Ramon, California, USA
+  - Bellevue, Washington, USA
+  - San Jose, California, USA
+  - Garden City, New York, USA
+  - California, Maryland, USA
+  - New York, New York, USA
+  - El Segundo, California, USA
+  - Salt Lake City, Utah, USA
+  - Philadelphia, Pennsylvania, USA
+  - Woodland Hills, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2367bdacac32f2326d05037843fc551ec257d7a92c2a14c5f031291141019662
+  extracted_at: '2026-12-05T12:37:08Z'
+  attempts: 4
+  normalization_notes:
+  - seniority junior not supported by its excerpt or the title; reset to unknown

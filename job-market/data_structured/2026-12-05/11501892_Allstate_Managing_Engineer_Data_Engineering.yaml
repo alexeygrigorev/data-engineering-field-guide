@@ -1,0 +1,262 @@
+company:
+  name: Allstate
+  focus: insurance and protection products and services
+position:
+  title: Managing Engineer, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking Two Managing Engineers, Data Engineering to lead the design, development, and delivery of scalable data solutions that support digital products,
+  - '- Lead the design, development, implementation, and support of scalable batch and streaming data solutions.'
+  - '- Develop reusable patterns for data ingestion, transformation, storage, and access.'
+  - '- Balance hands-on engineering with technical leadership, team development, and delivery responsibilities.'
+  family: mixed
+  support_activity: null
+  primary_output: scalable batch and streaming data solutions and data products
+  consumer: product teams, analysts, and business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Integrate data from APIs, databases, event streams, third-party platforms, and enterprise systems.'
+  - tag: streaming
+    evidence: '- Lead the design, development, implementation, and support of scalable batch and streaming data solutions.'
+  - tag: quality_and_reliability
+    evidence: '- Establish standards for data quality, validation, monitoring, lineage, and observability.'
+  - tag: governance_and_security
+    evidence: '- Promote data governance practices, including metadata management, data lineage, classification, and data quality.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Develop reusable patterns for data ingestion, transformation, storage, and access.'
+  - tag: ai_assisted_coding
+    evidence: '- Promote continuous learning and the responsible use of generative and agent-based artificial intelligence tools.'
+  duties:
+  - action: lead
+    object: batch and streaming data solution development
+    evidence: '- Lead the design, development, implementation, and support of scalable batch and streaming data solutions.'
+  - action: develop
+    object: reusable ingestion and transformation patterns
+    evidence: '- Develop reusable patterns for data ingestion, transformation, storage, and access.'
+  - action: integrate
+    object: data from APIs, databases, and event streams
+    evidence: '- Integrate data from APIs, databases, event streams, third-party platforms, and enterprise systems.'
+  - action: establish
+    object: data quality and observability standards
+    evidence: '- Establish standards for data quality, validation, monitoring, lineage, and observability.'
+  - action: optimize
+    object: pipelines, databases, and storage for performance and cost
+    evidence: '- Optimize data pipelines, databases, queries, and storage solutions for performance and cost.'
+  - action: support
+    object: production operations and incident response
+    evidence: '- Support production operations and provide leadership during critical incidents, root-cause analysis, and preventative improvements.'
+  - action: mentor
+    object: data engineers
+    evidence: '- Lead, mentor, and coach Data Engineers while supporting their technical and professional development.'
+  - action: promote
+    object: data governance practices
+    evidence: '- Promote data governance practices, including metadata management, data lineage, classification, and data quality.'
+  - action: support
+    object: cloud modernization initiatives
+    evidence: '- Support cloud modernization and data platform transformation initiatives.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience developing data pipelines using Python, Java, Scala, or a comparable programming language.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience developing data pipelines using Python, Java, Scala, or a comparable programming language.'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong hands-on experience developing data pipelines using Python, Java, Scala, or a comparable programming language.'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of SQL, NoSQL databases, data modeling, and data storage concepts.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of SQL, NoSQL databases, data modeling, and data storage concepts.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Spark, Apache Kafka, Apache Flink, dbt, or comparable technologies.'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Spark, Apache Kafka, Apache Flink, dbt, or comparable technologies.'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Spark, Apache Kafka, Apache Flink, dbt, or comparable technologies.'
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Experience with Apache Spark, Apache Kafka, Apache Flink, dbt, or comparable technologies.'
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience integrating data from APIs, databases, event streams, and third-party systems.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Docker and Kubernetes.'
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Docker and Kubernetes.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with automated testing, continuous integration and delivery, deployment automation, and DevOps practices.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing automated testing, continuous integration and delivery, observability, and engineering excellence practices.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish standards for data quality, validation, monitoring, lineage, and observability.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Promote data governance practices, including metadata management, data lineage, classification, and data quality.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data services and platforms in Microsoft Azure or Amazon Web Services.'
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with data services and platforms in Microsoft Azure or Amazon Web Services.'
+      alternative_group: alt3
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Microsoft Fabric, including Lakehouse, Warehouse, Data Pipelines, Dataflows Gen2, Semantic Models, and Fabric Notebooks.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Azure DevOps, GitHub Actions, Jenkins, or similar tools.'
+      alternative_group: alt4
+  - name: GitHub Actions
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Azure DevOps, GitHub Actions, Jenkins, or similar tools.'
+      alternative_group: alt4
+  - name: Jenkins
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Azure DevOps, GitHub Actions, Jenkins, or similar tools.'
+      alternative_group: alt4
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Datadog or another monitoring and observability platform.'
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong knowledge of SQL, NoSQL databases, data modeling, and data storage concepts.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5 or more years of experience designing, developing, and supporting data solutions, data pipelines, or enterprise software systems.'
+  - min_years: 1
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 1 or more years of experience providing technical leadership, mentorship, coaching, or project leadership.'
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 7 or more years of experience designing, developing, and supporting data solutions, data pipelines, or enterprise software systems.'
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: preferred
+    evidence: '- 3 or more years of experience leading, mentoring, or managing technical professionals.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11501892'
+  url: https://builtin.com/job/managing-engineer-data-engineering/11501892
+  scraped_date: '2026-12-05'
+  raw_file: 11501892_Allstate_Managing_Engineer_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-05'
+  valid_through: '2026-11-04T13:18:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 7816cab23e70b321828f5a8a40af541d5a1d2548a0b2fbb5c8148a771624cfaf
+  extracted_at: '2026-12-05T12:55:46Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

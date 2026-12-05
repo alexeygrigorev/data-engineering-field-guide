@@ -1,0 +1,142 @@
+company:
+  name: LawZero
+  focus: Non-profit AI safety research building safe-by-design AI systems
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will be responsible for building automated, petabyte-scale data processing pipelines
+  - Partner with the Research team to ensure the datasets you produce integrate seamlessly with the training pipelines.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Petabyte-scale data processing platform and traceable datasets for AI research
+  consumer: AI researchers and training pipelines
+  tags:
+  - tag: ai_ml_data
+    evidence: Partner with the Research team to ensure the datasets you produce integrate seamlessly with the training pipelines.
+  - tag: quality_and_reliability
+    evidence: Make pipelines reliable at scale, with graceful failure recovery, restartability, and observability
+  - tag: governance_and_security
+    evidence: versioned, reproducible, and fully traceable to meet specific and dynamic experiment needs, and are accompanied by datasheets
+  - tag: self_service_platform
+    evidence: treating the data platform as an internal product with our researchers as your primary customers
+  duties:
+  - action: scale and automate
+    object: data processing stack
+    evidence: Scale and automate the data processing stack to handle petabytes of data and ensure its smooth operation.
+  - action: design
+    object: pipeline execution layer
+    evidence: Design the execution layer for pipeline stages of differing computational shape, matching each stage to an appropriate engine
+  - action: optimize
+    object: compute resource usage including GPUs
+    evidence: Ensure efficient use of compute resources, including GPU access for compute-intensive data processing tasks.
+  - action: ensure
+    object: pipeline reliability and observability
+    evidence: Make pipelines reliable at scale, with graceful failure recovery, restartability, and observability
+  - action: version
+    object: datasets and intermediate outputs
+    evidence: Ensure all datasets, including the intermediate outputs of each transformation stage, are versioned, reproducible, and fully traceable
+  - action: partner with
+    object: research team on training datasets
+    evidence: Partner with the Research team to ensure the datasets you produce integrate seamlessly with the training pipelines.
+  skills:
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: with recent experience using e.g. Ray, Apache Spark, workflow orchestrators, Apache Arrow, and/or Parquet.
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: with recent experience using e.g. Ray, Apache Spark, workflow orchestrators, Apache Arrow, and/or Parquet.
+      alternative_group: alt1
+  - name: Apache Arrow
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: with recent experience using e.g. Ray, Apache Spark, workflow orchestrators, Apache Arrow, and/or Parquet.
+      alternative_group: alt1
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: with recent experience using e.g. Ray, Apache Spark, workflow orchestrators, Apache Arrow, and/or Parquet.
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with workload managers (e.g., Ray, Kubernetes, Slurm).
+      alternative_group: alt2
+  - name: Slurm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with workload managers (e.g., Ray, Kubernetes, Slurm).
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with containerization tools (e.g., Docker, Enroot).
+      alternative_group: alt3
+  - name: Enroot
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with containerization tools (e.g., Docker, Enroot).
+      alternative_group: alt3
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience with dataset versioning, lineage, and reproducibility tooling.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: are accompanied by datasheets, in accordance with internal Data Governance policies.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of experience designing, implementing, and managing large-scale distributed data processing systems
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: A bachelor's degree in a relevant field (e.g., computer science, computer engineering, software engineering) is required.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11092314'
+  url: https://builtin.com/job/senior-data-platform-engineer/11092314
+  scraped_date: '2026-12-05'
+  raw_file: 11092314_LawZero_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T20:39:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  - Montréal, Québec, CAN
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6e5daed1f01e220d3721a57bfc7d8995e5bca4103e498f69ef1969149ac3eb33
+  extracted_at: '2026-12-05T12:44:32Z'
+  attempts: 1

@@ -1,0 +1,175 @@
+company:
+  name: Trimble
+  focus: Technology for construction, geospatial, and transportation industries
+position:
+  title: Data Product Engineer, Data & Analytics
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and improve reliable data pipelines, analytical models, and reusable data products for BI, internal applications, and AI consumers.'
+  - '- Shape and operate a governed semantic layer that provides consistent metrics and business concepts across reporting, applications, APIs, and AI-enabled'
+  - '- Demonstrate mastery of data engineering and analytics engineering, including data modeling and ELT design, pipeline performance, reliability, and'
+  family: data_delivery
+  support_activity: null
+  primary_output: Governed data products, pipelines, and a semantic layer for reporting and AI consumption
+  consumer: BI users, internal applications, and AI agents/services
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and improve reliable data pipelines, analytical models, and reusable data products for BI, internal applications, and AI consumers.'
+  - tag: modeling_and_metrics
+    evidence: '- Shape and operate a governed semantic layer that provides consistent metrics and business concepts across reporting, applications, APIs, and AI-enabled'
+  - tag: quality_and_reliability
+    evidence: '- Improve operational excellence through data-quality controls, observability, monitoring, alerting, incident practices, performance optimization, CI/CD, and'
+  - tag: governance_and_security
+    evidence: '- Provide opinionated technical leadership and establish standards for architecture, modeling, orchestration, testing, data contracts, documentation, ownership,'
+  - tag: ai_ml_data
+    evidence: '- Design, build, and improve reliable data pipelines, analytical models, and reusable data products for BI, internal applications, and AI consumers.'
+  - tag: ai_assisted_coding
+    evidence: '- Evolve the team’s AI-native practices, including how it defines work for (coding) agents and reviews generated designs, code, tests, and documentation.'
+  duties:
+  - action: build
+    object: data pipelines and analytical models
+    evidence: '- Design, build, and improve reliable data pipelines, analytical models, and reusable data products for BI, internal applications, and AI consumers.'
+  - action: operate
+    object: governed semantic layer
+    evidence: '- Shape and operate a governed semantic layer that provides consistent metrics and business concepts across reporting, applications, APIs, and AI-enabled'
+  - action: establish
+    object: architecture and engineering standards
+    evidence: '- Provide opinionated technical leadership and establish standards for architecture, modeling, orchestration, testing, data contracts, documentation, ownership,'
+  - action: improve
+    object: data quality, observability, and CI/CD practices
+    evidence: '- Improve operational excellence through data-quality controls, observability, monitoring, alerting, incident practices, performance optimization, CI/CD, and'
+  - action: deliver
+    object: end-to-end solutions including APIs and MCP servers
+    evidence: '- Deliver solutions end to end—from discovery and requirements through implementation, deployment, operation, and iteration—including internal applications,'
+  - action: define
+    object: data and service contracts with teams
+    evidence: '- Define explicit data and service contracts with dependent teams, including ownership, interfaces, service expectations, versioning, and escalation paths.'
+  - action: review
+    object: AI-generated code and designs
+    evidence: '- Evolve the team’s AI-native practices, including how it defines work for (coding) agents and reviews generated designs, code, tests, and documentation.'
+  - action: mentor
+    object: colleagues in data and analytics engineering
+    evidence: '- Mentor colleagues through pairing, technical guidance, and thoughtful reviews across data engineering, analytics engineering, and solution delivery.'
+  - action: support
+    object: user adoption of data products
+    evidence: '- Help users discover and consume data products and semantic models, clearly communicating definitions, ownership, freshness, quality, limitations, and'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Demonstrate mastery of data engineering and analytics engineering, including data modeling and ELT design, pipeline performance, reliability, and'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Deep practical experience with SQL, Python, data modelling, ELT, dbt, orchestration, and cloud data services—preferably using GCP (BigQuery), dbt, Airflow.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong DevOps practices: Git, code review, automated testing, CI/CD, x as code, environment management, observability.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong DevOps practices: Git, code review, automated testing, CI/CD, x as code, environment management, observability.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong DevOps practices: Git, code review, automated testing, CI/CD, x as code, environment management, observability.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Experience building and maintaining production APIs, MCP servers, and endpoints.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Improve operational excellence through data-quality controls, observability, monitoring, alerting, incident practices, performance optimization, CI/CD, and'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in data engineering, analytics engineering, software engineering, or an adjacent field.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11549718'
+  url: https://builtin.com/job/data-product-engineer-data-analytics/11549718
+  scraped_date: '2026-12-05'
+  raw_file: 11549718_Trimble_Data_Product_Engineer_Data_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:10:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - GBR
+  - ESP
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f6452d6030c8ea9dba0dd8bae704bf75c66d28004c04d5e207030be4e12c4928
+  extracted_at: '2026-12-05T12:56:09Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

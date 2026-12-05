@@ -1,0 +1,187 @@
+company:
+  name: Building Service 32BJ Benefit Funds
+  focus: Administers health, pension and other benefits for union members
+position:
+  title: Manager, Data Engineering
+  role_type: data_engineering
+  role_evidence:
+  - Under the direction of the Assistant Director, Health Analytics & Engineering, the Manager, Data Engineering provides technical leadership and oversight for the
+  - '- Technical ownership of the data warehouse, including system architecture, data architecture, data engineering, and data pipelines'
+  - '- Monitor and optimize the performance, availability, and reliability of data platforms, data pipelines, data warehouse environments, and integration processes'
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise data warehouse, pipelines, and integrations for the health fund
+  consumer: Health Fund business teams, analysts, IT and internal stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Technical ownership of the data warehouse, including system architecture, data architecture, data engineering, and data pipelines'
+  - tag: ingestion_and_integration
+    evidence: transmitted through SFTP, as well as JSON/XML style objects from API interfaces and other data exchange mechanisms.
+  - tag: quality_and_reliability
+    evidence: '- Develop and implement methods to improve data reliability, quality, and accessibility.'
+  - tag: governance_and_security
+    evidence: '- Establish, maintain, and enforce data engineering standards, policies, procedures, and best practices to ensure data quality, scalability, security,'
+  - tag: modeling_and_metrics
+    evidence: '- Advanced knowledge of data warehouse design, data modeling, and ETL/ELT methodologies preferred.'
+  duties:
+  - action: oversee
+    object: data engineering team
+    evidence: '- Oversee the Data Engineering Team through leadership and supervision. Staff may include Data Engineers, ETL Specialists, and other relevant technical staff.'
+  - action: own
+    object: data warehouse and pipelines
+    evidence: '- Technical ownership of the data warehouse, including system architecture, data architecture, data engineering, and data pipelines'
+  - action: lead
+    object: data integration tools deployment
+    evidence: '- Lead collaboration for the deployment and implementation of tools necessary to integrate data within and across information systems and support data-driven'
+  - action: maintain
+    object: data governance and documentation
+    evidence: '- Maintain data governance and documentation practices for a variety of data inputs from multiple sources, including flat files and spreadsheet-based files'
+  - action: improve
+    object: data reliability and quality
+    evidence: '- Develop and implement methods to improve data reliability, quality, and accessibility.'
+  - action: develop
+    object: testing protocols
+    evidence: '- Develop testing protocols to ensure processes are robust and bugs are identified, documented, and resolved.'
+  - action: evaluate
+    object: existing data models and pipelines
+    evidence: '- Evaluate existing data models, architectures, and pipelines.'
+  - action: monitor
+    object: data platform performance and availability
+    evidence: '- Monitor and optimize the performance, availability, and reliability of data platforms, data pipelines, data warehouse environments, and integration processes'
+  - action: implement
+    object: new datasets and integrations
+    evidence: '- Collaborate with business partners and internal teams to understand, document, prioritize and implement new datasets, integrations, and features within the'
+  - action: translate
+    object: business requirements into technical solutions
+    evidence: '- Understand business requirements and translate them into technical solutions and application features.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python, with hands-on industry experience is a must.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in SQL and Python, with hands-on industry experience is a must.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with GitHub is a must; experience with Azure DevOps preferred.'
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with GitHub is a must; experience with Azure DevOps preferred.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Advanced knowledge of data warehouse design, data modeling, and ETL/ELT methodologies preferred.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Advanced knowledge of data warehouse design, data modeling, and ETL/ELT methodologies preferred.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Knowledge of API integrations, JSON, XML, SFTP, and file-based data exchanges.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'We use cutting edge technology such as: M365, Dynamics 365 CRM, Dynamics 365 F&O, Azure, AWS, SQL, Snowflake, QlikView, and more.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'We use cutting edge technology such as: M365, Dynamics 365 CRM, Dynamics 365 F&O, Azure, AWS, SQL, Snowflake, QlikView, and more.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: 'We use cutting edge technology such as: M365, Dynamics 365 CRM, Dynamics 365 F&O, Azure, AWS, SQL, Snowflake, QlikView, and more.'
+      alternative_group: null
+  - name: QlikView
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: 'We use cutting edge technology such as: M365, Dynamics 365 CRM, Dynamics 365 F&O, Azure, AWS, SQL, Snowflake, QlikView, and more.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Advanced knowledge of data warehouse design, data modeling, and ETL/ELT methodologies preferred.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Ensure that guiding principles, technology standards, data governance requirements, and privacy policies are consistently followed.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Establish, maintain, and enforce data engineering standards, policies, procedures, and best practices to ensure data quality, scalability, security,'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: '- Oversee the Data Engineering Team through leadership and supervision. Staff may include Data Engineers, ETL Specialists, and other relevant technical staff.'
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimum 8 years of experience in data engineering, data warehousing, ETL/ELT development, data integration, or related technical disciplines.'
+  - min_years: 3
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- Minimum 3 years of management or supervisory experience leading technical teams and complex data initiatives.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's degree in Computer Science, Information Systems, or related field required.
+  management: manages_people
+  customer_facing: unknown
+meta:
+  job_id: '11370218'
+  url: https://builtin.com/job/manager-data-engineering/11370218
+  scraped_date: '2026-12-05'
+  raw_file: 11370218_Building_Service_32BJ_Benefit_Funds_Manager_Data_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-25'
+  valid_through: '2026-10-25T11:55:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 93770470f2198d38136f994eadd6eac2f553de1b9fbccf9711f2f4969de4a2bb
+  extracted_at: '2026-12-05T12:53:27Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

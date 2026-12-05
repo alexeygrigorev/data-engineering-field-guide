@@ -1,0 +1,134 @@
+company:
+  name: G-Research
+  focus: Quantitative finance research and technology
+position:
+  title: Data Software Engineer
+  role_type: data_engineering
+  role_evidence:
+  - owning a suite of data-serving components responsible for massively parallelised access to data across our compute environment
+  - Designing, building and evolving production-grade platforms and services end-to-end
+  - The vision is to create a simple, robust and user-friendly system that connects data providers and consumers, enabling them to seamlessly share data and analytics
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Data-serving platform components for parallel access to firm datasets
+  consumer: Data providers and consumers, research and critical firm workflows
+  tags:
+  - tag: operational_data_serving
+    evidence: owning a suite of data-serving components responsible for massively parallelised access to data across our compute environment
+  - tag: quality_and_reliability
+    evidence: Participating in a shared production support rotation, responding to incidents, troubleshooting runtime issues and driving improvements
+  duties:
+  - action: build
+    object: data-serving platforms and services
+    evidence: Designing, building and evolving production-grade platforms and services end-to-end
+  - action: optimise
+    object: software performance and throughput
+    evidence: Optimising software performance, throughput and efficiency at scale
+  - action: improve
+    object: system reliability and operations
+    evidence: Contributing to the reliability and operational excellence of critical systems
+  - action: apply
+    object: testing, automation and observability practices
+    evidence: Applying strong software engineering practices across testing, code quality, automation and observability
+  - action: support
+    object: production incident response
+    evidence: Participating in a shared production support rotation, responding to incidents, troubleshooting runtime issues and driving improvements
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong competency with at least one typed language such as Java, C# or C++
+      alternative_group: alt1
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong competency with at least one typed language such as Java, C# or C++
+      alternative_group: alt1
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong competency with at least one typed language such as Java, C# or C++
+      alternative_group: alt1
+  - name: Rust
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Apache Arrow
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience using Rust, C#, Python, Parquet, Arrow, Delta Lake or Kubernetes
+      alternative_group: alt2
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Applying strong software engineering practices across testing, code quality, automation and observability
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10778773'
+  url: https://builtin.com/job/data-software-engineer/10778773
+  scraped_date: '2026-12-05'
+  raw_file: 10778773_G_Research_Data_Software_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-20'
+  valid_through: '2026-09-19T19:07:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 600325c60c7e841d3bae84afe3ed047af75677ada136c9ba8572f76024ea93b6
+  extracted_at: '2026-12-05T12:40:12Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

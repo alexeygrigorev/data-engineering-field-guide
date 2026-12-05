@@ -1,0 +1,188 @@
+company:
+  name: TripleLift
+  focus: Ad tech platform for programmatic advertising across open internet, retail media, and CTV.
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This hire will be responsible for expanding and optimizing our data pipeline architecture, as well as optimizing data flow and collection for cross functional teams.
+  - Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using Spark, EMR, Kafka and other big data technologies
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipeline architecture and ETL infrastructure serving multiple teams
+  consumer: software engineers, product managers, BI analysts, data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources
+  - tag: streaming
+    evidence: Experience with optimizing big data and ML pipelines like Spark and Kafka at scale
+  - tag: modeling_and_metrics
+    evidence: Proven track record of cross-functional data modeling
+  - tag: ai_ml_data
+    evidence: Minimum of 5 years of professional software engineering experience, with a strong focus on data and ML processes running in production at scale.
+  - tag: quality_and_reliability
+    evidence: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability
+  duties:
+  - action: create and maintain
+    object: data pipeline architecture
+    evidence: Create and maintain optimal data pipeline architecture,
+  - action: assemble
+    object: large complex datasets
+    evidence: Explore and assemble large, complex data sets that meet functional / non-functional business requirements.
+  - action: implement
+    object: process improvements and automation
+    evidence: 'Identify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability, etc.'
+  - action: build
+    object: ETL infrastructure
+    evidence: Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using Spark, EMR, Kafka and other big data technologies
+  - action: support
+    object: stakeholder data infrastructure needs
+    evidence: Work with stakeholders across different teams, including product managers, engineers and analysts to assist with data-related technical issues and support their data infrastructure needs.
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: using Spark, EMR, Kafka and other big data technologies
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: using Spark, EMR, Kafka and other big data technologies
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Strong command of SQL and expertise in one or familiarity with multiple of the following languages: Python, Scala, Java'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'expertise in one or familiarity with multiple of the following languages: Python, Scala, Java'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'expertise in one or familiarity with multiple of the following languages: Python, Scala, Java'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'expertise in one or familiarity with multiple of the following languages: Python, Scala, Java'
+      alternative_group: alt1
+  - name: MLFlow
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience in MLFlow, Feast, Ray, and other AI training technologies a plus
+      alternative_group: null
+  - name: Feast
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience in MLFlow, Feast, Ray, and other AI training technologies a plus
+      alternative_group: null
+  - name: Ray
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience in MLFlow, Feast, Ray, and other AI training technologies a plus
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Understanding of a variety of database technologies such as OpenSearch, Druid, Clickhouse, InfluxDB, etc
+      alternative_group: null
+  - name: Druid
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Understanding of a variety of database technologies such as OpenSearch, Druid, Clickhouse, InfluxDB, etc
+      alternative_group: null
+  - name: Clickhouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Understanding of a variety of database technologies such as OpenSearch, Druid, Clickhouse, InfluxDB, etc
+      alternative_group: null
+  - name: InfluxDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Understanding of a variety of database technologies such as OpenSearch, Druid, Clickhouse, InfluxDB, etc
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience in containerization, K8s and ArgoCD is a plus
+      alternative_group: null
+  - name: ArgoCD
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience in containerization, K8s and ArgoCD is a plus
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience in containerization, K8s and ArgoCD is a plus
+      alternative_group: null
+  - name: Amazon EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: using Spark, EMR, Kafka and other big data technologies
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proven track record of cross-functional data modeling
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: Minimum of 5 years of professional software engineering experience, with a strong focus on data and ML processes running in production at scale.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Computer Science, a related technical field, or equivalent professional experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11317352'
+  url: https://builtin.com/job/senior-data-engineer/11317352
+  scraped_date: '2026-12-05'
+  raw_file: 11317352_TripleLift_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-22'
+  valid_through: '2026-10-22T20:26:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 63a41c5181c256221ec1bfe9fc99ec4b2f80de92bce02c4e606e670a400bf135
+  extracted_at: '2026-12-05T12:50:26Z'
+  attempts: 1

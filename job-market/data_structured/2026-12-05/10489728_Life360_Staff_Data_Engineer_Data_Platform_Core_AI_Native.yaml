@@ -1,0 +1,253 @@
+company:
+  name: Life360
+  focus: Family location-sharing app and tracking devices for member safety
+position:
+  title: Staff Data Engineer, Data Platform Core (AI Native)
+  role_type: data_engineering
+  role_evidence:
+  - You'll own these critical pipelines end-to-end, from raw event ingestion through transformation to delivering clean, modeled datasets in our Databricks Lakehouse
+  - your work directly unblocks other data teams, data scientists, analysts, and product teams
+  family: mixed
+  support_activity: null
+  primary_output: Streaming and batch data pipelines and modeled datasets in Databricks, plus reusable AI data tooling
+  consumer: analytics, data science, product teams, partners, non-technical users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Ingest data from diverse sources via both streaming (Kafka, Kinesis) and batch pipelines, unifying them into a consistent, queryable platform.
+  - tag: modeling_and_metrics
+    evidence: Architect medallion-layer data models (Bronze/Silver/Gold) in Databricks, ensuring business needs are met with clean, well-documented schemas.
+  - tag: streaming
+    evidence: high-throughput event streams via Kafka and Kinesis
+  - tag: warehousing_and_lakehouse
+    evidence: delivering clean, modeled datasets in our Databricks Lakehouse
+  - tag: quality_and_reliability
+    evidence: Automate, test, and harden data workflows, writing AI-augmented tests, data quality checks, and CI/CD pipelines
+  - tag: self_service_platform
+    evidence: Build and improve Databricks Genie chatbots that allow non-technical users to query data using natural language.
+  - tag: ai_ml_data
+    evidence: 'Build and maintain AI-ready tooling: craft prompts, slash commands, and agent workflows'
+  - tag: ai_assisted_coding
+    evidence: building and iterating on pipelines with AI pair-programming tools (Claude Code) to accelerate delivery
+  - tag: migration
+    evidence: onboarding new and existing data sources into our bronze layer
+  duties:
+  - action: own
+    object: end-to-end streaming and batch pipelines
+    evidence: 'Own the full data lifecycle: ingestion, ETL, storage, and serving, building and iterating on pipelines with AI pair-programming tools (Claude Code) to accelerate delivery.'
+  - action: ingest
+    object: data from streaming and batch sources
+    evidence: Ingest data from diverse sources via both streaming (Kafka, Kinesis) and batch pipelines, unifying them into a consistent, queryable platform.
+  - action: architect
+    object: medallion-layer data models
+    evidence: Architect medallion-layer data models (Bronze/Silver/Gold) in Databricks, ensuring business needs are met with clean, well-documented schemas.
+  - action: automate
+    object: data quality checks and CI/CD
+    evidence: Automate, test, and harden data workflows, writing AI-augmented tests, data quality checks, and CI/CD pipelines that catch issues before production.
+  - action: build
+    object: AI agent tooling and workflows
+    evidence: 'Build and maintain AI-ready tooling: craft prompts, slash commands, and agent workflows that let the entire team scaffold pipelines, generate documentation, and validate data quality faster.'
+  - action: build
+    object: natural-language data chatbots
+    evidence: Build and improve Databricks Genie chatbots that allow non-technical users to query data using natural language.
+  - action: transform
+    object: messy unstructured data into production datasets
+    evidence: Collaborate with product analytics and data science, applying engineering rigor to messy, unstructured data and transforming it into reliable, production-ready datasets.
+  - action: contribute
+    object: infrastructure-as-code
+    evidence: Contribute to infrastructure-as-code (Terraform/Atmos) for provisioning and managing cloud data infrastructure.
+  - action: onboard
+    object: new data sources into bronze layer
+    evidence: providing data infrastructure support and onboarding new and existing data sources into our bronze layer
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Amazon EMR
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proven ability to architect logical/physical data models, optimize SQL, and tune system performance.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: 'Core stack: Databricks, AWS (EMR, Kinesis/Kafka, S3), Apache Spark/Spark Streaming, Apache Airflow (MWAA), SQL, Python (Java/Scala is a plus).'
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Familiarity with IaC tools (Terraform) for cloud infrastructure provisioning.
+      alternative_group: null
+  - name: Atmos
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Contribute to infrastructure-as-code (Terraform/Atmos) for provisioning and managing cloud data infrastructure.
+      alternative_group: null
+  - name: Great Expectations
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience with data quality frameworks (Great Expectations, DQX, or similar): validation rules, schema enforcement, automated monitoring.'
+      alternative_group: alt2
+  - name: DQX
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience with data quality frameworks (Great Expectations, DQX, or similar): validation rules, schema enforcement, automated monitoring.'
+      alternative_group: alt2
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Our engineers use Claude Code every day to scaffold pipelines, write and review code, generate tests, and draft documentation.
+      alternative_group: null
+  - name: Databricks Genie
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Build and improve Databricks Genie chatbots that allow non-technical users to query data using natural language.
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: We also run batch ingestion pipelines from MySQL, DynamoDB, and internal and external APIs.
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: We also run batch ingestion pipelines from MySQL, DynamoDB, and internal and external APIs.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: We also run batch ingestion pipelines from MySQL, DynamoDB, and internal and external APIs.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: 'Own the full data lifecycle: ingestion, ETL, storage, and serving, building and iterating on pipelines with AI pair-programming tools (Claude Code) to accelerate delivery.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Automate, test, and harden data workflows, writing AI-augmented tests, data quality checks, and CI/CD pipelines that catch issues before production.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proven ability to architect logical/physical data models, optimize SQL, and tune system performance.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Experience with data quality frameworks (Great Expectations, DQX, or similar): validation rules, schema enforcement, automated monitoring.'
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer, Data Platform Core (AI Native)
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years working with high-volume data infrastructure.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: BS in CS, Engineering, Math, or equivalent hands-on experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10489728'
+  url: https://builtin.com/job/senior-data-engineer-ii-ai-native/10489728
+  scraped_date: '2026-12-05'
+  raw_file: 10489728_Life360_Staff_Data_Engineer_Data_Platform_Core_AI_Native.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T21:19:07+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2c25e78567c58cbb70650f99800c5f6677f992c004ee8330ea386a5f1cad7e7c
+  extracted_at: '2026-12-05T12:37:11Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

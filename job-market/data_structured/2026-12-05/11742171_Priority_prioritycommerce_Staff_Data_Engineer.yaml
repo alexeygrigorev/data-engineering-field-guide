@@ -1,0 +1,221 @@
+company:
+  name: Priority (prioritycommerce)
+  focus: Financial technology platform for payments, banking, and treasury solutions
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Staff Data Engineer is a senior individual contributor responsible for designing and evolving scalable data architecture across Priority Holdings’ payments
+  - Leads the technical design of large-scale data systems, pipelines, and platform capabilities across multiple domains and engineering teams.
+  - Defines reusable architecture patterns, engineering standards, and best practices for ingestion, transformation, orchestration, data quality, and data delivery.
+  - and commerce ecosystem. This role provides technical leadership across data ingestion, processing, Snowflake platform capabilities, data delivery, and data
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Scalable data architecture, reusable patterns, and platform capabilities
+  consumer: Engineering teams, data products, and downstream data consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Provides technical leadership for internal and external data ingestion patterns, including batch, CDC, streaming, APIs, and file-based integrations.
+  - tag: warehousing_and_lakehouse
+    evidence: Designs scalable solutions across Snowflake and supporting cloud technologies with a focus on reliability, performance, maintainability, and cost efficiency.
+  - tag: modeling_and_metrics
+    evidence: Strong experience with data modeling, ETL/ELT architecture, workflow orchestration, and performance optimization.
+  - tag: quality_and_reliability
+    evidence: Establishes and improves engineering practices for observability, monitoring, automated testing, data quality, CI/CD, and operational readiness.
+  - tag: self_service_platform
+    evidence: Defines reusable architecture patterns, engineering standards, and best practices for ingestion, transformation, orchestration, data quality, and data delivery.
+  - tag: ai_ml_data
+    evidence: Familiarity with AI/ML data architectures, AI-enabled applications, agentic workflows, or MCP-based integrations.
+  - tag: governance_and_security
+    evidence: Experience with governance, lineage, metadata management, access controls, and secure data-sharing patterns.
+  duties:
+  - action: lead design of
+    object: large-scale data systems and pipelines
+    evidence: Leads the technical design of large-scale data systems, pipelines, and platform capabilities across multiple domains and engineering teams.
+  - action: define
+    object: reusable architecture patterns and engineering standards
+    evidence: Defines reusable architecture patterns, engineering standards, and best practices for ingestion, transformation, orchestration, data quality, and data delivery.
+  - action: design solutions on
+    object: Snowflake and supporting cloud technologies
+    evidence: Designs scalable solutions across Snowflake and supporting cloud technologies with a focus on reliability, performance, maintainability, and cost efficiency.
+  - action: provide leadership for
+    object: internal and external data ingestion patterns
+    evidence: Provides technical leadership for internal and external data ingestion patterns, including batch, CDC, streaming, APIs, and file-based integrations.
+  - action: drive architecture for
+    object: outbound data delivery mechanisms
+    evidence: Drives architecture for outbound data delivery through data sharing, APIs, SFTP, cross-cloud integrations, and other distribution mechanisms.
+  - action: support evolution of
+    object: data products and MCP-based data services
+    evidence: Supports the evolution of data products such as Reporting Platform, DataBridge, AI-enabled applications, and MCP-based data services.
+  - action: establish practices for
+    object: observability, testing, data quality, and CI/CD
+    evidence: Establishes and improves engineering practices for observability, monitoring, automated testing, data quality, CI/CD, and operational readiness.
+  - action: resolve
+    object: complex production incidents and root causes
+    evidence: Supports complex production incidents and drives root-cause resolution, prevention, and improvements to platform reliability.
+  - action: mentor
+    object: senior and junior engineers
+    evidence: Mentors senior and junior engineers through design reviews, technical guidance, and knowledge sharing.
+  - action: lead
+    object: technical reviews for high-impact initiatives
+    evidence: Leads technical reviews for high-impact initiatives and ensures architectural decisions are aligned with enterprise standards and long-term platform direction.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with Snowflake, including architecture, performance optimization, security, governance, and cost management.
+      alternative_group: null
+    - context: team_stack
+      evidence: and commerce ecosystem. This role provides technical leadership across data ingestion, processing, Snowflake platform capabilities, data delivery, and data
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong data querying skills and coding proficiency in Python, Java, or similar programming languages.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong data querying skills and coding proficiency in Python, Java, or similar programming languages.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong data querying skills and coding proficiency in Python, Java, or similar programming languages.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong experience with data modeling, ETL/ELT architecture, workflow orchestration, and performance optimization.
+      alternative_group: alt2
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong experience with data modeling, ETL/ELT architecture, workflow orchestration, and performance optimization.
+      alternative_group: alt2
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience designing and operating production-grade batch, streaming, or CDC-based data pipelines.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong experience with data modeling, ETL/ELT architecture, workflow orchestration, and performance optimization.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, observability, monitoring, CI/CD, and operational reliability.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, observability, monitoring, CI/CD, and operational reliability.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of data quality, observability, monitoring, CI/CD, and operational reliability.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with AWS data services, distributed processing technologies, and event-driven architectures.
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with technologies such as Kafka, Debezium, Spark/PySpark, Airflow, or similar platforms.
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with technologies such as Kafka, Debezium, Spark/PySpark, Airflow, or similar platforms.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with technologies such as Kafka, Debezium, Spark/PySpark, Airflow, or similar platforms.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with technologies such as Kafka, Debezium, Spark/PySpark, Airflow, or similar platforms.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Provides technical leadership for internal and external data ingestion patterns, including batch, CDC, streaming, APIs, and file-based integrations.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with governance, lineage, metadata management, access controls, and secure data-sharing patterns.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience with governance, lineage, metadata management, access controls, and secure data-sharing patterns.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: 'Job title: Staff Data Engineer'
+  experience:
+  - min_years: 8
+    max_years: 12
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8 ~ 12 years of experience in data engineering, software engineering, data platform engineering, or a related technical field.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Computer Science, Engineering, Information Systems, Data Science, or a related field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11742171'
+  url: https://builtin.com/job/staff-data-engineer/11742171
+  scraped_date: '2026-12-05'
+  raw_file: 11742171_Priority_prioritycommerce_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T08:14:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c3d87ba1a67cf9b8602151c273d744e2d81e59639a83cf422b7525be39bb99f4
+  extracted_at: '2026-12-05T12:59:12Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

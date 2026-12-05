@@ -1,0 +1,154 @@
+company:
+  name: Mecka AI
+  focus: Data infrastructure for robotics and embodied AI training
+position:
+  title: Machine Learning Engineer, Robotic Data Quality and Evals
+  role_type: data_engineering
+  role_evidence:
+  - 'Own quality for a data line end to end: from the spec and audit rubric to automated checks, human review and the ship / no-ship call.'
+  - 'Build the quality platform: the pipelines, review tools and dashboards that turn millions of episodes into trusted deliveries and the numbers the company runs'
+  - Build evals, ML detectors and graders (computer vision, VLMs, LLM judges) that catch what humans miss, such as bad cameras, wrong setups, fake tasks and sensor
+  family: shared_data_platform
+  support_activity: null
+  primary_output: 'Data quality platform: pipelines, evals and review tools for robotics datasets'
+  consumer: Robotics teams, ML research and delivery teams
+  tags:
+  - tag: quality_and_reliability
+    evidence: 'Own quality for a data line end to end: from the spec and audit rubric to automated checks, human review and the ship / no-ship call.'
+  - tag: ai_ml_data
+    evidence: for embodied AI, build the evals and systems that prove it at scale, and make the call on what ships to the world’s top robotics teams.
+  - tag: ai_assisted_coding
+    evidence: Use AI agents as a force multiplier for triage, root-cause analysis and keeping the pipeline healthy.
+  duties:
+  - action: own
+    object: end-to-end data quality for a data line
+    evidence: 'Own quality for a data line end to end: from the spec and audit rubric to automated checks, human review and the ship / no-ship call.'
+  - action: build
+    object: evals, ML detectors and graders
+    evidence: Build evals, ML detectors and graders (computer vision, VLMs, LLM judges) that catch what humans miss, such as bad cameras, wrong setups, fake tasks and sensor
+  - action: run
+    object: graders on golden sets and production GPUs
+    evidence: anomalies. Evaluate them on golden sets and run them on GPUs in production.
+  - action: build
+    object: quality pipelines, review tools and dashboards
+    evidence: 'Build the quality platform: the pipelines, review tools and dashboards that turn millions of episodes into trusted deliveries and the numbers the company runs'
+  - action: stand up
+    object: quality for new modalities
+    evidence: 'Stand up quality for new modalities from day one: teleop, simulation assets, tactile and whatever robotics needs next.'
+  - action: use
+    object: AI agents for triage and root-cause analysis
+    evidence: Use AI agents as a force multiplier for triage, root-cause analysis and keeping the pipeline healthy.
+  - action: collaborate with
+    object: internal teams and customers' technical teams
+    evidence: Work directly with capture, hardware, ML research and delivery, and with customers’ technical teams.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 3+ years shipping production software or ML systems. Strong Python.
+      alternative_group: null
+  - name: Computer Vision
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Build evals, ML detectors and graders (computer vision, VLMs, LLM judges) that catch what humans miss, such as bad cameras, wrong setups, fake tasks and sensor
+      alternative_group: null
+    - context: preferred
+      evidence: Computer vision, video or VLM evaluation.
+      alternative_group: null
+  - name: VLMs
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Build evals, ML detectors and graders (computer vision, VLMs, LLM judges) that catch what humans miss, such as bad cameras, wrong setups, fake tasks and sensor
+      alternative_group: null
+  - name: LLM
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Build evals, ML detectors and graders (computer vision, VLMs, LLM judges) that catch what humans miss, such as bad cameras, wrong setups, fake tasks and sensor
+      alternative_group: null
+  - name: GPUs
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: anomalies. Evaluate them on golden sets and run them on GPUs in production.
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'Hands-on ML: you can train, evaluate and debug a model, and you know where metrics lie.'
+      alternative_group: null
+  - name: Data Pipelines
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building data pipelines or platforms at scale.
+      alternative_group: null
+  - name: ROS
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Robotics data: teleop, ROS, imitation-learning datasets, simulation.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: 'Evaluation and data-quality methods: golden sets, inter-annotator agreement, human-in-the-loop review.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Full-stack internal tools (TypeScript / React).
+      alternative_group: null
+  - name: React
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Full-stack internal tools (TypeScript / React).
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years shipping production software or ML systems. Strong Python.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12833322'
+  url: https://builtin.com/job/machine-learning-engineer-robotic-data-quality-and-evals/12833322
+  scraped_date: '2026-12-05'
+  raw_file: 12833322_Mecka_AI_Machine_Learning_Engineer_Robotic_Data_Quality_and_Evals.yaml
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T11:10:43+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 32959a43a2041aa4de0e17539c49af6ed2153571ef59ea800ffcdca2a4e14c14
+  extracted_at: '2026-12-05T13:22:33Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

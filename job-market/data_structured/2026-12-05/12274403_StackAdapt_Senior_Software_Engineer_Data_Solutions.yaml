@@ -1,0 +1,200 @@
+company:
+  name: StackAdapt
+  focus: Programmatic advertising and AI-powered marketing platform
+position:
+  title: Senior Software Engineer, Data Solutions
+  role_type: data_engineering
+  role_evidence:
+  - • Design, build, and operate data products end to end, including audiences, signals, enrichments, and the APIs and services that expose them
+  - • Develop streaming and batch pipelines with Flink, Spark, and Kafka that publish into our Iceberg-based data plane, with clear contracts for schema, freshness,
+  - licenses, and partners for into trusted, reusable data products. Those products power targeting, measurement, AI, and new products across the company.
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted, reusable data products and pipelines exposed via APIs and services
+  consumer: Internal product teams, AI agents, data science, marketers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: • Create reusable frameworks for onboarding third-party and partner data, so new providers can be added quickly and shared across products
+  - tag: modeling_and_metrics
+    evidence: • Strong grasp of data modeling, data contracts, and data quality at scale
+  - tag: warehousing_and_lakehouse
+    evidence: • Develop streaming and batch pipelines with Flink, Spark, and Kafka that publish into our Iceberg-based data plane, with clear contracts for schema, freshness,
+  - tag: streaming
+    evidence: • Develop streaming and batch pipelines with Flink, Spark, and Kafka that publish into our Iceberg-based data plane, with clear contracts for schema, freshness,
+  - tag: quality_and_reliability
+    evidence: • Strong grasp of data modeling, data contracts, and data quality at scale
+  - tag: ai_ml_data
+    evidence: • Build the foundational data layer that gives Ivy and other AI agents rich context on audiences, campaigns, inventory, and performance
+  - tag: ai_assisted_coding
+    evidence: • Use AI tools and agents in your daily work, and help shape how the team builds with them
+  - tag: operational_data_serving
+    evidence: • Design, build, and operate data products end to end, including audiences, signals, enrichments, and the APIs and services that expose them
+  duties:
+  - action: build
+    object: end-to-end data products and APIs
+    evidence: • Design, build, and operate data products end to end, including audiences, signals, enrichments, and the APIs and services that expose them
+  - action: develop
+    object: streaming and batch pipelines
+    evidence: • Develop streaming and batch pipelines with Flink, Spark, and Kafka that publish into our Iceberg-based data plane, with clear contracts for schema, freshness,
+  - action: create
+    object: partner data onboarding frameworks
+    evidence: • Create reusable frameworks for onboarding third-party and partner data, so new providers can be added quickly and shared across products
+  - action: build
+    object: AI context data layer
+    evidence: • Build the foundational data layer that gives Ivy and other AI agents rich context on audiences, campaigns, inventory, and performance
+  - action: turn
+    object: raw platform data into insights
+    evidence: • Turn raw platform data into insights, such as audience traits, inventory signals, and performance baselines, that improve targeting and recommendations
+  - action: lead
+    object: projects through production rollout
+    evidence: • Lead projects from technical design through production rollout, monitoring, and iteration
+  - action: mentor
+    object: engineers via design and code reviews
+    evidence: • Mentor engineers and raise the bar through design reviews and code reviews
+  skills:
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Golang
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+    - context: preferred
+      evidence: • Proficiency in Golang
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: technologies include Flink, Spark, Kafka, Iceberg, Golang, and Kubernetes. If you want to build data products that people rely on, and help define how an
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • 5+ years of experience as a backend, data, or platform software engineer, with strong coding skills in Java, Scala, Python, or Go
+      alternative_group: alt2
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • 5+ years of experience as a backend, data, or platform software engineer, with strong coding skills in Java, Scala, Python, or Go
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • 5+ years of experience as a backend, data, or platform software engineer, with strong coding skills in Java, Scala, Python, or Go
+      alternative_group: alt2
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • 5+ years of experience as a backend, data, or platform software engineer, with strong coding skills in Java, Scala, Python, or Go
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: • Hands-on experience with distributed processing, streaming, and lakehouse or warehouse technologies (e.g., Flink, Spark, Kafka, Iceberg, Redshift, ClickHouse,
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: • Strong grasp of data modeling, data contracts, and data quality at scale
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Strong grasp of data modeling, data contracts, and data quality at scale
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Solutions
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: • 5+ years of experience as a backend, data, or platform software engineer, with strong coding skills in Java, Scala, Python, or Go
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12274403'
+  url: https://builtin.com/job/senior-software-engineer-data-solutions/12274403
+  scraped_date: '2026-12-05'
+  raw_file: 12274403_StackAdapt_Senior_Software_Engineer_Data_Solutions.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T19:37:42+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - CAN
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f2b5645f9337e41195209a18b2967c004047a536ebbb738d758cc19d6460ced6
+  extracted_at: '2026-12-05T13:11:37Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

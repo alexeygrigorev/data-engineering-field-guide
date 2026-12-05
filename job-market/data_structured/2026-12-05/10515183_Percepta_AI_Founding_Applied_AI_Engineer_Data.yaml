@@ -1,0 +1,125 @@
+company:
+  name: Percepta AI
+  focus: Applied AI transformation embedded in critical industries like healthcare and manufacturing
+position:
+  title: Founding Applied AI Engineer - Data
+  role_type: data_engineering
+  role_evidence:
+  - Build end-to-end pipelines — spanning streaming and batch sources alike — that turn fragmented, messy enterprise data into high-leverage, AI-ready assets
+  - Build the internal product and tooling that makes data work faster and repeatable across customers
+  - Own the full lifecycle of a model in production — featurize the data, stand up the serving pipeline, and build the retraining/monitoring loop
+  family: mixed
+  support_activity: null
+  primary_output: AI-ready data pipelines, model serving infrastructure, and reusable data tooling
+  consumer: customer operators, Percepta engineers, and AI/ML systems
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build end-to-end pipelines — spanning streaming and batch sources alike — that turn fragmented, messy enterprise data into high-leverage, AI-ready assets
+  - tag: ai_ml_data
+    evidence: Integrate LLMs directly into production pipelines (e.g., structured extraction from unstructured text like clinical notes)
+  - tag: streaming
+    evidence: Comfort designing systems that reconcile real-time streaming data and batch/warehouse data under real latency constraints
+  - tag: ai_assisted_coding
+    evidence: Fluency using AI-assisted coding tools as a primary workflow to move fast
+  - tag: client_implementation
+    evidence: Work directly with customer operators and Percepta engineers to actually drive transformation through data and AI
+  - tag: self_service_platform
+    evidence: Build the tooling, abstractions, and increasingly agentic/automated systems that make the first half faster and compounding across every customer we work with
+  duties:
+  - action: build
+    object: end-to-end streaming and batch pipelines
+    evidence: Build end-to-end pipelines — spanning streaming and batch sources alike — that turn fragmented, messy enterprise data into high-leverage, AI-ready assets
+  - action: own
+    object: production model lifecycle
+    evidence: Own the full lifecycle of a model in production — featurize the data, stand up the serving pipeline, and build the retraining/monitoring loop
+  - action: integrate
+    object: LLMs in production pipelines
+    evidence: Integrate LLMs directly into production pipelines (e.g., structured extraction from unstructured text like clinical notes)
+  - action: build
+    object: internal data tooling and abstractions
+    evidence: Build the internal product and tooling that makes data work faster and repeatable across customers
+  - action: form
+    object: data architecture opinions
+    evidence: Form and socialize technical opinions on data models, storage, orchestration, and infra tradeoffs.
+  - action: evaluate
+    object: ML model outputs and data quality
+    evidence: Genuine fluency reading and questioning ML model evaluation metrics (AUC, precision/recall, confusion matrices)
+  - action: deliver
+    object: customer AI transformation use cases
+    evidence: Turn high-value use cases from ideas to production. Work directly with customer operators and Percepta engineers
+  skills:
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: streaming systems (e.g., Kafka)
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: modern cloud data platforms (e.g., Databricks)
+      alternative_group: null
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Integrate LLMs directly into production pipelines (e.g., structured extraction from unstructured text like clinical notes)
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Strong experience around some combination of Data Science, Data Engineering, and Machine Learning
+      alternative_group: null
+  - name: Data Science
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Strong experience around some combination of Data Science, Data Engineering, and Machine Learning
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Fluency using AI-assisted coding tools as a primary workflow to move fast
+      alternative_group: null
+  - name: EHR data
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with health-system data (EHR, claims, ADT feeds, and other operational healthcare datasets)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10515183'
+  url: https://builtin.com/job/founding-data-engineer/10515183
+  scraped_date: '2026-12-05'
+  raw_file: 10515183_Percepta_AI_Founding_Applied_AI_Engineer_Data.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-13'
+  valid_through: '2026-09-12T14:55:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: e1e3905e10529b9389188fbf43764825117bcf3fd7cecdebf4b7ed91c1b226f5
+  extracted_at: '2026-12-05T12:34:20Z'
+  attempts: 1

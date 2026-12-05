@@ -1,0 +1,154 @@
+company:
+  name: Natera
+  focus: Genetic testing and diagnostics for oncology, women's health, and organ health
+position:
+  title: Senior Bioinformatics & Genomics Data System Engineer
+  role_type: data_engineering
+  role_evidence:
+  - design, development, testing, deployment, maintenance, optimization and upgrade of our bioinformatics and genomics software tools and data systems.
+  - tools and data systems.
+  - data sets (up to PB size), build bioinformatics & genomics software tools and data systems for the most cutting-edge medical diagnostics and genomics
+  family: data_delivery
+  support_activity: null
+  primary_output: Bioinformatics and genomics software tools and data systems
+  consumer: Lab Operations, Genetic Counselor/Lab Director teams, patients
+  tags:
+  - tag: ingestion_and_integration
+    evidence: data sets (up to PB size), build bioinformatics & genomics software tools and data systems for the most cutting-edge medical diagnostics and genomics
+  - tag: quality_and_reliability
+    evidence: '- Ensure the timely and efficient delivery of DSPE''s bioinformatics and genomics software tools and systems with correct and robust functionality.'
+  - tag: ai_ml_data
+    evidence: '- Excellent understanding of key bioinformatics and genomics concepts, and NGS technologies.'
+  - tag: operational_data_serving
+    evidence: applications, and make real impact by delivering reliable, efficient, high performance solutions to support Natera's Lab Operations and Genetic Counselor/Lab
+  duties:
+  - action: develop
+    object: bioinformatics software tools and data systems
+    evidence: '- Contribute directly to the design, development, testing, deployment, maintenance, optimization and upgrade of DSPE''s bioinformatics and genomics software'
+  - action: design
+    object: system architecture and cloud infrastructure
+    evidence: '- Working with DSPE leadership teams, create suitable system architecture and cloud infrastructure design documents that can be efficiently implemented and'
+  - action: optimize
+    object: system performance and metrics
+    evidence: '- Maintain and optimize DSPE''s bioinformatics and genomics software/system performance, by monitoring and studying different solutions'' impacts on key system'
+  - action: monitor
+    object: AWS cost and resource usage
+    evidence: metrics, such as AWS cost, latency, network I/O, disk I/O, RAM usage, CPU usage, disk space usage, etc.
+  - action: document
+    object: technical documentation
+    evidence: '- Contribute to technical documentation''s creation, maintenance, distribution, and updates for all DSPE''s bioinformatics and genomics software tools and data'
+  - action: train
+    object: team members on tools and best practices
+    evidence: '- Train and coach DSPE team members on new tools, technologies, procedures, and guidelines/best practices.'
+  - action: deliver
+    object: tools with correct and robust functionality
+    evidence: '- Ensure the timely and efficient delivery of DSPE''s bioinformatics and genomics software tools and systems with correct and robust functionality.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Excellent Python programming skills, with demonstrable bioinformatics or genomics application and/or automation system development experience.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Excellent understanding of AWS services relevant to bioinformatics and genomics applications.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Working experience with key AWS services, such as Batch, ECS, S3, EC2, HealthOmics, etc., preferably in developing for-production software tools/systems.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficient with RDBMS systems such as PostgreSQL and/or MySQL, and demonstrable working experience in for-production database-based application development.'
+      alternative_group: alt1
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficient with RDBMS systems such as PostgreSQL and/or MySQL, and demonstrable working experience in for-production database-based application development.'
+      alternative_group: alt1
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Git workflow and version control systems like GitHub and/or GitLab.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Preferred but not required: IaC skills and experiences, such as CloudFormation, Terraform, and/or Ansible.'
+      alternative_group: alt2
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Working knowledge in Linux command line skills, and past Linux application development experience.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: data sets (up to PB size), build bioinformatics & genomics software tools and data systems for the most cutting-edge medical diagnostics and genomics
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Bioinformatics & Genomics Data System Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Minimal 6 years of relevant industry experience for candidates with only a Bachelor''s Degree. Minimal 3 years of relevant industry experience for candidates'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: regulated environment (CLIA/FDA)
+    requirement: required
+    evidence: '- Minimal 3 years of working experience in a highly regulated environment, e.g., CLIA and/or FDA compliant settings.'
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimal 3 years of working experience in developing bioinformatics or genomics software tools or data systems.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Minimal Bachelor''s Degree in Bioinformatics, Computational Biology, Computer Science, Software Engineering, or a related field. Advanced degrees preferred.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11947425'
+  url: https://builtin.com/job/senior-bioinformatics-genomics-data-system-engineer/11947425
+  scraped_date: '2026-12-05'
+  raw_file: 11947425_Natera_Senior_Bioinformatics_Genomics_Data_System_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T22:51:57+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 145bd4350bd7838f1e0744cae3767ae51be5c5bcb2d4cc51250a9d0e3cd7d53f
+  extracted_at: '2026-12-05T13:04:06Z'
+  attempts: 5
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

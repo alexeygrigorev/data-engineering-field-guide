@@ -1,0 +1,192 @@
+company:
+  name: AutoScout24
+  focus: Online car marketplace platform
+position:
+  title: Engineering Manager - Data Platform (m/f/d)
+  role_type: data_engineering
+  role_evidence:
+  - As Engineering Manager, you'll lead the team responsible for developing and operating this platform. The role combines people leadership with strong technical
+  - '- Evolve our AWS-based data platform, making decisions around architecture, reliability, performance, security, and cost.'
+  - At AutoScout24, our Data Platform Engineering team builds and operates the AWS-based platform that enables teams across the company to work with data
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Self-service AWS data platform enabling domain teams to manage data products
+  consumer: internal domain, data engineering and business teams
+  tags:
+  - tag: self_service_platform
+    evidence: '- Develop and improve self-service capabilities for data pipelines, dataset discovery, access management, and data quality monitoring.'
+  - tag: governance_and_security
+    evidence: '- Strengthen our Data Mesh implementation, including domain ownership, data contracts, access controls, and federated governance.'
+  - tag: quality_and_reliability
+    evidence: '- Improve data quality, lineage, and observability through automation and platform-level controls.'
+  - tag: ai_ml_data
+    evidence: '- Build AI capabilities directly into the data platform, helping users discover and understand datasets, work with data using natural language, investigate'
+  - tag: ai_assisted_coding
+    evidence: '- Integrate AI into existing engineering tools and workflows across Data Engineering and Analytics Engineering, improving how teams develop pipelines, build'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Strong understanding of data lake and lakehouse architectures, including storage, processing, metadata, security, performance, and cost.'
+  duties:
+  - action: lead
+    object: data platform engineering team
+    evidence: As Engineering Manager, you'll lead the team responsible for developing and operating this platform. The role combines people leadership with strong technical
+  - action: evolve
+    object: AWS-based data platform architecture
+    evidence: '- Evolve our AWS-based data platform, making decisions around architecture, reliability, performance, security, and cost.'
+  - action: build
+    object: self-service pipeline and dataset capabilities
+    evidence: '- Develop and improve self-service capabilities for data pipelines, dataset discovery, access management, and data quality monitoring.'
+  - action: strengthen
+    object: Data Mesh implementation
+    evidence: '- Strengthen our Data Mesh implementation, including domain ownership, data contracts, access controls, and federated governance.'
+  - action: improve
+    object: data quality, lineage and observability
+    evidence: '- Improve data quality, lineage, and observability through automation and platform-level controls.'
+  - action: integrate
+    object: AI into engineering workflows
+    evidence: '- Integrate AI into existing engineering tools and workflows across Data Engineering and Analytics Engineering, improving how teams develop pipelines, build'
+  - action: build
+    object: AI capabilities in the data platform
+    evidence: '- Build AI capabilities directly into the data platform, helping users discover and understand datasets, work with data using natural language, investigate'
+  - action: solve
+    object: complex technical problems hands-on
+    evidence: '- Work alongside engineers on complex technical problems, including hands-on implementation when needed.'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+    - context: team_stack
+      evidence: At AutoScout24, our Data Platform Engineering team builds and operates the AWS-based platform that enables teams across the company to work with data
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: IAM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: MWAA
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: Lake Formation
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep AWS expertise, particularly in designing, building, and operating production data platforms using services such as S3, Glue, Athena, IAM, MWAA and Lake'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python and SQL, along with practical experience in infrastructure as code, CI/CD, testing, and software engineering best practices.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python and SQL, along with practical experience in infrastructure as code, CI/CD, testing, and software engineering best practices.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python and SQL, along with practical experience in infrastructure as code, CI/CD, testing, and software engineering best practices.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with AI development tools such as Claude Code, Codex, Cursor, or similar. You use these tools extensively in your own'
+      alternative_group: alt1
+  - name: Codex
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with AI development tools such as Claude Code, Codex, Cursor, or similar. You use these tools extensively in your own'
+      alternative_group: alt1
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Extensive hands-on experience with AI development tools such as Claude Code, Codex, Cursor, or similar. You use these tools extensively in your own'
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing data quality, data contracts, observability, and access controls within production data platforms.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing data quality, data contracts, observability, and access controls within production data platforms.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Practical experience with Data Mesh principles, decentralized data ownership, self-service data infrastructure, and federated governance.'
+      alternative_group: null
+  seniority:
+    level: manager
+    evidence: As Engineering Manager, you'll lead the team responsible for developing and operating this platform. The role combines people leadership with strong technical
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience as an Engineering Manager, with a strong track record of hiring, coaching, and developing engineering teams.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11908843'
+  url: https://builtin.com/job/engineering-manager-data-platform-m-f-d/11908843
+  scraped_date: '2026-12-05'
+  raw_file: 11908843_AutoScout24_Engineering_Manager_Data_Platform_m_f_d.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T13:24:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1bcc1b1922e278420646a85bd95651c87dc937cd02ce54d330ecf65f2eebe44b
+  extracted_at: '2026-12-05T13:01:58Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,223 @@
+company:
+  name: Solirius Consulting
+  focus: Technology consultancy delivering digital transformation for public and private sector clients
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will be responsible for designing, developing, and maintaining data pipelines and systems that enable data analysis and machine learning.
+  - Lead on the design, build and launch of new data models and pipelines
+  family: data_delivery
+  support_activity: null
+  primary_output: Data pipelines, models and storage systems for client projects
+  consumer: Clients, data scientists and analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Develop and maintain data ingestion and processing systems using various tools and technologies
+  - tag: modeling_and_metrics
+    evidence: Design and build data models, schemas to support business requirements
+  - tag: quality_and_reliability
+    evidence: Define and manage SLA’s for data sets and processes throughout production
+  - tag: ai_ml_data
+    evidence: Preparing data for predictive and prescriptive modelling
+  - tag: client_implementation
+    evidence: Develop Data Engineering solutions for our clients/projects
+  duties:
+  - action: develop
+    object: data engineering solutions for clients
+    evidence: Develop Data Engineering solutions for our clients/projects
+  - action: design and build
+    object: data models and schemas
+    evidence: Design and build data models, schemas to support business requirements
+  - action: develop and maintain
+    object: data ingestion and processing systems
+    evidence: Develop and maintain data ingestion and processing systems using various tools and technologies, such as SQL, NoSQL, ETL, Luigi, Airflow, Argo
+  - action: implement
+    object: data storage solutions
+    evidence: Implement data storage solutions using different types of databases, such as relational, non-relational, or cloud-based
+  - action: ensure
+    object: data quality across projects
+    evidence: Ensure data quality across all projects/clients
+  - action: define and manage
+    object: SLAs for data sets and processes
+    evidence: Define and manage SLA’s for data sets and processes throughout production
+  - action: lead
+    object: design, build and launch of new pipelines
+    evidence: Lead on the design, build and launch of new data models and pipelines
+  - action: prepare
+    object: data for modelling
+    evidence: Preparing data for predictive and prescriptive modelling
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL and relational databases (e.g. MS SQL/Azure SQL, PostgreSQL)
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands on coding experience, such as Python
+      alternative_group: null
+  - name: Flask
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django
+      alternative_group: alt1
+  - name: Tornado
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django
+      alternative_group: alt1
+  - name: Django
+    group: other
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: You have framework experience within either Flask, Tornado or Django, Docker
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Develop and maintain data ingestion and processing systems using various tools and technologies, such as SQL, NoSQL, ETL, Luigi, Airflow, Argo
+      alternative_group: null
+  - name: Luigi
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt2
+  - name: Argo
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience working with ETL pipelines is desirable e.g. Luigi, Airflow or Argo
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka
+      alternative_group: null
+  - name: Hadoop
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with big data technologies, such as Apache Spark, Hadoop, Kafka
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience of working with cloud infrastructure (Azure or AWS, GCP is beneficial)
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: SQL and relational databases (e.g. MS SQL/Azure SQL, PostgreSQL)
+      alternative_group: alt4
+  - name: MS SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: SQL and relational databases (e.g. MS SQL/Azure SQL, PostgreSQL)
+      alternative_group: alt4
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: such as SQL, NoSQL, ETL, Luigi, Airflow, Argo
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt5
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt5
+  - name: Qlik
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Reporting tools (e.g. Tableau, PowerBI, Qlik)
+      alternative_group: alt5
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: GDPR and Government Service Standard (desirable)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: customer_facing
+meta:
+  job_id: '9223805'
+  url: https://builtin.com/job/senior-data-engineer/9223805
+  scraped_date: '2026-12-05'
+  raw_file: 9223805_Solirius_Consulting_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:14:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: c78a49ad3f880e1a558fd405f248e1d1d8ea9119bf8edc49c6656c68b77741bb
+  extracted_at: '2026-12-05T12:22:34Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,183 @@
+company:
+  name: Capita
+  focus: Consulting and digital services firm serving UK public and private sector clients
+position:
+  title: Lead Data Architect – Data & Analytics Platforms
+  role_type: data_engineering
+  role_evidence:
+  - • You will own our enterprise data platform architecture, particularly across Databricks and Snowflake, and lead the platform engineering capability around it,
+  - '- Delivery accountability for data platform workstreams; you are responsible for designs actually shipping, not just for producing them'
+  - '- Reference architectures, reusable patterns, standards and guardrails that allow delivery teams to self-serve'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data platform architecture and reusable self-service patterns for delivery teams
+  consumer: internal delivery engineers and architects
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and evolve our enterprise data platform architecture across Databricks and Snowflake, including lakehouse/warehouse structure, ingestion,'
+  - tag: modeling_and_metrics
+    evidence: '- Design complex enterprise data architectures and data models, and explain both the detail and the rationale behind them to engineers, architects and'
+  - tag: ingestion_and_integration
+    evidence: '- Design and evolve our enterprise data platform architecture across Databricks and Snowflake, including lakehouse/warehouse structure, ingestion,'
+  - tag: governance_and_security
+    evidence: '- Enterprise data platform architecture across Databricks and Snowflake — design patterns, data modelling, pipeline architecture, security models, governance,'
+  - tag: self_service_platform
+    evidence: '- Reference architectures, reusable patterns, standards and guardrails that allow delivery teams to self-serve'
+  - tag: client_implementation
+    evidence: '- Architectural input into presales, bids and client proposals, ensuring proposed solutions are technically sound and deliverable'
+  duties:
+  - action: own
+    object: enterprise data platform architecture
+    evidence: '- Enterprise data platform architecture across Databricks and Snowflake — design patterns, data modelling, pipeline architecture, security models, governance,'
+  - action: design
+    object: lakehouse and warehouse layers
+    evidence: '- Design and evolve our enterprise data platform architecture across Databricks and Snowflake, including lakehouse/warehouse structure, ingestion,'
+  - action: create
+    object: reference architectures and reusable patterns
+    evidence: '- Create reference architectures, reusable patterns, standards and guardrails so delivery teams can self-serve rather than needing an architect embedded in'
+  - action: lead
+    object: data platform engineering capability
+    evidence: '- Leadership of the data platform engineering capability, including technical direction, engineering standards and the quality of what the team builds'
+  - action: veto
+    object: inappropriate designs at design authority
+    evidence: '- Data decisions at the integration/data design authority, including the authority to challenge or veto designs that are inappropriate, insecure or inconsistent'
+  - action: diagnose
+    object: pipeline and model technical problems
+    evidence: '- Diagnose and resolve difficult technical problems alongside the team when a pipeline, model, security design or integration pattern isn''t working'
+  - action: manage
+    object: delivery risk on platform workstreams
+    evidence: '- Identify and manage delivery risk on your workstreams and escalate early when scope, resourcing, or dependencies threaten delivery'
+  - action: support
+    object: presales and client proposals
+    evidence: '- Architectural input into presales, bids and client proposals, ensuring proposed solutions are technically sound and deliverable'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep, current, hands-on experience architecting and building solutions on Databricks and Snowflake in production environments'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep, current, hands-on experience architecting and building solutions on Databricks and Snowflake in production environments'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Comfortable working across PySpark/Spark, SQL, and modern data engineering tooling (dbt, Airflow, CI/CD for data)'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design complex enterprise data architectures and data models, with strong grounding in ETL/ELT pipeline design, data governance, and'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design complex enterprise data architectures and data models, with strong grounding in ETL/ELT pipeline design, data governance, and'
+      alternative_group: alt2
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Practical depth across data security models, integration patterns and APIs, cloud infrastructure, deployment approaches, performance tuning and platform'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design complex enterprise data architectures and data models, with strong grounding in ETL/ELT pipeline design, data governance, and'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design complex enterprise data architectures and data models, with strong grounding in ETL/ELT pipeline design, data governance, and'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud platform (Azure, AWS, or GCP) — Azure Databricks experience is a plus'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud platform (Azure, AWS, or GCP) — Azure Databricks experience is a plus'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with at least one major cloud platform (Azure, AWS, or GCP) — Azure Databricks experience is a plus'
+      alternative_group: alt3
+  seniority:
+    level: lead
+    evidence: Lead Data Architect – Data & Analytics Platforms
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12303144'
+  url: https://builtin.com/job/lead-data-architect-data-analytics-platforms/12303144
+  scraped_date: '2026-12-05'
+  raw_file: 12303144_Capita_Lead_Data_Architect_Data_Analytics_Platforms.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T01:40:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Tonbridge and Malling, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d5855e163b4e23597ca919cda04ae5f68c4dfb7063fad869c6ff518b39281aa5
+  extracted_at: '2026-12-05T13:12:48Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

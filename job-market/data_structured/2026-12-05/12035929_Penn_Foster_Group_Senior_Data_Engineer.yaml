@@ -1,0 +1,238 @@
+company:
+  name: Penn Foster Group
+  focus: Online education and skills training platforms
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, build, and support scalable enterprise data pipelines using SQL, Python, Apache Spark, and Databricks.'
+  - '- Build reusable ingestion frameworks supporting batch, streaming, CDC, and API-based integration patterns.'
+  - '- Design scalable Lakehouse architectures supporting analytics, reporting, AI, and operational data products.'
+  - '- Build modern, scalable data products that enable self-service analytics and generative AI.'
+  family: mixed
+  support_activity: null
+  primary_output: Enterprise Databricks lakehouse data pipelines, semantic data products, and reusable ingestion frameworks
+  consumer: Analytics, BI, Data Science/MLOps teams and business stakeholders
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design and optimize Delta Lake architectures using Medallion patterns, Delta optimization, Liquid Clustering, and Photon.'
+  - tag: ingestion_and_integration
+    evidence: '- Build reusable ingestion frameworks supporting batch, streaming, CDC, and API-based integration patterns.'
+  - tag: modeling_and_metrics
+    evidence: '- Establish best practices for semantic modeling, governed metrics, business metadata, and AI-ready datasets.'
+  - tag: streaming
+    evidence: '- Build reusable ingestion frameworks supporting batch, streaming, CDC, and API-based integration patterns.'
+  - tag: governance_and_security
+    evidence: '- Partner with Data Governance teams to implement enterprise governance using Unity Catalog, including data lineage, fine-grained security, metadata management,'
+  - tag: quality_and_reliability
+    evidence: '- Champion automated testing, monitoring, observability, data quality, and production reliability.'
+  - tag: ai_ml_data
+    evidence: '- Partner with Analytics and business stakeholders to develop trusted semantic data products that power Databricks Genie.'
+  - tag: self_service_platform
+    evidence: data is used across the organization for years to come. You will also be a key player in our drive for Self Service Analytics at PFG.
+  duties:
+  - action: build
+    object: enterprise data pipelines
+    evidence: '- Design, build, and support scalable enterprise data pipelines using SQL, Python, Apache Spark, and Databricks.'
+  - action: build
+    object: reusable ingestion frameworks
+    evidence: '- Build reusable ingestion frameworks supporting batch, streaming, CDC, and API-based integration patterns.'
+  - action: design
+    object: lakehouse architectures
+    evidence: '- Design scalable Lakehouse architectures supporting analytics, reporting, AI, and operational data products.'
+  - action: develop
+    object: semantic data products for Genie
+    evidence: '- Partner with Analytics and business stakeholders to develop trusted semantic data products that power Databricks Genie.'
+  - action: implement
+    object: Unity Catalog governance
+    evidence: '- Partner with Data Governance teams to implement enterprise governance using Unity Catalog, including data lineage, fine-grained security, metadata management,'
+  - action: optimize
+    object: Spark workloads
+    evidence: '- Optimize Spark workloads for performance, scalability, reliability, and cloud cost efficiency.'
+  - action: mentor
+    object: junior and mid-level data engineers
+    evidence: '- Mentor and develop junior and mid-level Data Engineers, fostering technical growth, knowledge sharing, and continuous learning.'
+  - action: establish
+    object: engineering standards
+    evidence: '- Establish engineering standards for software development, testing, CI/CD, documentation, observability, and operational excellence.'
+  - action: maintain
+    object: Genie Spaces and ontologies
+    evidence: '- Design and maintain Genie Spaces and Genie Ontologies that accurately represent business entities, relationships, metrics, and terminology.'
+  - action: support
+    object: production reliability and escalations
+    evidence: '- Serve as the technical escalation point for complex production issues and Senior root cause analysis and continuous improvement efforts.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert Knowledge in SQL and Python.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and support scalable enterprise data pipelines using SQL, Python, Apache Spark, and Databricks.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert Knowledge in SQL and Python.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and support scalable enterprise data pipelines using SQL, Python, Apache Spark, and Databricks.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Apache Spark (PySpark)'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and support scalable enterprise data pipelines using SQL, Python, Apache Spark, and Databricks.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Delta Lake'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Expert knowledge of the Databricks Lakehouse Platform, including:'
+      alternative_group: null
+    - context: team_stack
+      evidence: built on Databricks, Azure, and AI-enabled technologies that will become the foundation for analytics, operational reporting, machine learning, and generative
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Unity Catalog'
+      alternative_group: null
+  - name: MLflow
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- MLflow'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience implementing CI/CD pipelines, Git-based development workflows, Infrastructure as Code, and automated testing.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience implementing CI/CD pipelines, Git-based development workflows, Infrastructure as Code, and automated testing.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Strong Microsoft Azure experience, including ADLS Gen2, Microsoft Entra ID (Azure AD), RBAC, networking, and cloud security.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Strong Experience working with BI tools such as PowerBI, Tableau or Business Objects'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Experience supporting Power BI, Tableau, or other enterprise BI platforms.'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Strong Experience working with BI tools such as PowerBI, Tableau or Business Objects'
+      alternative_group: alt3
+    - context: preferred
+      evidence: '- Experience supporting Power BI, Tableau, or other enterprise BI platforms.'
+      alternative_group: alt4
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with dbt, Great Expectations, or similar modern data engineering tools.'
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Build reusable ingestion frameworks supporting batch, streaming, CDC, and API-based integration patterns.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience implementing Medallion Architecture, dimensional modeling, and domain-oriented data products.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data governance, metadata management, data quality, observability, security, and compliance.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data governance, metadata management, data quality, observability, security, and compliance.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of data governance, metadata management, data quality, observability, security, and compliance.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years of experience in Data Engineering, Analytics Engineering, or Data Platform Engineering.'
+  - min_years: 2
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience leading technical initiatives and mentoring engineering teams.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in Computer Science, Engineering, Information Systems, or a related field, or equivalent practical experience.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12035929'
+  url: https://builtin.com/job/senior-data-engineer/12035929
+  scraped_date: '2026-12-05'
+  raw_file: 12035929_Penn_Foster_Group_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T17:18:40+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4f07908238016e5119a8ddf2d2e3d2397fff0e491c16bacbdf3f7625843eb52c
+  extracted_at: '2026-12-05T13:08:19Z'
+  attempts: 3
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

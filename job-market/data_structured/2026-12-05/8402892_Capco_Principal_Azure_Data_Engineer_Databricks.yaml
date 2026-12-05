@@ -1,0 +1,192 @@
+company:
+  name: Capco
+  focus: Technology consulting for financial services organisations
+position:
+  title: Principal Azure Data Engineer (Databricks)
+  role_type: data_engineering
+  role_evidence:
+  - Own the architecture and technical direction of end-to-end Databricks-based data platforms across Azure environments
+  - Design secure, scalable data pipelines using Delta Lake, Spark Structured Streaming, Unity Catalog and Azure-native services
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Enterprise Databricks/Azure data platforms and pipelines for clients
+  consumer: financial services client organisations
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design secure, scalable data pipelines using Delta Lake, Spark Structured Streaming, Unity Catalog and Azure-native services
+  - tag: streaming
+    evidence: drive the design and implementation of streaming and batch data pipelines
+  - tag: warehousing_and_lakehouse
+    evidence: Deep understanding of Data Lakehouse architecture, data modelling, security, and GDPR-compliant solution design
+  - tag: governance_and_security
+    evidence: ensuring robust governance and operational excellence
+  - tag: ai_assisted_coding
+    evidence: Use approved AI-assisted engineering tools and automation, where appropriate, to accelerate activities
+  - tag: client_implementation
+    evidence: Partner with clients to define technical strategy, data architecture and governance frameworks
+  - tag: ai_ml_data
+    evidence: exploration of responsible AI and automation to improve engineering practices
+  duties:
+  - action: own
+    object: Databricks data platform architecture
+    evidence: Own the architecture and technical direction of end-to-end Databricks-based data platforms across Azure environments
+  - action: design
+    object: streaming and batch data pipelines
+    evidence: Design secure, scalable data pipelines using Delta Lake, Spark Structured Streaming, Unity Catalog and Azure-native services
+  - action: establish
+    object: engineering best practices
+    evidence: Establish and promote engineering best practices across the data lifecycle
+  - action: advise
+    object: client technical strategy
+    evidence: Partner with clients to define technical strategy, data architecture and governance frameworks
+  - action: mentor
+    object: engineering teams
+    evidence: Mentor engineering teams, develop internal capability and build a culture of engineering excellence
+  - action: use
+    object: AI-assisted engineering tools
+    evidence: Use approved AI-assisted engineering tools and automation, where appropriate, to accelerate activities such as test generation
+  - action: implement
+    object: CI/CD pipelines
+    evidence: Extensive experience implementing CI/CD pipelines using Azure DevOps, Jenkins, GitHub Actions, or equivalent DevOps tooling
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with at least one OOP language, such as Python, Java or Scala
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with at least one OOP language, such as Python, Java or Scala
+      alternative_group: alt1
+    - context: preferred
+      evidence: Development experience with Scala or Java
+      alternative_group: alt2
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with at least one OOP language, such as Python, Java or Scala
+      alternative_group: alt1
+    - context: preferred
+      evidence: Development experience with Scala or Java
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Proficiency with spark, or other distributed data processing frameworks, with experience building production-grade data platforms
+      alternative_group: null
+  - name: Spark Structured Streaming
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design secure, scalable data pipelines using Delta Lake, Spark Structured Streaming, Unity Catalog and Azure-native services
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proven expertise with the Databricks platform, including Unity Catalog, Delta Lake, orchestration, and enterprise-scale Azure deployments
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Proven expertise with the Databricks platform, including Unity Catalog, Delta Lake, orchestration, and enterprise-scale Azure deployments
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Proven expertise with the Databricks platform, including Unity Catalog, Delta Lake, orchestration, and enterprise-scale Azure deployments
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: enterprise-scale Azure deployments
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Extensive experience implementing CI/CD pipelines using Azure DevOps, Jenkins, GitHub Actions, or equivalent DevOps tooling
+      alternative_group: alt3
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive experience implementing CI/CD pipelines using Azure DevOps, Jenkins, GitHub Actions, or equivalent DevOps tooling
+      alternative_group: alt3
+  - name: Jenkins
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive experience implementing CI/CD pipelines using Azure DevOps, Jenkins, GitHub Actions, or equivalent DevOps tooling
+      alternative_group: alt3
+  - name: GitHub Actions
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive experience implementing CI/CD pipelines using Azure DevOps, Jenkins, GitHub Actions, or equivalent DevOps tooling
+      alternative_group: alt3
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep understanding of Data Lakehouse architecture, data modelling, security, and GDPR-compliant solution design
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: ensuring quality, security and governance standards are maintained across deployments
+      alternative_group: null
+  - name: GDPR
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Deep understanding of Data Lakehouse architecture, data modelling, security, and GDPR-compliant solution design
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience using AI-enabled tools responsibly to improve engineering efficiency while maintaining appropriate human oversight
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal-level engineering leadership, with the ability to own complex architectural decisions
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '8402892'
+  url: https://builtin.com/job/principal-azure-data-engineer-databricks/8402892
+  scraped_date: '2026-12-05'
+  raw_file: 8402892_Capco_Principal_Azure_Data_Engineer_Databricks.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T00:10:13+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1f1f87004d9298aca84348746bc8707d0ebbef94ffd308926ffc019445ed6dc5
+  extracted_at: '2026-12-05T12:17:45Z'
+  attempts: 1

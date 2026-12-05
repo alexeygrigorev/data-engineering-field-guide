@@ -1,0 +1,100 @@
+company:
+  name: STN Inc
+  focus: Building autonomous AI agents that operate GPU data center infrastructure
+position:
+  title: Software Engineer, Data Platform Lead (Horizon AI)
+  role_type: data_engineering
+  role_evidence:
+  - The role. Build the data foundation the platform reasons over. Today our agents assemble a picture of the fleet by querying several separate systems, and we
+  - 'Design and build the fleet knowledge model: assets, topology, configuration, and current state, queryable by an agent in one call rather than five'
+  - Build the decision-capture pipeline, and instrument the operator workflow so we accumulate labelled human decisions from day one
+  family: data_delivery
+  support_activity: null
+  primary_output: A unified fleet knowledge model and decision-capture data pipelines
+  consumer: Internal AI agents and platform teams reasoning over fleet state
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Design and build the fleet knowledge model: assets, topology, configuration, and current state, queryable by an agent in one call rather than five'
+  - tag: ai_ml_data
+    evidence: base for granting agents wider autonomy.
+  duties:
+  - action: design
+    object: fleet knowledge model
+    evidence: 'Design and build the fleet knowledge model: assets, topology, configuration, and current state, queryable by an agent in one call rather than five'
+  - action: build
+    object: decision-capture pipeline
+    evidence: Build the decision-capture pipeline, and instrument the operator workflow so we accumulate labelled human decisions from day one
+  - action: own
+    object: telemetry data access layer
+    evidence: Own the data access layer that abstracts telemetry sources, so we can keep consuming today and build our own collection if that stops scaling
+  - action: negotiate
+    object: telemetry requirements with owning teams
+    evidence: 'Negotiate our requirements with the teams who own the telemetry: signals, granularity, retention, raw event access'
+  - action: own
+    object: scale path including vector index and analytics separation
+    evidence: Own the scale path, including vector index behaviour and the analytics separation a growing schema will eventually need
+  skills:
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Depth in PostgreSQL, including vector search, and comfort with a large evolving schema - Enough infrastructure literacy to know what a fleet actually is: nodes,'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong data modelling judgment, particularly modelling physical or infrastructure domains as something queryable
+      alternative_group: null
+  - name: DCIM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: GPUs, fabric, schedulers, power. Familiarity with DCIM tooling is a strong plus
+      alternative_group: null
+  - name: DCGM
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: GPU fleet or HPC exposure, DCGM, Slurm, entity resolution across inconsistent sources'
+      alternative_group: null
+  - name: Slurm
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Nice to have: GPU fleet or HPC exposure, DCGM, Slurm, entity resolution across inconsistent sources'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: 'Level: Principal (MTS 5) · Reports to: Chief AI Officer'
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11796424'
+  url: https://builtin.com/job/software-engineer-data-platform-lead-horizon-ai/11796424
+  scraped_date: '2026-12-05'
+  raw_file: 11796424_STN_Inc_Software_Engineer_Data_Platform_Lead_Horizon_AI.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T18:37:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d4ac8637d9b92dcee488381b74db4dfa1d8fb32a98013aad6419335187b66426
+  extracted_at: '2026-12-05T13:00:12Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

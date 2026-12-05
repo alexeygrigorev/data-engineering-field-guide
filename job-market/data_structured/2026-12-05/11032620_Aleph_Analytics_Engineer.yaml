@@ -1,0 +1,151 @@
+company:
+  name: Aleph
+  focus: AI-native FP&A platform consolidating company data for finance teams
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We build and maintain the transformations that turn messy raw data into FP&A-ready analytical tables
+  - Refactor and optimize critical models and pipelines, defining patterns and conventions others follow
+  - A track record of owning transformation pipelines over financial or operational data end to end, from source integration through production-ready models
+  family: data_delivery
+  support_activity: null
+  primary_output: FP&A-ready analytical tables and transformation pipelines for customers
+  consumer: customers' finance teams, via Customer Success
+  tags:
+  - tag: modeling_and_metrics
+    evidence: the transformations that turn messy raw data into FP&A-ready analytical tables
+  - tag: quality_and_reliability
+    evidence: Design and evolve data integrity tests in collaboration with Engineering and Customer Success
+  - tag: ingestion_and_integration
+    evidence: integrating diverse sources at scale
+  - tag: ai_assisted_coding
+    evidence: including where and how we leverage AI to accelerate, improve, and document that work
+  - tag: client_implementation
+    evidence: Partner with Customer Success to understand data and reporting needs, troubleshoot issues
+  duties:
+  - action: own
+    object: client-facing transformation development standards
+    evidence: Own how we build client-facing data transformations faster, better, and in a more scalable way
+  - action: design
+    object: data integrity tests
+    evidence: Design and evolve data integrity tests in collaboration with Engineering and Customer Success
+  - action: partner
+    object: with Customer Success on data needs and troubleshooting
+    evidence: Partner with Customer Success to understand data and reporting needs, troubleshoot issues, and build robust transformations
+  - action: refactor
+    object: critical models and pipelines
+    evidence: Refactor and optimize critical models and pipelines, defining patterns and conventions others follow
+  - action: improve
+    object: team processes and developer experience
+    evidence: improve team processes and developer experience
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL and experience with dbt (or similar)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong SQL and experience with dbt (or similar)
+      alternative_group: null
+    - context: team_stack
+      evidence: 'Transformations: dbt, SQL, Python'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: team_stack
+      evidence: 'Transformations: dbt, SQL, Python'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: 'Data: BigQuery'
+      alternative_group: null
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: ingestion includes Airbyte, Fivetran, Merge
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: ingestion includes Airbyte, Fivetran, Merge
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Observability: Datadog'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: 'Version control & deployment: Git, CI/CD for dbt'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: team_stack
+      evidence: 'Version control & deployment: Git, CI/CD for dbt'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design and evolve data integrity tests in collaboration with Engineering and Customer Success
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11032620'
+  url: https://builtin.com/job/senior-analytics-engineer/11032620
+  scraped_date: '2026-12-05'
+  raw_file: 11032620_Aleph_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-05'
+  valid_through: '2026-10-05T19:15:54+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CHL
+  - PER
+  - CAN
+  - USA
+  - GUY
+  - BRA
+  - ECU
+  - MEX
+  - URY
+  - COL
+  - SUR
+  - BOL
+  - PRY
+  - ARG
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b03abbb124313b3b0a51e3d2081767f8f2915356f2098797364c085071673d82
+  extracted_at: '2026-12-05T12:43:34Z'
+  attempts: 1

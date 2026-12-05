@@ -1,0 +1,256 @@
+company:
+  name: AssemblyAI
+  focus: Voice AI speech-to-text models and APIs
+position:
+  title: Senior Analytics Engineer, AI & Agents
+  role_type: data_engineering
+  role_evidence:
+  - AssemblyAI is hiring a Senior Analytics Engineer to build the agents that do analytics engineering work, and to help run the data infrastructure they work in.
+  - '- Own dbt models and metric definitions across GTM, accounts, funnels, usage, revenue, ARR, and cost domains.'
+  - '- Run what surrounds the warehouse: ingestion, orchestration, CI, deploys and infrastructure as code. Work with our Platform team wherever the need arises.'
+  - We already lean on agents across the team, and want them to do most of the routine work of an analytics or data engineer. You will build the environment that
+  family: mixed
+  support_activity: null
+  primary_output: Automated analytics-engineering agents plus owned dbt data domains and governed metrics
+  consumer: Business partners, analysts, the core data team, and autonomous agents
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Own dbt models and metric definitions across GTM, accounts, funnels, usage, revenue, ARR, and cost domains.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Run what surrounds the warehouse: ingestion, orchestration, CI, deploys and infrastructure as code. Work with our Platform team wherever the need arises.'
+  - tag: ingestion_and_integration
+    evidence: '- Bring in new sources (product events, Salesforce, billing, enrichment vendors) without breaking what is downstream.'
+  - tag: quality_and_reliability
+    evidence: '- Keep it healthy with tests, freshness and lineage checks, cost and performance tuning, and alerts that reach the right owner.'
+  - tag: governance_and_security
+    evidence: '- Keep access to sensitive data controlled for people and agents: who can query what, and how it is logged.'
+  - tag: self_service_platform
+    evidence: '- Make self-serve the default. Anyone at AssemblyAI should be able to ask a data question in Looker or through an agent and get a governed answer.'
+  - tag: ai_assisted_coding
+    evidence: '- Daily use of AI coding tools such as Claude Code or Cursor, with a point of view on getting dependable work from them.'
+  duties:
+  - action: build
+    object: agents for routine analytics engineering work
+    evidence: '- Build agents that do the routine work of the role: writing and reviewing dbt models, adding tests and docs, triaging failed runs, tracing bad numbers to their'
+  - action: build
+    object: sandboxed agent environment with CI gates and review path
+    evidence: '- Build the environment those agents work in: sandboxed warehouse access, scoped permissions, CI gates and a review path for every change an agent proposes.'
+  - action: build
+    object: agent tooling such as MCP servers and governed query endpoints
+    evidence: '- Build the tools they call: MCP servers, governed query endpoints, and connectors to the warehouse, dbt, Looker, GitHub and Slack.'
+  - action: write
+    object: evals and answer keys for agent accuracy
+    evidence: '- Write evals. Build answer keys from data we know is right, measure accuracy before and after each change, and make failures loud.'
+  - action: run
+    object: agents in production with scheduling and cost tracking
+    evidence: '- Run agents in production: scheduling, retries, cost and latency tracking, and one clear owner per job.'
+  - action: own
+    object: dbt models and metric definitions across business domains
+    evidence: '- Own dbt models and metric definitions across GTM, accounts, funnels, usage, revenue, ARR, and cost domains.'
+  - action: extend
+    object: semantic layer for uniform metric definitions
+    evidence: '- Extend the semantic layer to ensure uniform metric definitions across Looker, direct SQL queries, and agent interfaces.'
+  - action: run
+    object: warehouse-adjacent infrastructure including ingestion and orchestration
+    evidence: '- Run what surrounds the warehouse: ingestion, orchestration, CI, deploys and infrastructure as code. Work with our Platform team wherever the need arises.'
+  - action: maintain
+    object: data health via tests, freshness, lineage and tuning
+    evidence: '- Keep it healthy with tests, freshness and lineage checks, cost and performance tuning, and alerts that reach the right owner.'
+  - action: ingest
+    object: new data sources without breaking downstream
+    evidence: '- Bring in new sources (product events, Salesforce, billing, enrichment vendors) without breaking what is downstream.'
+  - action: control
+    object: access to sensitive data for people and agents
+    evidence: '- Keep access to sensitive data controlled for people and agents: who can query what, and how it is logged.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL and Python capabilities.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expert-level SQL and Python capabilities.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- 5+ years in analytics engineering or data engineering, including end-to-end ownership of a production dbt project (or equivalent).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Own dbt models and metric definitions across GTM, accounts, funnels, usage, revenue, ARR, and cost domains.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling and metric design, with hands-on semantic-layer work (LookML, dbt Semantic Layer, Cube or similar).'
+      alternative_group: null
+  - name: LookML
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling and metric design, with hands-on semantic-layer work (LookML, dbt Semantic Layer, Cube or similar).'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: alt2
+  - name: dbt Semantic Layer
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling and metric design, with hands-on semantic-layer work (LookML, dbt Semantic Layer, Cube or similar).'
+      alternative_group: alt1
+  - name: Cube
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in data modeling and metric design, with hands-on semantic-layer work (LookML, dbt Semantic Layer, Cube or similar).'
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: '- Extend the semantic layer to ensure uniform metric definitions across Looker, direct SQL queries, and agent interfaces.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: alt2
+  - name: Cloud Run
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: alt2
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Proficiency with BigQuery, Looker, LookML, or GCP (Cloud Run and Terraform).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proven track record running production data infrastructure (orchestration, CI/CD, monitoring, cost control and infrastructure as code).'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- Build the tools they call: MCP servers, governed query endpoints, and connectors to the warehouse, dbt, Looker, GitHub and Slack.'
+      alternative_group: null
+    - context: required
+      evidence: '- Working knowledge of how agents are built: tool use, MCP or similar protocols, context design and evaluating model output.'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Daily use of AI coding tools such as Claude Code or Cursor, with a point of view on getting dependable work from them.'
+      alternative_group: alt3
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Daily use of AI coding tools such as Claude Code or Cursor, with a point of view on getting dependable work from them.'
+      alternative_group: alt3
+  - name: Claude Agent SDK
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with multi-agent frameworks, Claude Agent SDK, or custom MCP servers.'
+      alternative_group: null
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Bring in new sources (product events, Salesforce, billing, enrichment vendors) without breaking what is downstream.'
+      alternative_group: null
+  - name: GitHub
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Build the tools they call: MCP servers, governed query endpoints, and connectors to the warehouse, dbt, Looker, GitHub and Slack.'
+      alternative_group: null
+  - name: Slack
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: '- Build the tools they call: MCP servers, governed query endpoints, and connectors to the warehouse, dbt, Looker, GitHub and Slack.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Data observability or data-quality tooling you built or ran.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Data observability or data-quality tooling you built or ran.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Keep it healthy with tests, freshness and lineage checks, cost and performance tuning, and alerts that reach the right owner.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer, AI & Agents
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in analytics engineering or data engineering, including end-to-end ownership of a production dbt project (or equivalent).'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12444324'
+  url: https://builtin.com/job/senior-analytics-engineer-ai-agents/12444324
+  scraped_date: '2026-12-05'
+  raw_file: 12444324_AssemblyAI_Senior_Analytics_Engineer_AI_Agents.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T16:57:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: dbbf4aeb516ea6bf0e683cb9c65179c343a60b068089f740d8f08dafa4663bc4
+  extracted_at: '2026-12-05T13:17:19Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

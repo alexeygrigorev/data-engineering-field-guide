@@ -1,0 +1,133 @@
+company:
+  name: Global
+  focus: Media and advertising company building an AI-driven intelligence platform
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build and maintain scalable, reusable and well-documented data models and curated datasets that support analytics, BI, product and data science use cases.
+  - Translate complex raw data into trusted, business-aligned datasets.
+  family: data_delivery
+  support_activity: null
+  primary_output: Curated, trusted data models and datasets with defined metrics
+  consumer: Analytics, BI, product and data science teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Proven ability to design scalable, well-structured and reusable data models
+  - tag: warehousing_and_lakehouse
+    evidence: Strong SQL skills with experience using cloud data platforms (e.g. Snowflake)
+  - tag: quality_and_reliability
+    evidence: Implement robust testing frameworks and automated checks to ensure data accuracy, consistency and reliability.
+  - tag: governance_and_security
+    evidence: Maintain clear documentation and improve discoverability of datasets and metrics.
+  - tag: ai_ml_data
+    evidence: Help build foundational analytics models and standards for a next-generation AI-driven intelligence platform.
+  duties:
+  - action: design and build
+    object: reusable data models and curated datasets
+    evidence: Design, build and maintain scalable, reusable and well-documented data models and curated datasets that support analytics, BI, product and data science use cases.
+  - action: implement
+    object: data testing frameworks and automated checks
+    evidence: Implement robust testing frameworks and automated checks to ensure data accuracy, consistency and reliability.
+  - action: maintain
+    object: documentation and dataset discoverability
+    evidence: Maintain clear documentation and improve discoverability of datasets and metrics.
+  - action: define
+    object: KPIs and shared business logic
+    evidence: Work closely with Analytics, Product, Data Science and commercial teams to define and align on KPIs, business logic and data definitions.
+  - action: translate
+    object: business needs into analytical datasets
+    evidence: Ability to translate business needs into robust analytical datasets and definitions
+  - action: improve
+    object: scalability and reusability of data models
+    evidence: Identified opportunities to improve scalability, clarity and reusability of data models
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills with experience using cloud data platforms (e.g. Snowflake)
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong SQL skills with experience using cloud data platforms (e.g. Snowflake)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with dbt, Python, Airflow or similar modern data stack tools
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with dbt, Python, Airflow or similar modern data stack tools
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with dbt, Python, Airflow or similar modern data stack tools
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Familiarity with git, CI/CD and testing frameworks for data pipelines
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Familiarity with git, CI/CD and testing frameworks for data pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proven ability to design scalable, well-structured and reusable data models
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of validation, documentation and testing best practices
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: 'Your Role: Senior Analytics Engineer'
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11018221'
+  url: https://builtin.com/job/senior-analytics-engineer/11018221
+  scraped_date: '2026-12-05'
+  raw_file: 11018221_Global_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T18:57:04+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: bb82be68d264d51d549c53c3ea42723a88c44387f0d960319c67d85ea860fabe
+  extracted_at: '2026-12-05T12:43:00Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

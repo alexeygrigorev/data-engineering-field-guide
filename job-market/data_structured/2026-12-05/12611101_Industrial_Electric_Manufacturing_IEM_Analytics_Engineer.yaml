@@ -1,0 +1,189 @@
+company:
+  name: Industrial Electric Manufacturing (IEM)
+  focus: Electrical distribution systems for industrial power needs
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Snowflake, you own the transformation layer between ingestion and the BI surface: staging models, intermediate logic, dimensional models, tests, and'
+  - real ownership of production data models.
+  - '• dbt Transformation Models: Design, build, test, and document dbt models that turn raw Snowflake data into clean, reliable, analytics-ready datasets across'
+  - '• Dimensional Modeling: Build conformed dimensions, fact tables, and reporting models that balance performance, maintainability, and business user accessibility'
+  family: data_delivery
+  support_activity: null
+  primary_output: Clean, tested, well-modeled analytics datasets and semantic metrics in Snowflake
+  consumer: BI developers, analysts, and business stakeholders across Finance, Production, Supply Chain, Engineering
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '• Dimensional Modeling: Build conformed dimensions, fact tables, and reporting models that balance performance, maintainability, and business user accessibility'
+  - tag: warehousing_and_lakehouse
+    evidence: 'Snowflake, you own the transformation layer between ingestion and the BI surface: staging models, intermediate logic, dimensional models, tests, and'
+  - tag: quality_and_reliability
+    evidence: '• Data Quality: Author and maintain dbt tests, monitor freshness, investigate data quality issues end-to-end, and own resolution through to root cause.'
+  - tag: governance_and_security
+    evidence: '• Documentation: Maintain clear model descriptions, column-level documentation, and lineage notes that the team and downstream BI developers actually use.'
+  - tag: ingestion_and_integration
+    evidence: '• Source Integration Support: Support the data engineering group on Fivetran connector setup, Snowflake configuration, and custom ingestion as needed, so raw'
+  - tag: ai_assisted_coding
+    evidence: '• AI-Assisted Development: Use AI coding assistants and agent-based tools to accelerate model development, test generation, refactoring, and documentation.'
+  - tag: ai_ml_data
+    evidence: • Experience leveraging AI coding assistants (e.g., Copilot, Claude) to support analytics engineering tasks such as SQL development, dbt modeling, testing, and
+  duties:
+  - action: build
+    object: dbt transformation models
+    evidence: '• dbt Transformation Models: Design, build, test, and document dbt models that turn raw Snowflake data into clean, reliable, analytics-ready datasets across'
+  - action: model
+    object: conformed dimensions and fact tables
+    evidence: '• Dimensional Modeling: Build conformed dimensions, fact tables, and reporting models that balance performance, maintainability, and business user accessibility'
+  - action: maintain
+    object: dbt tests and data quality monitoring
+    evidence: '• Data Quality: Author and maintain dbt tests, monitor freshness, investigate data quality issues end-to-end, and own resolution through to root cause.'
+  - action: standardize
+    object: metric definitions and reusable models
+    evidence: '• Semantic Consistency: Establish and document standardized metric definitions and reusable data models to ensure consistency, accuracy, and alignment across'
+  - action: document
+    object: model descriptions and lineage
+    evidence: '• Documentation: Maintain clear model descriptions, column-level documentation, and lineage notes that the team and downstream BI developers actually use.'
+  - action: support
+    object: Fivetran connector setup and ingestion
+    evidence: '• Source Integration Support: Support the data engineering group on Fivetran connector setup, Snowflake configuration, and custom ingestion as needed, so raw'
+  - action: enable
+    object: Tableau datasets and self-service analytics
+    evidence: '• BI Enablement: Collaborate with BI developers and analysts to structure datasets for optimal Tableau performance and effective self-service analytics.'
+  - action: review
+    object: code via Git and CI/CD workflows
+    evidence: '• Engineering Standards: Participate in code reviews, follow Git workflows and CI/CD practices, and contribute to evolving the team''s modeling conventions and'
+  - action: use
+    object: AI coding assistants and agents
+    evidence: '• AI-Assisted Development: Use AI coding assistants and agent-based tools to accelerate model development, test generation, refactoring, and documentation.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Strong SQL skills with experience in data transformation, complex querying, and performance optimization on large datasets.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: • Working knowledge of Python for data processing, scripting, or lightweight integrations.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: • Hands-on experience with dbt, including incremental models, tests, macros, snapshots, and documentation.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: • Solid understanding of dimensional modeling (grain, surrogate keys, slowly changing dimensions, star schemas).
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: • Experience working with Snowflake or a comparable cloud data warehouse, along with familiarity with ELT tools (e.g., Fivetran).
+      alternative_group: alt1
+    - context: preferred
+      evidence: • Hands-on Fivetran or Snowflake administration experience (connectors, sync troubleshooting, roles and grants, warehouse configuration), or a certification in
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Experience working with Snowflake or a comparable cloud data warehouse, along with familiarity with ELT tools (e.g., Fivetran).
+      alternative_group: null
+    - context: preferred
+      evidence: • Hands-on Fivetran or Snowflake administration experience (connectors, sync troubleshooting, roles and grants, warehouse configuration), or a certification in
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: • Experience working with Snowflake or a comparable cloud data warehouse, along with familiarity with ELT tools (e.g., Fivetran).
+      alternative_group: null
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: • Familiarity with Tableau or similar BI tools, with an understanding of how data structure impacts performance.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Experience with Git and modern development practices, including code reviews and CI/CD workflows.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Experience with Git and modern development practices, including code reviews and CI/CD workflows.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '• Data Quality: Author and maintain dbt tests, monitor freshness, investigate data quality issues end-to-end, and own resolution through to root cause.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Familiarity with semantic layers, metrics frameworks, or data cataloging and lineage tools
+      alternative_group: null
+  - name: Copilot
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience leveraging AI coding assistants (e.g., Copilot, Claude) to support analytics engineering tasks such as SQL development, dbt modeling, testing, and
+      alternative_group: alt1
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: • Experience leveraging AI coding assistants (e.g., Copilot, Claude) to support analytics engineering tasks such as SQL development, dbt modeling, testing, and
+      alternative_group: alt1
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: 6
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: You have 4–6 years of experience building scalable, production-ready analytics models, with strong SQL, dbt, and Snowflake skills. You prioritize data quality,
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: • Bachelor's degree in computer science, Information Systems, Data Science, Engineering, or a related field (or equivalent experience), with 4–6 years of
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12611101'
+  url: https://builtin.com/job/analytics-engineer/12611101
+  scraped_date: '2026-12-05'
+  raw_file: 12611101_Industrial_Electric_Manufacturing_IEM_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-30'
+  valid_through: '2026-12-30T20:40:52+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 169cf2e8669ed815b14d222257421c817e84d10c1385ed96a9f19f8719534351
+  extracted_at: '2026-12-05T13:20:12Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

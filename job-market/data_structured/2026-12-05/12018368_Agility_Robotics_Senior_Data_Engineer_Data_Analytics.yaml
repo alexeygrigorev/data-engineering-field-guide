@@ -1,0 +1,201 @@
+company:
+  name: Agility Robotics
+  focus: Builds humanoid robots for warehouse and manufacturing work
+position:
+  title: Senior Data Engineer, Data Analytics
+  role_type: data_engineering
+  role_evidence:
+  - pipelines. You’ll design transformations, author pipelines, and collaborate across teams to deliver reliable and queryable data products for hardware
+  - '- Own the gold-layer datasets that power fleet dashboards, reliability models, and business metrics, with defined freshness SLAs, documentation, and monitoring'
+  - you’ll work closely with robotics & and operations teams to design, curate, and maintain high-quality datasets that enable analytics, debugging, and fleet-scale
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable, queryable gold-layer datasets and ETL pipelines from robot telemetry
+  consumer: Analytics, data science, reliability, and ML teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop and maintain ETL pipelines that transform raw robot logs and telemetry into structured datasets using Spark, Airflow (or equivalent orchestration'
+  - tag: modeling_and_metrics
+    evidence: '- Collaborate with internal consumers — reliability, analytics, and ML teams — to design efficient data models for their workflows.'
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality checks, schema evolution, and metadata management practices using our internal Data Registry and cataloging systems.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Familiarity with table formats like Icerbeg, Delta Lake etc and medallion architecture.'
+  - tag: ai_ml_data
+    evidence: so analytics and data science teams can rely on them.
+  duties:
+  - action: curate
+    object: data for analytics and debugging
+    evidence: '- Collaborate with robot software and hardware teams to define, collect, and curate data needed for analytics and debugging.'
+  - action: develop
+    object: ETL pipelines for robot logs and telemetry
+    evidence: '- Develop and maintain ETL pipelines that transform raw robot logs and telemetry into structured datasets using Spark, Airflow (or equivalent orchestration'
+  - action: own
+    object: gold-layer datasets with SLAs and monitoring
+    evidence: '- Own the gold-layer datasets that power fleet dashboards, reliability models, and business metrics, with defined freshness SLAs, documentation, and monitoring'
+  - action: implement
+    object: data quality checks and metadata management
+    evidence: '- Implement data quality checks, schema evolution, and metadata management practices using our internal Data Registry and cataloging systems.'
+  - action: design
+    object: data models for internal consumers
+    evidence: '- Collaborate with internal consumers — reliability, analytics, and ML teams — to design efficient data models for their workflows.'
+  - action: contribute
+    object: shared libraries and APIs for data capture
+    evidence: '- Occasionally contribute to shared libraries or APIs in Python, Java, or C++ to support data capture and consumption.'
+  skills:
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain ETL pipelines that transform raw robot logs and telemetry into structured datasets using Spark, Airflow (or equivalent orchestration'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong proficiency in Apache Spark or equivalent distributed data processing framework with complementary programming skills in Python, Java and/or Scala.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain ETL pipelines that transform raw robot logs and telemetry into structured datasets using Spark, Airflow (or equivalent orchestration'
+      alternative_group: alt2
+    - context: required
+      evidence: '- Experience with Airflow, Dagster, Prefect, or other data orchestration systems.'
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Dagster, Prefect, or other data orchestration systems.'
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Experience with Airflow, Dagster, Prefect, or other data orchestration systems.'
+      alternative_group: alt1
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: tools), and AWS data services.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Apache Spark or equivalent distributed data processing framework with complementary programming skills in Python, Java and/or Scala.'
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Apache Spark or equivalent distributed data processing framework with complementary programming skills in Python, Java and/or Scala.'
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Apache Spark or equivalent distributed data processing framework with complementary programming skills in Python, Java and/or Scala.'
+      alternative_group: null
+  - name: C++
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with C++ and willingness to contribute to lightweight logging or data serialization libraries.'
+      alternative_group: null
+  - name: Avro
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Proficiency with data formats such as Avro, Parquet, and structured/numeric datasets.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Proficiency with data formats such as Avro, Parquet, and structured/numeric datasets.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data versioning or immutable dataset design (e.g., Apache Iceberg, Delta Lake)'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data versioning or immutable dataset design (e.g., Apache Iceberg, Delta Lake)'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop and maintain ETL pipelines that transform raw robot logs and telemetry into structured datasets using Spark, Airflow (or equivalent orchestration'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modeling, schema evolution, and data quality best practices.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Solid understanding of data modeling, schema evolution, and data quality best practices.'
+      alternative_group: null
+  - name: ReRun
+    group: other
+    mentions:
+    - context: required
+      evidence: playback or root-cause-analysis(e.g. ReRun, Foxglove etc)
+      alternative_group: alt1
+  - name: Foxglove
+    group: other
+    mentions:
+    - context: required
+      evidence: playback or root-cause-analysis(e.g. ReRun, Foxglove etc)
+      alternative_group: alt1
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer, Data Analytics
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience as a Data Engineer or similar role building and maintaining production data pipelines.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12018368'
+  url: https://builtin.com/job/senior-data-engineer-data-analytics/12018368
+  scraped_date: '2026-12-05'
+  raw_file: 12018368_Agility_Robotics_Senior_Data_Engineer_Data_Analytics.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-02'
+  valid_through: '2026-12-02T20:56:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f001917b111c5cadd24450a8dcd05832fc503ae7ca2042358c680aa146aa215e
+  extracted_at: '2026-12-05T13:04:36Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

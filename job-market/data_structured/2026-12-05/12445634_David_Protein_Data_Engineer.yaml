@@ -1,0 +1,185 @@
+company:
+  name: David Protein
+  focus: high-protein, low-calorie food products such as protein bars
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer will co-own David's data infrastructure and build AI-powered workflows that eliminate manual, repetitive work across the organization. This
+  - systems into reliable pipelines, trusted data models, and automated workflows that are leveraged cross-functionally.
+  - '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+  - '- Develop canonical, well-documented dbt models for spanning sales, inventory, fulfillment, financials, and our in-house S&OP platform that serve as the trusted'
+  family: data_delivery
+  support_activity: null
+  primary_output: ETL pipelines, dbt data models, and AI-powered automations
+  consumer: finance, retail, supply chain, growth teams and leadership reporting
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+  - tag: modeling_and_metrics
+    evidence: '- Strong SQL and data modeling skills: you can design clean, well-documented models from messy operational and ERP data, and you understand dimensional modeling'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+  - tag: quality_and_reliability
+    evidence: monitoring, and alerting for data quality.
+  - tag: ai_ml_data
+    evidence: '- Design and deploy AI-powered workflows for document parsing, data extraction, classification, and enrichment as part of data pipelines and operational'
+  - tag: ai_assisted_coding
+    evidence: '- Working fluency with modern AI tooling.'
+  - tag: governance_and_security
+    evidence: '- Manage credentials, sensitive data, and third-party integrations, and design workflows with appropriate access controls and guardrails.'
+  duties:
+  - action: build
+    object: NetSuite integrations
+    evidence: '- Build new integrations between NetSuite and our warehouses, co-mans, retailers, and other systems, including integrations that write transactions back to'
+  - action: maintain
+    object: ETL pipelines into BigQuery
+    evidence: '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+  - action: develop
+    object: canonical dbt models
+    evidence: '- Develop canonical, well-documented dbt models for spanning sales, inventory, fulfillment, financials, and our in-house S&OP platform that serve as the trusted'
+  - action: triage
+    object: technical failures in integrations
+    evidence: '- Triage and fix technical failures, including mappings, API errors, logic, and retries, and fix repeat issues at the source.'
+  - action: design
+    object: AI-powered document parsing and extraction workflows
+    evidence: '- Design and deploy AI-powered workflows for document parsing, data extraction, classification, and enrichment as part of data pipelines and operational'
+  - action: implement
+    object: AI evaluation frameworks and human-in-the-loop patterns
+    evidence: '- Implement evaluation frameworks and human-in-the-loop patterns to ensure reliability and accuracy of AI-driven outputs.'
+  - action: manage
+    object: credentials, sensitive data, and access controls
+    evidence: '- Manage credentials, sensitive data, and third-party integrations, and design workflows with appropriate access controls and guardrails.'
+  - action: automate
+    object: recurring reporting and analyses
+    evidence: '- Automate recurring reporting and ad hoc analyses to support organizational visibility to key metrics.'
+  - action: co-own
+    object: semantic layer and BI tooling (Omni)
+    evidence: '- Co-own our semantic layer and BI tooling (Omni): model curation, metric definitions, and the reporting leadership relies on.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and data modeling skills: you can design clean, well-documented models from messy operational and ERP data, and you understand dimensional modeling'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python for pipelines, automation, and data workflows: clean, testable code with proper version control.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Production experience with dbt and a cloud data warehouse.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop canonical, well-documented dbt models for spanning sales, inventory, fulfillment, financials, and our in-house S&OP platform that serve as the trusted'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and data modeling skills: you can design clean, well-documented models from messy operational and ERP data, and you understand dimensional modeling'
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+      alternative_group: null
+    - context: required
+      evidence: '- Production experience with dbt and a cloud data warehouse.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: TypeScript and full-stack experience (Next.js/React, Postgres), agent frameworks and orchestration, semantic layer / BI modeling (Omni, Looker),'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Design, build, and maintain ETL pipelines from source systems (NetSuite, Shopify, retail platforms/EDI, etc) into BigQuery, with automated testing,'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Triage and fix technical failures, including mappings, API errors, logic, and retries, and fix repeat issues at the source.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: TypeScript and full-stack experience (Next.js/React, Postgres), agent frameworks and orchestration, semantic layer / BI modeling (Omni, Looker),'
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Nice to have: TypeScript and full-stack experience (Next.js/React, Postgres), agent frameworks and orchestration, semantic layer / BI modeling (Omni, Looker),'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: monitoring, and alerting for data quality.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: and governance.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python for pipelines, automation, and data workflows: clean, testable code with proper version control.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of professional experience in data engineering, analytics engineering, or a closely related technical role.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12445634'
+  url: https://builtin.com/job/data-engineer/12445634
+  scraped_date: '2026-12-05'
+  raw_file: 12445634_David_Protein_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T18:09:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 81a8a6120720bcaf01646fe65bc5f082fa89e41f0ca2bd6b60b9605e06a1a9e5
+  extracted_at: '2026-12-05T13:17:06Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

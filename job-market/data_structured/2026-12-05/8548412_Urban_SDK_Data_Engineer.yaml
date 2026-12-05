@@ -1,0 +1,168 @@
+company:
+  name: Urban SDK
+  focus: Geospatial AI technology for smart cities and public services
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - design, build, and maintain scalable data pipelines and platforms that support our geospatial traffic analytics applications
+  - Design, implement, and maintain scalable data pipelines and ETL/ELT workflows on Databricks and cloud platforms.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines and platforms for geospatial traffic analytics
+  consumer: Data scientists and cross-functional application teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, implement, and maintain scalable data pipelines and ETL/ELT workflows on Databricks and cloud platforms.
+  - tag: warehousing_and_lakehouse
+    evidence: Manage large-scale geospatial and temporal datasets stored in AWS S3.
+  - tag: quality_and_reliability
+    evidence: Implement data validation, testing, and monitoring frameworks to ensure data accuracy, consistency, and reliability.
+  - tag: ai_ml_data
+    evidence: Collaborate with data scientists to productionize machine learning models and ensure smooth data availability.
+  duties:
+  - action: build
+    object: ETL/ELT pipelines on Databricks
+    evidence: Design, implement, and maintain scalable data pipelines and ETL/ELT workflows on Databricks and cloud platforms.
+  - action: manage
+    object: geospatial datasets in S3
+    evidence: Manage large-scale geospatial and temporal datasets stored in AWS S3.
+  - action: productionize
+    object: machine learning model data flows
+    evidence: Collaborate with data scientists to productionize machine learning models and ensure smooth data availability.
+  - action: implement
+    object: data validation and monitoring frameworks
+    evidence: Implement data validation, testing, and monitoring frameworks to ensure data accuracy, consistency, and reliability.
+  - action: optimize
+    object: storage and processing strategies
+    evidence: Optimize data storage and processing strategies to handle high volumes of traffic and mobility data efficiently.
+  - action: maintain
+    object: data workflow documentation
+    evidence: Develop and maintain documentation for data workflows, architecture, and processes.
+  - action: gather
+    object: cross-functional data requirements
+    evidence: Work closely with cross-functional teams to understand data requirements and ensure timely delivery.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and associated libraries for data engineering (pandas, PySpark, etc.).
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Databricks and Spark for large-scale data processing.
+      alternative_group: null
+    - context: responsibility
+      evidence: Design, implement, and maintain scalable data pipelines and ETL/ELT workflows on Databricks and cloud platforms.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Databricks and Spark for large-scale data processing.
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and associated libraries for data engineering (pandas, PySpark, etc.).
+      alternative_group: null
+  - name: pandas
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python and associated libraries for data engineering (pandas, PySpark, etc.).
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with AWS services, especially S3, and knowledge of cloud-based data architectures.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Experience with AWS services, especially S3, and knowledge of cloud-based data architectures.
+      alternative_group: null
+    - context: responsibility
+      evidence: Manage large-scale geospatial and temporal datasets stored in AWS S3.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience with SQL and NoSQL databases.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Solid understanding of data pipeline testing, version control, and CI/CD practices.
+      alternative_group: null
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with workflow orchestration tools (Databricks, Prefect, or similar).
+      alternative_group: null
+  - name: PostGIS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with geospatial data formats and processing (GeoJSON, Shapefiles, PostGIS).
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of containerization (Docker/Kubernetes) and cloud-native data solutions.
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Knowledge of containerization (Docker/Kubernetes) and cloud-native data solutions.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 3+ years of experience as a data engineer or in a similar role.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor's or Master's degree in Computer Science, Data Engineering, or a related field.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '8548412'
+  url: https://builtin.com/job/data-engineer/8548412
+  scraped_date: '2026-12-05'
+  raw_file: 8548412_Urban_SDK_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:26:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 65444f8abb1a36503e77a1f2f542e573b1650a0e0c3f02d1ba012adae40257d0
+  extracted_at: '2026-12-05T12:18:24Z'
+  attempts: 1

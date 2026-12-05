@@ -1,0 +1,159 @@
+company:
+  name: Horizon3.ai
+  focus: autonomous cybersecurity pentesting platform
+position:
+  title: Federal Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Senior Data Engineer to design, build, and own the data platform underneath our business-critical pipelines. Today the team supports account
+  - Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+  - 'Build and operate core data infrastructure: the data warehouse, orchestration, and BI/reporting platform, deployed across multiple regions.'
+  - Design and evolve warehouse schemas and data models.
+  family: data_delivery
+  support_activity: null
+  primary_output: business-critical data pipelines and a multi-region warehouse and BI platform
+  consumer: internal business teams and Tableau report consumers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+  - tag: warehousing_and_lakehouse
+    evidence: Help evaluate and shape our warehouse strategy, including lakehouse platforms such as Databricks.
+  - tag: modeling_and_metrics
+    evidence: Design and evolve warehouse schemas and data models.
+  - tag: streaming
+    evidence: Define and evolve batch or event-driven contracts between producer and consumer teams, reasoning through batch vs. streaming, CDC, reprocessing, and
+  - tag: quality_and_reliability
+    evidence: Build observability into pipelines and platform components.
+  - tag: governance_and_security
+    evidence: Experience and ability to work within US Government enclaves from FedRAMP through TS cloud environments.
+  duties:
+  - action: build
+    object: data pipelines and ingestion jobs
+    evidence: Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+  - action: operate
+    object: warehouse, orchestration, and BI infrastructure
+    evidence: 'Build and operate core data infrastructure: the data warehouse, orchestration, and BI/reporting platform, deployed across multiple regions.'
+  - action: evaluate
+    object: lakehouse and warehouse strategy
+    evidence: Help evaluate and shape our warehouse strategy, including lakehouse platforms such as Databricks.
+  - action: define
+    object: producer-consumer data contracts
+    evidence: Define and evolve batch or event-driven contracts between producer and consumer teams, reasoning through batch vs. streaming, CDC, reprocessing, and
+  - action: design
+    object: warehouse schemas and data models
+    evidence: Design and evolve warehouse schemas and data models.
+  - action: build
+    object: pipeline observability
+    evidence: Build observability into pipelines and platform components.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL and Python.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL and Python.
+      alternative_group: null
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+      alternative_group: alt1
+    - context: required
+      evidence: Experience with cloud-based data platforms and distributed data processing (e.g., AWS Glue, Databricks, Snowflake, or Spark-based pipelines)
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience with cloud-based data platforms and distributed data processing (e.g., AWS Glue, Databricks, Snowflake, or Spark-based pipelines)
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Help evaluate and shape our warehouse strategy, including lakehouse platforms such as Databricks.
+      alternative_group: alt4
+    - context: required
+      evidence: Experience with cloud-based data platforms and distributed data processing (e.g., AWS Glue, Databricks, Snowflake, or Spark-based pipelines)
+      alternative_group: alt5
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud-based data platforms and distributed data processing (e.g., AWS Glue, Databricks, Snowflake, or Spark-based pipelines)
+      alternative_group: alt6
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+      alternative_group: alt1
+    - context: required
+      evidence: Tableau or a comparable BI platform.
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration tooling such as Apache Airflow, Dagster or similar
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Workflow orchestration tooling such as Apache Airflow, Dagster or similar
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain business-critical data pipelines, including data ingestion and AWS Glue/Spark jobs feeding the warehouse and Tableau.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are seeking a Senior Data Engineer to design, build, and own the data platform underneath our business-critical pipelines. Today the team supports account
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of professional experience in data engineering, infrastructure engineering, or backend software engineering.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Computer Science or a related field, or equivalent practical experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11711421'
+  url: https://builtin.com/job/federal-senior-data-engineer/11711421
+  scraped_date: '2026-12-05'
+  raw_file: 11711421_Horizon3_ai_Federal_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T23:06:02+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 68e937b94cb9779f46e7c5b5202e191bd769a8e6cce501cd73c2df1bbc32cd25
+  extracted_at: '2026-12-05T12:58:36Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt3'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

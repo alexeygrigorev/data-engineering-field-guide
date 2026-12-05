@@ -56,6 +56,7 @@ from extract_prompt import SYSTEM_PROMPT, prompt_sha  # noqa: E402
 from extract_schema import SCHEMA_VERSION, SENIORITY, Invalid, redact, text_sha256, validate_record, validate_reply  # noqa: E402
 
 from normalize_extraction import clean_reply_shape  # noqa: E402
+from numbered_evidence import NumberedProvider, parse_json  # noqa: E402
 
 MODEL = "glm-5.3-flash"
 TAXONOMY_FILE = Path(__file__).resolve().parent / "data-engineering-taxonomy.md"
@@ -176,11 +177,6 @@ def guard_reply(clean: dict, title: str) -> list[str]:
 
 # ---------- one posting ----------
 
-def parse_json(text: str):
-    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
-    return json.loads(text)
-
-
 def utc_now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -211,7 +207,8 @@ def extract_posting(raw: dict, provider, attempts: int, sleep=time.sleep) -> dic
             clean = validate_reply(parsed, raw["title"], source)
             notes += guard_reply(clean, raw["title"])
             return {"ok": True, "reply": clean, "notes": notes, "attempts": attempt, "usage": usage,
-                    "request_id": request_ids[-1] if request_ids else None, "extracted_at": utc_now(), "errors": errors}
+                    "request_id": request_ids[-1] if request_ids else None, "extracted_at": utc_now(), "errors": errors,
+                    "evidence_prompt_sha256": getattr(provider, "evidence_prompt_sha256", None)}
         except FatalProviderError:
             raise
         except RateLimited:
@@ -248,6 +245,8 @@ def build_record(raw: dict, raw_name: str, result: dict, model: str, as_of: str)
     }
     if result.get("notes"):
         meta["normalization_notes"] = result["notes"]
+    if result.get("evidence_prompt_sha256"):
+        meta["evidence_prompt_sha256"] = result["evidence_prompt_sha256"]
     position = {"title": raw["title"], **{k: v for k, v in reply.items() if k != "company_focus"}}
     return {"company": {"name": raw["company"], "focus": focus}, "position": position, "meta": meta}
 
@@ -296,8 +295,10 @@ def stored_status(path: Path, raw: dict, model: str) -> tuple[str, str]:
     return "done", ""
 
 
-def cache_path(cache: Path, raw: dict) -> Path:
-    return cache / f"{raw['job_id']}-{text_sha256(model_input(raw)[1])[:12]}-{prompt_sha()[:12]}.json"
+def cache_path(cache: Path, raw: dict, provider) -> Path:
+    wire = getattr(provider, "evidence_prompt_sha256", None)
+    stamp = text_sha256(json.dumps([provider.model, prompt_sha(), wire]))[:12]
+    return cache / f"{raw['job_id']}-{text_sha256(model_input(raw)[1])[:12]}-{stamp}.json"
 
 
 def out_dir_for(date: str, out: str | None) -> Path:
@@ -348,7 +349,9 @@ def cmd_run(a, provider=None) -> int:
                       "stale": state["stale"], "invalid_stored": state["invalid"]}), flush=True)
     if a.dry_run or not pending:
         return 0
-    provider = provider or ClaudeCodeProvider(load_key(a.env_file), a.model)
+    if provider is None:
+        backend = NumberedProvider if a.numbered_evidence else ClaudeCodeProvider
+        provider = backend(load_key(a.env_file), a.model)
     ledger.add({"event": "run_start", "model": a.model, "prompt_sha": prompt_sha(), "schema_version": SCHEMA_VERSION,
                 "targets": len(todo), "to_extract": len(pending), "workers": a.workers, "limit": a.limit or None})
     started, results, fatal = time.time(), Counter(), []
@@ -358,7 +361,7 @@ def cmd_run(a, provider=None) -> int:
         name, rec = item
         if stop.is_set():
             return name, rec, None
-        cp = cache_path(cache, rec)
+        cp = cache_path(cache, rec, provider)
         if cp.exists():
             result = {**json.loads(cp.read_text(encoding="utf-8")), "ok": True, "usage": [], "from_cache": True}
         else:
@@ -494,6 +497,7 @@ def build_manifest(date: str, out: Path, model: str) -> dict:
         "coverage": {"visible": len(records), "within_valid_through": len(in_window),
                      "by_status": by(cover)},
         "distributions": {
+            "evidence_mode": by(lambda r: "numbered" if r["meta"].get("evidence_prompt_sha256") else "literal"),
             "role_type": by(lambda r: r["position"]["role_type"]),
             "role_type_within_valid_through": tally(r["position"]["role_type"] for r in in_window),
             "family": by(lambda r: r["position"]["family"] or "n/a"),
@@ -534,6 +538,7 @@ def parser() -> argparse.ArgumentParser:
     ap.add_argument("date")
     ap.add_argument("--out", help="staging root (dated subfolder inside); default job-market/data_structured")
     ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--numbered-evidence", action="store_true", help="decode source line references into literal excerpts")
     ap.add_argument("--env-file", help="dotenv file holding ZAI_API_KEY when it is not exported")
     ap.add_argument("--limit", type=int, help="process only the first N pending postings by id")
     ap.add_argument("--ids", help="comma-separated job ids")

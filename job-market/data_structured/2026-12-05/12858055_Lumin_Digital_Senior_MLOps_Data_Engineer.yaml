@@ -1,0 +1,215 @@
+company:
+  name: Lumin Digital
+  focus: Cloud-native digital banking platform for credit unions and banks
+position:
+  title: Senior MLOps/Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a Senior Data Engineer / MLOps Engineer to join our engineering team. In this role, you will build and maintain the data infrastructure and
+  - Design and implement MLOps pipelines, build and maintain production-grade pipelines cloud natively in AWS
+  - Design and implement foundational data pipeline infrastructure to enable data classification, training data generation, and model training
+  - Design and maintain batch and real-time data pipelines to transport actionable data analytics to our online banking technical stack via SLA and security
+  family: mixed
+  support_activity: null
+  primary_output: MLOps and batch/real-time data pipelines powering ML models
+  consumer: AI engineers, data scientists, and the online banking platform
+  tags:
+  - tag: ai_ml_data
+    evidence: ML operational pipelines that power Lumin's AI capabilities. You'll work closely with our AI engineers, product, and data teams to ensure our algorithmic and
+  - tag: ingestion_and_integration
+    evidence: Extensive experience building and maintaining traditional batch ETL pipelines
+  - tag: streaming
+    evidence: Design and maintain batch and real-time data pipelines to transport actionable data analytics to our online banking technical stack via SLA and security
+  - tag: quality_and_reliability
+    evidence: machine learning models are reliably trained, deployed, monitored, and continuously improved in production.
+  duties:
+  - action: build
+    object: MLOps pipelines in AWS
+    evidence: Design and implement MLOps pipelines, build and maintain production-grade pipelines cloud natively in AWS
+  - action: design
+    object: foundational data pipeline infrastructure
+    evidence: Design and implement foundational data pipeline infrastructure to enable data classification, training data generation, and model training
+  - action: deploy
+    object: ML and rule-based analytical models
+    evidence: Collaborate with Data Scientists to review, refactor, optimize, and deploy ML/DNN and Rule-Based analytical models
+  - action: maintain
+    object: batch and real-time data pipelines
+    evidence: Design and maintain batch and real-time data pipelines to transport actionable data analytics to our online banking technical stack via SLA and security
+  - action: write
+    object: production-quality code
+    evidence: This is a hands-on engineering role — you'll be expected to write production-quality code, lead technical decisions, and stay ahead of the rapidly evolving
+  - action: lead
+    object: technical decisions
+    evidence: This is a hands-on engineering role — you'll be expected to write production-quality code, lead technical decisions, and stay ahead of the rapidly evolving
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: 'Cloud: AWS and/or Databricks'
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Cloud: AWS and/or Databricks'
+      alternative_group: alt1
+    - context: preferred
+      evidence: Experience working in and orchestrating Databricks or equivalent data platforms
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong proficiency with Terraform or equivalent IaC practices
+      alternative_group: null
+  - name: Kubeflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'MLOps/DataOps frameworks: Kubeflow, Airflow, etc.'
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: 'MLOps/DataOps frameworks: Kubeflow, Airflow, etc.'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python/Scala
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Languages: Python/Scala'
+      alternative_group: alt1
+  - name: PyTorch
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'ML frameworks: scikit-learn, Keras, PyTorch, TensorFlow, etc.'
+      alternative_group: alt1
+  - name: TensorFlow
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: 'ML frameworks: scikit-learn, Keras, PyTorch, TensorFlow, etc.'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Streaming: Kafka, Flink, Spark Streaming'
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Streaming: Kafka, Flink, Spark Streaming'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Experience with streaming technologies (Kafka, Flink, Spark Streaming)
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containers: Docker and/or Kubernetes'
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: 'Containers: Docker and/or Kubernetes'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Extensive experience building and maintaining traditional batch ETL pipelines
+      alternative_group: null
+  - name: MLOps
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: MLOps and DataOps practices
+      alternative_group: null
+  - name: InfluxDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Time-series databases: InfluxDB, TimescaleDB'
+      alternative_group: alt2
+  - name: TimescaleDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: 'Time-series databases: InfluxDB, TimescaleDB'
+      alternative_group: alt2
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: 'AI agent frameworks: Mastra, LangChain, custom toolchains'
+      alternative_group: alt2
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Retrieval-Augmented Generation (RAG), embeddings, and vector databases
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: We are looking for a Senior Data Engineer / MLOps Engineer to join our engineering team. In this role, you will build and maintain the data infrastructure and
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional software engineering experience
+  - min_years: 1
+    max_years: 2
+    scope: specific_skill
+    subject: MLOps
+    requirement: required
+    evidence: 1-2+ years of hands-on experience with MLOps development systems
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Software Engineering, Data Science, or related field required, or equivalent combination of education and experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12858055'
+  url: https://builtin.com/job/senior-mlops-data-engineer/12858055
+  scraped_date: '2026-12-05'
+  raw_file: 12858055_Lumin_Digital_Senior_MLOps_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T18:12:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 871128789db0e6418a97710ff7678b3dc118d41b721043ba7931ed402d0b86d0
+  extracted_at: '2026-12-05T13:23:37Z'
+  attempts: 4
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

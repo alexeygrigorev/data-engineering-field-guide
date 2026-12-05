@@ -1,0 +1,159 @@
+company:
+  name: Man Group
+  focus: Global alternative investment management firm running systematic and discretionary strategies
+position:
+  title: Python Software Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - '- Build and ship features on a high-throughput platform processing billions of market data points and thousands of files daily'
+  - Join our Data Platform Engineering team at the heart of a quantitative investment firm, powering the data infrastructure which drives our systematic trading
+  family: shared_data_platform
+  support_activity: null
+  primary_output: High-throughput data platform features serving firm-wide market data
+  consumer: Quant researchers, traders, and AI agents
+  tags:
+  - tag: streaming
+    evidence: '- Expertise in streaming or real-time data processing'
+  - tag: operational_data_serving
+    evidence: '- Build and ship features on a high-throughput platform processing billions of market data points and thousands of files daily'
+  - tag: ai_ml_data
+    evidence: AI agents are fast becoming primary consumers of our data, which makes improving its discoverability and usability for both people and agents a source of
+  - tag: ai_assisted_coding
+    evidence: '- Embracing agentic engineering: willingness and ability to work effectively with AI-assisted development tools as part of daily workflow'
+  - tag: quality_and_reliability
+    evidence: '- Drive platform reliability through rigorous incident response, root-cause analysis, and systemic fixes'
+  duties:
+  - action: build
+    object: high-throughput platform features
+    evidence: '- Build and ship features on a high-throughput platform processing billions of market data points and thousands of files daily'
+  - action: solve
+    object: distributed systems problems
+    evidence: '- Tackle hard distributed systems problems at a scale few Engineers encounter'
+  - action: deliver
+    object: platform solutions for researchers and traders
+    evidence: '- Work closely with quant researchers and traders to turn complex requirements into elegant platform solutions'
+  - action: improve
+    object: platform reliability and incident response
+    evidence: '- Drive platform reliability through rigorous incident response, root-cause analysis, and systemic fixes'
+  - action: mentor
+    object: junior team members
+    evidence: '- Raise the engineering bar through thoughtful code review and mentoring of junior team members'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 4+ years of professional experience in software engineering with Python or Java as your primary language'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 4+ years of professional experience in software engineering with Python or Java as your primary language'
+      alternative_group: alt1
+    - context: team_stack
+      evidence: combines Java and Python, with foundations of Kafka, ArcticDB, Airflow, Spark, and more. This is an opportunity to tackle complex distributed systems challenges
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Proficient on Linux platforms and strong understanding of Git'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Deep knowledge of one or more relevant database technologies such as Iceberg, PostgreSQL, or MongoDB'
+      alternative_group: alt2
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep knowledge of one or more relevant database technologies such as Iceberg, PostgreSQL, or MongoDB'
+      alternative_group: alt2
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep knowledge of one or more relevant database technologies such as Iceberg, PostgreSQL, or MongoDB'
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: combines Java and Python, with foundations of Kafka, ArcticDB, Airflow, Spark, and more. This is an opportunity to tackle complex distributed systems challenges
+      alternative_group: null
+  - name: ArcticDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: combines Java and Python, with foundations of Kafka, ArcticDB, Airflow, Spark, and more. This is an opportunity to tackle complex distributed systems challenges
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: combines Java and Python, with foundations of Kafka, ArcticDB, Airflow, Spark, and more. This is an opportunity to tackle complex distributed systems challenges
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: combines Java and Python, with foundations of Kafka, ArcticDB, Airflow, Spark, and more. This is an opportunity to tackle complex distributed systems challenges
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficient on Linux platforms and strong understanding of Git'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Embracing agentic engineering: willingness and ability to work effectively with AI-assisted development tools as part of daily workflow'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 4+ years of professional experience in software engineering with Python or Java as your primary language'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12143632'
+  url: https://builtin.com/job/python-software-engineer-data-infrastructure/12143632
+  scraped_date: '2026-12-05'
+  raw_file: 12143632_Man_Group_Python_Software_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-11-09'
+  valid_through: '2026-12-09T22:09:01+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2de0c45874be5bac78b0eac5c06973892b75c6d842090390e171f98b9838b4a8
+  extracted_at: '2026-12-05T13:07:46Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

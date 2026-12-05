@@ -1,0 +1,156 @@
+company:
+  name: Ocient
+  focus: Agentic AI solutions and analytics at petabyte scale
+position:
+  title: Data Engineer II
+  role_type: data_engineering
+  role_evidence:
+  - The Data Engineer II independently contributes to data engineering workstreams at Ocient, supporting customer workload onboarding, schema design, query
+  - '- Analyze queries in bulk to understand indexing schemes and refine schema; define initial schema designs for pre-pilot workload preparation.'
+  - '- Load data, create workload test suites, and deploy end-to-end sample workloads to run initial pre-pilot tests.'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Onboarded customer workloads with schemas, loaded data, and pre-pilot test results
+  consumer: Customers, Solutions Architects, Delivery and Development teams
+  tags:
+  - tag: client_implementation
+    evidence: The Data Engineer II independently contributes to data engineering workstreams at Ocient, supporting customer workload onboarding, schema design, query
+  - tag: modeling_and_metrics
+    evidence: '- Analyze queries in bulk to understand indexing schemes and refine schema; define initial schema designs for pre-pilot workload preparation.'
+  - tag: quality_and_reliability
+    evidence: '- Build test cases and validation assets for Delivery and Development teams, and create artifacts in GitHub and other repositories.'
+  duties:
+  - action: capture
+    object: customer workload requirements
+    evidence: '- Work with Solutions Architects to understand customer workloads, capture requirements through questionnaires and workshops, and obtain sample queries and data'
+  - action: convert
+    object: customer queries to platform syntax
+    evidence: '- Convert customer queries to Ocient syntax using internal tools and perform metadata analysis to understand field types, relationships, multi-dimensional'
+  - action: analyze
+    object: query metadata and schemas
+    evidence: elements, and changing schemas.
+  - action: define
+    object: initial schema designs
+    evidence: '- Analyze queries in bulk to understand indexing schemes and refine schema; define initial schema designs for pre-pilot workload preparation.'
+  - action: load
+    object: customer data and test workloads
+    evidence: '- Load data, create workload test suites, and deploy end-to-end sample workloads to run initial pre-pilot tests.'
+  - action: build
+    object: test cases and validation assets
+    evidence: '- Build test cases and validation assets for Delivery and Development teams, and create artifacts in GitHub and other repositories.'
+  - action: assist
+    object: system sizing and GDPR procedures
+    evidence: '- Assist with system sizing, delivery timeline development, and GDPR and data rolloff procedure definition.'
+  - action: report
+    object: performance results and documentation
+    evidence: '- Report performance results and status to management and contribute to cross-functional workload documentation.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- 2+ years of experience in data engineering, database engineering, or a related technical role with demonstrated SQL proficiency and data pipeline experience.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Strong SQL proficiency with the ability to write, convert, and optimize queries in large-scale analytical database environments.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of schema design, indexing strategy, ETL/ELT processes, and data loading in relational or columnar database systems.'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of schema design, indexing strategy, ETL/ELT processes, and data loading in relational or columnar database systems.'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Demonstrated experience contributing to schema design, data loading, and workload testing in a data warehousing or analytics environment.'
+      alternative_group: null
+  - name: GitHub
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Build test cases and validation assets for Delivery and Development teams, and create artifacts in GitHub and other repositories.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with GitHub or comparable version control and artifact repository tools.'
+      alternative_group: null
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Big Data platforms, distributed database systems, or cloud data warehousing (AWS Redshift, Google BigQuery, Snowflake, or comparable).'
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Big Data platforms, distributed database systems, or cloud data warehousing (AWS Redshift, Google BigQuery, Snowflake, or comparable).'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Big Data platforms, distributed database systems, or cloud data warehousing (AWS Redshift, Google BigQuery, Snowflake, or comparable).'
+      alternative_group: alt2
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with metadata analysis, query bulk analysis, and workload performance testing.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with GDPR data compliance, HA/DR requirements, or data governance processes.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2+ years of experience in data engineering, database engineering, or a related technical role with demonstrated SQL proficiency and data pipeline experience.'
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in Computer Science, Data Engineering, Information Systems, or a related technical field.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12253620'
+  url: https://builtin.com/job/data-engineer-ii/12253620
+  scraped_date: '2026-12-05'
+  raw_file: 12253620_Ocient_Data_Engineer_II.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T23:38:15+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6d14e409a980034c9b56aa8924146835cd5cb2a0d7f5f0ed443a7e1c479c157d
+  extracted_at: '2026-12-05T13:11:05Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  - seniority mid not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,187 @@
+company:
+  name: Ferrellgas
+  focus: Propane distribution and related services company
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Analytics Engineer builds and maintains the data assets that power Ferrellgas reporting, self-service analytics, and AI initiatives. This role supports
+  - models, and automates the manual processes that slow the business down. The Analytics Engineer shares responsibility for the team’s data models and
+  - '- Support development of the data transformation layer in Snowflake, helping transform raw data into business-ready data that is structured, performant, and'
+  family: data_delivery
+  support_activity: null
+  primary_output: Semantic models and transformation layer powering reporting and self-service analytics
+  consumer: Business analysts, reporting users, AI initiatives
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Build and maintain Power BI semantic models and support the Snowflake data transformation layer, which together serve as the foundation for reporting,'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Support development of the data transformation layer in Snowflake, helping transform raw data into business-ready data that is structured, performant, and'
+  - tag: ai_ml_data
+    evidence: self-service analytics, and AI data agents.
+  - tag: quality_and_reliability
+    evidence: '- Troubleshoot and resolve data quality issues in the transformation and semantic layers.'
+  - tag: self_service_platform
+    evidence: '- Publish and maintain well documented and performant Power BI semantic models that enable reporting and self-service.'
+  duties:
+  - action: build and maintain
+    object: Power BI semantic models
+    evidence: '- Build and maintain Power BI semantic models and support the Snowflake data transformation layer, which together serve as the foundation for reporting,'
+  - action: support
+    object: Snowflake data transformation layer
+    evidence: '- Support development of the data transformation layer in Snowflake, helping transform raw data into business-ready data that is structured, performant, and'
+  - action: design and build
+    object: transformation logic applying business rules
+    evidence: '- Design and build transformation logic that applies business rules consistently and aligns with the team’s standards and architecture.'
+  - action: automate
+    object: recurring manual processes
+    evidence: '- Identify, prioritize, and automate recurring manual processes such as data refreshes, extracts, and report distribution.'
+  - action: translate
+    object: business requirements into data models
+    evidence: '- Translate business requirements into scalable data models and validate that models answer real business questions.'
+  - action: write
+    object: SQL transformations in dbt
+    evidence: '- Write clean, efficient, and well-documented SQL transformations using dbt, with Git-based version control.'
+  - action: manage
+    object: data projects end to end
+    evidence: '- Manage data projects end to end, coordinating with IT source system owners, the Data Warehouse team, and business end users from requirements gathering'
+  - action: participate in
+    object: code reviews, testing, CI/CD
+    evidence: '- Participate in code reviews, testing, CI/CD, and documentation practices established by the team.'
+  - action: troubleshoot and resolve
+    object: data quality issues
+    evidence: '- Troubleshoot and resolve data quality issues in the transformation and semantic layers.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL skills, including CTEs, window functions, and query performance tuning.'
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- 2+ years building Power BI semantic models, with working knowledge of DAX and M.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- 2+ years of hands-on experience with Snowflake or a comparable cloud data platform (e.g., BigQuery, Databricks).'
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of hands-on experience with Snowflake or a comparable cloud data platform (e.g., BigQuery, Databricks).'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 2+ years of hands-on experience with Snowflake or a comparable cloud data platform (e.g., BigQuery, Databricks).'
+      alternative_group: alt2
+  - name: DAX
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- 2+ years building Power BI semantic models, with working knowledge of DAX and M.'
+      alternative_group: null
+  - name: M
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- 2+ years building Power BI semantic models, with working knowledge of DAX and M.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with data transformation tools such as dbt, including Git-based version control.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with data transformation tools such as dbt, including Git-based version control.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Understanding of semantic layer concepts, star schema design, and dimensional modeling principles.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Participate in code reviews, testing, CI/CD, and documentation practices established by the team.'
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Experience with AI platforms is a plus, particularly integrating AI tools such as LLMs, Snowflake Cortex, or AI agents with enterprise data.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong attention to detail and commitment to data quality and documentation.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 3+ years of experience in analytics engineering, BI development, or a closely related role.'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Snowflake or comparable cloud data platform
+    requirement: required
+    evidence: '- 2+ years of hands-on experience with Snowflake or a comparable cloud data platform (e.g., BigQuery, Databricks).'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Power BI semantic models
+    requirement: required
+    evidence: '- 2+ years building Power BI semantic models, with working knowledge of DAX and M.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in a quantitative field (Computer Science, Engineering, Applied Math, Statistics, Analytics, or related field).'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12223725'
+  url: https://builtin.com/job/analytics-engineer/12223725
+  scraped_date: '2026-12-05'
+  raw_file: 12223725_Ferrellgas_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:19:55+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5e23e741570a6bc0232d3310848054958c30cf5adcdee0d615f460d3f2bcceb6
+  extracted_at: '2026-12-05T13:09:37Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

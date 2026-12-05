@@ -1,0 +1,319 @@
+company:
+  name: Zifo
+  focus: R&D technology solutions provider for pharma, biotech and research industries
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - This role owns the pipelines that ingest, parse, transform, and serve clinical data
+  - Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles
+  family: data_delivery
+  support_activity: null
+  primary_output: Clinical data pipelines and curated knowledge stores serving AI trial-design workflows
+  consumer: AI agents, Angular frontend, trial design teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles
+  - tag: modeling_and_metrics
+    evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB (knowledge graph)
+  - tag: ai_ml_data
+    evidence: Develop embedding and vectorization pipelines to prepare extracted clinical text for RAG-based retrieval
+  - tag: quality_and_reliability
+    evidence: Implement data quality validation specific to clinical data
+  - tag: operational_data_serving
+    evidence: Build data serving APIs (Python/FastAPI) that expose curated datasets
+  - tag: governance_and_security
+    evidence: Set up data lineage tracking and audit trails to support regulatory traceability
+  duties:
+  - action: build
+    object: document ingestion pipelines
+    evidence: Build ingestion pipelines for clinical trial protocols, ICF documents, SmPCs, CSRs, and published articles
+  - action: design
+    object: relational and graph data models
+    evidence: Design and implement data models in Amazon Aurora (relational) and GraphDB (knowledge graph)
+  - action: develop
+    object: embedding and vectorization pipelines
+    evidence: Develop embedding and vectorization pipelines to prepare extracted clinical text for RAG-based retrieval
+  - action: build
+    object: ETL/ELT workflows
+    evidence: Build and maintain ETL/ELT workflows that transform unstructured clinical content into queryable, linked data
+  - action: implement
+    object: clinical data quality validation
+    evidence: Implement data quality validation specific to clinical data
+  - action: build
+    object: data-serving APIs
+    evidence: Build data serving APIs (Python/FastAPI) that expose curated datasets to the Angular frontend and LangGraph agent layer
+  - action: set up
+    object: data lineage and audit trails
+    evidence: Set up data lineage tracking and audit trails to support regulatory traceability
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python development experience, including PDF/document parsing libraries
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced PostgreSQL-compatible SQL, including Amazon Aurora
+      alternative_group: null
+  - name: PyMuPDF
+    group: other
+    mentions:
+    - context: required
+      evidence: PDF/document parsing libraries such as PyMuPDF, pdfplumber, unstructured.io, or similar
+      alternative_group: alt1
+  - name: pdfplumber
+    group: other
+    mentions:
+    - context: required
+      evidence: PDF/document parsing libraries such as PyMuPDF, pdfplumber, unstructured.io, or similar
+      alternative_group: alt3
+  - name: unstructured.io
+    group: other
+    mentions:
+    - context: required
+      evidence: PDF/document parsing libraries such as PyMuPDF, pdfplumber, unstructured.io, or similar
+      alternative_group: alt5
+  - name: Amazon Aurora
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Advanced PostgreSQL-compatible SQL, including Amazon Aurora
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: AWS services including Aurora PostgreSQL, S3, Lambda, Step Functions, SQS/SNS
+      alternative_group: null
+  - name: Neptune
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Neptune, Neo4j, or similar graph databases
+      alternative_group: alt1
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Neptune, Neo4j, or similar graph databases
+      alternative_group: alt3
+  - name: SPARQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proficiency in SPARQL or Cypher
+      alternative_group: alt1
+  - name: Cypher
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: proficiency in SPARQL or Cypher
+      alternative_group: alt3
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: experience with ontology and knowledge graph modeling for biomedical entities
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with AWS services including Aurora PostgreSQL, S3, Lambda, Step Functions
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: AWS services including Aurora PostgreSQL, S3, Lambda, Step Functions
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: AWS services including Aurora PostgreSQL, S3, Lambda, Step Functions, SQS/SNS
+      alternative_group: null
+  - name: AWS Step Functions
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: SQS/SNS, and IAM, particularly for data pipeline orchestration
+      alternative_group: null
+  - name: Amazon OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: vector stores such as OpenSearch, pgvector, or Pinecone
+      alternative_group: alt1
+  - name: pgvector
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: vector stores such as OpenSearch, pgvector, or Pinecone
+      alternative_group: alt3
+  - name: Pinecone
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: vector stores such as OpenSearch, pgvector, or Pinecone
+      alternative_group: alt5
+  - name: NER
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: named entity recognition (NER) for clinical/biomedical text
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience building data-serving APIs using FastAPI
+      alternative_group: null
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience preparing data for LangChain/LangGraph applications and designing RAG pipelines
+      alternative_group: null
+  - name: RAG
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: designing RAG pipelines, including chunking, retrieval, reranking
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Airflow, Prefect, AWS Step Functions, Temporal, or similar workflow orchestration tools
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Airflow, Prefect, AWS Step Functions, Temporal, or similar workflow orchestration tools
+      alternative_group: alt3
+  - name: Temporal
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with Airflow, Prefect, AWS Step Functions, Temporal, or similar workflow orchestration tools
+      alternative_group: alt5
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Terraform or AWS CDK, Docker, and Git
+      alternative_group: alt1
+  - name: AWS CDK
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Terraform or AWS CDK, Docker, and Git
+      alternative_group: alt3
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with Terraform or AWS CDK, Docker, and Git
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with Terraform or AWS CDK, Docker, and Git
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: automated pipeline testing and deployment on AWS
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Apache Spark or Databricks for batch processing of large document corpora
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Apache Spark or Databricks for batch processing of large document corpora
+      alternative_group: alt4
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: dbt for transformation layer management over Aurora
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Set up data lineage tracking and audit trails
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT workflows
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and maintain ETL/ELT workflows
+      alternative_group: null
+  - name: MedDRA
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: clinical data standards or terminologies (MeSH, MedDRA, SNOMED, ATC codes, CDISC) is a strong plus
+      alternative_group: null
+  - name: CDISC
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: clinical data standards or terminologies (MeSH, MedDRA, SNOMED, ATC codes, CDISC) is a strong plus
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11424094'
+  url: https://builtin.com/job/senior-data-engineer/11424094
+  scraped_date: '2026-12-05'
+  raw_file: 11424094_Zifo_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-22'
+  valid_through: '2026-11-21T20:15:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8a137b522b2945099df774f8ed0f904cdf67f2aa26a3fd920cb37609e4c574d7
+  extracted_at: '2026-12-05T12:54:26Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1, alt2'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

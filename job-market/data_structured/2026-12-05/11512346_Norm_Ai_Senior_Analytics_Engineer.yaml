@@ -1,0 +1,162 @@
+company:
+  name: Norm Ai
+  focus: AI-native professional services and legal compliance technology
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Analytics Engineer will own the analytics data products that our internal teams rely on to make decisions. You will turn prototypes and one-off
+  - analyses into trusted, production-grade models and metrics. That means reusable models, business-facing metrics, access controls, tests, documentation, and the
+  - Design and maintain reusable intermediate models, business-facing gold models, metrics, access controls, tests, documentation, and Lightdash agent guidance
+  family: data_delivery
+  support_activity: null
+  primary_output: Production analytics models, metrics and semantic layer for internal teams
+  consumer: Internal business teams such as GTM and Finance
+  tags:
+  - tag: modeling_and_metrics
+    evidence: 'Strong dimensional modeling judgment: you can design conformed entities and facts at the correct grain, and make clear decisions when source systems use'
+  - tag: warehousing_and_lakehouse
+    evidence: Deliver changes through the full production process, including SQL, dbt tests, Lightdash metadata, access rules, content validation, and AI agent instructions
+  - tag: quality_and_reliability
+    evidence: Reconcile concepts that differ across source systems, and publish mappings, unmatched records, assumptions, and quality checks so conflicts stay visible
+  - tag: governance_and_security
+    evidence: Experience delivering a metrics or semantic layer used by both people and tools, with safe access controls for sensitive data
+  - tag: ai_assisted_coding
+    evidence: Familiarity with and regular use of AI coding agents. You verify their output and know when they are not the right tool
+  duties:
+  - action: own
+    object: analytics data products
+    evidence: Own analytics data products across internal business functions
+  - action: design
+    object: reusable and gold models with metrics
+    evidence: Design and maintain reusable intermediate models, business-facing gold models, metrics, access controls, tests, documentation, and Lightdash agent guidance
+  - action: deliver
+    object: production changes via dbt and Lightdash
+    evidence: Deliver changes through the full production process, including SQL, dbt tests, Lightdash metadata, access rules, content validation, and AI agent instructions
+  - action: reconcile
+    object: conflicting source system concepts
+    evidence: Reconcile concepts that differ across source systems, and publish mappings, unmatched records, assumptions, and quality checks so conflicts stay visible
+  - action: diagnose
+    object: incorrect or stale results
+    evidence: Diagnose incorrect or stale results across the data layers, and partner with data engineering when the cause sits below the serving layer
+  - action: review
+    object: modeling changes and shared standards
+    evidence: Review modeling changes, pair with teammates, and help maintain shared standards
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and enough Python experience to understand existing pipelines and build transformation tasks
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and enough Python experience to understand existing pipelines and build transformation tasks
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 5+ years of analytics engineering or equivalent experience, including contribution to a production dbt project with tests, CI, incremental models, and
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Strong dimensional modeling judgment: you can design conformed entities and facts at the correct grain, and make clear decisions when source systems use'
+      alternative_group: null
+  - name: Lightdash
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Deliver changes through the full production process, including SQL, dbt tests, Lightdash metadata, access rules, content validation, and AI agent instructions
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with Lightdash, or another semantic layer managed as code
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: AWS knowledge and familiarity with tools like Athena, Iceberg, and Spark
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: AWS knowledge and familiarity with tools like Athena, Iceberg, and Spark
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: AWS knowledge and familiarity with tools like Athena, Iceberg, and Spark
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: AWS knowledge and familiarity with tools like Athena, Iceberg, and Spark
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 5+ years of analytics engineering or equivalent experience, including contribution to a production dbt project with tests, CI, incremental models, and
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Reconcile concepts that differ across source systems, and publish mappings, unmatched records, assumptions, and quality checks so conflicts stay visible
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Experience delivering a metrics or semantic layer used by both people and tools, with safe access controls for sensitive data
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 5+ years of analytics engineering or equivalent experience, including contribution to a production dbt project with tests, CI, incremental models, and
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11512346'
+  url: https://builtin.com/job/senior-analytics-engineer/11512346
+  scraped_date: '2026-12-05'
+  raw_file: 11512346_Norm_Ai_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-05'
+  valid_through: '2026-11-04T20:52:18+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1ace3c2efb6ede7826beea3d354a977594b64c294d6f67066208f1a81e20e8e2
+  extracted_at: '2026-12-05T12:55:30Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

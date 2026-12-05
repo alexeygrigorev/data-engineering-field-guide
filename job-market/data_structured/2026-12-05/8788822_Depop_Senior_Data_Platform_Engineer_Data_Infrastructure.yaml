@@ -1,0 +1,238 @@
+company:
+  name: Depop
+  focus: Peer-to-peer marketplace for buying and selling secondhand fashion
+position:
+  title: Senior Data Platform Engineer - Data Infrastructure
+  role_type: data_engineering
+  role_evidence:
+  - help architect, build, and scale our data platform, empowering teams with self-serve capabilities
+  - taking ownership of our data transformation and orchestration tooling; batch and streaming infrastructure
+  - Develop microservices, libraries, platforms and tools
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable data platform capabilities for ingestion, transformation, orchestration and governance
+  consumer: 'Internal data users: ML, analytics engineering, data science, insights and engineering teams'
+  tags:
+  - tag: self_service_platform
+    evidence: building and promoting self-service tools and data best practices that will be used across the organisation
+  - tag: ingestion_and_integration
+    evidence: look after our Datalake (ingestion, storage, governance, privacy)
+  - tag: streaming
+    evidence: batch and streaming infrastructure and exploration tools (Databricks, Airflow, dbt)
+  - tag: governance_and_security
+    evidence: introducing robust data capabilities, observability and governance into the platform
+  - tag: quality_and_reliability
+    evidence: Automating infrastructure and monitoring, leading incident response and root cause analysis
+  - tag: ai_assisted_coding
+    evidence: Experience with agentic coding tools (Claude Code, Cursor etc)
+  duties:
+  - action: build
+    object: data platform services and self-serve tooling
+    evidence: Develop microservices, libraries, platforms and tools
+  - action: own
+    object: transformation and orchestration tooling
+    evidence: taking ownership of our data transformation and orchestration tooling
+  - action: manage
+    object: batch and streaming infrastructure
+    evidence: batch and streaming infrastructure and exploration tools (Databricks, Airflow, dbt)
+  - action: operate
+    object: datalake ingestion, storage and governance
+    evidence: look after our Datalake (ingestion, storage, governance, privacy)
+  - action: architect
+    object: platform services for data work at scale
+    evidence: Architect and evolve platform services that enable teams to work with data efficiently and securely at scale.
+  - action: lead
+    object: large data platform initiatives
+    evidence: You will lead large, complex initiatives that will further enable our data users
+  - action: automate
+    object: infrastructure, monitoring and incident response
+    evidence: Automating infrastructure and monitoring, leading incident response and root cause analysis
+  - action: mentor
+    object: other engineers and data users
+    evidence: Mentoring and sharing knowledge, helping elevate technical standards
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced knowledge in a high-level programming language (e.g. Python, Scala)
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced knowledge in a high-level programming language (e.g. Python, Scala)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: batch and streaming infrastructure and exploration tools (Databricks, Airflow, dbt)
+      alternative_group: null
+    - context: preferred
+      evidence: Experience working with lakehouse / medallion architectures in Databricks
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: batch and streaming infrastructure and exploration tools (Databricks, Airflow, dbt)
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: batch and streaming infrastructure and exploration tools (Databricks, Airflow, dbt)
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Expertise in managing and integrating data orchestration and processing tools & platforms such as Databricks, Airflow, dbt, Kafka or similar
+      alternative_group: null
+    - context: preferred
+      evidence: 'Streaming Knowledge: Experience with Kafka/Flink/Confluent or other streaming ecosystems'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: within a modern cloud-based environment (AWS, GCP, Azure)
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: within a modern cloud-based environment (AWS, GCP, Azure)
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: within a modern cloud-based environment (AWS, GCP, Azure)
+      alternative_group: alt2
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: DevOps experience building CI/CD pipelines (Jenkins, GitHub Actions), IaC (Terraform)
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: DevOps experience building CI/CD pipelines (Jenkins, GitHub Actions), IaC (Terraform)
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working with containerisation technologies - Docker, Kubernetes
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience working with containerisation technologies - Docker, Kubernetes
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Previous hands-on expertise with Spark
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: 'Streaming Knowledge: Experience with Kafka/Flink/Confluent or other streaming ecosystems'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Delta Lake, Parquet, Iceberg, Hudi
+      alternative_group: alt3
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Delta Lake, Parquet, Iceberg, Hudi
+      alternative_group: alt3
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Delta Lake, Parquet, Iceberg, Hudi
+      alternative_group: alt3
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: Delta Lake, Parquet, Iceberg, Hudi
+      alternative_group: alt3
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: tagging and data quality monitoring capabilities
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Experience working with data governance, observability and catalogue solutions
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: enabling rich data lineage, data contracts, SLA/SLO
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: data governance, observability and catalogue solutions (e.g. Monte Carlo, Atlan, Datahub)
+      alternative_group: null
+  - name: Agentic coding tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with agentic coding tools (Claude Code, Cursor etc)
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer - Data Infrastructure
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8788822'
+  url: https://builtin.com/job/senior-data-platform-engineer/8788822
+  scraped_date: '2026-12-05'
+  raw_file: 8788822_Depop_Senior_Data_Platform_Engineer_Data_Infrastructure.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:19:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1b048a8ea5d5c3847d8b0fe7ab6d612e0d7f272e3f4639e9e7ee4e030382b606
+  extracted_at: '2026-12-05T12:19:17Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

@@ -1,0 +1,198 @@
+company:
+  name: Faculty (faculty.ai)
+  focus: AI decision-intelligence platform for large organisations
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - data) that an organisation owns, put in a governed layer called the Index. This role owns the data behind that — building the connections that put customer data
+  - 'Getting customer data ready for the Index: profiling and modelling data in customer warehouses, building pipelines and aggregations, and designing semantic'
+  - You bring significant experience in data engineering, with strong SQL and Python — the tools of the daily work here.
+  family: data_delivery
+  support_activity: null
+  primary_output: Curated customer data and agent-queryable data services on the Frontier platform
+  consumer: AI agents, data scientists, platform engineers, customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: You have experience implementing ETL/ELT pipelines.
+  - tag: modeling_and_metrics
+    evidence: 'Getting customer data ready for the Index: profiling and modelling data in customer warehouses, building pipelines and aggregations, and designing semantic'
+  - tag: ai_ml_data
+    evidence: 'Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas,'
+  - tag: governance_and_security
+    evidence: 'Designing for sensitive data by construction: aggregation, access boundaries and PII-safe pipelines, so the right data — and only the right data — ever reaches'
+  - tag: quality_and_reliability
+    evidence: 'Owning what you ship: CI/CD, monitoring, and troubleshooting data and service issues in our environments and our customers''.'
+  - tag: client_implementation
+    evidence: You're comfortable working directly with customers on imperfect, messy data, and you handle sensitive data with care as a matter of course.
+  duties:
+  - action: build
+    object: data services exposing customer data to AI agents
+    evidence: 'Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas,'
+  - action: model
+    object: customer warehouse data and semantic layers
+    evidence: 'Getting customer data ready for the Index: profiling and modelling data in customer warehouses, building pipelines and aggregations, and designing semantic'
+  - action: design
+    object: PII-safe pipelines and access boundaries
+    evidence: 'Designing for sensitive data by construction: aggregation, access boundaries and PII-safe pipelines, so the right data — and only the right data — ever reaches'
+  - action: deploy
+    object: ML models and forecasting services on AWS
+    evidence: 'Deploying ML models and forecasting services onto the Index: containerising, deploying and operating model-backed tools on our AWS infrastructure so agents can'
+  - action: operate
+    object: CI/CD, monitoring and troubleshooting
+    evidence: 'Owning what you ship: CI/CD, monitoring, and troubleshooting data and service issues in our environments and our customers''.'
+  - action: collaborate
+    object: data requirements with platform, science and customer teams
+    evidence: Collaborating with platform engineers, data scientists and customer teams to agree data requirements and safeguard data integrity.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You bring significant experience in data engineering, with strong SQL and Python — the tools of the daily work here.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: You bring significant experience in data engineering, with strong SQL and Python — the tools of the daily work here.
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: responsibility
+      evidence: 'Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas,'
+      alternative_group: null
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: 'Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas,'
+      alternative_group: null
+    - context: preferred
+      evidence: It would be a bonus if you have experience preparing data for LLM or agent consumption — MCP, semantic layers (dbt, Cube), or designing tools for AI systems.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You have experience implementing ETL/ELT pipelines.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You have experience implementing ETL/ELT pipelines.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: It would be a bonus if you have experience preparing data for LLM or agent consumption — MCP, semantic layers (dbt, Cube), or designing tools for AI systems.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: You've built and consumed APIs, and you're comfortable shipping and running services, not just pipelines.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: You have working knowledge of cloud infrastructure, ideally AWS — containers, infrastructure-as-code (we use Terraform and Helm), CI/CD — enough to deploy and
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: You have working knowledge of cloud infrastructure, ideally AWS — containers, infrastructure-as-code (we use Terraform and Helm), CI/CD — enough to deploy and
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: team_stack
+      evidence: You have working knowledge of cloud infrastructure, ideally AWS — containers, infrastructure-as-code (we use Terraform and Helm), CI/CD — enough to deploy and
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: 'Deploying ML models and forecasting services onto the Index: containerising, deploying and operating model-backed tools on our AWS infrastructure so agents can'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: 'Owning what you ship: CI/CD, monitoring, and troubleshooting data and service issues in our environments and our customers''.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Designing for sensitive data by construction: aggregation, access boundaries and PII-safe pipelines, so the right data — and only the right data — ever reaches'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12728624'
+  url: https://builtin.com/job/data-engineer/12728624
+  scraped_date: '2026-12-05'
+  raw_file: 12728624_Faculty_faculty_ai_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-02'
+  valid_through: '2027-01-01T02:21:50+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f51e96e706b6ba9919299ec4660b4279e4fd470bd7dc6e33dda1b3ee26c2b656
+  extracted_at: '2026-12-05T13:24:41Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

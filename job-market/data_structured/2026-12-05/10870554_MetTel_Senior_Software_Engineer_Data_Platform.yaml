@@ -1,0 +1,226 @@
+company:
+  name: MetTel
+  focus: Managed communications, network connectivity and mobility services for businesses and government
+position:
+  title: Senior Software Engineer - Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and operate reliable, scalable, data-intensive pipelines carrying high-volume device and network telemetry
+  - Build and evolve the stateful, real-time event processing that turns raw telemetry into meaningful operational events
+  - Contribute to the design and evolution of our data lakehouse
+  family: data_delivery
+  support_activity: null
+  primary_output: Real-time telemetry ingestion, detection, and lakehouse platform behind network monitoring
+  consumer: network operations engineers and managed network services customers
+  tags:
+  - tag: ingestion_and_integration
+    evidence: including ingestion and orchestration across network monitoring systems, device and satellite terminal telemetry, and third-party vendor APIs
+  - tag: streaming
+    evidence: Build and evolve the stateful, real-time event processing that turns raw telemetry into meaningful operational events
+  - tag: warehousing_and_lakehouse
+    evidence: table and partition design, schema evolution, storage lifecycle, and query performance for downstream analytics and reporting
+  - tag: quality_and_reliability
+    evidence: including per-job telemetry, retry semantics, and lineage back to the source
+  - tag: ai_assisted_coding
+    evidence: Use AI-assisted engineering tools as a primary part of your development workflow
+  - tag: ai_ml_data
+    evidence: 'Real-Time Event Processing: Build and evolve the stateful, real-time event processing that turns raw telemetry into meaningful operational events'
+  duties:
+  - action: build
+    object: telemetry ingestion pipelines
+    evidence: 'Data Pipeline & Ingestion: Design, build, and operate reliable, scalable, data-intensive pipelines carrying high-volume device and network telemetry'
+  - action: build
+    object: real-time event processing
+    evidence: 'Real-Time Event Processing: Build and evolve the stateful, real-time event processing that turns raw telemetry into meaningful operational events'
+  - action: extend
+    object: detection and workflow rule engine
+    evidence: 'Workflow & Rule Engine: Extend and enhance the detection and workflow engine to support client-specific flow paths and parameters'
+  - action: own
+    object: data models, APIs and services for event views
+    evidence: Own the data models, APIs, and services behind those views.
+  - action: instrument
+    object: observability and data lineage
+    evidence: Instrument the platform so engineers can trace an event end to end
+  - action: evolve
+    object: data lakehouse storage
+    evidence: Contribute to the design and evolution of our data lakehouse — table and partition design, schema evolution, storage lifecycle
+  - action: deploy
+    object: containerized services via CI/CD
+    evidence: Build and operate services on our containerized infrastructure, deploying through CI/CD
+  - action: share
+    object: on-call rotation for owned pipelines
+    evidence: participate in code review, and share a light on-call rotation for the pipeline you own.
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong Java or Python — ideally both, as our stream processing is Java and our orchestration is Python.
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong Java or Python — ideally both, as our stream processing is Java and our orchestration is Python.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: SQL fluency and production experience with a columnar or lakehouse query engine
+      alternative_group: null
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on production stream processing experience (Apache Flink, Kafka Streams, Spark Structured Streaming, or Beam)
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Practical Apache Kafka knowledge beyond consumer usage — partitioning, compaction, consumer group behavior, and schema evolution
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on production stream processing experience (Apache Flink, Kafka Streams, Spark Structured Streaming, or Beam)
+      alternative_group: alt1
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Hands-on production stream processing experience (Apache Flink, Kafka Streams, Spark Structured Streaming, or Beam)
+      alternative_group: alt1
+  - name: Avro
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: schema evolution (Avro / Schema Registry)
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: Experience with a workflow or ETL orchestration tool — Dagster preferred, or a comparable orchestrator such as Airflow or Prefect.
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: or a comparable orchestrator such as Airflow or Prefect
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: or a comparable orchestrator such as Airflow or Prefect
+      alternative_group: alt1
+  - name: Trino
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: production experience with a columnar or lakehouse query engine (Trino, Presto, Spark SQL, Snowflake, BigQuery, ClickHouse, or StarRocks)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: production experience with a columnar or lakehouse query engine (Trino, Presto, Spark SQL, Snowflake, BigQuery, ClickHouse, or StarRocks)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: production experience with a columnar or lakehouse query engine (Trino, Presto, Spark SQL, Snowflake, BigQuery, ClickHouse, or StarRocks)
+      alternative_group: alt1
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Comfort operating in Kubernetes — reading logs, adjusting resources, and troubleshooting workloads.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Familiarity with unit testing, automated testing, and CI/CD practices.
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: mentioned
+      evidence: '#Iceberg, Apache Iceberg'
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Demonstrated proficiency with AI-assisted development tools (Claude Code, Copilot, Cursor, or similar)
+      alternative_group: alt1
+  - name: Copilot
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Demonstrated proficiency with AI-assisted development tools (Claude Code, Copilot, Cursor, or similar)
+      alternative_group: alt1
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Demonstrated proficiency with AI-assisted development tools (Claude Code, Copilot, Cursor, or similar)
+      alternative_group: alt1
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Observability & Data Lineage: Instrument the platform so engineers can trace an event end to end'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: including per-job telemetry, retry semantics, and lineage back to the source
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer - Data Platform
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 5+ years of professional software engineering, with substantial time building production data pipelines and workflow or rule engines.
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: true
+    evidence: A degree in Computer Science, Engineering, a similar field of study, or equivalent work experience.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10870554'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/10870554
+  scraped_date: '2026-12-05'
+  raw_file: 10870554_MetTel_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-27'
+  valid_through: '2026-09-26T05:44:06+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6669ff53b573620668a2cda56fadcae4662d7a668edf89696a91ddec25cdc381
+  extracted_at: '2026-12-05T12:42:25Z'
+  attempts: 1
+  normalization_notes:
+  - skill name 'Apache Flink' mapped to 'Flink'

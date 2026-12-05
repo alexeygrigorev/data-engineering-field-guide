@@ -1,0 +1,280 @@
+company:
+  name: JPMorganChase
+  focus: global financial services and investment banking
+position:
+  title: Lead Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - you will design, build, and operate a robust cloud-native data platform and pipelines that power analytics, regulatory reporting, and data-promoten applications
+  - Model and transform data for analytics using SQL and dbt to support business intelligence and reporting workloads
+  family: data_delivery
+  support_activity: null
+  primary_output: cloud-native data platform and pipelines powering analytics and regulatory reporting
+  consumer: analysts, data scientists, application teams, and regulatory reporting
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Build and optimize batch and streaming data pipelines with strong performance, fault tolerance, and observability
+  - tag: modeling_and_metrics
+    evidence: Model and transform data for analytics using SQL and dbt to support business intelligence and reporting workloads
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on experience with modern data warehousing/lakehouse technologies (e.g., Redshift, BigQuery, Snowflake;
+  - tag: streaming
+    evidence: Experience designing and building streaming pipelines using Kafka, Pub/Sub, or similar messaging systems
+  - tag: quality_and_reliability
+    evidence: Own critical data systems by improving reliability, scalability, security, and operational excellence
+  - tag: self_service_platform
+    evidence: Design scalable, reusable data processing and data quality frameworks using Python, PySpark, and dbt
+  - tag: ai_assisted_coding
+    evidence: Uses enterprise-authorized AI capabilities within the work environment to accelerate data platform and model design analysis and documentation
+  - tag: ai_ml_data
+    evidence: Collaborate with analysts, data scientists, and application teams to turn requirements into technical designs and delivered solutions
+  - tag: governance_and_security
+    evidence: Knowledge of security, risk, compliance, and governance considerations for data platforms
+  duties:
+  - action: design
+    object: reusable data processing and quality frameworks
+    evidence: Design scalable, reusable data processing and data quality frameworks using Python, PySpark, and dbt
+  - action: build
+    object: batch and streaming pipelines
+    evidence: Build and optimize batch and streaming data pipelines with strong performance, fault tolerance, and observability
+  - action: develop
+    object: workflow orchestration in Airflow
+    evidence: Develop and operate workflow orchestration (e.g., Apache Airflow) to schedule, monitor, and manage data movement and transformations
+  - action: model
+    object: analytics data with SQL and dbt
+    evidence: Model and transform data for analytics using SQL and dbt to support business intelligence and reporting workloads
+  - action: write
+    object: production Python/PySpark code
+    evidence: Write production-grade Python/PySpark code with disciplined testing, performance tuning, and maintainable object-oriented design
+  - action: provision
+    object: cloud platform infrastructure as code
+    evidence: Implement infrastructure-as-code (e.g., Terraform) to provision and manage cloud-based data platform components
+  - action: deploy
+    object: containerized services
+    evidence: Containerize and deploy services using Docker and Kubernetes (and related tooling such as Helm)
+  - action: own
+    object: critical data systems
+    evidence: Own critical data systems by improving reliability, scalability, security, and operational excellence
+  - action: mentor
+    object: junior engineers
+    evidence: Mentor junior engineers and influence the team’s technical direction through standards, reviews, and knowledge sharing
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: Write production-grade Python/PySpark code with disciplined testing, performance tuning, and maintainable object-oriented design
+      alternative_group: null
+    - context: required
+      evidence: Strong Python programming skills, including unit and integration testing
+      alternative_group: null
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design scalable, reusable data processing and data quality frameworks using Python, PySpark, and dbt
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: Model and transform data for analytics using SQL and dbt to support business intelligence and reporting workloads
+      alternative_group: null
+    - context: required
+      evidence: Strong SQL skills and experience with SQL-based transformation tooling (e.g., dbt)
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and experience with SQL-based transformation tooling (e.g., dbt)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Develop and operate workflow orchestration (e.g., Apache Airflow) to schedule, monitor, and manage data movement and transformations
+      alternative_group: null
+    - context: required
+      evidence: Experience designing and operating orchestration pipelines using Airflow or similar tools
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Implement infrastructure-as-code (e.g., Terraform) to provision and manage cloud-based data platform components
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Containerize and deploy services using Docker and Kubernetes (and related tooling such as Helm)
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with container-based deployment environments (Docker, Kubernetes, etc.)
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Containerize and deploy services using Docker and Kubernetes (and related tooling such as Helm)
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with container-based deployment environments (Docker, Kubernetes, etc.)
+      alternative_group: null
+  - name: Helm
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Containerize and deploy services using Docker and Kubernetes (and related tooling such as Helm)
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating cloud-based data platforms using major cloud services (e.g., AWS, Google Cloud, or Azure)
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating cloud-based data platforms using major cloud services (e.g., AWS, Google Cloud, or Azure)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating cloud-based data platforms using major cloud services (e.g., AWS, Google Cloud, or Azure)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing/lakehouse technologies (e.g., Redshift, BigQuery, Snowflake;
+      alternative_group: alt2
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing/lakehouse technologies (e.g., Redshift, BigQuery, Snowflake;
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with modern data warehousing/lakehouse technologies (e.g., Redshift, BigQuery, Snowflake;
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: and engines such as Spark, Flink, or Trino; and table formats such as Iceberg, Hudi, or similar
+      alternative_group: alt4
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: and engines such as Spark, Flink, or Trino; and table formats such as Iceberg, Hudi, or similar
+      alternative_group: alt4
+  - name: Trino
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: and engines such as Spark, Flink, or Trino; and table formats such as Iceberg, Hudi, or similar
+      alternative_group: alt4
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: and table formats such as Iceberg, Hudi, or similar
+      alternative_group: alt5
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: and table formats such as Iceberg, Hudi, or similar
+      alternative_group: alt5
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience designing and building streaming pipelines using Kafka, Pub/Sub, or similar messaging systems
+      alternative_group: alt3
+  - name: Pub/Sub
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Experience designing and building streaming pipelines using Kafka, Pub/Sub, or similar messaging systems
+      alternative_group: alt3
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience building continuous integration and continuous delivery automation for data and platform services
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Data modeling experience for analytics and reporting use cases
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Knowledge of security, risk, compliance, and governance considerations for data platforms
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Design scalable, reusable data processing and data quality frameworks using Python, PySpark, and dbt
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Build and optimize batch and streaming data pipelines with strong performance, fault tolerance, and observability
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8 years of recent, hands-on professional experience actively coding as a data engineer
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Degree in Computer Science or a STEM-related field (or equivalent)
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10308671'
+  url: https://builtin.com/job/lead-data-engineer/10308671
+  scraped_date: '2026-12-05'
+  raw_file: 10308671_JPMorganChase_Lead_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-17'
+  valid_through: '2026-09-16T00:14:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 585c3d3445f6a075c3d01ca57ca011abb62ed1d7ffc03e0dcdd61b468c0d086c
+  extracted_at: '2026-12-05T12:31:00Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

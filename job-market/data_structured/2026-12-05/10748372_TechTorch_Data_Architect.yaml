@@ -1,0 +1,253 @@
+company:
+  name: TechTorch
+  focus: Data and AI consulting for private equity-backed companies
+position:
+  title: Data Architect
+  role_type: data_engineering
+  role_evidence:
+  - responsible for designing, deploying, and governing modern data architectures that support enterprise-scale analytics
+  - Drive the design and implementation of data integration pipelines and APIs across systems
+  - Define and enforce architecture standards, governance models, and documentation practices
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data architecture, standards, and integration designs
+  consumer: Data engineers, analysts, developers, business stakeholders
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Lead efforts in data modeling, database design, and architecture optimization
+  - tag: warehousing_and_lakehouse
+    evidence: Design scalable, flexible solutions that align with modern data warehousing and cloud-native best practices
+  - tag: ingestion_and_integration
+    evidence: Drive the design and implementation of data integration pipelines and APIs across systems
+  - tag: governance_and_security
+    evidence: Oversee data quality, lineage, and security strategies across the organization
+  - tag: ai_ml_data
+    evidence: designing architectures for generative AI and RAG solutions
+  - tag: ai_assisted_coding
+    evidence: Fluent with AI coding agents (e.g., Claude Code, Cursor) as production accelerators
+  - tag: client_implementation
+    evidence: Demonstrated experience designing robust technical solutions for clients or customers
+  duties:
+  - action: develop
+    object: enterprise data architecture
+    evidence: Develop and maintain enterprise data architecture, including models, flow diagrams, and integration frameworks
+  - action: define
+    object: architecture standards and governance
+    evidence: Define and enforce architecture standards, governance models, and documentation practices
+  - action: design
+    object: data warehousing solutions
+    evidence: Design scalable, flexible solutions that align with modern data warehousing and cloud-native best practices
+  - action: drive
+    object: integration pipelines and APIs
+    evidence: Drive the design and implementation of data integration pipelines and APIs across systems
+  - action: lead
+    object: data modeling and database design
+    evidence: Lead efforts in data modeling, database design, and architecture optimization
+  - action: oversee
+    object: data quality, lineage, and security
+    evidence: Oversee data quality, lineage, and security strategies across the organization
+  - action: mentor
+    object: engineers on the Data Practice team
+    evidence: Mentor and provide technical direction to engineers on the Data Practice team
+  - action: support
+    object: architecture reviews and proofs of concept
+    evidence: Support strategic decisions through architectural reviews, proofs of concept, and solution roadmaps
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong background in data modeling (conceptual, logical, physical), warehousing (e.g., Snowflake, Redshift, BigQuery)
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong background in data modeling (conceptual, logical, physical), warehousing (e.g., Snowflake, Redshift, BigQuery)
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong background in data modeling (conceptual, logical, physical), warehousing (e.g., Snowflake, Redshift, BigQuery)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Familiarity with modern data transformation practices (e.g., dbt)
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: dimensional modeling patterns, including Slowly Changing Dimensions (SCD)
+      alternative_group: null
+  - name: ER/Studio
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficient in data modeling tools (e.g., ER/Studio, Erwin)
+      alternative_group: alt2
+  - name: Erwin
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Proficient in data modeling tools (e.g., ER/Studio, Erwin)
+      alternative_group: alt2
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: relational/NoSQL databases (e.g., SQL Server, Oracle, MongoDB)
+      alternative_group: alt3
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: relational/NoSQL databases (e.g., SQL Server, Oracle, MongoDB)
+      alternative_group: alt3
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: relational/NoSQL databases (e.g., SQL Server, Oracle, MongoDB)
+      alternative_group: alt3
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Fluent with AI coding agents (e.g., Claude Code, Cursor) as production accelerators
+      alternative_group: alt4
+  - name: Cursor
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Fluent with AI coding agents (e.g., Claude Code, Cursor) as production accelerators
+      alternative_group: alt4
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with CRM and/or ERP ecosystems (e.g., Salesforce, NetSuite)
+      alternative_group: alt5
+  - name: NetSuite
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience with CRM and/or ERP ecosystems (e.g., Salesforce, NetSuite)
+      alternative_group: alt5
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of modern cloud data stacks (e.g., Azure, AWS, GCP)
+      alternative_group: alt6
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of modern cloud data stacks (e.g., Azure, AWS, GCP)
+      alternative_group: alt6
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Knowledge of modern cloud data stacks (e.g., Azure, AWS, GCP)
+      alternative_group: alt6
+  - name: Talend
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with ETL/integration tools (e.g., Talend, Informatica)
+      alternative_group: alt7
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with ETL/integration tools (e.g., Talend, Informatica)
+      alternative_group: alt7
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: building and/or designing reporting solutions for business stakeholders (e.g., Power BI, Tableau)
+      alternative_group: alt8
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: building and/or designing reporting solutions for business stakeholders (e.g., Power BI, Tableau)
+      alternative_group: alt8
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with ETL/integration tools (e.g., Talend, Informatica)
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Define and enforce architecture standards, governance models, and documentation practices
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Oversee data quality, lineage, and security strategies across the organization
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Oversee data quality, lineage, and security strategies across the organization
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong background in data modeling (conceptual, logical, physical), warehousing
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Data Practice | Remote (Global) | Senior
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in data architecture, data engineering, or related roles in complex environments
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10748372'
+  url: https://builtin.com/job/data-architect/10748372
+  scraped_date: '2026-12-05'
+  raw_file: 10748372_TechTorch_Data_Architect.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-08-19'
+  valid_through: '2026-09-18T09:17:39+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - EUR
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 75f9bc2edc8a80c8b499f996b87fdd6a8f388b5d71e398c5c6807744b9af1afd
+  extracted_at: '2026-12-05T12:39:06Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

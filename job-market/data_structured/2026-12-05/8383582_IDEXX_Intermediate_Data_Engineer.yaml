@@ -1,0 +1,233 @@
+company:
+  name: IDEXX
+  focus: Veterinary software and diagnostics products for animal health
+position:
+  title: Intermediate Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - You will lead the migration of data assets from legacy systems into cloud-native environments using AWS and our bespoke Conversion Framework.
+  - You will develop custom ETL pipelines using AWS services, Python, and MySQL.
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Migrated legacy data assets and ETL pipelines in AWS cloud
+  consumer: veterinary software platform teams, AI/ML teams
+  tags:
+  - tag: migration
+    evidence: You will lead the migration of data assets from legacy systems into cloud-native environments using AWS
+  - tag: ingestion_and_integration
+    evidence: You will develop custom ETL pipelines using AWS services, Python, and MySQL.
+  - tag: governance_and_security
+    evidence: You will implement governance, lineage, monitoring, and observability practices to ensure data quality, traceability, and reliability.
+  - tag: ai_ml_data
+    evidence: You will collaborate with AI and machine learning teams to enable reliable data access for model training
+  - tag: quality_and_reliability
+    evidence: monitoring, and observability practices to ensure data quality, traceability, and reliability
+  duties:
+  - action: lead
+    object: legacy data migration to cloud
+    evidence: You will lead the migration of data assets from legacy systems into cloud-native environments using AWS and our bespoke Conversion Framework.
+  - action: build
+    object: scalable data pipelines
+    evidence: You will design, develop, and optimize scalable data pipelines across hybrid cloud environments.
+  - action: develop
+    object: ETL pipelines
+    evidence: You will develop custom ETL pipelines using AWS services, Python, and MySQL.
+  - action: implement
+    object: .NET microservices
+    evidence: You will implement .NET-based microservices with strong observability and integration into broader data platforms.
+  - action: design
+    object: secure cloud architectures
+    evidence: You will design scalable and secure cloud architectures leveraging AWS services including S3, Lambda, EKS, EC2, VPC, and RDS.
+  - action: implement
+    object: governance and observability practices
+    evidence: You will implement governance, lineage, monitoring, and observability practices to ensure data quality, traceability, and reliability.
+  - action: support
+    object: AI/ML data access
+    evidence: You will collaborate with AI and machine learning teams to enable reliable data access for model training and advanced analytics initiatives.
+  - action: coach
+    object: junior developers
+    evidence: You will coach junior developers and collaborate closely with product, platform, and engineering teams to deliver high-quality solutions.
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS services including EC2, S3, and Lambda
+      alternative_group: null
+  - name: EC2
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS services including EC2, S3, and Lambda
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS services including EC2, S3, and Lambda
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience with AWS services including EC2, S3, and Lambda
+      alternative_group: null
+  - name: EKS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience working with AWS EKS and cloud-native architectures
+      alternative_group: null
+  - name: VPC
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: leveraging AWS services including S3, Lambda, EKS, EC2, VPC, and RDS
+      alternative_group: null
+  - name: RDS
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: leveraging AWS services including S3, Lambda, EKS, EC2, VPC, and RDS
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong proficiency with MySQL and object-oriented programming principles
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing with PHP, C#, .NET Core, React, and Python
+      alternative_group: null
+  - name: PHP
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing with PHP, C#, .NET Core, React, and Python
+      alternative_group: null
+  - name: C#
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing with PHP, C#, .NET Core, React, and Python
+      alternative_group: null
+  - name: .NET
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Experience developing with PHP, C#, .NET Core, React, and Python
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: required
+      evidence: Experience developing with PHP, C#, .NET Core, React, and Python
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience designing and implementing ETL pipelines and data integration solutions
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of Git, CI/CD pipelines, and containerized environments such as Docker and Kubernetes
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong understanding of Git, CI/CD pipelines, and containerized environments such as Docker and Kubernetes
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: containerized environments such as Docker and Kubernetes
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: containerized environments such as Docker and Kubernetes
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: best practices for cloud-based data handling, Terraform, infrastructure-as-code, and secure system architecture
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with technologies such as Kafka, Spark, or Flink
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with technologies such as Kafka, Spark, or Flink
+      alternative_group: alt1
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Familiarity with technologies such as Kafka, Spark, or Flink
+      alternative_group: alt1
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Knowledge of data governance, monitoring, and observability best practices
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Knowledge of data governance, monitoring, and observability best practices
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 7+ years of experience in software engineering, data engineering, or related fields, including recent experience supporting cloud data migration initiatives
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Information Systems, or equivalent experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8383582'
+  url: https://builtin.com/job/senior-data-engineer/8383582
+  scraped_date: '2026-12-05'
+  raw_file: 8383582_IDEXX_Intermediate_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:31:27+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8e8b98c5ab842dacbce09a333f068e5d9cce0a849178775200e8cdfa52015b79
+  extracted_at: '2026-12-05T12:17:35Z'
+  attempts: 1

@@ -1,0 +1,186 @@
+company:
+  name: Genentech
+  focus: biotechnology company developing medicines through AI-driven drug discovery
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Data Engineer to build and run the data pipelines behind FoxHog and LitlFox, our platform for large-molecule (antibody) design. The platform
+  - '- Build and maintain data pipelines that bring experimental, partner, and structural data into the platform as curated, versioned datasets for scientists and'
+  - '- Help build the data layer that lets our AI agents work with campaign data and 3D structures.'
+  - '- 3+ years of data engineering experience, with a BS in Computer Science or a related field'
+  family: data_delivery
+  support_activity: null
+  primary_output: curated, versioned datasets and pipelines for antibody design platform
+  consumer: drug discovery scientists and AI/ML models
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain data pipelines that bring experimental, partner, and structural data into the platform as curated, versioned datasets for scientists and'
+  - tag: modeling_and_metrics
+    evidence: '- Experience with data modeling and schema design.'
+  - tag: quality_and_reliability
+    evidence: '- Build and operate monitoring, failure-handling, and data-quality checks.'
+  - tag: ai_ml_data
+    evidence: our models.
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience building pipelines on a cloud platform, preferably AWS (for example S3, Athena, Glue), with modern formats such as Parquet or Iceberg.'
+  duties:
+  - action: build
+    object: data pipelines for experimental and partner data
+    evidence: '- Build and maintain data pipelines that bring experimental, partner, and structural data into the platform as curated, versioned datasets for scientists and'
+  - action: link
+    object: molecular designs to wet-lab outcomes
+    evidence: '- Link molecular designs to their wet-lab outcomes, so scientists can register their designs, track how they are performing, and correlate across experimental'
+  - action: integrate
+    object: developability and assay data
+    evidence: '- Bring developability and assay data into the platform, including complex formats such as bispecific and trispecific antibodies.'
+  - action: build
+    object: data layer for AI agents and structures
+    evidence: '- Help build the data layer that lets our AI agents work with campaign data and 3D structures.'
+  - action: operate
+    object: monitoring and data-quality checks
+    evidence: '- Build and operate monitoring, failure-handling, and data-quality checks.'
+  - action: publish
+    object: curated data to shared data platform
+    evidence: '- Publish curated data to the shared data platform, in partnership with other Genentech / Roche data teams.'
+  - action: define
+    object: datasets and metadata with scientists
+    evidence: '- Work with scientists to define datasets and metadata in line with FAIR principles.'
+  - action: write
+    object: clean, well-tested code
+    evidence: '- Write clean, well-tested code, and take an active part in design and code reviews.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and relational database experience, ideally PostgreSQL.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and relational database experience, ideally PostgreSQL.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python skills and solid testing practices.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with data modeling and schema design.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience building pipelines on a cloud platform, preferably AWS (for example S3, Athena, Glue), with modern formats such as Parquet or Iceberg.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience with AWS or other cloud services.'
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience building pipelines on a cloud platform, preferably AWS (for example S3, Athena, Glue), with modern formats such as Parquet or Iceberg.'
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience building pipelines on a cloud platform, preferably AWS (for example S3, Athena, Glue), with modern formats such as Parquet or Iceberg.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Experience building pipelines on a cloud platform, preferably AWS (for example S3, Athena, Glue), with modern formats such as Parquet or Iceberg.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Snowflake or a similar cloud data warehouse.'
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Oracle or other enterprise source systems.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience making data available to AI agents or applications through APIs.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience operating pipelines in production: monitoring, alerting, and data quality.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience operating pipelines in production: monitoring, alerting, and data quality.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Write clean, well-tested code, and take an active part in design and code reviews.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Work with scientists to define datasets and metadata in line with FAIR principles.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 3+ years of data engineering experience, with a BS in Computer Science or a related field'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- 3+ years of data engineering experience, with a BS in Computer Science or a related field'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12759172'
+  url: https://builtin.com/job/data-engineer/12759172
+  scraped_date: '2026-12-05'
+  raw_file: 12759172_Genentech_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T02:30:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  - South San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2bc33808c7f40d168b4d93e7cdf6714429448a85275f5f3b94bd812689bf6488
+  extracted_at: '2026-12-05T13:22:08Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

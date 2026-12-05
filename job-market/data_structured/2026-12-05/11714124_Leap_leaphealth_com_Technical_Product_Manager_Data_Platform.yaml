@@ -1,0 +1,142 @@
+company:
+  name: Leap (leaphealth.com)
+  focus: employer specialty pharmacy and specialty drug benefits management
+position:
+  title: Technical Product Manager, Data Platform
+  role_type: other
+  role_evidence:
+  - You’ll own the product direction and delivery of Leap’s data platform and integrations. A central part of your role will be bringing structure to how work
+  - Working closely with our data engineers, you’ll turn those priorities into well-scoped projects with clear milestones, dependencies, and acceptance criteria.
+  - architecture and implementation; you’ll help define the capabilities we need and sequence investments alongside immediate business commitments.
+  - Own the intake process for Data Engineering, giving teams a clear way to submit requests and visibility into how decisions are made.
+  family: null
+  support_activity: null
+  primary_output: Prioritized backlog, specs and requirements for the data platform and integrations
+  consumer: Data Engineering, Platform Engineering, Analytics, Implementation, Client Success
+  tags:
+  - tag: governance_and_security
+    evidence: Partner with Analytics on metric lineage and with Security on requirements for access controls, PHI handling, retention, and third-party data use.
+  - tag: ingestion_and_integration
+    evidence: Own product requirements for a reusable ingestion engine, including validation, normalization, error handling, and onboarding workflows.
+  - tag: quality_and_reliability
+    evidence: Establish expectations for freshness, completeness, and accuracy with data consumers, and work with engineering on monitoring, alerting, and escalation.
+  duties:
+  - action: own
+    object: Data Engineering intake and prioritization process
+    evidence: Own the intake process for Data Engineering, giving teams a clear way to submit requests and visibility into how decisions are made.
+  - action: maintain
+    object: prioritized backlog and roadmap
+    evidence: Maintain a single prioritized backlog and roadmap that balance client launches, business needs, platform improvements, and reliability.
+  - action: translate
+    object: prioritized needs into requirements and acceptance criteria
+    evidence: Translate prioritized needs into clear problem statements, requirements, dependencies, and measurable acceptance criteria.
+  - action: own
+    object: product requirements for reusable ingestion engine
+    evidence: Own product requirements for a reusable ingestion engine, including validation, normalization, error handling, and onboarding workflows.
+  - action: define
+    object: data provenance requirements
+    evidence: 'Define requirements for data provenance: where data comes from, how it is transformed, where it is used, and who is responsible for it.'
+  - action: establish
+    object: freshness, completeness and accuracy expectations
+    evidence: Establish expectations for freshness, completeness, and accuracy with data consumers, and work with engineering on monitoring, alerting, and escalation.
+  - action: scope
+    object: client and partner data integrations
+    evidence: Scope eligibility, claims, clinical, drug pricing, and operational data integrations, including formats, delivery methods, refresh cadences, and downstream
+  - action: coordinate
+    object: testing and launch with external technical teams
+    evidence: Work with external technical teams to resolve requirements, confirm dependencies, and coordinate testing and launch.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and enough fluency in Python, orchestration tools, and transformation frameworks to investigate issues and challenge technical assumptions.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong SQL skills and enough fluency in Python, orchestration tools, and transformation frameworks to investigate issues and challenge technical assumptions.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud data warehouses such as BigQuery or Snowflake, ingestion tools such as Fivetran, and workflows built with tools such as Airflow and dbt.
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Experience with cloud data warehouses such as BigQuery or Snowflake, ingestion tools such as Fivetran, and workflows built with tools such as Airflow and dbt.
+      alternative_group: alt1
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience with cloud data warehouses such as BigQuery or Snowflake, ingestion tools such as Fivetran, and workflows built with tools such as Airflow and dbt.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Experience with cloud data warehouses such as BigQuery or Snowflake, ingestion tools such as Fivetran, and workflows built with tools such as Airflow and dbt.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Experience with cloud data warehouses such as BigQuery or Snowflake, ingestion tools such as Fivetran, and workflows built with tools such as Airflow and dbt.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience delivering external file-based or API integrations with incomplete documentation, inconsistent data, and changing requirements.
+      alternative_group: null
+  - name: HL7 FHIR
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Familiarity with healthcare data standards such as X12, NCPDP, or HL7/FHIR.
+      alternative_group: null
+  - name: AI tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Practical experience using AI tools to accelerate analysis, technical investigation, documentation, or delivery, with sound judgment about validating outputs
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11714124'
+  url: https://builtin.com/job/technical-product-manager-data-platform/11714124
+  scraped_date: '2026-12-05'
+  raw_file: 11714124_Leap_leaphealth_com_Technical_Product_Manager_Data_Platform.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-10-16'
+  valid_through: '2026-11-15T05:39:30+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f5d0943e5a956ccdd3dd3bb63e44e875f4aeb8c35f2d611cb2d6f33ab9e24858
+  extracted_at: '2026-12-05T12:58:44Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,198 @@
+company:
+  name: Webbing
+  focus: Global data MVNO providing connectivity and IoT services for enterprises
+position:
+  title: DBA & Bulk Data Management Engineer
+  role_type: data_engineering
+  role_evidence:
+  - you will own every database that underpins this platform from the core BSS/OSS/NOC modules through to the PostgreSQL stores
+  - ensuring the mediation pipelines that bring network data into the other required system are reliable, complete, and governed
+  - hands-on database engineering (installation, tuning, backup/restore, high availability)
+  - Bulk data pipelines for large-scale imports, exports, migrations, and timed purges of subscriber CDRs and event records.
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable, governed PostgreSQL databases and bulk data pipelines for the telecom platform
+  consumer: BSS and Workflow engineering teams, network operations, compliance
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Cross-platform data integration layer between BSS mediation and network-element databases (HSS, OCS, PCRF, SMSC, PGW).
+  - tag: migration
+    evidence: 'Bulk data operations: large COPY/INSERT loads, logical replication for live migrations, and automated purge/archival pipelines'
+  - tag: operational_data_serving
+    evidence: Performance optimization roadmap covering index strategies, query tuning, table partitioning, and vacuuming schedules for high-throughput subscription and charging data.
+  - tag: quality_and_reliability
+    evidence: End-to-end backup, restoration, and disaster-recovery framework for all BSS and network-layer PostgreSQL clusters.
+  - tag: governance_and_security
+    evidence: 'Data access control framework: roles, privileges, row-level security, and audit logging across all database tiers.'
+  duties:
+  - action: own
+    object: all platform databases
+    evidence: you will own every database that underpins this platform from the core BSS/OSS/NOC modules
+  - action: build
+    object: backup and disaster-recovery framework
+    evidence: End-to-end backup, restoration, and disaster-recovery framework for all BSS and network-layer PostgreSQL clusters.
+  - action: optimize
+    object: database performance
+    evidence: Performance optimization roadmap covering index strategies, query tuning, table partitioning, and vacuuming schedules
+  - action: build
+    object: bulk data pipelines
+    evidence: Bulk data pipelines for large-scale imports, exports, migrations, and timed purges of subscriber CDRs and event records.
+  - action: design
+    object: retention and archival policies
+    evidence: Data handling, retention, and archival policies aligned with GDPR, operator SLAs, and internal compliance requirements.
+  - action: maintain
+    object: network-element database interfaces
+    evidence: maintaining interfaces to vendor-managed databases inside HSS, OCS, PCRF, and SMSC nodes
+  - action: build
+    object: monitoring dashboards
+    evidence: Database monitoring dashboards (Prometheus + Grafana exporters) with alerting for replication lag
+  - action: advise
+    object: schema reviews for engineering teams
+    evidence: Schema review and data-architecture advisory process for BSS and Workflow engineering teams.
+  - action: implement
+    object: database access controls
+    evidence: 'Data access control framework: roles, privileges, row-level security, and audit logging across all database tiers.'
+  skills:
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'Strong hands-on PostgreSQL administration: installation, configuration, replication (logical/streaming), upgrade, and vacuum tuning'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: 'Query performance analysis: EXPLAIN/ANALYZE, index design (B-Tree, partial, composite), and schema-level optimisation'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Scripting in Python or Bash for automation of backup jobs, health-check scripts, and bulk-load utilities
+      alternative_group: alt1
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Scripting in Python or Bash for automation of backup jobs, health-check scripts, and bulk-load utilities
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerized database deployments (Docker / Kubernetes)
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with containerized database deployments (Docker / Kubernetes)
+      alternative_group: alt2
+  - name: Prometheus
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Monitoring: setting up Prometheus postgres_exporter, building Grafana dashboards for database KPIs'
+      alternative_group: null
+  - name: Grafana
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 'Monitoring: setting up Prometheus postgres_exporter, building Grafana dashboards for database KPIs'
+      alternative_group: null
+  - name: PgBouncer
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'High-availability patterns: replication failover, connection pooling (PgBouncer / Pgpool), read-replica routing'
+      alternative_group: alt3
+  - name: Pgpool
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: 'High-availability patterns: replication failover, connection pooling (PgBouncer / Pgpool), read-replica routing'
+      alternative_group: alt3
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Data governance: designing and documenting retention, archival, masking, and access-control policies'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: ensuring the mediation pipelines that bring network data into the other required system are reliable, complete, and governed by clear data-handling policies
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Bulk data pipelines for large-scale imports, exports, migrations, and timed purges of subscriber CDRs and event records.
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Database monitoring dashboards (Prometheus + Grafana exporters) with alerting for replication lag, lock contention, query performance, and disk saturation.
+      alternative_group: null
+  - name: telecoms BSS/OSS platforms
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Experience with telecoms BSS/OSS platforms (billing, subscription management, or mediation systems)
+      alternative_group: null
+  - name: network-element databases
+    group: other
+    mentions:
+    - context: preferred
+      evidence: 'Familiarity with network-element databases: HSS (HLR), OCS, PCRF, SMSC, or PGW data models'
+      alternative_group: null
+  - name: mediation layer data formats
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Exposure to mediation layer data formats (ASN.1, IPDR, Diameter AVPs)
+      alternative_group: null
+  - name: BI or reporting extracts
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with BI or reporting extracts from operational BSS databases
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: You will be a senior individual contributor and the go-to expert for all database topics
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10022257'
+  url: https://builtin.com/job/dba-bulk-data-management-engineer/10022257
+  scraped_date: '2026-12-05'
+  raw_file: 10022257_Webbing_DBA_Bulk_Data_Management_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:21:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - NLD
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 30fec9958a069ad74f5f639d872087bd63d87d39532dd4aa180a197361bf389a
+  extracted_at: '2026-12-05T12:27:18Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

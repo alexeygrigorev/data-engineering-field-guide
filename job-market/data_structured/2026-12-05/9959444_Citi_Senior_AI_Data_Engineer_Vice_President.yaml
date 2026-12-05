@@ -1,0 +1,170 @@
+company:
+  name: Citi
+  focus: Global banking and financial services firm
+position:
+  title: Senior AI Data Engineer- Vice President
+  role_type: other
+  role_evidence:
+  - designing, developing, and deploying AI agents capable of understanding goals, planning actions, and executing tasks with minimal human intervention
+  - Design and implement intelligent agents, including their perception, reasoning, planning, and action execution modules
+  - Develop scalable and robust architectures for agentic systems
+  family: null
+  support_activity: null
+  primary_output: Production AI agent systems and architectures
+  consumer: cross-functional teams integrating agentic solutions into products
+  tags:
+  - tag: ai_ml_data
+    evidence: Integrate various machine learning models (e.g., LLMs, reinforcement learning, predictive models) to enhance agent capabilities
+  - tag: ai_assisted_coding
+    evidence: Utilize and contribute to agentic AI frameworks and development tools
+  duties:
+  - action: design
+    object: intelligent agent systems
+    evidence: Design and implement intelligent agents, including their perception, reasoning, planning, and action execution modules
+  - action: develop
+    object: agentic system architectures
+    evidence: Develop scalable and robust architectures for agentic systems, ensuring high performance, reliability, and security
+  - action: integrate
+    object: machine learning models
+    evidence: Integrate various machine learning models (e.g., LLMs, reinforcement learning, predictive models)
+  - action: automate
+    object: complex task workflows
+    evidence: Develop agents that can automate complex tasks, optimize workflows, and solve real-world problems
+  - action: design
+    object: agent evaluation metrics
+    evidence: Design and implement metrics and evaluation strategies for agent performance
+  - action: document
+    object: agent designs and procedures
+    evidence: Create comprehensive technical documentation for agent designs, implementations, and operational procedures
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python, SQL; Java is a plus.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong proficiency in Python, SQL; Java is a plus.
+      alternative_group: null
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Strong proficiency in Python, SQL; Java is a plus.
+      alternative_group: null
+  - name: TensorFlow
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with machine learning frameworks (e.g., TensorFlow, PyTorch)
+      alternative_group: alt1
+  - name: PyTorch
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with machine learning frameworks (e.g., TensorFlow, PyTorch)
+      alternative_group: alt1
+  - name: Pandas
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: relevant libraries (e.g., Scikit-Learn, NumPy, Pandas)
+      alternative_group: null
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Familiarity with specific agent frameworks (e.g., LangChain, AutoGen, CrewAI, RAG)
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience in designing and implementing APIs for AI services.
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: version control (Git), CI/CD pipelines, testing, and code reviews
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: version control (Git), CI/CD pipelines, testing, and code reviews
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms (AWS, Azure, GCP)
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms (AWS, Azure, GCP)
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with cloud platforms (AWS, Azure, GCP)
+      alternative_group: alt2
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: containerization technologies (Docker, Kubernetes)
+      alternative_group: alt3
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: containerization technologies (Docker, Kubernetes)
+      alternative_group: alt3
+  seniority:
+    level: senior
+    evidence: The Senior AI Data Engineer (Applications Development Technology Lead Analyst - C13) is a senior-level position
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 6+ years of professional experience in software development with a focus on AI, machine learning, or agent-based systems.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in computer science, artificial intelligence, robotics, or a related quantitative field, or equivalent experience
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9959444'
+  url: https://builtin.com/job/senior-ai-data-engineer-vice-president/9959444
+  scraped_date: '2026-12-05'
+  raw_file: 9959444_Citi_Senior_AI_Data_Engineer_Vice_President.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:11:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5daf08b59bc0904910122d37587d8cfb51ced811639c59e48407bcb07815dd5e
+  extracted_at: '2026-12-05T12:25:24Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

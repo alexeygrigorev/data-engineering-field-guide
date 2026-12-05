@@ -1,0 +1,137 @@
+company:
+  name: Blueland
+  focus: Sells plastic-free, tablet-based household cleaning products
+position:
+  title: Analytics Engineer Contractor
+  role_type: data_engineering_support
+  role_evidence:
+  - This is an individual contributor role (no direct reports, no team management) reporting to the team's Senior Analytics Engineer. The role keeps recurring data
+  - operations running and maintains existing Looker/LookML infrastructure while the Director is on leave.
+  family: null
+  support_activity: reliability_and_infrastructure
+  primary_output: Running dashboards, reports and recurring data operations during a leave
+  consumer: Business stakeholders, board, and external partners
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Build, update, and maintain dashboards and reporting in Looker (LookML development across new and existing explores/dashboards).'
+  - tag: quality_and_reliability
+    evidence: '- Handle day-to-day Data QA/UAT with our managed service data vendor.'
+  - tag: governance_and_security
+    evidence: '- Help clean up and maintain the LookML/GitHub codebase.'
+  duties:
+  - action: build and maintain
+    object: Looker dashboards and explores
+    evidence: '- Build, update, and maintain dashboards and reporting in Looker (LookML development across new and existing explores/dashboards).'
+  - action: maintain
+    object: LookML/GitHub codebase
+    evidence: '- Help clean up and maintain the LookML/GitHub codebase.'
+  - action: manage
+    object: sales pacing methodology and refreshes
+    evidence: '- Manage our sales pacing methodology, ensuring recurring manual inputs and refreshes stay current across channels.'
+  - action: perform
+    object: data QA/UAT with vendor
+    evidence: '- Handle day-to-day Data QA/UAT with our managed service data vendor.'
+  - action: support
+    object: board data requests and partner reporting
+    evidence: '- Provide support for board data requests and recurring reporting sends to external partners.'
+  - action: monitor
+    object: external vendor workflow health
+    evidence: '- Manage external vendor bi-weekly agenda and monitor workflow health.'
+  - action: deliver
+    object: ad hoc analyses and forecasting
+    evidence: '- Support the Sr. Analytics Engineer with ad hoc analyses and forecasting work.'
+  skills:
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and comfort working in Snowflake/Looker.'
+      alternative_group: null
+  - name: LookML
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Hands-on LookML and Looker development experience (explores, views, derived tables).'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and comfort working in Snowflake/Looker.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and comfort working in Snowflake/Looker.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Comfort working in Git/GitHub for version control.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of Python and Hex (or a similar notebook tool).'
+      alternative_group: null
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Working knowledge of Python and Hex (or a similar notebook tool).'
+      alternative_group: null
+  - name: Notion
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Notion and AI tools, such as Claude.'
+      alternative_group: null
+  - name: Claude
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with Notion and AI tools, such as Claude.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- 5+ years in analytics, ideally within DTC, eCommerce, or CPG.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor’s or Master’s in Statistics, Economics, Computer Science, or a related field.'
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '11584346'
+  url: https://builtin.com/job/analytics-engineer-contractor/11584346
+  scraped_date: '2026-12-05'
+  raw_file: 11584346_Blueland_Analytics_Engineer_Contractor.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-08'
+  valid_through: '2026-11-07T22:36:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b05ea788c76fb809628dac2fd386d6ff1626861a75e76c2b1fa5c81277e6a75a
+  extracted_at: '2026-12-05T12:56:41Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,218 @@
+company:
+  name: Qube Research & Technologies
+  focus: Global quantitative and systematic investment manager across liquid asset classes
+position:
+  title: Data Engineer - BDA
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking a Data Engineer to help build and maintain the BDA data platform. You will work directly with business stakeholders, translating open-ended
+  - Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+  - Integrate internal and external data sources, validating data quality and reliability.
+  - Share ownership of the team’s systems, documenting design decisions, assumptions and limitations.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: BDA data platform with pipelines, datasets, BI views and AI-enabled data access
+  consumer: business stakeholders and internal BDA applications and analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Integrate internal and external data sources, validating data quality and reliability.
+  - tag: warehousing_and_lakehouse
+    evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+  - tag: quality_and_reliability
+    evidence: Integrate internal and external data sources, validating data quality and reliability.
+  - tag: governance_and_security
+    evidence: AI-friendly data architectures, including machine-readable data contracts, catalogues and metadata.
+  - tag: ai_ml_data
+    evidence: Contribute to LLM-powered projects, including document extraction, natural-language data access and automated data quality.
+  - tag: ai_assisted_coding
+    evidence: Use agentic coding tools in day-to-day development and design data and systems that AI agents can use safely.
+  - tag: modeling_and_metrics
+    evidence: 'questions into reliable datasets, analyses and tools. The role is expected to involve the following activities:'
+  duties:
+  - action: build and operate
+    object: AWS data pipelines and datasets
+    evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+  - action: define
+    object: infrastructure as code and CI/CD delivery
+    evidence: Define infrastructure as code and deliver changes through CI/CD.
+  - action: integrate
+    object: internal and external data sources
+    evidence: Integrate internal and external data sources, validating data quality and reliability.
+  - action: validate
+    object: data quality and reliability
+    evidence: Integrate internal and external data sources, validating data quality and reliability.
+  - action: build
+    object: reporting and BI views
+    evidence: Build reporting and BI views and communicate findings to non-technical stakeholders.
+  - action: design
+    object: AI-agent-usable data and systems
+    evidence: Use agentic coding tools in day-to-day development and design data and systems that AI agents can use safely.
+  - action: contribute to
+    object: LLM-powered projects
+    evidence: Contribute to LLM-powered projects, including document extraction, natural-language data access and automated data quality.
+  - action: document
+    object: design decisions and system ownership
+    evidence: Share ownership of the team’s systems, documenting design decisions, assumptions and limitations.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with the ability to write clean, structured and tested code.
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python and SQL skills, with the ability to write clean, structured and tested code.
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with AWS, including IAM.
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+      alternative_group: null
+  - name: AWS Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+      alternative_group: null
+  - name: AWS Step Functions
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+      alternative_group: null
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+      alternative_group: null
+  - name: Athena
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: Design, build and operate data pipelines and datasets on AWS using services including S3, Lambda, Step Functions, Glue and Athena.
+      alternative_group: null
+  - name: IAM
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: Strong hands-on experience with AWS, including IAM.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define infrastructure as code and deliver changes through CI/CD.
+      alternative_group: null
+  - name: Infrastructure as Code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure as code and agentic coding tools, including reviewing and verifying their output.
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Terraform.
+      alternative_group: null
+  - name: Dash
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Dash, FastAPI or similar frameworks for dashboards, reporting and data applications.
+      alternative_group: alt1
+  - name: FastAPI
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Dash, FastAPI or similar frameworks for dashboards, reporting and data applications.
+      alternative_group: alt1
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: LLMs, including agents, tool use, retrieval or MCP.
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Spark or PySpark.
+      alternative_group: alt2
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Spark or PySpark.
+      alternative_group: alt2
+  - name: Agentic Coding Tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience with infrastructure as code and agentic coding tools, including reviewing and verifying their output.
+      alternative_group: null
+  - name: Machine Learning
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Applying machine learning or statistical methods to business problems.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Integrate internal and external data sources, validating data quality and reliability.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: At least three years’ experience building and operating production data pipelines and datasets.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: A degree in Computer Science, Engineering, Mathematics, Statistics or another relevant technical discipline.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11983843'
+  url: https://builtin.com/job/data-engineer-bda/11983843
+  scraped_date: '2026-12-05'
+  raw_file: 11983843_Qube_Research_Technologies_Data_Engineer_BDA.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-30'
+  valid_through: '2026-11-29T11:33:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 37bac049033714345998d9dccfc0e0d21c32a445f00e812fc8ac3292e3ea05c1
+  extracted_at: '2026-12-05T13:03:43Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

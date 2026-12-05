@@ -1,0 +1,203 @@
+company:
+  name: v4c.ai
+  focus: Databricks consulting and delivery partner
+position:
+  title: Lead Data Engineer, Databricks (Remote, US)
+  role_type: data_engineering
+  role_evidence:
+  - As a Lead Data Engineer, you will lead the build of production Lakehouse pipelines on customer engagements, working directly with customers and often
+  - Lead Data Engineers are the technical backbone of V4C delivery. You lead the engineering workstream on an engagement — translating an architecture into working
+  - '- Lead engineering on customer engagements, from design through production handover'
+  - '- Build and optimize batch and streaming pipelines using PySpark, SQL, and Delta Lake on Databricks'
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Production lakehouse pipelines delivered on customer engagements
+  consumer: Customers and their downstream data users
+  tags:
+  - tag: client_implementation
+    evidence: '- Lead engineering on customer engagements, from design through production handover'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Implement Medallion architecture across cloud ecosystems and set the layer conventions the team follows'
+  - tag: streaming
+    evidence: '- Build and optimize batch and streaming pipelines using PySpark, SQL, and Delta Lake on Databricks'
+  - tag: ingestion_and_integration
+    evidence: pipelines, setting the patterns the team follows, and owning the quality of what ships. You will work across batch and streaming, on messy enterprise source
+  - tag: quality_and_reliability
+    evidence: '- Implement data quality and validation as code, including Lakeflow expectations and automated testing in CI'
+  - tag: migration
+    evidence: '- Experience migrating a legacy ETL estate to a modern cloud platform'
+  - tag: ai_ml_data
+    evidence: About V4C.ai
+  duties:
+  - action: lead
+    object: customer engagement engineering workstream
+    evidence: '- Lead engineering on customer engagements, from design through production handover'
+  - action: build
+    object: batch and streaming pipelines
+    evidence: '- Build and optimize batch and streaming pipelines using PySpark, SQL, and Delta Lake on Databricks'
+  - action: implement
+    object: medallion architecture conventions
+    evidence: '- Implement Medallion architecture across cloud ecosystems and set the layer conventions the team follows'
+  - action: optimize
+    object: Spark jobs, SQL and compute cost
+    evidence: '- Own performance and cost: benchmark Spark jobs, tune SQL, right-size compute, and explain the trade-offs to the customer'
+  - action: implement
+    object: data quality and validation as code
+    evidence: '- Implement data quality and validation as code, including Lakeflow expectations and automated testing in CI'
+  - action: mentor
+    object: mid-level and junior engineers
+    evidence: '- Mentor mid-level and junior engineers through code review, pairing, and design feedback'
+  - action: partner
+    object: with Data Architect on design decisions
+    evidence: '- Partner with the Data Architect on design decisions, and escalate when implementation reveals the design will not hold'
+  skills:
+  - name: PySpark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Build and optimize batch and streaming pipelines using PySpark, SQL, and Delta Lake on Databricks'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python, SQL, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python, SQL, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python, SQL, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Strong proficiency in Python, SQL, Apache Spark, and Delta Lake'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Build and optimize batch and streaming pipelines using PySpark, SQL, and Delta Lake on Databricks'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS, Azure, or GCP and its data services'
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS, Azure, or GCP and its data services'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with AWS, Azure, or GCP and its data services'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Experience with data modeling, Git, and CI/CD for data workloads'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Experience with data modeling, Git, and CI/CD for data workloads'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data modeling, Git, and CI/CD for data workloads'
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Unity Catalog, Lakeflow, or Databricks Asset Bundles'
+      alternative_group: null
+  - name: Lakeflow
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Unity Catalog, Lakeflow, or Databricks Asset Bundles'
+      alternative_group: null
+  - name: Databricks Asset Bundles
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Hands-on experience with Unity Catalog, Lakeflow, or Databricks Asset Bundles'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Experience with dbt, Airflow, or equivalent orchestration and transformation tooling'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience with dbt, Airflow, or equivalent orchestration and transformation tooling'
+      alternative_group: alt2
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: '- Experience migrating a legacy ETL estate to a modern cloud platform'
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: Lead Data Engineer, Databricks (Remote, US)
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 7+ years of data engineering plus experience leading projects or teams'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12223324'
+  url: https://builtin.com/job/lead-data-engineer-databricks-remote-us/12223324
+  scraped_date: '2026-12-05'
+  raw_file: 12223324_v4c_ai_Lead_Data_Engineer_Databricks_Remote_US.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T18:17:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: d0f17c86b6dc1f91ede8e21b96504636561c6e59339cf3705c3b4b146ce263e1
+  extracted_at: '2026-12-05T13:10:06Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

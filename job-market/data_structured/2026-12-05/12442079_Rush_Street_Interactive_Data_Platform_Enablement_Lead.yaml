@@ -1,0 +1,198 @@
+company:
+  name: Rush Street Interactive
+  focus: online iGaming and sports betting entertainment
+position:
+  title: Data Platform Enablement Lead
+  role_type: data_engineering_support
+  role_evidence:
+  - This is a hands-on, senior individual contributor role focused on keeping the analytics platform healthy
+  - Provide runbook-driven DataOps coverage during US hours (working-hours support) - triaging incidents, restarting failed jobs
+  - Triage user requests towards the appropriate Engineering team when required
+  - Monitor platform-level observability and cost governance for Snowflake
+  family: null
+  support_activity: mixed
+  primary_output: A healthy, well-governed, well-documented analytics platform for internal teams
+  consumer: engineering, analytics, data science and business teams
+  tags:
+  - tag: governance_and_security
+    evidence: Manage day-to-day administration across the stack — Snowflake (RBAC, provisioning, license management)
+  - tag: quality_and_reliability
+    evidence: triaging incidents, restarting failed jobs, and resolving known issues
+  - tag: self_service_platform
+    evidence: Build and maintain onboarding and documentation so teams can find answers without filing a ticket
+  - tag: ai_assisted_coding
+    evidence: Demonstrated use of AI-assisted workflows for data analytics, preferred.
+  duties:
+  - action: maintain
+    object: onboarding and documentation
+    evidence: Build and maintain onboarding and documentation so teams can find answers without filing a ticket
+  - action: triage
+    object: user requests to engineering
+    evidence: Triage user requests towards the appropriate Engineering team when required
+  - action: report
+    object: platform enablement and health metrics
+    evidence: Track and report enablement metrics, tool adoption, platform health, and access request volume
+  - action: administer
+    object: Snowflake and BI tool access and permissions
+    evidence: Manage day-to-day administration across the stack — Snowflake (RBAC, provisioning, license management) and Sigma/Looker (user management, content governance,
+  - action: maintain
+    object: access matrix and approval process
+    evidence: Maintain a documented access matrix and support a clear approval process for who gets access to what
+  - action: monitor
+    object: Snowflake observability and cost governance
+    evidence: Monitor platform-level observability and cost governance for Snowflake — usage tracking, compute attribution
+  - action: provide
+    object: working-hours DataOps incident coverage
+    evidence: Provide runbook-driven DataOps coverage during US hours (working-hours support) - triaging incidents, restarting failed jobs
+  - action: maintain
+    object: DataOps runbook library
+    evidence: Maintain and expand the DataOps runbook library so coverage is systematic and repeatable
+  - action: track
+    object: vendor license utilization
+    evidence: Track license utilization across Snowflake, Sigma, Looker, StatSig, Fullstory, Cowork, and Optimove
+  - action: support
+    object: AI workflow governance and rollout
+    evidence: Support the governance and rollout of AI-assisted workflows — including Snowflake Cortex agents and Cowork
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: required
+      evidence: Direct experience administering Snowflake including RBAC design, access provisioning, cost monitoring
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: required
+      evidence: BI tool administration experience with Sigma, Looker, or equivalent
+      alternative_group: alt1
+  - name: Sigma
+    group: analytics_and_bi
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: required
+      evidence: BI tool administration experience with Sigma, Looker, or equivalent
+      alternative_group: alt1
+  - name: Cowork
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with Cowork, StatSig, Fullstory, or Optimove administration, preferred.
+      alternative_group: alt2
+  - name: StatSig
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with Cowork, StatSig, Fullstory, or Optimove administration, preferred.
+      alternative_group: alt2
+  - name: Fullstory
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with Cowork, StatSig, Fullstory, or Optimove administration, preferred.
+      alternative_group: alt2
+  - name: Optimove
+    group: other
+    mentions:
+    - context: team_stack
+      evidence: RSI's data platform runs on Snowflake, dbt, Sigma, Looker, Cowork, StatSig, Fullstory, and Optimove
+      alternative_group: null
+    - context: preferred
+      evidence: Familiarity with Cowork, StatSig, Fullstory, or Optimove administration, preferred.
+      alternative_group: alt2
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: including Snowflake Cortex agents and Cowork
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Monitor platform-level observability and cost governance for Snowflake
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: ensuring access controls, documentation, and usage standards are in place
+      alternative_group: null
+  - name: AI-assisted workflows
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Demonstrated use of AI-assisted workflows for data analytics, preferred.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: This is a hands-on, senior individual contributor role
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 8+ years of relevant experience across data platforms, analytics, or enablement
+  - min_years: 3
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: at least 3 years in platform operations, DataOps, analytics
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s degree in Data Science or related field, or equivalent relevant work experience.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12442079'
+  url: https://builtin.com/job/data-platform-enablement-lead/12442079
+  scraped_date: '2026-12-05'
+  raw_file: 12442079_Rush_Street_Interactive_Data_Platform_Enablement_Lead.yaml
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  date_posted: '2026-11-24'
+  valid_through: '2026-12-24T14:32:05+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3dd2be045c94ec6bd89b3e44a48ba113907b32f2acf30b3a82d366ab0697e032
+  extracted_at: '2026-12-05T13:16:50Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

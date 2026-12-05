@@ -1,0 +1,154 @@
+company:
+  name: Canonical
+  focus: Open-source software company publishing Ubuntu and enterprise data automation solutions
+position:
+  title: Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch
+  role_type: data_engineering
+  role_evidence:
+  - The OpenSearch team is responsible for the automation of OpenSearch operations.
+  - This role is focused on the creation and automation of features of data platforms, not analysing the data in them.
+  - Write high-quality, idiomatic Python code to create new features
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Automated, fault-tolerant OpenSearch/Elasticsearch platform features and operations tooling
+  consumer: Internal Canonical teams and enterprise customers deploying data solutions
+  tags:
+  - tag: operational_data_serving
+    evidence: This includes ensuring fault-tolerant replication, TLS, installation, and much more
+  - tag: self_service_platform
+    evidence: building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise
+  - tag: quality_and_reliability
+    evidence: Debug issues and interact with upstream communities publicly
+  duties:
+  - action: build
+    object: automation features for OpenSearch operations
+    evidence: The OpenSearch team is responsible for the automation of OpenSearch operations.
+  - action: write
+    object: Python features
+    evidence: Write high-quality, idiomatic Python code to create new features
+  - action: ensure
+    object: fault-tolerant replication, TLS and installation
+    evidence: This includes ensuring fault-tolerant replication, TLS, installation, and much more
+  - action: debug
+    object: issues with upstream communities
+    evidence: Debug issues and interact with upstream communities publicly
+  - action: advise
+    object: other Canonical teams on the data system
+    evidence: but also provides domain-specific expertise on the actual data system to other teams within Canonical
+  - action: collaborate
+    object: with an internationally distributed team
+    evidence: Collaborate proactively with an internationally distributed team
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proven hands-on experience in software development using Python
+      alternative_group: null
+  - name: OpenSearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing search and analytics engines like Elasticsearch, Logstash, KIbana, and OpenSearch
+      alternative_group: alt1
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing search and analytics engines like Elasticsearch, Logstash, KIbana, and OpenSearch
+      alternative_group: alt1
+  - name: Logstash
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing search and analytics engines like Elasticsearch, Logstash, KIbana, and OpenSearch
+      alternative_group: alt1
+  - name: Kibana
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience operating and managing search and analytics engines like Elasticsearch, Logstash, KIbana, and OpenSearch
+      alternative_group: alt1
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with Linux systems administration, package management, and operations
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with operating Kubernetes clusters and a belief that it can be used for serious persistent data services
+      alternative_group: null
+  - name: OpenStack
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with the public cloud or a private cloud solution like OpenStack
+      alternative_group: null
+  - name: Distributed Systems
+    group: other
+    mentions:
+    - context: required
+      evidence: Proven hands-on experience in distributed systems development
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor’s or equivalent in Computer Science, STEM, or a similar degree
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '3544008'
+  url: https://builtin.com/job/software-engineer-data-infrastructure-opensearchelasticsearch/3544008
+  scraped_date: '2026-12-05'
+  raw_file: 3544008_Canonical_Software_Engineer_Data_Infrastructure_OpenSearch_ElasticSearch.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 9924627ac85ccfaf4c7f1983f752e9dc0aa0fee5cff74976192795e284c80004
+  extracted_at: '2026-12-05T12:13:08Z'
+  attempts: 1

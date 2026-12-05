@@ -1,0 +1,176 @@
+company:
+  name: AND Digital
+  focus: Consultancy helping organisations adopt technology and close the tech skills gap
+position:
+  title: Data Architect (Snowflake)
+  role_type: data_engineering
+  role_evidence:
+  - We are seeking an experienced Data Architect with deep expertise in Snowflake to define, design and govern our enterprise data architecture. The role will lead
+  - The successful candidate will translate business requirements into robust data architecture, establish architectural standards and best practices, and guide
+  - engineering teams in building modern cloud data platforms. They will play a key role in shaping our data strategy, improving data quality and accessibility, and
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Enterprise data architecture and standards for a governed Snowflake platform
+  consumer: Engineering teams, analytics, data science and AI teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: distributed SQL and lakehouse technologies—based on business and technical requirements. Experienced in designing and developing semantic data models using
+  - tag: warehousing_and_lakehouse
+    evidence: '- Snowflake Platform Architect: Design and govern scalable, secure and cost-effective Snowflake architectures, covering data ingestion, transformation,'
+  - tag: ingestion_and_integration
+    evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+  - tag: streaming
+    evidence: '- Event Streaming: Hands-on experience designing and operating Kafka, Kinesis or equivalent platforms, including partitioning, ordering, event contracts, schema'
+  - tag: governance_and_security
+    evidence: '- Risk, Security & Resilience: Design secure, well-governed cloud data architectures that support sensitive data handling, operational resilience, traceable'
+  - tag: ai_ml_data
+    evidence: the development of scalable, secure, cost-effective and high-performing data solutions that enable business intelligence, advanced analytics, data science and
+  - tag: ai_assisted_coding
+    evidence: '- AI-Assisted Engineering: Practical experimentation with AI-assisted architecture and engineering tools, understanding their benefits and limitations across'
+  duties:
+  - action: define
+    object: data strategy and architecture standards
+    evidence: '- Data Architecture & Strategy: Define and evolve data strategy, architecture principles, standards and target-state roadmaps, balancing scalability,'
+  - action: design
+    object: Snowflake platform architectures
+    evidence: '- Snowflake Platform Architect: Design and govern scalable, secure and cost-effective Snowflake architectures, covering data ingestion, transformation,'
+  - action: govern
+    object: enterprise data architecture
+    evidence: We are seeking an experienced Data Architect with deep expertise in Snowflake to define, design and govern our enterprise data architecture. The role will lead
+  - action: guide
+    object: engineering teams building cloud data platforms
+    evidence: engineering teams in building modern cloud data platforms. They will play a key role in shaping our data strategy, improving data quality and accessibility, and
+  - action: architect
+    object: operational and analytical data pipelines
+    evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+  - action: design
+    object: semantic data models
+    evidence: distributed SQL and lakehouse technologies—based on business and technical requirements. Experienced in designing and developing semantic data models using
+  - action: establish
+    object: guardrails, automation and architecture decision records
+    evidence: establishing lightweight guardrails, automation and architecture decision records.
+  - action: design
+    object: secure and resilient cloud data architectures
+    evidence: '- Risk, Security & Resilience: Design secure, well-governed cloud data architectures that support sensitive data handling, operational resilience, traceable'
+  - action: experiment
+    object: AI-assisted architecture and engineering tools
+    evidence: '- AI-Assisted Engineering: Practical experimentation with AI-assisted architecture and engineering tools, understanding their benefits and limitations across'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: We are seeking an experienced Data Architect with deep expertise in Snowflake to define, design and govern our enterprise data architecture. The role will lead
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: tools such as dbt, ensuring consistent business definitions, reusable data structures, and reliable data for reporting and analytics.
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience working with DBT & Dagster'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- Experience working with DBT & Dagster'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Event Streaming: Hands-on experience designing and operating Kafka, Kinesis or equivalent platforms, including partitioning, ordering, event contracts, schema'
+      alternative_group: alt1
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Event Streaming: Hands-on experience designing and operating Kafka, Kinesis or equivalent platforms, including partitioning, ordering, event contracts, schema'
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+      alternative_group: alt2
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Data Modelling & Storage: Strong data modelling skills and the ability to select appropriate data stores—including relational, NoSQL, graph, time-series,'
+      alternative_group: null
+  - name: AI-assisted engineering tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- AI-Assisted Engineering: Practical experimentation with AI-assisted architecture and engineering tools, understanding their benefits and limitations across'
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Legacy modernisation experience involving Oracle, Sybase, ISAM storage and SFTP/file-based integration, including migration, coexistence, reconciliation, CDC'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- End-to-End Data Flows: Architect operational and analytical data pipelines across APIs, streaming, CDC, batch and ETL/ELT, embedding data quality, lineage,'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12244840'
+  url: https://builtin.com/job/data-architect-snowflake/12244840
+  scraped_date: '2026-12-05'
+  raw_file: 12244840_AND_Digital_Data_Architect_Snowflake.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-13'
+  valid_through: '2026-12-13T19:39:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Bristol, England, GBR
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 70b6f26b99efff31a4f21d364741e21acfa6beb98fa94c5caa547e471f540eb0
+  extracted_at: '2026-12-05T13:10:51Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

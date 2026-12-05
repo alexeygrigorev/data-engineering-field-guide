@@ -1,0 +1,239 @@
+company:
+  name: Photon
+  focus: null
+position:
+  title: Data Engineer - Dallas, TX
+  role_type: data_engineering
+  role_evidence:
+  - you will design the RAG (Retrieval-Augmented Generation) architectures and data pipelines that ensure our agents have the right context at the right time
+  - Design and implement scalable ETL/ELT pipelines that process both structured (SQL, logs) and unstructured (PDFs, emails, docs) data specifically for LLM consumption
+  family: data_delivery
+  support_activity: null
+  primary_output: RAG data pipelines and vector search infrastructure feeding autonomous agents
+  consumer: AI engineers and autonomous agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and implement scalable ETL/ELT pipelines that process both structured (SQL, logs) and unstructured (PDFs, emails, docs) data
+  - tag: ai_ml_data
+    evidence: process both structured (SQL, logs) and unstructured (PDFs, emails, docs) data specifically for LLM consumption
+  - tag: streaming
+    evidence: Build low-latency data streams (using Kafka or Flink) to provide agents with "fresh" data
+  - tag: quality_and_reliability
+    evidence: Develop automated "Data Cleaning" workflows to remove noise, PII (Personally Identifiable Information), and toxicity
+  - tag: modeling_and_metrics
+    evidence: Enrich raw data with advanced metadata tagging to help agents filter and prioritize information
+  duties:
+  - action: design and implement
+    object: ETL/ELT pipelines for LLM-ready data
+    evidence: Design and implement scalable ETL/ELT pipelines that process both structured (SQL, logs) and unstructured (PDFs, emails, docs) data
+  - action: architect and optimize
+    object: vector databases for similarity search
+    evidence: Architect and optimize Vector Databases (e.g., Pinecone, Weaviate, Milvus, or Qdrant)
+  - action: optimize
+    object: chunking and embedding strategies
+    evidence: Collaborate with AI Engineers to optimize data chunking strategies and embedding models
+  - action: develop
+    object: automated data cleaning workflows
+    evidence: Develop automated "Data Cleaning" workflows to remove noise, PII (Personally Identifiable Information), and toxicity
+  - action: enrich
+    object: raw data with metadata tags
+    evidence: Enrich raw data with advanced metadata tagging to help agents filter and prioritize information
+  - action: build
+    object: low-latency streaming pipelines
+    evidence: Build low-latency data streams (using Kafka or Flink) to provide agents with "fresh" data
+  - action: construct
+    object: gold datasets and versioned data snapshots
+    evidence: Construct "Gold Datasets" and versioned data snapshots to help the team benchmark agent performance
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Deep expertise in Python (Pandas, Pydantic, FastAPI) for data manipulation and API integration
+      alternative_group: null
+  - name: Pandas
+    group: other
+    mentions:
+    - context: required
+      evidence: Deep expertise in Python (Pandas, Pydantic, FastAPI) for data manipulation and API integration
+      alternative_group: null
+  - name: Pydantic
+    group: other
+    mentions:
+    - context: required
+      evidence: Deep expertise in Python (Pandas, Pydantic, FastAPI) for data manipulation and API integration
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: required
+      evidence: Deep expertise in Python (Pandas, Pydantic, FastAPI) for data manipulation and API integration
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design and implement scalable ETL/ELT pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design and implement scalable ETL/ELT pipelines
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: mentioned
+      evidence: Strong experience with modern data stack tools (e.g., dbt, Airflow, Dagster, Snowflake, or Databricks)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: Strong experience with modern data stack tools (e.g., dbt, Airflow, Dagster, Snowflake, or Databricks)
+      alternative_group: alt1
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: Strong experience with modern data stack tools (e.g., dbt, Airflow, Dagster, Snowflake, or Databricks)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Strong experience with modern data stack tools (e.g., dbt, Airflow, Dagster, Snowflake, or Databricks)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Strong experience with modern data stack tools (e.g., dbt, Airflow, Dagster, Snowflake, or Databricks)
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Build low-latency data streams (using Kafka or Flink)
+      alternative_group: alt2
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Build low-latency data streams (using Kafka or Flink)
+      alternative_group: alt2
+  - name: Pinecone
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Architect and optimize Vector Databases (e.g., Pinecone, Weaviate, Milvus, or Qdrant)
+      alternative_group: alt3
+  - name: Weaviate
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Architect and optimize Vector Databases (e.g., Pinecone, Weaviate, Milvus, or Qdrant)
+      alternative_group: alt3
+  - name: Milvus
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Architect and optimize Vector Databases (e.g., Pinecone, Weaviate, Milvus, or Qdrant)
+      alternative_group: alt3
+  - name: Qdrant
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: Architect and optimize Vector Databases (e.g., Pinecone, Weaviate, Milvus, or Qdrant)
+      alternative_group: alt3
+  - name: Elasticsearch
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: combining semantic search with traditional keyword search like Elasticsearch/BM25
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in managing data workloads on AWS, Azure, or GCP
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in managing data workloads on AWS, Azure, or GCP
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Proficiency in managing data workloads on AWS, Azure, or GCP
+      alternative_group: alt4
+  - name: LlamaIndex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with LlamaIndex or LangChain for data ingestion
+      alternative_group: alt5
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Experience with LlamaIndex or LangChain for data ingestion
+      alternative_group: alt5
+  - name: Neo4j
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Knowledge of Graph Databases (e.g., Neo4j)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 4+ years in Data Engineering, with at least 1 year focusing on data for LLMs or AI/ML applications
+  - min_years: 1
+    max_years: null
+    scope: specific_skill
+    subject: data for LLMs or AI/ML applications
+    requirement: required
+    evidence: at least 1 year focusing on data for LLMs or AI/ML applications
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '9913701'
+  url: https://builtin.com/job/data-engineer-dallas-tx/9913701
+  scraped_date: '2026-12-05'
+  raw_file: 9913701_Photon_Data_Engineer_Dallas_TX.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:12:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  - Dallas, Texas, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 6cf19ecd7d3744383d2f9cee8aa9fddd11ea10ccddce0ab273d8bb396e043347
+  extracted_at: '2026-12-05T12:24:47Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

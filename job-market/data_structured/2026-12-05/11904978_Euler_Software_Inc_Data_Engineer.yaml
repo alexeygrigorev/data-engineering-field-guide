@@ -1,0 +1,144 @@
+company:
+  name: Euler Software Inc.
+  focus: AI-native partner relationship management (PRM) software
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As our Data Engineer, you will own the health of EULER’s data end to end — how it is captured, how it is validated, how it is protected, and how it is
+  - '- Real experience owning production data pipelines end to end.'
+  - '- Analytics enablement. Build the datasets and documentation behind our reporting, so teams and customers get numbers they can act on.'
+  - '- Data modelling and structure. Design the canonical models and taxonomies that make data consistent across customers.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Trusted, well-modeled company datasets and data practices
+  consumer: Business teams and customers relying on reported numbers
+  tags:
+  - tag: quality_and_reliability
+    evidence: '- Data quality and integrity. Build the validation and reconciliation that let us stand behind every number we report.'
+  - tag: modeling_and_metrics
+    evidence: '- Data modelling and structure. Design the canonical models and taxonomies that make data consistent across customers.'
+  - tag: governance_and_security
+    evidence: '- Privacy and compliance. Own our data protection and anonymization practices, and keep our commitments to customers clear, documented and defensible.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Analytics enablement. Build the datasets and documentation behind our reporting, so teams and customers get numbers they can act on.'
+  duties:
+  - action: define
+    object: data instrumentation
+    evidence: '- Data capture. Define what we instrument and why, and work with engineering and product to get it recorded well the first time.'
+  - action: build
+    object: validation and reconciliation checks
+    evidence: '- Data quality and integrity. Build the validation and reconciliation that let us stand behind every number we report.'
+  - action: own
+    object: data protection and anonymization practices
+    evidence: '- Privacy and compliance. Own our data protection and anonymization practices, and keep our commitments to customers clear, documented and defensible.'
+  - action: design
+    object: canonical models and taxonomies
+    evidence: '- Data modelling and structure. Design the canonical models and taxonomies that make data consistent across customers.'
+  - action: build
+    object: reporting datasets and documentation
+    evidence: '- Analytics enablement. Build the datasets and documentation behind our reporting, so teams and customers get numbers they can act on.'
+  - action: own
+    object: production data pipelines
+    evidence: '- Real experience owning production data pipelines end to end.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL — window functions, careful aggregation, and the instinct to check a distribution before trusting a mean.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Analytics engineering practice (dbt or equivalent) with tests as a first-class artifact.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Postgres, Parquet, or DuckDB.'
+      alternative_group: alt1
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Postgres, Parquet, or DuckDB.'
+      alternative_group: alt1
+  - name: DuckDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Postgres, Parquet, or DuckDB.'
+      alternative_group: alt1
+  - name: Cloudflare Workers
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloudflare Workers and Hyperdrive.'
+      alternative_group: null
+  - name: Hyperdrive
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Cloudflare Workers and Hyperdrive.'
+      alternative_group: null
+  - name: Bubble
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience with Bubble or similar low-code platforms, and their constraints.'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Data privacy in practice — anonymization and pseudonymization, GDPR/LGPD applied to real datasets.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Real experience owning production data pipelines end to end.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11904978'
+  url: https://builtin.com/job/data-engineer/11904978
+  scraped_date: '2026-12-05'
+  raw_file: 11904978_Euler_Software_Inc_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-27'
+  valid_through: '2026-11-26T09:11:03+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - CAN
+  - IND
+  - AUS
+  - IRL
+  - USA
+  - GBR
+  - Singapore, Singapore, SGP
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3d1ff7ccaa68a09fe5118267c0e0416635c44f65fb79ecae534f5b65815cf7d3
+  extracted_at: '2026-12-05T13:02:00Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

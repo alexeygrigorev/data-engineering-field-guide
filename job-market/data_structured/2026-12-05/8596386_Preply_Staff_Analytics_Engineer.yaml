@@ -1,0 +1,156 @@
+company:
+  name: Preply
+  focus: Language learning marketplace connecting tutors and learners
+position:
+  title: Staff Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Lead the design and evolution of core analytical data models across key business domains
+  - Build and optimize robust ETL/ELT pipelines that handle multi-terabyte data volumes with high reliability and performance
+  - Own and evolve our BI and semantic layer (Looker / LookML)
+  family: data_delivery
+  support_activity: null
+  primary_output: Company-wide analytical data models, pipelines, and semantic layer
+  consumer: Data scientists, product managers, engineers, business teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Lead the design and evolution of core analytical data models across key business domains
+  - tag: warehousing_and_lakehouse
+    evidence: Build and optimize robust ETL/ELT pipelines that handle multi-terabyte data volumes
+  - tag: self_service_platform
+    evidence: enabling intuitive, performant, and truly self-service analytics
+  - tag: quality_and_reliability
+    evidence: Drive initiatives focused on data quality, reliability, and governance
+  - tag: ai_ml_data
+    evidence: provide valuable data products for Experimentation, Engineering and Applied AI teams
+  duties:
+  - action: lead
+    object: core analytical data models
+    evidence: Lead the design and evolution of core analytical data models across key business domains
+  - action: define
+    object: analytics engineering standards
+    evidence: Define and champion analytics engineering standards (modeling patterns, naming conventions, testing strategies, documentation)
+  - action: build
+    object: ETL/ELT pipelines
+    evidence: Build and optimize robust ETL/ELT pipelines that handle multi-terabyte data volumes with high reliability and performance.
+  - action: own
+    object: BI and semantic layer
+    evidence: Own and evolve our BI and semantic layer (Looker / LookML)
+  - action: drive
+    object: data quality and governance initiatives
+    evidence: Drive initiatives focused on data quality, reliability, and governance
+  - action: deliver
+    object: data products for AI teams
+    evidence: provide valuable data products for Experimentation, Engineering and Applied AI teams
+  - action: mentor
+    object: analytics engineers
+    evidence: Act as a technical leader and mentor within the Analytics Engineering discipline
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level proficiency in SQL, with experience using Python in data workflows.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level proficiency in SQL, with experience using Python in data workflows.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Advanced hands-on experience with dbt, Looker, Airflow, or similar tools.
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Advanced hands-on experience with dbt, Looker, Airflow, or similar tools.
+      alternative_group: alt1
+    - context: team_stack
+      evidence: Own and evolve our BI and semantic layer (Looker / LookML)
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Advanced hands-on experience with dbt, Looker, Airflow, or similar tools.
+      alternative_group: alt1
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and optimize robust ETL/ELT pipelines
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Build and optimize robust ETL/ELT pipelines
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Deep understanding of data modeling best practices, analytics architecture, and self-service BI platforms.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Drive initiatives focused on data quality, reliability, and governance
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Drive initiatives focused on data quality, reliability, and governance
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Strong experience working with AWS or Google Cloud data ecosystems.
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Strong experience working with AWS or Google Cloud data ecosystems.
+      alternative_group: alt2
+  seniority:
+    level: staff
+    evidence: Staff Analytics Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '8596386'
+  url: https://builtin.com/job/staff-analytics-engineer/8596386
+  scraped_date: '2026-12-05'
+  raw_file: 8596386_Preply_Staff_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-08-24'
+  valid_through: '2026-09-23T00:12:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 2f27e81d88898dad9ad75066332563271ca525224251e0a11005c97595e06565
+  extracted_at: '2026-12-05T12:18:36Z'
+  attempts: 1

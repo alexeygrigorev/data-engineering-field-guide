@@ -1,0 +1,200 @@
+company:
+  name: Arine
+  focus: Healthcare technology for medication management and personalized care plans
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - drive the design, development, and optimization of scalable data ingestion pipelines within the Arine platform
+  - building reusable, configurable tools for handling data needs for the entire company
+  - Act as the team architect by leading system design reviews
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Reusable, scalable data ingestion pipelines and toolsets for company data
+  consumer: Cross-functional engineering teams and the Arine platform
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Architecting and implementing scalable data ingestion pipelines, including incremental ingestion strategies for large-scale healthcare datasets
+  - tag: modeling_and_metrics
+    evidence: Designing and maintaining data transformation pipelines using dbt, including utilizing core concepts like macros, incremental models and dbt tests
+  - tag: quality_and_reliability
+    evidence: Building monitoring and alerting systems for data ingestion processes and pipeline health
+  - tag: self_service_platform
+    evidence: Developing reusable, configuration-driven, containerized pipeline components and toolsets that diverse engineering profiles can use and maintain
+  - tag: ai_assisted_coding
+    evidence: Champion AI-assisted development across the team - establishing norms, workflows, and expectations for using AI coding tools (e.g., Claude Code, Cursor, Copilot)
+  - tag: ai_ml_data
+    evidence: We combine cutting edge data science, machine learning, AI, and deep clinical expertise
+  duties:
+  - action: architect
+    object: scalable ingestion pipelines
+    evidence: Architecting and implementing scalable data ingestion pipelines, including incremental ingestion strategies for large-scale healthcare datasets
+  - action: build
+    object: config-driven containerized pipeline toolsets
+    evidence: Developing reusable, configuration-driven, containerized pipeline components and toolsets that diverse engineering profiles can use and maintain
+  - action: maintain
+    object: dbt transformation pipelines
+    evidence: Designing and maintaining data transformation pipelines using dbt, including utilizing core concepts like macros, incremental models and dbt tests
+  - action: build
+    object: monitoring and alerting for pipelines
+    evidence: Building monitoring and alerting systems for data ingestion processes and pipeline health
+  - action: meet
+    object: cross-functional data requirements via ETL
+    evidence: Work collaboratively with cross-functional teams to ensure their data requirements are met through ETL components
+  - action: refactor
+    object: existing ingestion processes
+    evidence: including refactoring existing ingestion processes to improve scalability and operational efficiency
+  - action: lead
+    object: system design reviews and peer reviews
+    evidence: Act as the team architect by leading system design reviews, offering recommendations, conducting comprehensive peer reviews
+  - action: mentor
+    object: junior engineers
+    evidence: Provide technical guidance, mentorship to junior engineers, and promote best practices and coding standards
+  - action: champion
+    object: AI-assisted development workflows
+    evidence: Champion AI-assisted development across the team - establishing norms, workflows, and expectations for using AI coding tools (e.g., Claude Code, Cursor, Copilot)
+  - action: automate
+    object: repetitive engineering work with LLMs
+    evidence: Identify opportunities to automate repetitive engineering work using LLMs and AI tooling, including pipeline scaffolding, boilerplate generation, data transformation logic, and documentation
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Leveraging expert-level proficiency in Python and AWS
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Extensive background designing scalable data architectures in AWS environments
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: A track record of building automated, production-grade ETL processes using Python and DBT SQL
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: A track record of building automated, production-grade ETL processes using Python and DBT SQL
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong understanding of ETL/ELT frameworks and distributed data processing
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong understanding of ETL/ELT frameworks and distributed data processing
+      alternative_group: null
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: strong capability implementing incremental processing and change data capture (CDC) methodologies
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: via both file-based and API integrations
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on familiarity with containerization (Docker, Kubernetes)
+      alternative_group: null
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on familiarity with containerization (Docker, Kubernetes)
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: such as automating data quality checks, generating pipeline logic, or surfacing anomalies
+      alternative_group: null
+  - name: HL7
+    group: other
+    mentions:
+    - context: required
+      evidence: including healthcare standards such as HL7, 834, 837, and NCPDP
+      alternative_group: null
+  - name: NCPDP
+    group: other
+    mentions:
+    - context: required
+      evidence: including healthcare standards such as HL7, 834, 837, and NCPDP
+      alternative_group: null
+  - name: HIPAA
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Familiarity with healthcare data and regulatory environments (HIPAA) as a plus
+      alternative_group: null
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience or strong interest in integrating LLMs into engineering workflows beyond development assistance
+      alternative_group: null
+  - name: AI coding tools
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Demonstrated hands-on experience building software with AI coding tools
+      alternative_group: null
+  - name: test-driven development
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Applying software engineering best practices including test-driven development and modular design
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 10+ years working in data engineering, with a focus on large-scale data ingestion and infrastructure
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '8121238'
+  url: https://builtin.com/job/staff-data-engineer/8121238
+  scraped_date: '2026-12-05'
+  raw_file: 8121238_Arine_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-06-11'
+  valid_through: '2026-07-11T00:02:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8df90fb316b6abfb3afd98f1f6ef0912d29b7805e4a3b2af561528af0eb26c97
+  extracted_at: '2026-12-05T12:17:21Z'
+  attempts: 1

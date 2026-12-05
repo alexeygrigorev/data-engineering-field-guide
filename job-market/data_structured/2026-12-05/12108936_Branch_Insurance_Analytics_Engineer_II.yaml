@@ -1,0 +1,141 @@
+company:
+  name: Branch Insurance
+  focus: Home and auto insurance delivered through a bundled, automated digital platform
+position:
+  title: Analytics Engineer II
+  role_type: data_engineering
+  role_evidence:
+  - models, tables and self-service tools that our Accounting, Actuarial and Claims teams rely on, working in SQL and dbt on BigQuery.
+  - tickets, and you'll take yours from the question through to production data. As you grow in the role, you'll own a data domain and the stakeholder relationships
+  - Build views, tables, data models, data dictionaries and self-service tools in SQL and dbt, with support from peers and senior members of the Data Office.
+  family: data_delivery
+  support_activity: null
+  primary_output: Data models, tables and self-service tools for internal teams
+  consumer: Accounting, Actuarial and Claims teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build views, tables, data models, data dictionaries and self-service tools in SQL and dbt, with support from peers and senior members of the Data Office.
+  - tag: warehousing_and_lakehouse
+    evidence: models, tables and self-service tools that our Accounting, Actuarial and Claims teams rely on, working in SQL and dbt on BigQuery.
+  - tag: quality_and_reliability
+    evidence: Monitor data quality proactively, prevent unwanted changes and defects, and fix them promptly when they occur.
+  - tag: self_service_platform
+    evidence: Collaborate with leaders to implement, refine and document processes and best practices that improve quality and the functionality of our self-service tools.
+  - tag: ai_assisted_coding
+    evidence: AI is built into how the team works. Claude Code drafts pull requests inside our dbt project, and the team reviews, corrects and improves what it produces.
+  duties:
+  - action: build
+    object: data models and tables
+    evidence: Build views, tables, data models, data dictionaries and self-service tools in SQL and dbt, with support from peers and senior members of the Data Office.
+  - action: monitor
+    object: data quality
+    evidence: Monitor data quality proactively, prevent unwanted changes and defects, and fix them promptly when they occur.
+  - action: deliver
+    object: stakeholder tickets to production
+    evidence: Work tickets from Accounting, Actuarial and Claims stakeholders from the request through to production.
+  - action: review
+    object: AI-generated code
+    evidence: Review AI-generated code carefully, catch its mistakes, and help the team's AI tools improve over time.
+  - action: document
+    object: processes and best practices
+    evidence: Collaborate with leaders to implement, refine and document processes and best practices that improve quality and the functionality of our self-service tools.
+  - action: own
+    object: a data domain
+    evidence: tickets, and you'll take yours from the question through to production data. As you grow in the role, you'll own a data domain and the stakeholder relationships
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong, hands-on SQL is required. You have built the models and transformations yourself, not only the dashboards on top of them.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with dbt is a strong plus.
+      alternative_group: null
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: team_stack
+      evidence: models, tables and self-service tools that our Accounting, Actuarial and Claims teams rely on, working in SQL and dbt on BigQuery.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python is a strong plus. JavaScript or another programming language is also valued.
+      alternative_group: null
+  - name: JavaScript
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Experience with Python is a strong plus. JavaScript or another programming language is also valued.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: 3+ years of relevant experience in data or reporting development, including data modeling and data quality monitoring.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 3+ years of relevant experience in data or reporting development, including data modeling and data quality monitoring.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with process automation, automated reporting and business intelligence.
+      alternative_group: null
+  - name: Claude Code
+    group: ai_and_ml
+    mentions:
+    - context: team_stack
+      evidence: AI is built into how the team works. Claude Code drafts pull requests inside our dbt project, and the team reviews, corrects and improves what it produces.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 3+ years of relevant experience in data or reporting development, including data modeling and data quality monitoring.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12108936'
+  url: https://builtin.com/job/analytics-engineer-ii/12108936
+  scraped_date: '2026-12-05'
+  raw_file: 12108936_Branch_Insurance_Analytics_Engineer_II.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T18:40:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 614ae4e2907f9c5bc3d52d73aa18d8d7529c7c4482d35787ef47bc26345d3dbc
+  extracted_at: '2026-12-05T12:47:33Z'
+  attempts: 2
+  normalization_notes:
+  - seniority mid not supported by its excerpt or the title; reset to unknown
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

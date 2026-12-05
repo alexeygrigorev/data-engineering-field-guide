@@ -1,0 +1,119 @@
+company:
+  name: Ro (Ro.co)
+  focus: vertically integrated telehealth, diagnostics, pharmacy and logistics healthcare platform
+position:
+  title: Analytics Engineer, Conversational Analytics
+  role_type: data_engineering
+  role_evidence:
+  - Build foundational data models, semantic models, documentation, and context that power conversational analytics
+  - building data models/semantic models, documentation, context, and evaluations to strengthen our LLMs’ ability to consistently achieve the correct answers
+  family: data_delivery
+  support_activity: null
+  primary_output: Semantic models and documentation powering LLM-based conversational analytics
+  consumer: non-data stakeholders and business teams self-serving data
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Build foundational data models, semantic models, documentation, and context that power conversational analytics
+  - tag: ai_ml_data
+    evidence: documentation, context, and evaluations to strengthen our LLMs’ ability to consistently achieve the correct answers
+  - tag: self_service_platform
+    evidence: building out tooling that allows stakeholders to self-service via Conversational Analytics
+  - tag: governance_and_security
+    evidence: standardized semantic models that shape the way the company thinks about our business
+  duties:
+  - action: build
+    object: foundational and semantic data models
+    evidence: Build foundational data models, semantic models, documentation, and context that power conversational analytics across a variety of data domains
+  - action: develop
+    object: AI evaluations for conversational analytics
+    evidence: Develop and maintain AI evaluations for conversational analytics, tracking accuracy programmatically and building stakeholder feedback loops
+  - action: teach
+    object: stakeholders on LLM best practices
+    evidence: Teach and guide stakeholders on best practices for using LLMs for their own data needs, and distill what works into reusable training materials
+  - action: standardize
+    object: semantic frameworks across the company
+    evidence: Approach opaque, unstructured problems by developing core analytic frameworks and standardized semantic models
+  - action: collaborate
+    object: with stakeholders on data solutions
+    evidence: Communicate and collaborate with different stakeholders to identify opportunities and build solutions that standardize our data approach to common problems
+  - action: embed
+    object: with a stakeholder team to learn analyst work
+    evidence: For the first 2-3 months, embed with a stakeholder team to dive into day-to-day analyst work
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level SQL skills
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: with a portion of that time focused on data modeling in DBT
+      alternative_group: null
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience using BI tools (ours are Hex and Looker) to effectively convey information
+      alternative_group: alt1
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Experience using BI tools (ours are Hex and Looker) to effectively convey information
+      alternative_group: alt1
+  - name: LLMs
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Hands-on experience using LLMs for coding and analytics, going beyond asking simple questions and building data products through LLM workflows
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: a portion of that time focused on data modeling in DBT
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: quantitative analysis with data modeling in dbt
+    requirement: required
+    evidence: 4+ years of full-time working experience in quantitative analysis roles, with a portion of that time focused on data modeling in DBT
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11215095'
+  url: https://builtin.com/job/analytics-engineer-conversational-analytics/11215095
+  scraped_date: '2026-12-05'
+  raw_file: 11215095_Ro_Ro_co_Analytics_Engineer_Conversational_Analytics.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-09-16'
+  valid_through: '2026-10-16T20:06:49+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f064c35ae33eae8dff599319de6207549677e986fa7bd0db1082e8e7319a3de0
+  extracted_at: '2026-12-05T12:46:48Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

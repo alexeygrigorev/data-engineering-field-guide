@@ -1,0 +1,175 @@
+company:
+  name: Rightmove
+  focus: UK property marketplace and property portal
+position:
+  title: Senior Data Engineer II (Data Platform)
+  role_type: data_engineering
+  role_evidence:
+  - Own the architecture, design and build of shared platform capabilities for data ingestion, transformation, orchestration, and processing across batch and real-time workloads.
+  - Lead the design and evolution of Rightmove's data platform, making key architectural decisions that support long-term scalability, reliability, and performance
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Shared data platform capabilities for ingestion, transformation, orchestration and processing
+  consumer: analytics engineers, data scientists, ML engineers, product teams
+  tags:
+  - tag: self_service_platform
+    evidence: Own the architecture, design and build of shared platform capabilities for data ingestion, transformation, orchestration, and processing across batch and real-time workloads.
+  - tag: ingestion_and_integration
+    evidence: Own the integration strategy across tools such as dbt, Spark and Beam
+  - tag: quality_and_reliability
+    evidence: Lead the implementation and adoption of data quality, observability, security, testing and deployment including creating and sharing standards
+  - tag: ai_ml_data
+    evidence: working on platform capabilities that support analytics, machine learning, AI initiatives, and data-driven decision-making at scale
+  - tag: ai_assisted_coding
+    evidence: drive forward the transition to AI-Assisted Data Engineering and should have solid experience in this area
+  - tag: modeling_and_metrics
+    evidence: Deep understanding of data storage and modelling principles, including dimensional modelling, lakehouse patterns
+  - tag: governance_and_security
+    evidence: applies data security and GDPR principles in platform-level architectural decisions
+  - tag: streaming
+    evidence: processing across batch and real-time workloads
+  duties:
+  - action: lead
+    object: data platform design and architecture
+    evidence: Lead the design and evolution of Rightmove's data platform, making key architectural decisions
+  - action: build
+    object: shared platform capabilities
+    evidence: Own the architecture, design and build of shared platform capabilities for data ingestion, transformation, orchestration, and processing
+  - action: own
+    object: integration strategy across tools
+    evidence: Own the integration strategy across tools such as dbt, Spark and Beam
+  - action: establish
+    object: data quality and observability standards
+    evidence: Lead the implementation and adoption of data quality, observability, security, testing and deployment including creating and sharing standards
+  - action: partner
+    object: analytics and product teams
+    evidence: Partner closely with Analytics Engineers, Data Scientists, ML Engineers, and product teams
+  - action: evaluate
+    object: new technologies and AI workflows
+    evidence: Evaluate and introduce new technologies, helping the business adopt modern approaches to data engineering and AI-powered workflows, agents and automations
+  - action: contribute
+    object: data platform roadmap
+    evidence: Contribute to the data platform roadmap, identifying opportunities for improvement and influencing future investment decisions.
+  - action: mentor
+    object: engineers at all levels
+    evidence: Take ownership of growing the team’s technical capability through mentoring, structured feedback, and leading by example
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: A strong Python and SQL engineer with experience using dbt, Spark and Terraform
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: A strong Python and SQL engineer with experience using dbt, Spark and Terraform
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: A strong Python and SQL engineer with experience using dbt, Spark and Terraform
+      alternative_group: null
+    - context: team_stack
+      evidence: Own the integration strategy across tools such as dbt, Spark and Beam
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: A strong Python and SQL engineer with experience using dbt, Spark and Terraform
+      alternative_group: null
+    - context: team_stack
+      evidence: Own the integration strategy across tools such as dbt, Spark and Beam
+      alternative_group: null
+  - name: Beam
+    group: processing_and_streaming
+    mentions:
+    - context: team_stack
+      evidence: Own the integration strategy across tools such as dbt, Spark and Beam
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: A strong Python and SQL engineer with experience using dbt, Spark and Terraform
+      alternative_group: null
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Strong experience working with GCP (or a comparable cloud platform), Infrastructure as Code, and CI/CD practices.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong experience working with GCP (or a comparable cloud platform), Infrastructure as Code, and CI/CD practices.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: including dimensional modelling, lakehouse patterns, and the governance and operational setup of tools like dbt
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: the governance and operational setup of tools like dbt, and applies data security and GDPR principles
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Lead the implementation and adoption of data quality, observability, security, testing and deployment
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Lead the implementation and adoption of data quality, observability, security, testing and deployment
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: including data ingestion, processing, storage, and transformation.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer II (Data Platform)
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10625920'
+  url: https://builtin.com/job/senior-data-engineer-ii-data-platforms/10625920
+  scraped_date: '2026-12-05'
+  raw_file: 10625920_Rightmove_Senior_Data_Engineer_II_Data_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-11'
+  valid_through: '2026-09-10T18:38:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: eb5cab6d4f56f352368400c82ba119fcca3b61b522589ddfecc8fcf9717bb5d5
+  extracted_at: '2026-12-05T12:36:19Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

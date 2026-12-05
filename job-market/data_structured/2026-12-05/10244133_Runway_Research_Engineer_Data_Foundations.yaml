@@ -1,0 +1,103 @@
+company:
+  name: Runway
+  focus: Builds generative AI world models and simulation technology
+position:
+  title: Research Engineer, Data Foundations
+  role_type: data_engineering
+  role_evidence:
+  - Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
+  - Design multimodal, multitask datasets that teach world models new capabilities
+  - You will design datasets, run modeling experiments, and build the infrastructure to generate and curate data at scale
+  family: data_delivery
+  support_activity: null
+  primary_output: Multimodal training datasets and pipelines for world model training
+  consumer: ML research and model training teams
+  tags:
+  - tag: ai_ml_data
+    evidence: Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
+  - tag: ingestion_and_integration
+    evidence: deciding what data to collect, generate, or curate
+  - tag: quality_and_reliability
+    evidence: Define evaluations and benchmarks that measure whether our models are actually improving
+  duties:
+  - action: design
+    object: multimodal multitask training datasets
+    evidence: Design multimodal, multitask datasets that teach world models new capabilities
+  - action: build
+    object: synthetic data generation and filtering pipelines
+    evidence: Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
+  - action: run
+    object: data composition training experiments
+    evidence: Run controlled training experiments to understand how data composition drives model performance
+  - action: define
+    object: model evaluations and benchmarks
+    evidence: Define evaluations and benchmarks that measure whether our models are actually improving
+  - action: translate
+    object: product needs into data strategies
+    evidence: Partner with product and creative teams to translate target behaviors and capabilities into concrete data strategies
+  skills:
+  - name: PyTorch
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency with at least one ML framework (e.g. PyTorch, JAX)
+      alternative_group: alt1
+  - name: JAX
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Proficiency with at least one ML framework (e.g. PyTorch, JAX)
+      alternative_group: alt1
+  - name: Ray
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: distributed compute tools (e.g. Ray, Kubernetes)
+      alternative_group: alt2
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: distributed compute tools (e.g. Ray, Kubernetes)
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 4+ years of experience in machine learning, bonus points for data-centric approaches
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10244133'
+  url: https://builtin.com/job/research-engineer-data-foundations/10244133
+  scraped_date: '2026-12-05'
+  raw_file: 10244133_Runway_Research_Engineer_Data_Foundations.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-08-12'
+  valid_through: '2026-09-11T00:13:47+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ac773b20f9201740ac9a7706616607d766f9e3fd484191e2e2256e16688a8c49
+  extracted_at: '2026-12-05T12:29:43Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

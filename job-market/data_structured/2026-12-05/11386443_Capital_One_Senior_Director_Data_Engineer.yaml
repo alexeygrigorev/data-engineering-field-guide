@@ -1,0 +1,251 @@
+company:
+  name: Capital One
+  focus: Bank providing identity analytics, ML systems, and security products
+position:
+  title: Senior Director, Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Director, Data Engineer at Capital One, you will lead high-performing engineering teams working to define the future of data platforms and banking
+  - Senior Directors are technical people leaders who drive data engineering strategy, guide complex architectural decisions and translate business goals into
+  - '- Lead and grow a 50+ person organization across Data Engineering, ML, Generative AI, and Security Products, including managers and senior individual'
+  - '- Design, build, and maintain robust ML infrastructure and pipelines supporting end-to-end workflows: feature extraction, training, testing, guardrails,'
+  family: mixed
+  support_activity: null
+  primary_output: Identity analytics, access decisioning, and AI/ML security data platforms
+  consumer: CISO, C-suite, security and ML teams, auditors and regulators
+  tags:
+  - tag: streaming
+    evidence: '- Architect low-latency, event-driven systems for real-time identity decisioning and threat detection based on streaming telemetry, behavioral signals, and'
+  - tag: ai_ml_data
+    evidence: '- Design, build, and maintain robust ML infrastructure and pipelines supporting end-to-end workflows: feature extraction, training, testing, guardrails,'
+  - tag: governance_and_security
+    evidence: '- Operate an automated governance function with pipelines from enterprise and IGA platforms, operationalizing NIST controls with continuous control validation'
+  - tag: quality_and_reliability
+    evidence: '- Drive the evolution of MLOps practices through automated, metrics-backed deployment workflows, integration validation and testing systems, and scalable'
+  duties:
+  - action: own
+    object: identity analytics and AI/ML security platform strategy
+    evidence: '- Own the enterprise strategy and multi-year roadmap for identity analytics, access decisioning, and AI/ML security platforms - aligning AI/ML investment with'
+  - action: lead
+    object: 50+ person data engineering and ML organization
+    evidence: '- Lead and grow a 50+ person organization across Data Engineering, ML, Generative AI, and Security Products, including managers and senior individual'
+  - action: architect
+    object: real-time event-driven identity decisioning systems
+    evidence: '- Architect low-latency, event-driven systems for real-time identity decisioning and threat detection based on streaming telemetry, behavioral signals, and'
+  - action: build
+    object: ML infrastructure and end-to-end pipelines
+    evidence: '- Design, build, and maintain robust ML infrastructure and pipelines supporting end-to-end workflows: feature extraction, training, testing, guardrails,'
+  - action: drive
+    object: MLOps deployment and observability practices
+    evidence: '- Drive the evolution of MLOps practices through automated, metrics-backed deployment workflows, integration validation and testing systems, and scalable'
+  - action: apply
+    object: LLM and GenAI techniques in production
+    evidence: '- Apply state-of-the-art LLM and GenAI techniques in production for threat-intelligence summarization, automated incident triage, and adaptive access-policy'
+  - action: operate
+    object: automated governance pipelines and control validation
+    evidence: '- Operate an automated governance function with pipelines from enterprise and IGA platforms, operationalizing NIST controls with continuous control validation'
+  - action: review
+    object: architectures, model designs, and system trade-offs
+    evidence: '- Set technical direction hands-on. Review architectures, model designs, and system trade-offs. Stay close enough to the code and the data to make good calls'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 7 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 7 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- At least 7 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: '- 12+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java'
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+      alternative_group: alt2
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks'
+      alternative_group: alt2
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: alt2
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: Cassandra
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)'
+      alternative_group: alt2
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- 8+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)'
+      alternative_group: alt2
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- At least 4 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- 5+ years of experience in Data Governance, Data Governance Platforms, Data Standardization, and Data Modeling'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: '- 6+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)'
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: Senior Director, Data Engineer
+  experience:
+  - min_years: 9
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 9 years of experience in data engineering'
+  - min_years: 7
+    max_years: null
+    scope: leadership
+    subject: null
+    requirement: required
+    evidence: '- At least 7 years of people management experience'
+  - min_years: 7
+    max_years: null
+    scope: specific_skill
+    subject: Python, Java, or Scala
+    requirement: required
+    evidence: '- At least 7 years of experience programming with at least one of the following languages: Python, Java, or Scala'
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 5 years of experience driving technical delivery of roadmap features'
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- At least 6 years of experience designing and developing data pipelines'
+  - min_years: 4
+    max_years: null
+    scope: specific_skill
+    subject: data modeling
+    requirement: required
+    evidence: '- At least 4 years of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems'
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 8+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google'
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: preferred
+    evidence: '- 8+ years of experience designing, implementing, and operating real-time or streaming data pipelines'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Bachelor''s Degree in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering)'
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '11386443'
+  url: https://builtin.com/job/senior-director-data-engineer/11386443
+  scraped_date: '2026-12-05'
+  raw_file: 11386443_Capital_One_Senior_Director_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-26'
+  valid_through: '2026-10-26T18:27:08+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Plano, Texas, USA
+  - McLean, Virginia, USA
+  - Richmond, Virginia, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: a487403abc2faf018960169749aa5d99023a0bb5c007829b2aa37f65ce421fc0
+  extracted_at: '2026-12-05T12:53:56Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

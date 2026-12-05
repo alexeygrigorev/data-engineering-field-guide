@@ -1,0 +1,105 @@
+company:
+  name: DEFCON AI
+  focus: AI-driven insights for resilient optimization of complex systems
+position:
+  title: Senior Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Senior Data Platform Engineer
+  - '- Design and build the storage layer that preserves source disagreement and history rather than resolving them away at write time'
+  - '- Build the first release’s result and evidence store: saved per-person results linked to the originating record, prior results and human feedback retained'
+  - '- Define, with entity resolution and ML teammates, what the storage layer needs to receive and what it must serve downstream'
+  family: data_delivery
+  support_activity: null
+  primary_output: Durable, versioned storage layer preserving entity results, provenance, and history
+  consumer: Entity resolution and ML teammates, analysts using the platform
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- 6+ years in data engineering or data platform engineering, including production experience with versioned, temporal, or historized data models'
+  - tag: governance_and_security
+    evidence: '- Implement provenance and lineage across every node and edge against the platform’s evidence-record contract'
+  - tag: quality_and_reliability
+    evidence: '- Ensure every write is traceable to its origin and every decision is reproducible'
+  - tag: ai_ml_data
+    evidence: '- Define, with entity resolution and ML teammates, what the storage layer needs to receive and what it must serve downstream'
+  duties:
+  - action: design and build
+    object: storage layer preserving source disagreement and history
+    evidence: '- Design and build the storage layer that preserves source disagreement and history rather than resolving them away at write time'
+  - action: build
+    object: result and evidence store
+    evidence: '- Build the first release’s result and evidence store: saved per-person results linked to the originating record, prior results and human feedback retained'
+  - action: implement
+    object: provenance and lineage
+    evidence: '- Implement provenance and lineage across every node and edge against the platform’s evidence-record contract'
+  - action: store
+    object: versioned rule library and configuration
+    evidence: '- Store the versioned rule library and configuration, and record on every result the exact rule versions and ordered context supplied to any model-assisted step'
+  - action: carry forward
+    object: match confidence and uncertainty
+    evidence: '- Carry match confidence and other uncertainty forward through the platform rather than collapsing it into a single value'
+  - action: support
+    object: point-in-time queries on entity beliefs
+    evidence: '- Support point-in-time questions: what did we believe about this entity on this date, and on what evidence'
+  - action: define
+    object: storage layer contracts with ML teammates
+    evidence: '- Define, with entity resolution and ML teammates, what the storage layer needs to receive and what it must serve downstream'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience on PostgreSQL or comparable'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience on PostgreSQL or comparable'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong Python and SQL, with production experience on PostgreSQL or comparable'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Platform Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 6+ years in data engineering or data platform engineering, including production experience with versioned, temporal, or historized data models'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11463221'
+  url: https://builtin.com/job/senior-data-platform-engineer/11463221
+  scraped_date: '2026-12-05'
+  raw_file: 11463221_DEFCON_AI_Senior_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T15:00:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: b5f9a39d06342847801916399dd9ae0c11129346906111c2c895debc5e77e982
+  extracted_at: '2026-12-05T12:54:53Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

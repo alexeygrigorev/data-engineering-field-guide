@@ -1,0 +1,204 @@
+company:
+  name: Re:Build Manufacturing
+  focus: Advanced manufacturing platform revitalizing American industrial production across critical verticals
+position:
+  title: Sr. Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Sr. Data Engineer will focus on applying modern data technologies to operationalize and expand the enterprise Data Lake. This role centers on implementing
+  - '- Build and operate batch, streaming, and change data capture (CDC) pipelines from diverse sources (ERP, CRM, Accounting, knowledge repositories, and other'
+  - hybrid environments—on-prem and cloud—to automate data movement, validate data quality, and enable analytical teams to derive insights from trusted,
+  family: data_delivery
+  support_activity: null
+  primary_output: Enterprise data lake and warehouse pipelines with curated, governed datasets
+  consumer: analytics teams, BI, AI/RAG use cases
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and operate batch, streaming, and change data capture (CDC) pipelines from diverse sources (ERP, CRM, Accounting, knowledge repositories, and other'
+  - tag: streaming
+    evidence: '- Demonstrated expertise in designing and operating data pipelines (batch, streaming, CDC), including schema evolution, backfills, and performance tuning.'
+  - tag: modeling_and_metrics
+    evidence: '- Model curated data within the lake into data warehouse structures (e.g., star schemas, wide tables, semantic layers) optimized for business intelligence (BI),'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Model curated data within the lake into data warehouse structures (e.g., star schemas, wide tables, semantic layers) optimized for business intelligence (BI),'
+  - tag: quality_and_reliability
+    evidence: '- Establish robust data observability and quality checks to ensure reliability and consistency.'
+  - tag: governance_and_security
+    evidence: '- Apply governance, security, and compliance controls across the data lake and warehouse — including role-based access, encryption, auditing, and data retention'
+  - tag: ai_ml_data
+    evidence: '- Publish certified datasets and policy-aware retrieval assets (tables, document embeddings, vector indexes) to enable analytics, AI, and retrieval-augmented'
+  - tag: migration
+    evidence: '- Build and operate batch, streaming, and change data capture (CDC) pipelines from diverse sources (ERP, CRM, Accounting, knowledge repositories, and other'
+  duties:
+  - action: co-design
+    object: data interfaces and pipelines
+    evidence: '- Co-design data interfaces and pipelines in close collaboration with software engineers and technical leads, ensuring alignment with application domain models'
+  - action: build
+    object: batch, streaming, and CDC pipelines
+    evidence: '- Build and operate batch, streaming, and change data capture (CDC) pipelines from diverse sources (ERP, CRM, Accounting, knowledge repositories, and other'
+  - action: model
+    object: curated warehouse structures
+    evidence: '- Model curated data within the lake into data warehouse structures (e.g., star schemas, wide tables, semantic layers) optimized for business intelligence (BI),'
+  - action: publish
+    object: certified datasets and retrieval assets
+    evidence: '- Publish certified datasets and policy-aware retrieval assets (tables, document embeddings, vector indexes) to enable analytics, AI, and retrieval-augmented'
+  - action: establish
+    object: data observability and quality checks
+    evidence: '- Establish robust data observability and quality checks to ensure reliability and consistency.'
+  - action: apply
+    object: governance, security, and compliance controls
+    evidence: '- Apply governance, security, and compliance controls across the data lake and warehouse — including role-based access, encryption, auditing, and data retention'
+  - action: operate
+    object: platform orchestration and monitoring
+    evidence: '- Operate the platform reliably by orchestrating jobs, monitoring pipelines, and continuously tuning cost and performance.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on proficiency with Python and SQL, including experience with distributed processing frameworks (e.g., Apache Spark) and CI/CD for data workflows.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on proficiency with Python and SQL, including experience with distributed processing frameworks (e.g., Apache Spark) and CI/CD for data workflows.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on proficiency with Python and SQL, including experience with distributed processing frameworks (e.g., Apache Spark) and CI/CD for data workflows.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Hands-on proficiency with Python and SQL, including experience with distributed processing frameworks (e.g., Apache Spark) and CI/CD for data workflows.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design and implement ETL/ELT workflows and data modeling techniques (e.g., star schemas, wide tables, semantic models).'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design and implement ETL/ELT workflows and data modeling techniques (e.g., star schemas, wide tables, semantic models).'
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Demonstrated expertise in designing and operating data pipelines (batch, streaming, CDC), including schema evolution, backfills, and performance tuning.'
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Proven ability to design and implement ETL/ELT workflows and data modeling techniques (e.g., star schemas, wide tables, semantic models).'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Proficiency with cloud data platforms and services such as AWS, Databricks, and Snowflake, with a focus on scalability and reliability.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency with cloud data platforms and services such as AWS, Databricks, and Snowflake, with a focus on scalability and reliability.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Proficiency with cloud data platforms and services such as AWS, Databricks, and Snowflake, with a focus on scalability and reliability.'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with open table formats (e.g., Iceberg, Delta, Hudi) and business intelligence data modeling.'
+      alternative_group: alt2
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with open table formats (e.g., Iceberg, Delta, Hudi) and business intelligence data modeling.'
+      alternative_group: alt2
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with open table formats (e.g., Iceberg, Delta, Hudi) and business intelligence data modeling.'
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of data governance, lineage, and data quality frameworks to ensure reliability, accuracy, and compliance.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Understanding of data governance, lineage, and data quality frameworks to ensure reliability, accuracy, and compliance.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Understanding of data governance, lineage, and data quality frameworks to ensure reliability, accuracy, and compliance.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Familiarity with open table formats (e.g., Iceberg, Delta, Hudi) and business intelligence data modeling.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Sr. Data Engineer
+  experience:
+  - min_years: 5
+    max_years: 8
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5 - 8+ years of proven experience building production-grade data systems with a strong understanding of cloud-based data lake architectures and data'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor’s degree (BA/BS) in Computer Science, Data Science, Mathematics, Analytics, or a related quantitative field (or equivalent experience).'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11453999'
+  url: https://builtin.com/job/sr-data-engineer/11453999
+  scraped_date: '2026-12-05'
+  raw_file: 11453999_Re_Build_Manufacturing_Sr_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T05:23:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 5560aceefbb11faa0cc297ff9d39314de5fc4b8d1b577451fb576ce00fdaf30d
+  extracted_at: '2026-12-05T12:54:51Z'
+  attempts: 2
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

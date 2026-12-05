@@ -1,0 +1,171 @@
+company:
+  name: Octopus Energy
+  focus: manages utility-scale renewable energy assets and sustainable investment
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We’re looking for a Data Engineer who can own the journey of data from source systems to decision-ready outputs. You’ll build and maintain pipelines, model
+  - '- Design, build, and maintain scalable data pipelines in Databricks, ensuring data is reliable, timely, and well-documented.'
+  - '- Automate manual data processes using Python, replacing spreadsheets and ad-hoc workflows with robust, repeatable jobs.'
+  - '- Build performance dashboards and reports in Streamlit and HTMX (FastAPI) that Finance, Asset Management, and Fund Management actually use.'
+  family: data_delivery
+  support_activity: null
+  primary_output: data pipelines, models and dashboards for investment and asset management
+  consumer: fund management, asset management and finance teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Integrate internal and third-party systems via REST APIs, improving data accessibility across the business.'
+  - tag: modeling_and_metrics
+    evidence: '- Own and evolve our Databricks models - define schemas, enforce testing, and keep the warehouse clean.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain scalable data pipelines in Databricks, ensuring data is reliable, timely, and well-documented.'
+  - tag: quality_and_reliability
+    evidence: '- Champion data quality - implement validation, monitoring, and governance practices that give stakeholders confidence in the numbers.'
+  duties:
+  - action: build
+    object: scalable data pipelines
+    evidence: '- Design, build, and maintain scalable data pipelines in Databricks, ensuring data is reliable, timely, and well-documented.'
+  - action: own
+    object: warehouse models and schemas
+    evidence: '- Own and evolve our Databricks models - define schemas, enforce testing, and keep the warehouse clean.'
+  - action: automate
+    object: manual data processes
+    evidence: '- Automate manual data processes using Python, replacing spreadsheets and ad-hoc workflows with robust, repeatable jobs.'
+  - action: build
+    object: performance dashboards
+    evidence: '- Build performance dashboards and reports in Streamlit and HTMX (FastAPI) that Finance, Asset Management, and Fund Management actually use.'
+  - action: integrate
+    object: internal and third-party systems
+    evidence: '- Integrate internal and third-party systems via REST APIs, improving data accessibility across the business.'
+  - action: implement
+    object: data quality and governance practices
+    evidence: '- Champion data quality - implement validation, monitoring, and governance practices that give stakeholders confidence in the numbers.'
+  - action: collaborate
+    object: with non-technical teams
+    evidence: '- Collaborate directly with non-technical teams to understand their problems and translate them into data solutions.'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, used daily for pipeline development, data modelling, and automation.'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL and Python skills, used daily for pipeline development, data modelling, and automation.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Automate manual data processes using Python, replacing spreadsheets and ad-hoc workflows with robust, repeatable jobs.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- Experience with modern data stack tooling: a cloud data platform (Databricks preferred), and version control (Git/GitHub).'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Design, build, and maintain scalable data pipelines in Databricks, ensuring data is reliable, timely, and well-documented.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with modern data stack tooling: a cloud data platform (Databricks preferred), and version control (Git/GitHub).'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- A solid understanding of data modelling, warehousing patterns, and ETL/ELT design.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- A solid understanding of data modelling, warehousing patterns, and ETL/ELT design.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- To be comfortable working with Postgres or similar relational databases.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- A solid understanding of data modelling, warehousing patterns, and ETL/ELT design.'
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Integrate internal and third-party systems via REST APIs, improving data accessibility across the business.'
+      alternative_group: null
+    - context: preferred
+      evidence: '- Experience building and managing REST APIs, including authentication, rate limiting, and documentation.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Champion data quality - implement validation, monitoring, and governance practices that give stakeholders confidence in the numbers.'
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Full-stack development experience - particularly with Streamlit, FastAPI, or HTMX.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build performance dashboards and reports in Streamlit and HTMX (FastAPI) that Finance, Asset Management, and Fund Management actually use.'
+      alternative_group: null
+  - name: FastAPI
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Full-stack development experience - particularly with Streamlit, FastAPI, or HTMX.'
+      alternative_group: null
+  - name: HTMX
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Full-stack development experience - particularly with Streamlit, FastAPI, or HTMX.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11746874'
+  url: https://builtin.com/job/data-engineer/11746874
+  scraped_date: '2026-12-05'
+  raw_file: 11746874_Octopus_Energy_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T14:29:12+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 85da42bedd60ceb5eb97da328b8129d63bdbbd359605170aef4d069bd2f8adc6
+  extracted_at: '2026-12-05T12:59:35Z'
+  attempts: 3
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

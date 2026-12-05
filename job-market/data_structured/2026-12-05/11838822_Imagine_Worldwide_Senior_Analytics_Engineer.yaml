@@ -1,0 +1,354 @@
+company:
+  name: Imagine Worldwide
+  focus: nonprofit edtech delivering tablet-based literacy and numeracy learning in Africa
+position:
+  title: Senior Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'The Senior Analytics Engineer builds, runs and improves Imagine’s analytics platform: the infrastructure, pipelines and core data models that the organisation’s'
+  - '- Develop and optimise Spark jobs that process billions of device events into learning sessions and higher-level aggregates, paying close attention to'
+  - '- Develop and maintain dbt staging and core models in ClickHouse, following consistent conventions for naming, structure and materialisation.'
+  - We are looking for someone senior who takes initiative, turns architectural direction into working systems, and brings forward evidence-based proposals for
+  family: data_delivery
+  support_activity: null
+  primary_output: 'analytics platform: pipelines, core data models and supporting infrastructure'
+  consumer: Analytics Team, reporting and research/evaluation
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Build and maintain ingestion pipelines from the platform’s sources, including application databases, APIs and operational systems, using tools such as AWS'
+  - tag: warehousing_and_lakehouse
+    evidence: Data reaches the platform from application databases, operational systems and field data tools, and lands in an Apache Iceberg data lake on S3. Spark-based
+  - tag: modeling_and_metrics
+    evidence: '- Develop and maintain dbt staging and core models in ClickHouse, following consistent conventions for naming, structure and materialisation.'
+  - tag: quality_and_reliability
+    evidence: '- Implement monitoring and alerting across pipelines, the warehouse and hosted tools, so that failures and delays are visible quickly and reach the right'
+  - tag: governance_and_security
+    evidence: '- Apply and maintain access controls and security practices across the data lake, warehouse and BI layer, in line with Imagine’s data governance policies.'
+  - tag: self_service_platform
+    evidence: 'The Senior Analytics Engineer builds, runs and improves Imagine’s analytics platform: the infrastructure, pipelines and core data models that the organisation’s'
+  duties:
+  - action: build
+    object: AWS platform infrastructure
+    evidence: '- Build and maintain the platform’s AWS infrastructure, including storage, compute, networking, the data catalogue, secrets and access management (S3, EC2, Glue'
+  - action: manage
+    object: Terraform infrastructure as code
+    evidence: '- Manage infrastructure as code in Terraform, keeping environments reproducible, version-controlled and reviewable.'
+  - action: administer
+    object: ClickHouse Cloud warehouse
+    evidence: '- Administer the ClickHouse Cloud warehouse, including service configuration, user and role management, and monitoring of performance and capacity.'
+  - action: build
+    object: ingestion pipelines
+    evidence: '- Build and maintain ingestion pipelines from the platform’s sources, including application databases, APIs and operational systems, using tools such as AWS'
+  - action: develop
+    object: Spark jobs for device events
+    evidence: '- Develop and optimise Spark jobs that process billions of device events into learning sessions and higher-level aggregates, paying close attention to'
+  - action: design
+    object: Iceberg tables
+    evidence: '- Design and maintain Iceberg tables for performance and cost, including partitioning strategy, file sizing, compaction and snapshot management.'
+  - action: build
+    object: Airflow workflows
+    evidence: '- Build and maintain Airflow workflows that coordinate ingestion, processing and transformation, with clear dependencies, retries and alerting.'
+  - action: develop
+    object: dbt staging and core models
+    evidence: '- Develop and maintain dbt staging and core models in ClickHouse, following consistent conventions for naming, structure and materialisation.'
+  - action: implement
+    object: monitoring and alerting
+    evidence: '- Implement monitoring and alerting across pipelines, the warehouse and hosted tools, so that failures and delays are visible quickly and reach the right'
+  - action: respond
+    object: platform incidents
+    evidence: '- Respond to platform incidents and data issues, carry out root cause analysis, and contribute to the team’s data quality incident process.'
+  - action: apply
+    object: access controls and security
+    evidence: '- Apply and maintain access controls and security practices across the data lake, warehouse and BI layer, in line with Imagine’s data governance policies.'
+  - action: monitor
+    object: platform costs
+    evidence: '- Monitor platform costs across AWS and ClickHouse, track the cost and performance of individual workloads over time, and use that evidence to identify savings'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Python, written to production standards, with testing and modular design.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Advanced SQL, including writing and optimising queries against analytical databases.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Spark (PySpark), including performance tuning for partitioning, shuffles and data skew.'
+      alternative_group: null
+    - context: preferred
+      evidence: processing (Spark or equivalent) in production.
+      alternative_group: null
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- A solid understanding of data lake design, including columnar formats such as Parquet, partitioning strategy, and when to process in the lake rather than the'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Hands-on AWS experience with data services and the infrastructure around them, such as S3, Glue or EMR, IAM and EC2.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Imagine’s analytics platform runs on AWS and ClickHouse Cloud, with infrastructure managed as code. In a small team, this role carries the infrastructure work
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: '- Hands-on AWS experience with data services and the infrastructure around them, such as S3, Glue or EMR, IAM and EC2.'
+      alternative_group: null
+    - context: team_stack
+      evidence: Data reaches the platform from application databases, operational systems and field data tools, and lands in an Apache Iceberg data lake on S3. Spark-based
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code, using Terraform, CloudFormation, CDK or similar.'
+      alternative_group: alt1
+    - context: preferred
+      evidence: '- Terraform specifically.'
+      alternative_group: null
+  - name: CloudFormation
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Infrastructure as code, using Terraform, CloudFormation, CDK or similar.'
+      alternative_group: alt1
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and Docker, to the level needed to deploy and maintain self-hosted services.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- dbt in production, including incremental models and testing.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Develop and maintain dbt staging and core models in ClickHouse, following consistent conventions for naming, structure and materialisation.'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Workflow orchestration with Airflow, Dagster, Prefect or similar.'
+      alternative_group: alt2
+    - context: preferred
+      evidence: '- Apache Airflow specifically.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and maintain Airflow workflows that coordinate ingestion, processing and transformation, with clear dependencies, retries and alerting.'
+      alternative_group: null
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Workflow orchestration with Airflow, Dagster, Prefect or similar.'
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Workflow orchestration with Airflow, Dagster, Prefect or similar.'
+      alternative_group: alt2
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: '- Git, CI/CD and code review practice.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Git, CI/CD and code review practice.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and maintain CI/CD pipelines in GitHub Actions for infrastructure, pipeline and dbt code, including automated checks that stop unsafe changes from'
+      alternative_group: null
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Apache Iceberg, or another open table format such as Delta Lake or Hudi.'
+      alternative_group: alt3
+    - context: responsibility
+      evidence: '- Design and maintain Iceberg tables for performance and cost, including partitioning strategy, file sizing, compaction and snapshot management.'
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Apache Iceberg, or another open table format such as Delta Lake or Hudi.'
+      alternative_group: alt3
+  - name: Hudi
+    group: storage_and_table_formats
+    mentions:
+    - context: preferred
+      evidence: '- Apache Iceberg, or another open table format such as Delta Lake or Hudi.'
+      alternative_group: alt3
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- ClickHouse, or a comparable columnar warehouse such as Snowflake, BigQuery or Redshift.'
+      alternative_group: alt4
+    - context: team_stack
+      evidence: Imagine’s analytics platform runs on AWS and ClickHouse Cloud, with infrastructure managed as code. In a small team, this role carries the infrastructure work
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Administer the ClickHouse Cloud warehouse, including service configuration, user and role management, and monitoring of performance and capacity.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- ClickHouse, or a comparable columnar warehouse such as Snowflake, BigQuery or Redshift.'
+      alternative_group: alt4
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- ClickHouse, or a comparable columnar warehouse such as Snowflake, BigQuery or Redshift.'
+      alternative_group: alt4
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: '- ClickHouse, or a comparable columnar warehouse such as Snowflake, BigQuery or Redshift.'
+      alternative_group: alt4
+  - name: AWS Glue
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- AWS Glue and Lake Formation.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and maintain ingestion pipelines from the platform’s sources, including application databases, APIs and operational systems, using tools such as AWS'
+      alternative_group: null
+  - name: Apache Superset
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Administering BI tools such as Apache Superset.'
+      alternative_group: null
+    - context: team_stack
+      evidence: '- Host and maintain the team’s self-hosted tools, including Apache Superset for BI and Apache Airflow for orchestration. This covers deployment, upgrades,'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Managed Spark platforms such as Databricks.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: '- Streaming technologies such as Kafka, Flink, Kinesis or Spark Structured Streaming.'
+      alternative_group: alt5
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: mentioned
+      evidence: '- Streaming technologies such as Kafka, Flink, Kinesis or Spark Structured Streaming.'
+      alternative_group: alt5
+  - name: Airbyte
+    group: ingestion_and_integration
+    mentions:
+    - context: mentioned
+      evidence: '- Ingestion tools such as Airbyte.'
+      alternative_group: null
+    - context: responsibility
+      evidence: '- Build and maintain ingestion pipelines from the platform’s sources, including application databases, APIs and operational systems, using tools such as AWS'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: '- Data modelling for analytics, including handling reference data that changes over time.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Validate data at ingestion and surface quality issues early, working with the Analytics Team to trace them back to their source.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Document core models such as learning sessions as agreed definitions, including their lineage, and make clear where a model applies an approximation rather'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Linux administration and Docker, to the level needed to deploy and maintain self-hosted services.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Implement incremental loading patterns that stay efficient and recoverable as volumes grow, landing raw data in the lake in a form that preserves its full'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Analytics Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- At least 7 years in data engineering, software engineering or platform engineering roles, including at least 3 years building and running distributed data'
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: Spark
+    requirement: required
+    evidence: '- At least 7 years in data engineering, software engineering or platform engineering roles, including at least 3 years building and running distributed data'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- A bachelor’s degree in Computer Science, Software Engineering or a related field, or equivalent practical experience. Demonstrated experience is weighted'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11838822'
+  url: https://builtin.com/job/senior-analytics-engineer/11838822
+  scraped_date: '2026-12-05'
+  raw_file: 11838822_Imagine_Worldwide_Senior_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-23'
+  valid_through: '2026-11-22T13:29:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1c2ad0405fc135d15be90967a5922482c1e3b314345eb6ddfca9c07eef1efab6
+  extracted_at: '2026-12-05T13:01:33Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

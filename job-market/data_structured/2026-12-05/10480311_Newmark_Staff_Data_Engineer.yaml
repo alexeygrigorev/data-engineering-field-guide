@@ -1,0 +1,407 @@
+company:
+  name: Newmark
+  focus: Commercial real estate advisory and services
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable, high-performance data pipelines and distributed data platforms in a cloud-native environment
+  - Own and drive the technical architecture for complex, cross-team data initiatives spanning ingestion, transformation, storage, and serving layers.
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data pipelines, platforms, MDM and AI-ready data foundations
+  consumer: applications, analytics, BI consumers, ML/AI teams, business stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: data initiatives spanning ingestion, transformation, storage, and serving layers.
+  - tag: modeling_and_metrics
+    evidence: data modeling (dimensional, data vault, lakehouse), and ETL/ELT architecture.
+  - tag: warehousing_and_lakehouse
+    evidence: Strong background with both relational (SQL) and NoSQL data stores, plus data lake/lakehouse formats (Delta, Iceberg, Parquet).
+  - tag: streaming
+    evidence: streaming/real-time data processing (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+  - tag: operational_data_serving
+    evidence: Design and deliver backend data services and APIs (REST/GraphQL)
+  - tag: quality_and_reliability
+    evidence: best practices for data quality, modeling, testing, observability, and deployment
+  - tag: governance_and_security
+    evidence: Establish data governance, lineage, cataloging, and quality frameworks across the data estate.
+  - tag: ai_ml_data
+    evidence: Build and support the data foundations for machine learning and AI, including feature stores, vector stores, embeddings, and ML/LLMOps pipelines.
+  - tag: ai_assisted_coding
+    evidence: including responsible use of AI-assisted development tools
+  duties:
+  - action: build
+    object: scalable data pipelines and data platforms
+    evidence: Design, build, and maintain scalable, high-performance data pipelines and distributed data platforms
+  - action: architect
+    object: master data management
+    evidence: Architect and lead enterprise Master Data Management (MDM), including golden records, entity resolution
+  - action: integrate
+    object: agentic AI and LLM workflows
+    evidence: Architect and integrate agentic AI and LLM-driven workflows (autonomous agents, RAG pipelines, AI copilots) into data platforms
+  - action: build
+    object: ML and AI data foundations
+    evidence: Build and support the data foundations for machine learning and AI, including feature stores, vector stores, embeddings
+  - action: design
+    object: backend data services and APIs
+    evidence: Design and deliver backend data services and APIs (REST/GraphQL)
+  - action: establish
+    object: governance, lineage and quality frameworks
+    evidence: Establish data governance, lineage, cataloging, and quality frameworks across the data estate.
+  - action: set
+    object: engineering standards and best practices
+    evidence: Set engineering standards and best practices for data quality, modeling, testing, observability, and deployment
+  - action: resolve
+    object: performance and reliability issues
+    evidence: Identify and resolve systemic performance, reliability, and scalability issues across the data stack.
+  - action: mentor
+    object: senior and mid-level engineers
+    evidence: Mentor and coach senior and mid-level engineers, raising the technical bar across the organization
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level SQL and strong proficiency in Python
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level SQL and strong proficiency in Python (Scala or Java a plus)
+      alternative_group: null
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: strong proficiency in Python (Scala or Java a plus)
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: strong proficiency in Python (Scala or Java a plus)
+      alternative_group: alt1
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: distributed data platforms in a cloud-native environment (Azure, AWS, or GCP)
+      alternative_group: alt2
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: distributed data platforms in a cloud-native environment (Azure, AWS, or GCP)
+      alternative_group: alt2
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: distributed data platforms in a cloud-native environment (Azure, AWS, or GCP)
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud data platforms (e.g., Databricks, Snowflake, Synapse, BigQuery, Redshift)
+      alternative_group: alt3
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud data platforms (e.g., Databricks, Snowflake, Synapse, BigQuery, Redshift)
+      alternative_group: alt3
+  - name: Synapse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud data platforms (e.g., Databricks, Snowflake, Synapse, BigQuery, Redshift)
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud data platforms (e.g., Databricks, Snowflake, Synapse, BigQuery, Redshift)
+      alternative_group: alt3
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Deep experience with cloud data platforms (e.g., Databricks, Snowflake, Synapse, BigQuery, Redshift)
+      alternative_group: alt3
+  - name: Informatica
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: (e.g., Informatica, Reltio, Profisee, or similar)
+      alternative_group: alt4
+  - name: Reltio
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: (e.g., Informatica, Reltio, Profisee, or similar)
+      alternative_group: alt4
+  - name: Profisee
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: (e.g., Informatica, Reltio, Profisee, or similar)
+      alternative_group: alt4
+  - name: LangChain
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (e.g., LangChain, AutoGen, Semantic Kernel, MCP)
+      alternative_group: alt5
+  - name: AutoGen
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (e.g., LangChain, AutoGen, Semantic Kernel, MCP)
+      alternative_group: alt5
+  - name: Semantic Kernel
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (e.g., LangChain, AutoGen, Semantic Kernel, MCP)
+      alternative_group: alt5
+  - name: MCP
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: (e.g., LangChain, AutoGen, Semantic Kernel, MCP)
+      alternative_group: alt5
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building backend data services and APIs (REST/GraphQL)
+      alternative_group: alt6
+  - name: GraphQL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Experience building backend data services and APIs (REST/GraphQL)
+      alternative_group: alt6
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: data modeling (dimensional, data vault, lakehouse)
+      alternative_group: null
+  - name: Data Vault
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: data modeling (dimensional, data vault, lakehouse)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: ETL/ELT architecture.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: ETL/ELT architecture.
+      alternative_group: null
+  - name: Delta Lake
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: data lake/lakehouse formats (Delta, Iceberg, Parquet)
+      alternative_group: alt7
+  - name: Apache Iceberg
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: data lake/lakehouse formats (Delta, Iceberg, Parquet)
+      alternative_group: alt7
+  - name: Parquet
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: data lake/lakehouse formats (Delta, Iceberg, Parquet)
+      alternative_group: alt7
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Deep understanding of CI/CD pipelines, infrastructure as code, and DevOps/DataOps practices.
+      alternative_group: null
+  - name: Unity Catalog
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: (e.g., Unity Catalog, Microsoft Purview, Collibra, Alation)
+      alternative_group: alt8
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: (e.g., Unity Catalog, Microsoft Purview, Collibra, Alation)
+      alternative_group: alt8
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: (e.g., Unity Catalog, Microsoft Purview, Collibra, Alation)
+      alternative_group: alt8
+  - name: Alation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: (e.g., Unity Catalog, Microsoft Purview, Collibra, Alation)
+      alternative_group: alt8
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+      alternative_group: alt9
+  - name: Event Hubs
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+      alternative_group: alt9
+  - name: Kinesis
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+      alternative_group: alt9
+  - name: Flink
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+      alternative_group: alt9
+  - name: Spark Structured Streaming
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: (e.g., Kafka, Event Hubs, Kinesis, Flink, Spark Structured Streaming)
+      alternative_group: alt9
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with containerization and orchestration (Docker, Kubernetes) and workflow orchestration (Airflow, Dagster, dbt)
+      alternative_group: alt10
+  - name: Kubernetes
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Familiarity with containerization and orchestration (Docker, Kubernetes) and workflow orchestration (Airflow, Dagster, dbt)
+      alternative_group: alt10
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: workflow orchestration (Airflow, Dagster, dbt)
+      alternative_group: alt11
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: preferred
+      evidence: workflow orchestration (Airflow, Dagster, dbt)
+      alternative_group: alt11
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: workflow orchestration (Airflow, Dagster, dbt)
+      alternative_group: alt11
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish data governance, lineage, cataloging, and quality frameworks across the data estate.
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: Establish data governance, lineage, cataloging, and quality frameworks across the data estate.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Set engineering standards and best practices for data quality, modeling, testing, observability, and deployment
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: best practices for data quality, modeling, testing, observability, and deployment
+      alternative_group: null
+  - name: RAG data pipelines
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: RAG pipelines, or AI agent orchestration frameworks
+      alternative_group: null
+  - name: feature stores
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: including feature stores, vector databases, embeddings, and ML/LLMOps
+      alternative_group: null
+  - name: vector databases
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: including feature stores, vector databases, embeddings, and ML/LLMOps
+      alternative_group: null
+  - name: infrastructure as code
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: CI/CD pipelines, infrastructure as code, and DevOps/DataOps practices.
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: Staff Data Engineer
+  experience:
+  - min_years: 12
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 12+ years of experience in data engineering or software engineering
+  education:
+    degree: bachelor
+    requirement: preferred
+    experience_accepted_instead: null
+    evidence: Bachelor's degree in Computer Science, Engineering, MIS, or related field preferred.
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '10480311'
+  url: https://builtin.com/job/staff-data-engineer/10480311
+  scraped_date: '2026-12-05'
+  raw_file: 10480311_Newmark_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-24'
+  valid_through: '2026-10-24T18:52:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Chicago, Illinois, USA
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 16cfca2eab929d4ea45543f04b11651696db1e2a97ca1153559d617f6dddc8b3
+  extracted_at: '2026-12-05T12:36:54Z'
+  attempts: 4

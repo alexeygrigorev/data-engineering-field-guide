@@ -1,0 +1,203 @@
+company:
+  name: CAIS
+  focus: Alternative investments platform for independent financial advisors
+position:
+  title: AI & Data Systems Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design and implement Salesforce ↔ Snowflake integrations and other cross-system data flows
+  - Maintain Snowflake queries, data models, and reporting layers serving BT's operational and analytical needs
+  - Own configuration and integration of BT's tool stack; resolve API, connectivity, and configuration blockers
+  family: data_delivery
+  support_activity: null
+  primary_output: Integrations, data models, dashboards and automations for the BT team
+  consumer: Business Transformation team and business users
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Design and implement Salesforce ↔ Snowflake integrations and other cross-system data flows
+  - tag: modeling_and_metrics
+    evidence: Maintain Snowflake queries, data models, and reporting layers serving BT's operational and analytical needs
+  - tag: ai_ml_data
+    evidence: Deploy intelligent automations using Snowflake Cortex, Claude/CoWork, N8N, and AI-native tooling
+  - tag: governance_and_security
+    evidence: Assist in ensuring data security and integrity in partnership with Engineering and InfoSec teams
+  - tag: quality_and_reliability
+    evidence: Define lightweight automation standards (reliability, error handling, logging)
+  duties:
+  - action: build
+    object: Salesforce-Snowflake integrations
+    evidence: Design and implement Salesforce ↔ Snowflake integrations and other cross-system data flows
+  - action: maintain
+    object: Snowflake queries and data models
+    evidence: Maintain Snowflake queries, data models, and reporting layers serving BT's operational and analytical needs
+  - action: build
+    object: Streamlit apps and dashboards
+    evidence: Build Streamlit apps and operational dashboards that put data directly in business users' hands
+  - action: deploy
+    object: AI-powered automations
+    evidence: Deploy intelligent automations using Snowflake Cortex, Claude/CoWork, N8N, and AI-native tooling
+  - action: catalog
+    object: data assets in DataHub
+    evidence: Use DataHub to catalog assets and support data discoverability across the BT environment
+  - action: create
+    object: reusable automation templates
+    evidence: Create reusable templates and automation patterns that raise the team's overall delivery velocity
+  - action: define
+    object: automation standards and guardrails
+    evidence: Define lightweight automation standards (reliability, error handling, logging) — guardrails that enable speed, not slow it
+  - action: implement
+    object: SDLC and version control practices
+    evidence: Partner with Technology to implement SDLC, testing, deployment, and version control practices for BT's tool stack
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on Snowflake (SQL, queries); Cortex AI or Streamlit a strong plus
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Hands-on Snowflake (SQL, queries); Cortex AI or Streamlit a strong plus
+      alternative_group: null
+  - name: Salesforce
+    group: other
+    mentions:
+    - context: required
+      evidence: SaaS platform configuration and API integration (Airtable, Salesforce, workflow tools)
+      alternative_group: null
+    - context: preferred
+      evidence: Salesforce Admin configuration (flows, custom objects, reports); certification a plus
+      alternative_group: null
+  - name: Airtable
+    group: other
+    mentions:
+    - context: required
+      evidence: SaaS platform configuration and API integration (Airtable, Salesforce, workflow tools)
+      alternative_group: null
+  - name: N8N
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Workflow automation platforms: N8N, Zapier, Make, or equivalent'
+      alternative_group: alt1
+  - name: Zapier
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Workflow automation platforms: N8N, Zapier, Make, or equivalent'
+      alternative_group: alt1
+  - name: Make
+    group: other
+    mentions:
+    - context: required
+      evidence: 'Workflow automation platforms: N8N, Zapier, Make, or equivalent'
+      alternative_group: alt1
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: Version control (Git) and software engineering fundamentals (environments, testing, CI/CD basics)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Version control (Git) and software engineering fundamentals (environments, testing, CI/CD basics)
+      alternative_group: null
+  - name: Snowflake Cortex
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: Cortex AI or Streamlit a strong plus
+      alternative_group: null
+  - name: Streamlit
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Cortex AI or Streamlit a strong plus
+      alternative_group: null
+  - name: Claude/CoWork
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: AI/LLM tooling or agentic frameworks (Claude/CoWork, Langchain, or similar)
+      alternative_group: null
+  - name: Langchain
+    group: ai_and_ml
+    mentions:
+    - context: preferred
+      evidence: AI/LLM tooling or agentic frameworks (Claude/CoWork, Langchain, or similar)
+      alternative_group: null
+  - name: DataHub
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: 'Data cataloging tools: DataHub, Alation, or Collibra'
+      alternative_group: alt2
+  - name: Alation
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: 'Data cataloging tools: DataHub, Alation, or Collibra'
+      alternative_group: alt2
+  - name: Collibra
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: 'Data cataloging tools: DataHub, Alation, or Collibra'
+      alternative_group: alt2
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: Python or scripting for automation or data processing
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: SaaS platform configuration and API integration (Airtable, Salesforce, workflow tools)
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 5
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 2–5 years in systems/automation/data engineering or business systems — fintech preferred
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10046428'
+  url: https://builtin.com/job/ai-data-systems-engineer/10046428
+  scraped_date: '2026-12-05'
+  raw_file: 10046428_CAIS_AI_Data_Systems_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-15'
+  valid_through: '2026-09-14T00:01:35+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 716affd317a58493a5778ec0492d6208fae39a3b5a7fab1ce9607ad9ea296b9e
+  extracted_at: '2026-12-05T12:26:58Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema

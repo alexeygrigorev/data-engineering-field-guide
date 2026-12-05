@@ -1,0 +1,206 @@
+company:
+  name: Wooga
+  focus: Mobile game studio making Hidden Object Games
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - We are looking for a high-impact, proactive Senior Data Engineer to join our Data Engineering team in Berlin. In this role, you won't just build pipelines—you
+  - will architect the data foundation that powers our next generation of casual games and advanced analytics, and AI-driven workflows. You will be in an
+  - '- Data Architecture & Strategy: Design and build resilient, scalable data infrastructure optimized for analytical workflows, feature stores, real-time context'
+  - '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+  family: data_delivery
+  support_activity: null
+  primary_output: Scalable data infrastructure, pipelines and warehouse powering game analytics and AI workflows
+  consumer: marketing managers, game teams, product managers, data analysts
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Data Warehousing & Lakehouse: Architect clean, cost-efficient, and highly performance schemes across our cloud data warehouse platform on Snowflake.'
+  - tag: streaming
+    evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+  - tag: quality_and_reliability
+    evidence: '- Quality, Reliability & Governance: Implement automated testing, observability, and monitoring frameworks to guarantee high data reliability and low latency.'
+  - tag: governance_and_security
+    evidence: '- Quality, Reliability & Governance: Implement automated testing, observability, and monitoring frameworks to guarantee high data reliability and low latency.'
+  - tag: ai_ml_data
+    evidence: delivery, and AI-ready, well-documented data for agents and LLM applications.
+  - tag: ai_assisted_coding
+    evidence: '- AI-Enabled Engineering & Agentic Workflows: Use AI as a daily force multiplier, not only for writing code but across the data lifecycle, from design and'
+  - tag: modeling_and_metrics
+    evidence: data quality issues, generate and validate dbt models, or answer analysts’ questions against governed data), with proper guardrails, evaluation, and
+  duties:
+  - action: design
+    object: scalable data infrastructure
+    evidence: '- Data Architecture & Strategy: Design and build resilient, scalable data infrastructure optimized for analytical workflows, feature stores, real-time context'
+  - action: build
+    object: batch and streaming ETL/ELT pipelines
+    evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+  - action: architect
+    object: Snowflake warehouse schemas
+    evidence: '- Data Warehousing & Lakehouse: Architect clean, cost-efficient, and highly performance schemes across our cloud data warehouse platform on Snowflake.'
+  - action: build
+    object: agentic workflows with guardrails
+    evidence: documentation to testing, debugging, and incident triage. Design, build, and operate agentic workflows (for example, agents that monitor pipelines, investigate
+  - action: implement
+    object: testing, observability and monitoring
+    evidence: '- Quality, Reliability & Governance: Implement automated testing, observability, and monitoring frameworks to guarantee high data reliability and low latency.'
+  - action: follow
+    object: CI/CD and Infrastructure-as-Code practices
+    evidence: '- Engineering Excellence & Best Practices: Follow rigorous CI/CD practices, Infrastructure-as-Code (Terraform), version control, and clear documentation across'
+  - action: collaborate
+    object: with business and analytics stakeholders
+    evidence: '- Cross-Functional Enablement: Collaborate closely with marketing managers, game teams, product managers, and data analysts to turn ambiguous business needs'
+  skills:
+  - name: Scala
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Core Programming: Deep professional experience in a strongly-typed language such as Scala, Java, or Go for building resilient data services.'
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Core Programming: Deep professional experience in a strongly-typed language such as Scala, Java, or Go for building resilient data services.'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong Core Programming: Deep professional experience in a strongly-typed language such as Scala, Java, or Go for building resilient data services.'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Data Engineering Expertise: Strong background in senior data engineering roles with advanced proficiency in Python and complex SQL.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Data Engineering Expertise: Strong background in senior data engineering roles with advanced proficiency in Python and complex SQL.'
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+    - context: required
+      evidence: '- Modern Stack Mastery: Practical experience with cloud data platforms (favorable Snowflake), dbt and orchestration tools (we use Airflow).'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Data Warehousing & Lakehouse: Architect clean, cost-efficient, and highly performance schemes across our cloud data warehouse platform on Snowflake.'
+      alternative_group: null
+    - context: required
+      evidence: '- Modern Stack Mastery: Practical experience with cloud data platforms (favorable Snowflake), dbt and orchestration tools (we use Airflow).'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: team_stack
+      evidence: '- Modern Stack Mastery: Practical experience with cloud data platforms (favorable Snowflake), dbt and orchestration tools (we use Airflow).'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Modern Pipeline Engineering: Build, maintain, and optimize robust batch and streaming ETL/ELT pipelines using Scala, Python, SQL and dbt.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Software Engineering Mindset: Deep familiarity with Docker, Git, CI/CD, unit testing, and Infrastructure-as-Code (Terraform).'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Software Engineering Mindset: Deep familiarity with Docker, Git, CI/CD, unit testing, and Infrastructure-as-Code (Terraform).'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Engineering Excellence & Best Practices: Follow rigorous CI/CD practices, Infrastructure-as-Code (Terraform), version control, and clear documentation across'
+      alternative_group: null
+    - context: required
+      evidence: '- Software Engineering Mindset: Deep familiarity with Docker, Git, CI/CD, unit testing, and Infrastructure-as-Code (Terraform).'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Engineering Excellence & Best Practices: Follow rigorous CI/CD practices, Infrastructure-as-Code (Terraform), version control, and clear documentation across'
+      alternative_group: null
+    - context: required
+      evidence: '- Software Engineering Mindset: Deep familiarity with Docker, Git, CI/CD, unit testing, and Infrastructure-as-Code (Terraform).'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Quality, Reliability & Governance: Implement automated testing, observability, and monitoring frameworks to guarantee high data reliability and low latency.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: data quality issues, generate and validate dbt models, or answer analysts’ questions against governed data), with proper guardrails, evaluation, and
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11791239'
+  url: https://builtin.com/job/senior-data-engineer/11791239
+  scraped_date: '2026-12-05'
+  raw_file: 11791239_Wooga_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T15:17:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Berlin, Berlin, DEU
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 21594ac6a3df44ff4fec56fbdf88c43e663e4aef7a8887383564a97daf433729
+  extracted_at: '2026-12-05T13:00:30Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

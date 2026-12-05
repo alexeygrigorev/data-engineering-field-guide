@@ -1,0 +1,137 @@
+company:
+  name: Community Federal Savings Bank
+  focus: Federal savings bank offering banking, loans, payments and card services
+position:
+  title: Sr. Associate, Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - and services. You will design, develop, test, deploy, and maintain reliable data pipelines and data integration solutions, with a strong focus on Python and
+  - Apache Airflow/Astronomer.
+  - '- Develop Airflow DAGs, operators, tasks, and reusable Python components for data ingestion and transformation'
+  family: data_delivery
+  support_activity: null
+  primary_output: Reliable data pipelines and integration solutions for bank products and services
+  consumer: data engineers, data analysts, product and service teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Develop Airflow DAGs, operators, tasks, and reusable Python components for data ingestion and transformation'
+  - tag: quality_and_reliability
+    evidence: '- Monitor and triage the data pipeline processes'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS'
+  duties:
+  - action: build
+    object: data pipelines in Astronomer
+    evidence: '- Design, develop and optimize data pipelines in Astronomer, utilizing latest coding practices and industry standards, modern design patterns and architectural'
+  - action: develop
+    object: Airflow DAGs and Python components
+    evidence: '- Develop Airflow DAGs, operators, tasks, and reusable Python components for data ingestion and transformation'
+  - action: write
+    object: maintainable Python code
+    evidence: '- Write clean, modular, maintainable Python code'
+  - action: monitor
+    object: data pipeline processes
+    evidence: '- Monitor and triage the data pipeline processes'
+  - action: maintain
+    object: process and data documentation
+    evidence: '- Develop and maintain process and data documentation'
+  - action: apply
+    object: software development practices with CI/CD
+    evidence: '- Apply a software development approach including testing, documentation, modularity and dryness, CI/CD workflow, issue management and remediation'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Write clean, modular, maintainable Python code'
+      alternative_group: null
+    - context: required
+      evidence: '- Strong Python development skills, including experience building production data pipelines'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Develop Airflow DAGs, operators, tasks, and reusable Python components for data ingestion and transformation'
+      alternative_group: null
+    - context: required
+      evidence: '- 2+ years of hands-on experience developing and supporting production Apache Airflow workflows; Astronomer experience, strongly preferred'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Apply a software development approach including testing, documentation, modularity and dryness, CI/CD workflow, issue management and remediation'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Strong understanding of database security, backup, and recovery procedures'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Sr. Associate, Data Platform Engineer
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS'
+  - min_years: 2
+    max_years: null
+    scope: specific_skill
+    subject: Airflow
+    requirement: required
+    evidence: '- 2+ years of hands-on experience developing and supporting production Apache Airflow workflows; Astronomer experience, strongly preferred'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s degree in computer science, information technology, or a related field (or equivalent experience)'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12101866'
+  url: https://builtin.com/job/sr-associate-data-platform-engineer/12101866
+  scraped_date: '2026-12-05'
+  raw_file: 12101866_Community_Federal_Savings_Bank_Sr_Associate_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-06'
+  valid_through: '2026-12-06T07:29:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 97a9afb34c7c526b4844de597479addd5bea3abf749d441949ee75deb0377c85
+  extracted_at: '2026-12-05T13:06:10Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

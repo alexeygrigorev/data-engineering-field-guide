@@ -1,0 +1,176 @@
+company:
+  name: Extend
+  focus: Post-purchase solutions for retail merchants
+position:
+  title: Senior Data Platform Engineer, Enterprise Merchant Integrations
+  role_type: data_engineering
+  role_evidence:
+  - '- Build anti-corruption layers. Design the mapping and transformation systems that isolate each merchant’s uniqueness so downstream data stays consistent,'
+  - You’ll join the team that owns and supports the merchant integration platform. Internal partner teams use the platform to onboard enterprise merchants, so you
+  family: mixed
+  support_activity: null
+  primary_output: Reusable merchant integration platform turning varied merchant data into consistent data
+  consumer: Internal partner teams onboarding enterprise merchants and downstream systems
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Extend is looking for a Senior Data Platform Engineer to help build and mature our merchant integration platform. Every merchant sends us data differently, with
+  - tag: self_service_platform
+    evidence: '- Make onboarding faster and safer. Build the tooling and standards that let partner teams onboard merchants quickly, support merchant migrations onto current'
+  - tag: quality_and_reliability
+    evidence: '- Engineer resilient data boundaries. Build the validation, reconciliation, and automated failure-triage that catch bad data early and prevent silent data loss,'
+  - tag: streaming
+    evidence: '- Expand our event-driven architecture. Extend our production backbone (Kafka, EventBridge, SNS), decoupling more Step Functions and SQS orchestration and'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Comfort with data at rest and in motion: delivering clean data into a warehouse (Snowflake or similar) or data lake, and building reconciliation against it.'
+  - tag: migration
+    evidence: '- Make onboarding faster and safer. Build the tooling and standards that let partner teams onboard merchants quickly, support merchant migrations onto current'
+  duties:
+  - action: build
+    object: merchant data mapping and transformation systems
+    evidence: '- Build anti-corruption layers. Design the mapping and transformation systems that isolate each merchant’s uniqueness so downstream data stays consistent,'
+  - action: build
+    object: merchant onboarding tooling and standards
+    evidence: '- Make onboarding faster and safer. Build the tooling and standards that let partner teams onboard merchants quickly, support merchant migrations onto current'
+  - action: support
+    object: merchant migrations to current platform capabilities
+    evidence: '- Make onboarding faster and safer. Build the tooling and standards that let partner teams onboard merchants quickly, support merchant migrations onto current'
+  - action: build
+    object: merchant-facing error reporting framework
+    evidence: '- Build out merchant-facing error reporting. Build on our failure-capture and file-return capabilities to deliver a framework that turns validation and'
+  - action: build
+    object: validation, reconciliation and failure-triage systems
+    evidence: '- Engineer resilient data boundaries. Build the validation, reconciliation, and automated failure-triage that catch bad data early and prevent silent data loss,'
+  - action: expand
+    object: event-driven architecture
+    evidence: '- Expand our event-driven architecture. Extend our production backbone (Kafka, EventBridge, SNS), decoupling more Step Functions and SQS orchestration and'
+  - action: own
+    object: monitoring, observability and data-quality checks in production
+    evidence: '- Own reliability end-to-end. Own your work from design through production, including the monitoring, observability, data-quality checks, and reconciliation'
+  - action: mentor
+    object: team integration standards
+    evidence: '- Mentor and lead by example. Raise the bar through the work you ship and help shape the integration standards the whole team builds against.'
+  skills:
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: Engineering on an AWS serverless stack with a production event-driven backbone we’re actively expanding.
+      alternative_group: null
+  - name: Lambda
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Deep AWS serverless experience: Lambda, DynamoDB, Glue, Step Functions.'
+      alternative_group: null
+  - name: DynamoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Deep AWS serverless experience: Lambda, DynamoDB, Glue, Step Functions.'
+      alternative_group: null
+  - name: Glue
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Deep AWS serverless experience: Lambda, DynamoDB, Glue, Step Functions.'
+      alternative_group: null
+  - name: Step Functions
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Deep AWS serverless experience: Lambda, DynamoDB, Glue, Step Functions.'
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with event-driven systems (Kafka, EventBridge, SNS) and fluency in Python and TypeScript.'
+      alternative_group: alt1
+  - name: EventBridge
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with event-driven systems (Kafka, EventBridge, SNS) and fluency in Python and TypeScript.'
+      alternative_group: alt1
+  - name: SNS
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with event-driven systems (Kafka, EventBridge, SNS) and fluency in Python and TypeScript.'
+      alternative_group: alt1
+  - name: SQS
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Expand our event-driven architecture. Extend our production backbone (Kafka, EventBridge, SNS), decoupling more Step Functions and SQS orchestration and'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with event-driven systems (Kafka, EventBridge, SNS) and fluency in Python and TypeScript.'
+      alternative_group: null
+  - name: TypeScript
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Hands-on experience with event-driven systems (Kafka, EventBridge, SNS) and fluency in Python and TypeScript.'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Comfort with data at rest and in motion: delivering clean data into a warehouse (Snowflake or similar) or data lake, and building reconciliation against it.'
+      alternative_group: alt1
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own reliability end-to-end. Own your work from design through production, including the monitoring, observability, data-quality checks, and reconciliation'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Own reliability end-to-end. Own your work from design through production, including the monitoring, observability, data-quality checks, and reconciliation'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Extend is looking for a Senior Data Platform Engineer to help build and mature our merchant integration platform. Every merchant sends us data differently, with
+  experience:
+  - min_years: 4
+    max_years: 6
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 4-6 years in Data Engineering, Platform Engineering, or a closely related field.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '12841512'
+  url: https://builtin.com/job/senior-data-platform-engineer-enterprise-merchant-integrations/12841512
+  scraped_date: '2026-12-05'
+  raw_file: 12841512_Extend_Senior_Data_Platform_Engineer_Enterprise_Merchant_Integrations.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-04'
+  valid_through: '2027-01-03T14:57:22+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: ef812cfe1f45caa31727f23c4ca50438f03f3db24a4bc360dee2172ddcd69b26
+  extracted_at: '2026-12-05T13:22:34Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

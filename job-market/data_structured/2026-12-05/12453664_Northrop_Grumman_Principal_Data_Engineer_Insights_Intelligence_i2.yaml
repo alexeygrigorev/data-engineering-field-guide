@@ -1,0 +1,127 @@
+company:
+  name: Northrop Grumman
+  focus: aerospace and defense technology company
+position:
+  title: Principal Data Engineer - Insights & Intelligence (i2)
+  role_type: data_engineering
+  role_evidence:
+  - '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+  - '- Lead the design and development of data products for fast-paced special projects.'
+  - '- Own the end to end lifecycle of at least one data product—from initial discovery to production monitoring and iterative improvement.'
+  - '- Translate business requests into design specifications and requirements to build data engineering models and structures that help scale our analytics.'
+  family: data_delivery
+  support_activity: null
+  primary_output: production data pipelines and data products for business initiatives
+  consumer: business stakeholders, analysts, and data scientists
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+  - tag: modeling_and_metrics
+    evidence: '- Translate business requests into design specifications and requirements to build data engineering models and structures that help scale our analytics.'
+  - tag: ai_ml_data
+    evidence: '- Partner with business stakeholders, analysts, and data scientists to translate strategic questions into data products and pipelines.'
+  duties:
+  - action: lead
+    object: design of data products
+    evidence: '- Lead the design and development of data products for fast-paced special projects.'
+  - action: build
+    object: reusable platform components
+    evidence: '- Help shape the evolving data platform within CIDO by building reusable components and sharing ideas on architecture and best practices.'
+  - action: design and deploy
+    object: production data pipelines
+    evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+  - action: translate
+    object: business requests into data models
+    evidence: '- Translate business requests into design specifications and requirements to build data engineering models and structures that help scale our analytics.'
+  - action: own
+    object: end-to-end lifecycle of a data product
+    evidence: '- Own the end to end lifecycle of at least one data product—from initial discovery to production monitoring and iterative improvement.'
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with Python and SQL.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with Python and SQL.'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+      alternative_group: null
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Design, code, test, and deploy production-grade data pipelines using Python/PySpark and SQL within Databricks.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, containerization, and Git.'
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, containerization, and Git.'
+      alternative_group: null
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with AWS, containerization, and Git.'
+      alternative_group: null
+  seniority:
+    level: principal
+    evidence: Principal Data Engineer - Insights & Intelligence (i2)
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: '- Must have, at least a Bachelor’s degree in Computer Science, Software Engineering, or a related technical field and a minimum of 5 years of hands-on'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: '- Must have, at least a Bachelor’s degree in Computer Science, Software Engineering, or a related technical field and a minimum of 5 years of hands-on'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12453664'
+  url: https://builtin.com/job/principal-data-engineer-insights-intelligence-i2/12453664
+  scraped_date: '2026-12-05'
+  raw_file: 12453664_Northrop_Grumman_Principal_Data_Engineer_Insights_Intelligence_i2.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-25'
+  valid_through: '2026-12-25T00:31:29+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1ea5bbc8fa997cec8ba9a6a994275998bb2ffd41a58f717422c811ea9d76b6e6
+  extracted_at: '2026-12-05T13:17:44Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

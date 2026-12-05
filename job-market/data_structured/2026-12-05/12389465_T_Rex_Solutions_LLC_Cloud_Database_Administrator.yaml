@@ -1,0 +1,191 @@
+company:
+  name: T-Rex Solutions, LLC
+  focus: Data-centric IT services for US federal government agencies
+position:
+  title: Cloud Database Administrator
+  role_type: data_engineering_support
+  role_evidence:
+  - '- Lead migrations from on-prem or other clouds using Azure DMS, Azure DMT or custom ETL pipelines.'
+  - '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+  - '- Implement IAM roles, CMKs, encryption at rest/in transit, and audit logging.'
+  - '- Solid experience in database failover, recovery procedures, and disaster recovery planning.'
+  family: null
+  support_activity: mixed
+  primary_output: Secure, highly available cloud database administration and migrations
+  consumer: US Department of Education FSA enterprise cloud program
+  tags:
+  - tag: migration
+    evidence: '- Lead migrations from on-prem or other clouds using Azure DMS, Azure DMT or custom ETL pipelines.'
+  - tag: quality_and_reliability
+    evidence: performance, availability, and security, and experienced in handling data warehouses. This opportunity will be fully remote.
+  - tag: governance_and_security
+    evidence: '- Implement IAM roles, CMKs, encryption at rest/in transit, and audit logging.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Experience with data warehouse design, implementation, and optimization.'
+  - tag: client_implementation
+    evidence: '- Develop, modify, and design new or existing software systems to meet client needs.'
+  duties:
+  - action: design
+    object: scalable Azure database architectures
+    evidence: '- Design scalable, secure, and highly available database solutions in Azure environments.'
+  - action: administer
+    object: relational databases
+    evidence: '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+  - action: lead
+    object: on-prem to Azure database migrations
+    evidence: '- Lead migrations from on-prem or other clouds using Azure DMS, Azure DMT or custom ETL pipelines.'
+  - action: build
+    object: infrastructure as code
+    evidence: '- Use Terraform, Ansible, or Deployment Manager for infrastructure as code.'
+  - action: optimize
+    object: queries and warehouse tuning
+    evidence: '- Optimize queries, distribution styles, sort keys, and vacuum schedules.'
+  - action: implement
+    object: encryption and audit logging
+    evidence: '- Implement IAM roles, CMKs, encryption at rest/in transit, and audit logging.'
+  - action: manage
+    object: Linux accounts and automation
+    evidence: '- Manage user accounts, permissions, cron jobs, and system updates using Linux.'
+  - action: execute
+    object: test plans and scripts
+    evidence: '- Responsible for the creation, modification, and execution of test plans and scripts.'
+  skills:
+  - name: SQL Server
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+      alternative_group: null
+  - name: MySQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+      alternative_group: null
+  - name: Azure SQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: '- Administer and tune databases like SQL Server, PostgreSQL, Azure SQL and MySQL.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Experience with Azure cloud database services.'
+      alternative_group: null
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Use Terraform, Ansible, or Deployment Manager for infrastructure as code.'
+      alternative_group: alt1
+  - name: Ansible
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Use Terraform, Ansible, or Deployment Manager for infrastructure as code.'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Have proficiency in Linux system administration and skilled in automation using Python, PowerShell, Bash and T-SQL to streamline infrastructure, optimize'
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with automation tools and scripting languages such as Python, Shell, or others to automate database tasks.'
+      alternative_group: null
+  - name: PowerShell
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Have proficiency in Linux system administration and skilled in automation using Python, PowerShell, Bash and T-SQL to streamline infrastructure, optimize'
+      alternative_group: null
+  - name: Bash
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Have proficiency in Linux system administration and skilled in automation using Python, PowerShell, Bash and T-SQL to streamline infrastructure, optimize'
+      alternative_group: null
+  - name: T-SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: '- Have proficiency in Linux system administration and skilled in automation using Python, PowerShell, Bash and T-SQL to streamline infrastructure, optimize'
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: '- Manage user accounts, permissions, cron jobs, and system updates using Linux.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: '- Lead migrations from on-prem or other clouds using Azure DMS, Azure DMT or custom ETL pipelines.'
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience utilizing version control systems like Git and SVN.'
+      alternative_group: alt2
+  - name: SVN
+    group: other
+    mentions:
+    - context: preferred
+      evidence: '- Experience utilizing version control systems like Git and SVN.'
+      alternative_group: alt2
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: '- Bachelor''s Degree and at least 5 years of experience. 9 Years of Experience in Lieu of a degree.'
+  - min_years: 5
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: preferred
+    evidence: '- Bachelor''s Degree and at least 5 years of experience. 9 Years of Experience in Lieu of a degree.'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: '- Bachelor''s Degree and at least 5 years of experience. 9 Years of Experience in Lieu of a degree.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12389465'
+  url: https://builtin.com/job/cloud-database-administrator/12389465
+  scraped_date: '2026-12-05'
+  raw_file: 12389465_T_Rex_Solutions_LLC_Cloud_Database_Administrator.yaml
+  role_class: adjacent
+  title_rule: A4-database-engineer
+  date_posted: '2026-11-21'
+  valid_through: '2026-12-21T01:30:51+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 50ab41f7d38bb015d70a5d91105fac2537be8291ed0592fdff75ada360fc865b
+  extracted_at: '2026-12-05T13:15:22Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

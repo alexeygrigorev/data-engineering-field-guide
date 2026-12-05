@@ -18,9 +18,13 @@ SKILL_ALIASES = {
     "apache kafka": "Kafka",
     "apache spark": "Apache Spark",
     "azure": "Microsoft Azure",
+    "data modelling": "Data Modeling",
     "gcp": "Google Cloud",
+    "google bigquery": "BigQuery",
     "google cloud platform": "Google Cloud",
     "google cloud (gcp)": "Google Cloud",
+    "microsoft sql server": "SQL Server",
+    "mssql": "SQL Server",
     "spark": "Apache Spark",
 }
 SKILL_CONTEXT_COLUMNS = (

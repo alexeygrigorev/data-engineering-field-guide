@@ -1,0 +1,176 @@
+company:
+  name: Chickasaw Nation Industries
+  focus: Holding company with subsidiaries serving federal government and commercial clients
+position:
+  title: Data Architect
+  role_type: data_engineering
+  role_evidence:
+  - The Data Architect owns the design of CNI's enterprise data landscape, including how data is modeled, stored, integrated, secured, and governed across
+  - '- Integrates data across ERP, HRIS, CRM, financial, operational, and cloud-based systems.'
+  - '- Translates business requirements into scalable data architecture and technical standards.'
+  - Defines and maintains the enterprise data architecture, including conceptual, logical, and physical models, data domains, and the target-state roadmap.
+  family: unspecified
+  support_activity: null
+  primary_output: Enterprise data architecture, models, integration patterns and governance standards
+  consumer: IT teams, security, business data owners, executives
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Defines and maintains the enterprise data architecture, including conceptual, logical, and physical models, data domains, and the target-state roadmap.
+  - tag: ingestion_and_integration
+    evidence: Designs data integration patterns, including ETL and ELT pipelines, APIs, streaming, and master and reference data, across legacy on-premises and cloud-based
+  - tag: governance_and_security
+    evidence: Establishes data governance standards covering ownership, quality, lineage, cataloging, retention, and classification in partnership with business data owners.
+  - tag: migration
+    evidence: Guides the data workstreams of cloud migration efforts, including sequencing, migration approaches, and decommissioning of legacy data stores.
+  - tag: warehousing_and_lakehouse
+    evidence: '- Possesses deep experience with relational and dimensional modeling and maintains a working knowledge of lakehouse and NoSQL patterns.'
+  duties:
+  - action: define
+    object: enterprise data architecture and models
+    evidence: Defines and maintains the enterprise data architecture, including conceptual, logical, and physical models, data domains, and the target-state roadmap.
+  - action: lead
+    object: data platform technology evaluation
+    evidence: Leads the evaluation and selection of data platform technologies and produces clear, executive-ready recommendations.
+  - action: design
+    object: data integration patterns
+    evidence: Designs data integration patterns, including ETL and ELT pipelines, APIs, streaming, and master and reference data, across legacy on-premises and cloud-based
+  - action: establish
+    object: data governance standards
+    evidence: Establishes data governance standards covering ownership, quality, lineage, cataloging, retention, and classification in partnership with business data owners.
+  - action: architect
+    object: storage and access controls for compliance
+    evidence: Works with Security and Compliance teams to architect data storage and access controls that meet Controlled Unclassified Information handling requirements,
+  - action: guide
+    object: cloud migration data workstreams
+    evidence: Guides the data workstreams of cloud migration efforts, including sequencing, migration approaches, and decommissioning of legacy data stores.
+  - action: review
+    object: data delivery designs and decision records
+    evidence: Reviews data delivery designs for alignment with enterprise standards and documents decisions through architecture decision records.
+  - action: mentor
+    object: engineers and analysts
+    evidence: Mentors engineers and analysts on modeling, performance, and cost-aware design and communicates architecture to technical and non-technical audiences.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: platform, as well as SQL Server and Oracle Database Platform.
+      alternative_group: null
+  - name: Dimensional Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Possesses deep experience with relational and dimensional modeling and maintains a working knowledge of lakehouse and NoSQL patterns.'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Defines and maintains the enterprise data architecture, including conceptual, logical, and physical models, data domains, and the target-state roadmap.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Designs data integration patterns, including ETL and ELT pipelines, APIs, streaming, and master and reference data, across legacy on-premises and cloud-based
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Designs data integration patterns, including ETL and ELT pipelines, APIs, streaming, and master and reference data, across legacy on-premises and cloud-based
+      alternative_group: alt1
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Designs data integration patterns, including ETL and ELT pipelines, APIs, streaming, and master and reference data, across legacy on-premises and cloud-based
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Applies data governance concepts, including cataloging, lineage, quality management, and master data management.'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Applies data governance concepts, including cataloging, lineage, quality management, and master data management.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Applies data governance concepts, including cataloging, lineage, quality management, and master data management.'
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: '- Demonstrates hands-on experience with at least one major cloud data platform, such as Azure Synapse, Microsoft Fabric, Snowflake, Databricks, or an equivalent'
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Demonstrates hands-on experience with at least one major cloud data platform, such as Azure Synapse, Microsoft Fabric, Snowflake, Databricks, or an equivalent'
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: mentioned
+      evidence: '- Demonstrates hands-on experience with at least one major cloud data platform, such as Azure Synapse, Microsoft Fabric, Snowflake, Databricks, or an equivalent'
+      alternative_group: alt2
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Maintains working knowledge of Microsoft Fabric and Power BI.'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: Brings seven or more (7+) years of experience in data engineering, database design, or analytics, including three or more (3+) years designing enterprise data
+  - min_years: 3
+    max_years: null
+    scope: specific_skill
+    subject: enterprise data architecture
+    requirement: required
+    evidence: Brings seven or more (7+) years of experience in data engineering, database design, or analytics, including three or more (3+) years designing enterprise data
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: Possesses a bachelor's degree in Computer Science, Information Systems, Data Science, Engineering, or a related field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12172468'
+  url: https://builtin.com/job/data-architect/12172468
+  scraped_date: '2026-12-05'
+  raw_file: 12172468_Chickasaw_Nation_Industries_Data_Architect.yaml
+  role_class: adjacent
+  title_rule: A3-data-architect
+  date_posted: '2026-11-10'
+  valid_through: '2026-12-10T23:11:16+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: f41607b4763bf077b1cfff6b358e0ce7875552aa3ba820fea107e1d11551442c
+  extracted_at: '2026-12-05T13:08:09Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

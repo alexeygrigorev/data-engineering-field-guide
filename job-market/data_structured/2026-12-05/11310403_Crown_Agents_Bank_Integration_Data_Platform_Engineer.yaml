@@ -1,0 +1,182 @@
+company:
+  name: Crown Agents Bank
+  focus: Cross-border FX and payments banking connecting emerging and frontier markets
+position:
+  title: Integration & Data Platform Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build and evolve integration solutions and cloud-native components across CAB's technology estate – for example the team's Operational Data Store
+  - Lead the hands-on build of integrations with third-party systems and internal platforms
+  - taking responsibility for turning agreed designs into resilient, well-built software and infrastructure
+  family: data_integration_and_migration
+  support_activity: null
+  primary_output: Integration solutions and an Operational Data Store delivering secure data flows
+  consumer: internal data consumers, correspondent banks and third-party platforms
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Lead the hands-on build of integrations with third-party systems and internal platforms
+  - tag: streaming
+    evidence: using AWS services such as ECS Fargate, SQS, MSK, S3, IAM, etc., to deliver secure, scalable data flows
+  - tag: quality_and_reliability
+    evidence: Establish and monitor observability and data quality standards using Dynatrace and PowerBI
+  - tag: operational_data_serving
+    evidence: may include the Operational Data Store (built on Debezium, Java, Spring Boot and Aurora Serverless v2)
+  - tag: ai_assisted_coding
+    evidence: Use AI coding assistants and LLM-assisted development practices as a routine part of the software development lifecycle
+  duties:
+  - action: build
+    object: integration solutions and the Operational Data Store
+    evidence: Design, build and evolve integration solutions and cloud-native components across CAB's technology estate – for example the team's Operational Data Store
+  - action: contribute
+    object: design discussions with architecture colleagues
+    evidence: Contribute actively to design discussions for these systems, working alongside the Data and Integration Services Lead and Architecture colleagues
+  - action: build
+    object: third-party system integrations on AWS
+    evidence: using AWS services such as ECS Fargate, SQS, MSK, S3, IAM, etc., to deliver secure, scalable data flows
+  - action: maintain
+    object: infrastructure as code and CI/CD pipelines
+    evidence: Define and maintain infrastructure as code using Terraform, and CI/CD pipelines using Git and GitHub Actions
+  - action: establish
+    object: observability and data quality standards
+    evidence: Establish and monitor observability and data quality standards using Dynatrace and PowerBI
+  - action: translate
+    object: stakeholder requirements into technical designs
+    evidence: Translate requirements from stakeholders across Technology, Operations and the wider bank into practical technical designs
+  - action: mentor
+    object: less experienced engineers and analysts
+    evidence: Support and guide less experienced engineers and analysts on the team, reviewing code and designs
+  - action: use
+    object: AI coding assistants in delivery
+    evidence: Use AI coding assistants and LLM-assisted development practices as a routine part of the software development lifecycle
+  skills:
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong experience with Java and Spring Boot
+      alternative_group: null
+  - name: Spring Boot
+    group: other
+    mentions:
+    - context: required
+      evidence: Strong experience with Java and Spring Boot
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Proficiency with SQL and database optimization are also necessary
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating services on AWS, including ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating services on AWS, including ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: Hands-on experience building and operating services on AWS, including ECS Fargate, SQS, MSK, S3, IAM
+      alternative_group: null
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: exposure to primarily event-driven systems, and to Postgres or Aurora Serverless v2, is beneficial
+      alternative_group: alt1
+  - name: Terraform
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Practical experience with Terraform for infrastructure as code
+      alternative_group: null
+  - name: Git
+    group: other
+    mentions:
+    - context: required
+      evidence: with Git/GitHub Actions, or an equivalent, for CI/CD
+      alternative_group: alt1
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: with Git/GitHub Actions, or an equivalent, for CI/CD
+      alternative_group: null
+  - name: Dynatrace
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with observability tooling such as Dynatrace, and/or with reporting and visualisation tools
+      alternative_group: null
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: responsibility
+      evidence: Establish and monitor observability and data quality standards using Dynatrace and PowerBI
+      alternative_group: null
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: team_stack
+      evidence: may include the Operational Data Store (built on Debezium, Java, Spring Boot and Aurora Serverless v2)
+      alternative_group: null
+  - name: Oracle
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Exposure to Oracle is a minor additional plus
+      alternative_group: null
+  - name: AI coding assistants
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: Experience using, or a strong demonstrated interest in, AI coding assistants and LLM-assisted development
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 3
+    max_years: 5
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: 3-5 years' experience in a similar cloud or software engineering role
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree in Computer Science, Engineering or a related STEM discipline, or equivalent practical experience
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11310403'
+  url: https://builtin.com/job/integration-data-platform-engineer/11310403
+  scraped_date: '2026-12-05'
+  raw_file: 11310403_Crown_Agents_Bank_Integration_Data_Platform_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-09-22'
+  valid_through: '2026-10-22T16:31:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - London, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 606488cc9dd0a878649ec0a9174ccf14fc8480f6de1d0b4c93f7d696cc8dc535
+  extracted_at: '2026-12-05T12:50:31Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

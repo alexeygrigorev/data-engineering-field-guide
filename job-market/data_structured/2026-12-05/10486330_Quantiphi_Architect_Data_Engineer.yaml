@@ -1,0 +1,156 @@
+company:
+  name: Quantiphi
+  focus: Applied AI and big data software and services consultancy
+position:
+  title: Architect - Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Lead the architectural vision for a next-generation data layer designed specifically for Agentic AI.
+  - define high-performance schemas, orchestrate complex hybrid-database environments (Snowflake/Kinetica/NoSQL)
+  - Oversee the health, security, and performance optimization of our data clusters (Snowflake/Kinetica)
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Architected data layer and schemas serving AI agents
+  consumer: customers and their LLM/agentic AI workloads
+  tags:
+  - tag: ai_ml_data
+    evidence: a modern data layer that seamlessly integrates structured, unstructured, and relational (Graph) data for AI agents
+  - tag: modeling_and_metrics
+    evidence: Define multi-tenant schemas and Knowledge Graph ontologies that allow LLM agents to perform complex reasoning
+  - tag: warehousing_and_lakehouse
+    evidence: orchestrate complex hybrid-database environments (Snowflake/Kinetica/NoSQL)
+  - tag: quality_and_reliability
+    evidence: Define performance and observability standards to ensure low-latency, accurate, reliable data retrieval
+  - tag: governance_and_security
+    evidence: Oversee the health, security, and performance optimization of our data clusters
+  - tag: ingestion_and_integration
+    evidence: Deep knowledge of data orchestration patterns (Change Data Capture, Streaming, and Batch) to ensure data freshness
+  - tag: client_implementation
+    evidence: Act as the "Face of Engineering" for the customer. Lead discovery workshops
+  duties:
+  - action: design
+    object: end-to-end data layer blueprint for AI agents
+    evidence: Design the end-to-end blueprint for a modern data layer that seamlessly integrates structured, unstructured, and relational (Graph) data for AI agents.
+  - action: define
+    object: multi-tenant schemas and knowledge graph ontologies
+    evidence: Define multi-tenant schemas and Knowledge Graph ontologies that allow LLM agents to perform complex reasoning and cross-domain data retrieval.
+  - action: oversee
+    object: health and security of data clusters
+    evidence: Oversee the health, security, and performance optimization of our data clusters (Snowflake/Kinetica), ensuring 99.9% availability
+  - action: lead
+    object: customer discovery workshops and technical expectations
+    evidence: Lead discovery workshops, manage technical expectations, and align the architectural roadmap with their business objectives.
+  - action: establish
+    object: latency and retrieval accuracy benchmarks
+    evidence: Establish benchmarks for data latency and retrieval accuracy, ensuring the data layer can keep pace with the real-time demands of agentic execution.
+  - action: design
+    object: API-first data layers as agent tools
+    evidence: Experience designing API-first data layers that agents can use as "Tools" (e.g., function calling).
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Proven expertise in architecting for Snowflake (Data Cloud)
+      alternative_group: null
+  - name: Kinetica
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: and Kinetica (Real-time/Vector/OLAP)
+      alternative_group: null
+  - name: NoSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: orchestrate complex hybrid-database environments (Snowflake/Kinetica/NoSQL)
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Advanced ETL/ELT Strategy: Deep knowledge of data orchestration patterns'
+      alternative_group: alt1
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Advanced ETL/ELT Strategy: Deep knowledge of data orchestration patterns'
+      alternative_group: alt1
+  - name: CDC
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: (Change Data Capture, Streaming, and Batch) to ensure data freshness
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Ability to design Property Graphs or RDF schemas that map enterprise entities
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Experience with tools like Cube or dbt Semantic Layer
+      alternative_group: alt2
+  - name: Cube
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Experience with tools like Cube or dbt Semantic Layer
+      alternative_group: alt2
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Knowledge of RBAC and Row-Level Security (RLS) within an AI context
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Define performance and observability standards to ensure low-latency, accurate, reliable data retrieval
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 10
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 'Experience Level: 10+ yrs'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '10486330'
+  url: https://builtin.com/job/architect-data-engineer/10486330
+  scraped_date: '2026-12-05'
+  raw_file: 10486330_Quantiphi_Architect_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T18:37:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 53f8b7ecd0149ac39dc3605a2a6f9f98412c67e6363f7d9139bedb037f364ac0
+  extracted_at: '2026-12-05T12:36:02Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by literal evidence clause: alt1'

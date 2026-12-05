@@ -1,0 +1,153 @@
+company:
+  name: Coinbase
+  focus: crypto trading and financial products platform
+position:
+  title: Senior Software Engineer, Data Engineering Platform
+  role_type: data_engineering
+  role_evidence:
+  - You'll build the SDKs, self-service apps, and abstractions that let thousands of pipelines and analyses run without those users needing to understand the plumbing underneath.
+  - Build and maintain data integration and processing SDKs used by data teams and internal services across Coinbase.
+  family: shared_data_platform
+  support_activity: null
+  primary_output: SDKs, self-service apps, and reusable platform components for data teams
+  consumer: analysts, data scientists, data engineers, internal services
+  tags:
+  - tag: self_service_platform
+    evidence: Design and build self-service applications that let analysts and data scientists create, manage, and troubleshoot their own pipelines
+  - tag: ingestion_and_integration
+    evidence: Build and maintain data integration and processing SDKs used by data teams and internal services across Coinbase.
+  - tag: governance_and_security
+    evidence: 'Build tooling for data security and observability: access controls across storage and access layers, data quality tracking, dataset cataloging and lineage'
+  - tag: modeling_and_metrics
+    evidence: give downstream data scientists well-designed, well-documented data models and metrics
+  duties:
+  - action: build
+    object: reusable abstractions and components
+    evidence: Build clean software abstractions and modular, reusable components that let us support thousands of pipelines and beyond as we scale.
+  - action: build and maintain
+    object: data integration and processing SDKs
+    evidence: Build and maintain data integration and processing SDKs used by data teams and internal services across Coinbase.
+  - action: design and build
+    object: self-service pipeline applications
+    evidence: Design and build self-service applications that let analysts and data scientists create, manage, and troubleshoot their own pipelines without deep platform knowledge.
+  - action: build
+    object: data security and observability tooling
+    evidence: 'Build tooling for data security and observability: access controls across storage and access layers, data quality tracking, dataset cataloging and lineage, usage auditing.'
+  - action: consult
+    object: upstream teams on database structures
+    evidence: consult upstream teams on structuring their databases to expose good data APIs
+  - action: design
+    object: data models and metrics for data scientists
+    evidence: give downstream data scientists well-designed, well-documented data models and metrics.
+  - action: convert
+    object: functional requests into reusable patterns
+    evidence: Convert functional requests from data analysts, ML, and security & compliance into reusable, scalable patterns.
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python or Java backend development skills.
+      alternative_group: alt1
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong Python or Java backend development skills.
+      alternative_group: alt1
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Fluent SQL for ETL/ELT, data quality, and analysis.
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Fluent SQL for ETL/ELT, data quality, and analysis.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Fluent SQL for ETL/ELT, data quality, and analysis.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, Databricks, or similar.
+      alternative_group: alt2
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with Snowflake, Databricks, or similar.
+      alternative_group: alt2
+  - name: Git
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of git, Linux, and Docker.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of git, Linux, and Docker.
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Airflow, BI, and AI tool experience
+      alternative_group: null
+  - name: Linux
+    group: cloud_and_infrastructure
+    mentions:
+    - context: required
+      evidence: Working knowledge of git, Linux, and Docker.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Software Engineer, Data Engineering Platform
+  experience:
+  - min_years: 7
+    max_years: null
+    scope: unspecified
+    subject: null
+    requirement: required
+    evidence: 7+ years experience
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10379004'
+  url: https://builtin.com/job/senior-software-engineer-data-engineering-platform/10379004
+  scraped_date: '2026-12-05'
+  raw_file: 10379004_Coinbase_Senior_Software_Engineer_Data_Engineering_Platform.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-25'
+  valid_through: '2026-09-24T00:02:00+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8826bd84fde6bfdf431cf3600301d11fc521bdb29a0c841d477ef0be7d67fb12
+  extracted_at: '2026-12-05T12:31:03Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  - 'reused alternative labels split by literal evidence clause: alt1'

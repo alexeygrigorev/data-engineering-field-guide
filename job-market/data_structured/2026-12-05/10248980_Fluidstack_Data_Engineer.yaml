@@ -1,0 +1,124 @@
+company:
+  name: Fluidstack
+  focus: Building and operating gigawatt-scale data center compute infrastructure for AI
+position:
+  title: Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Build the internal data platform that turns updates from procurement, construction, compute operations, documents, and conversations into fresh, queryable context
+  - Make new sources straightforward to add, including vendor records, PDFs, spreadsheets, and exports
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Internal data platform delivering permissioned, fresh queryable context
+  consumer: Fluidstack internal teams and AI agents
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Make new sources straightforward to add, including vendor records, PDFs, spreadsheets, and exports
+  - tag: governance_and_security
+    evidence: Ship query and retrieval services that enforce a caller’s permissions before data reaches an agent
+  - tag: quality_and_reliability
+    evidence: Set and operate freshness, quality, and security guarantees
+  - tag: ai_ml_data
+    evidence: fresh, queryable context for Fluidstack teams and agents
+  duties:
+  - action: build
+    object: internal data platform for operational context
+    evidence: Build the internal data platform that turns updates from procurement, construction, compute operations, documents, and conversations into fresh, queryable context
+  - action: onboard
+    object: new heterogeneous data sources
+    evidence: Make new sources straightforward to add, including vendor records, PDFs, spreadsheets, and exports
+  - action: ship
+    object: permissioned query and retrieval services
+    evidence: Ship query and retrieval services that enforce a caller’s permissions before data reaches an agent
+  - action: preserve
+    object: provenance, freshness and access policies
+    evidence: Preserve source ownership, provenance, history, freshness, and access policies as data is transformed or combined
+  - action: propagate
+    object: deletions and permission changes downstream
+    evidence: propagate deletions and permission changes to downstream results
+  - action: operate
+    object: freshness, quality and security guarantees
+    evidence: Set and operate freshness, quality, and security guarantees
+  - action: resolve
+    object: stale or wrong data causes
+    evidence: You’ve traced a wrong or stale answer back to its source, fixed the cause, and made that failure detectable the next time.
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Data warehouse and lakehouse platforms (Snowflake, Databricks, ClickHouse)
+      alternative_group: alt1
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Data warehouse and lakehouse platforms (Snowflake, Databricks, ClickHouse)
+      alternative_group: alt1
+  - name: ClickHouse
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Data warehouse and lakehouse platforms (Snowflake, Databricks, ClickHouse)
+      alternative_group: alt1
+  - name: Debezium
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Change data capture and streaming (Debezium, Kafka)
+      alternative_group: alt2
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: Change data capture and streaming (Debezium, Kafka)
+      alternative_group: alt2
+  - name: OpenFGA
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Authorization systems (OpenFGA, attribute-based access control)
+      alternative_group: alt3
+  - name: attribute-based access control
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: Authorization systems (OpenFGA, attribute-based access control)
+      alternative_group: alt3
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '10248980'
+  url: https://builtin.com/job/data-engineer/10248980
+  scraped_date: '2026-12-05'
+  raw_file: 10248980_Fluidstack_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-01'
+  valid_through: '2026-10-31T01:25:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - Austin, Texas, USA
+  - New York, New York, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8a6a78e51a2265b0e1e90d2e327e1f3e3bff8d059ae87660a935df50c627979e
+  extracted_at: '2026-12-05T12:33:54Z'
+  attempts: 2
+  normalization_notes:
+  - discarded fields outside the schema

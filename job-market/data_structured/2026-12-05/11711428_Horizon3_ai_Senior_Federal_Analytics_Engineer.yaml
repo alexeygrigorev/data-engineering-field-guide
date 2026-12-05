@@ -1,0 +1,249 @@
+company:
+  name: Horizon3.ai
+  focus: Cybersecurity platform delivering autonomous pentesting to find exploitable attack vectors
+position:
+  title: Senior Federal Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Design, build, and maintain scalable ELT pipelines and data models that translate raw product usage, event telemetry, and business-system data into trusted,
+  - Own the expansion, upsell, and churn cohort models that join product usage to account and revenue data, delivering them as certified, production-grade metrics.
+  - Build and own the semantic layer and self-service data models for both product and enterprise analytics, so stakeholders can query with confidence without a SQL
+  family: data_delivery
+  support_activity: null
+  primary_output: Certified analytics data models, semantic layer, and ELT pipelines for product and enterprise data
+  consumer: Analysts, PMs, Finance, Sales, Customer Success, leadership
+  tags:
+  - tag: modeling_and_metrics
+    evidence: Design, build, and maintain scalable ELT pipelines and data models that translate raw product usage, event telemetry, and business-system data into trusted,
+  - tag: ingestion_and_integration
+    evidence: Design, build, and maintain scalable ELT pipelines and data models that translate raw product usage, event telemetry, and business-system data into trusted,
+  - tag: quality_and_reliability
+    evidence: Own data quality monitoring and anomaly detection for product usage and business-system data, partnering with Data Engineering when issues trace back to
+  - tag: governance_and_security
+    evidence: 'Partner with the Data Governance function: support taxonomy definition, prepare metrics for certification, and maintain documentation to governance standards,'
+  - tag: self_service_platform
+    evidence: Build and own the semantic layer and self-service data models for both product and enterprise analytics, so stakeholders can query with confidence without a SQL
+  - tag: ai_assisted_coding
+    evidence: Drive engineering best practices, including AI-assisted development, across the team's data assets.
+  duties:
+  - action: build
+    object: ELT pipelines and data models
+    evidence: Design, build, and maintain scalable ELT pipelines and data models that translate raw product usage, event telemetry, and business-system data into trusted,
+  - action: partner
+    object: canonical product data layer
+    evidence: Partner with Product Engineering on the canonical product data layer, ensuring usage cohorts and behavioral signal definitions are built on accurate, governed
+  - action: model
+    object: go-to-market and finance data
+    evidence: Model go-to-market and finance data (ARR, pipeline, bookings, renewals, seat utilization, customer health) from systems such as Salesforce, NetSuite, and
+  - action: own
+    object: expansion and churn cohort models
+    evidence: Own the expansion, upsell, and churn cohort models that join product usage to account and revenue data, delivering them as certified, production-grade metrics.
+  - action: support
+    object: governance taxonomy and metric certification
+    evidence: 'Partner with the Data Governance function: support taxonomy definition, prepare metrics for certification, and maintain documentation to governance standards,'
+  - action: build
+    object: semantic layer and self-service models
+    evidence: Build and own the semantic layer and self-service data models for both product and enterprise analytics, so stakeholders can query with confidence without a SQL
+  - action: own
+    object: data quality monitoring and anomaly detection
+    evidence: Own data quality monitoring and anomaly detection for product usage and business-system data, partnering with Data Engineering when issues trace back to
+  - action: define
+    object: analytics standards and tooling
+    evidence: Help define analytics standards and tooling enablement across the company's data teams, and keep this team's practices aligned with the company-wide methodology
+  - action: present
+    object: technical concepts to stakeholders
+    evidence: Present technical data concepts and their business implications clearly to engineering, non-technical stakeholders, and leadership.
+  - action: drive
+    object: AI-assisted engineering practices
+    evidence: Drive engineering best practices, including AI-assisted development, across the team's data assets.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Advanced SQL and hands-on experience with dbt.
+      alternative_group: null
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Advanced SQL and hands-on experience with dbt.
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design, build, and maintain scalable ELT pipelines and data models that translate raw product usage, event telemetry, and business-system data into trusted,
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt1
+  - name: Amplitude
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt1
+  - name: Mixpanel
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt1
+  - name: Snowplow
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt1
+  - name: Salesforce
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt2
+  - name: HubSpot
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt2
+  - name: NetSuite
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt2
+  - name: Stripe
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: 'Experience with at least one of: product event/telemetry data (Segment, Amplitude, Mixpanel, Snowplow, or similar) or go-to-market/finance data (Salesforce,'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with BI/visualization tools (Tableau, Looker, Power BI) and semantic layers.
+      alternative_group: alt3
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with BI/visualization tools (Tableau, Looker, Power BI) and semantic layers.
+      alternative_group: alt3
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Familiarity with BI/visualization tools (Tableau, Looker, Power BI) and semantic layers.
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt4
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt4
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt4
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt5
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt5
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Experience with cloud platforms (AWS, GCP, Azure) and a cloud warehouse (Snowflake, BigQuery, Databricks).
+      alternative_group: alt5
+  - name: Git
+    group: other
+    mentions:
+    - context: preferred
+      evidence: Git-based workflows and CI/CD for data pipelines.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Git-based workflows and CI/CD for data pipelines.
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: 'Partner with the Data Governance function: support taxonomy definition, prepare metrics for certification, and maintain documentation to governance standards,'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: Own data quality monitoring and anomaly detection for product usage and business-system data, partnering with Data Engineering when issues trace back to
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: Drive engineering best practices, including AI-assisted development, across the team's data assets.
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Federal Analytics Engineer
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 6+ years spanning data engineering and analytics, ideally in a role bridging both.
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: true
+    evidence: Bachelor's degree or equivalent in Computer Science, Engineering, Information Systems, or a related field.
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11711428'
+  url: https://builtin.com/job/federal-senior-product-analytics-engineer/11711428
+  scraped_date: '2026-12-05'
+  raw_file: 11711428_Horizon3_ai_Senior_Federal_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-12-01'
+  valid_through: '2026-12-31T22:32:58+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: bdc620fd10498fc50e25af983e38ee5d35095f78eee5dea67efa3170b965eb2a
+  extracted_at: '2026-12-05T12:58:41Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

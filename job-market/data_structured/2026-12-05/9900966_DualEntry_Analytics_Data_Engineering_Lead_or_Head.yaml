@@ -1,0 +1,187 @@
+company:
+  name: DualEntry
+  focus: AI-native ERP software for accounting teams
+position:
+  title: Analytics & Data Engineering (Lead or Head)
+  role_type: data_engineering
+  role_evidence:
+  - You have maximum drive to stand up a Data & Analytics function from the ground up
+  - Full stack analytics engineering development, building models to consume, transform, and expose data internally and externally
+  - Set up data processes, tools, and systems that will allow us to make better decisions in a scalable way
+  family: data_delivery
+  support_activity: null
+  primary_output: Data infrastructure, models and insights powering decisions across teams
+  consumer: product, engineering, GTM and marketing teams
+  tags:
+  - tag: modeling_and_metrics
+    evidence: building models to consume, transform, and expose data internally and externally
+  - tag: ingestion_and_integration
+    evidence: Work with closely with different teams to capture, move, store, and transform raw data into highly actionable insights
+  - tag: warehousing_and_lakehouse
+    evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+  - tag: ai_ml_data
+    evidence: applications of ML techniques to marketing-specific problems
+  duties:
+  - action: stand up
+    object: Data & Analytics function
+    evidence: You have maximum drive to stand up a Data & Analytics function from the ground up
+  - action: build
+    object: data models to transform and expose data
+    evidence: Full stack analytics engineering development, building models to consume, transform, and expose data internally and externally
+  - action: capture and transform
+    object: raw data into insights
+    evidence: Work with closely with different teams to capture, move, store, and transform raw data into highly actionable insights
+  - action: define
+    object: KPIs and success metrics
+    evidence: You’ll work with different leaders and pods to create the right KPIs and insights across the entire team
+  - action: set up
+    object: data processes, tools and systems
+    evidence: Set up data processes, tools, and systems that will allow us to make better decisions in a scalable way
+  - action: distribute
+    object: reports and dashboards
+    evidence: experience distributing data insights via reports and dashboards
+  - action: drive
+    object: experimental design and testing culture
+    evidence: Drive a culture of experimental design, testing agenda and best practices with maximum pace, ownership and follow-through
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong knowledge of SQL (preferably Snowflake, BigQuery, or Redshift) and how to write efficient SQL queries
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Strong python experience (numpy, pandas, sklearn, etc.) across exploratory data analysis, predictive modeling
+      alternative_group: null
+  - name: Fivetran
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: Hex
+    group: analytics_and_bi
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: Hightouch
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hex / Hightouch or equivalents)
+      alternative_group: alt1
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data orchestration platforms (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data orchestration platforms (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Hands-on experience with data orchestration platforms (Airflow, Dagster, Prefect)
+      alternative_group: alt2
+  - name: Retool
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with BI tools (preferably Retool, Looker, Mode, Tableau or equivalent)
+      alternative_group: alt3
+  - name: Mode
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with BI tools (preferably Retool, Looker, Mode, Tableau or equivalent)
+      alternative_group: alt3
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with BI tools (preferably Retool, Looker, Mode, Tableau or equivalent)
+      alternative_group: alt3
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong knowledge of SQL (preferably Snowflake, BigQuery, or Redshift)
+      alternative_group: alt4
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: Strong knowledge of SQL (preferably Snowflake, BigQuery, or Redshift)
+      alternative_group: alt4
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: Strong perspective on data science engineering development cycle (data modeling, version control, documentation + testing
+      alternative_group: null
+  seniority:
+    level: lead
+    evidence: As our Lead Analytics & Data Engineer you’ll drive both data infrastructure and data insights
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: a minimum of 5 years of industry experience as a Data Scientist
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: false
+    evidence: Bachelor’s degree or above in Math, Economics, Bioinformatics, Statistics, Engineering, Computer Science, or other quantitative fields
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '9900966'
+  url: https://builtin.com/job/analytics-data-engineering-lead-or-head/9900966
+  scraped_date: '2026-12-05'
+  raw_file: 9900966_DualEntry_Analytics_Data_Engineering_Lead_or_Head.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-08-16'
+  valid_through: '2026-09-15T00:13:45+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 97d4f0ad3626311b5fa910d7ecc160de24c02bcfdb5f270c40114abe3e3adcf7
+  extracted_at: '2026-12-05T12:24:46Z'
+  attempts: 2

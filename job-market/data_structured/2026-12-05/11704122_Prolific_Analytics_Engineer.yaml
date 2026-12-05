@@ -1,0 +1,135 @@
+company:
+  name: Prolific
+  focus: human data platform for AI development and research
+position:
+  title: Analytics Engineer
+  role_type: data_engineering
+  role_evidence:
+  - As an Analytics Engineer in the Data Infrastructure Team at Prolific, you’ll be at the forefront of transforming and maintaining Prolific’s data infrastructure
+  - '- Building Data Models: Create complex dbt models, custom macros, and reusable packages. Optimize transformations and implement robust testing strategies to'
+  - '- Building the Semantic Layer: Design and maintain a semantic layer with well-defined metrics, dimensions, and descriptions so that stakeholders and AI'
+  family: data_delivery
+  support_activity: null
+  primary_output: dbt models, semantic layer, and reliable analytics data for the business
+  consumer: business stakeholders, BI teams, analysts, and AI assistants
+  tags:
+  - tag: modeling_and_metrics
+    evidence: '- Expertise in dbt & SQL: Deep experience with dbt and SQL to design, build, and maintain scalable data models.'
+  - tag: quality_and_reliability
+    evidence: '- Ensuring Data Accuracy: Write tests and assertions to validate data integrity and consistency across models, and build evaluation sets to measure the accuracy'
+  - tag: ai_ml_data
+    evidence: '- Introducing Non-Deterministic Transformations: Build and productionise LLM-powered steps within our pipelines, such as categorizing free text or enriching'
+  - tag: ai_assisted_coding
+    evidence: '- Developing Agentic Workflows: Design and adopt agentic workflows across the analytics engineering lifecycle, including model generation, documentation, test'
+  - tag: governance_and_security
+    evidence: '- Documenting and Standardising: Create and maintain thorough documentation of dbt processes and semantic definitions, treating metadata as a first-class asset'
+  duties:
+  - action: build
+    object: dbt models and macros
+    evidence: '- Building Data Models: Create complex dbt models, custom macros, and reusable packages. Optimize transformations and implement robust testing strategies to'
+  - action: design
+    object: semantic layer with metrics and dimensions
+    evidence: '- Building the Semantic Layer: Design and maintain a semantic layer with well-defined metrics, dimensions, and descriptions so that stakeholders and AI'
+  - action: productionise
+    object: LLM-powered pipeline steps
+    evidence: '- Introducing Non-Deterministic Transformations: Build and productionise LLM-powered steps within our pipelines, such as categorizing free text or enriching'
+  - action: adopt
+    object: agentic analytics workflows with guardrails
+    evidence: '- Developing Agentic Workflows: Design and adopt agentic workflows across the analytics engineering lifecycle, including model generation, documentation, test'
+  - action: maintain
+    object: dbt jobs and data refreshes
+    evidence: '- Ownership: Monitor and maintain dbt workflow jobs, ensuring smooth data refreshes and up-to-date pipelines. You’ll also be responsible for data models'
+  - action: write
+    object: tests and assertions for data integrity
+    evidence: '- Ensuring Data Accuracy: Write tests and assertions to validate data integrity and consistency across models, and build evaluation sets to measure the accuracy'
+  - action: document
+    object: dbt processes and semantic definitions
+    evidence: '- Documenting and Standardising: Create and maintain thorough documentation of dbt processes and semantic definitions, treating metadata as a first-class asset'
+  - action: translate
+    object: technical data issues for stakeholders
+    evidence: '- Translating Complex Data Concepts: Act as a key communicator, translating technical data issues into understandable business terms for stakeholders.'
+  - action: mentor
+    object: junior analysts and data engineers
+    evidence: '- Mentoring Team Members: Support junior analysts and data engineers, especially in setting up experimentation platforms, adopting AI tooling responsibly, and'
+  - action: collaborate
+    object: with product, engineering and BI teams
+    evidence: '- Collaborating Across Teams: Work closely with product, engineering, and BI teams to ensure data infrastructure supports evolving business needs, including'
+  skills:
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in dbt & SQL: Deep experience with dbt and SQL to design, build, and maintain scalable data models.'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Expertise in dbt & SQL: Deep experience with dbt and SQL to design, build, and maintain scalable data models.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud Technology Knowledge: Strong familiarity with cloud platforms such as AWS or GCP.'
+      alternative_group: alt1
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Cloud Technology Knowledge: Strong familiarity with cloud platforms such as AWS or GCP.'
+      alternative_group: alt1
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Expertise in dbt & SQL: Deep experience with dbt and SQL to design, build, and maintain scalable data models.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Data Accuracy Focus: Passion for ensuring high data quality through tests, assertions, evaluations, and robust documentation.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: records, with clear evaluation frameworks, cost and latency monitoring, and fallbacks to keep results trustworthy.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '11704122'
+  url: https://builtin.com/job/analytics-engineer/11704122
+  scraped_date: '2026-12-05'
+  raw_file: 11704122_Prolific_Analytics_Engineer.yaml
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  date_posted: '2026-10-15'
+  valid_through: '2026-11-14T18:17:41+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - GBR
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 1af2329d05edc5594ff47b7f75f33f97cd29168c4714887a700e284cd5ca3510
+  extracted_at: '2026-12-05T12:58:29Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

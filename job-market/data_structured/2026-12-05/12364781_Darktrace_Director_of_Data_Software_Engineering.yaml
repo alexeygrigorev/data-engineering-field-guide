@@ -1,0 +1,184 @@
+company:
+  name: Darktrace
+  focus: AI-driven cybersecurity threat detection and response
+position:
+  title: Director of Data Software Engineering
+  role_type: data_engineering
+  role_evidence:
+  - As the Director of Data Software Engineering, you will lead the team responsible for building and operating Darktrace’s internal Data & Insight Marketplace and
+  - • Own the technical delivery and lifecycle of the Data & Insight Marketplace, creating an intuitive single front door through which users can discover,
+  - • Lead the design, development and operation of secure, well-documented APIs and services that expose governed data products to employees, applications and AI
+  - • Own the architecture and deployment of containerised applications and services on Azure across development, test and production environments, balancing
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Internal data marketplace platform with APIs and services
+  consumer: Employees, applications, AI agents, data and analytics teams
+  tags:
+  - tag: self_service_platform
+    evidence: Data Agents. You will ensure the Marketplace provides intuitive, governed self-service access to data products for both people and AI agents, while establishing
+  - tag: governance_and_security
+    evidence: • Embed security-by-design across Marketplace applications and services, including Entra-based identity, role-based and least-privilege access, auditable
+  - tag: ai_ml_data
+    evidence: the APIs, integration patterns and services needed to support a growing AI-first data ecosystem.
+  - tag: quality_and_reliability
+    evidence: • Own the production health of Marketplace applications and services, establishing observability, service levels, incident management, root cause analysis and
+  - tag: ai_assisted_coding
+    evidence: • Champion AI-assisted software engineering, establishing appropriate standards for the use of AI coding agents across analysis, development, testing and code
+  duties:
+  - action: lead
+    object: data software engineering team
+    evidence: • Build, lead and develop the Data Software Engineering team, establishing the technical vision, engineering standards and operating model needed to deliver and
+  - action: own
+    object: Data & Insight Marketplace lifecycle
+    evidence: • Own the technical delivery and lifecycle of the Data & Insight Marketplace, creating an intuitive single front door through which users can discover,
+  - action: build
+    object: APIs exposing governed data products
+    evidence: • Lead the design, development and operation of secure, well-documented APIs and services that expose governed data products to employees, applications and AI
+  - action: establish
+    object: integration patterns across Fabric and data services
+    evidence: • Establish consistent integration patterns across Microsoft Fabric, semantic models, AI Data Agents and supporting data-platform services, working closely with
+  - action: ensure
+    object: data product context such as lineage and quality
+    evidence: • Ensure data products surface the context users and AI agents need to consume them responsibly, including descriptions, ownership, data quality, lineage and
+  - action: deploy
+    object: containerised applications on Azure
+    evidence: • Own the architecture and deployment of containerised applications and services on Azure across development, test and production environments, balancing
+  - action: establish
+    object: CI/CD and DevOps practices
+    evidence: • Establish strong software engineering and DevOps practices, including automated CI/CD, testing, code review, infrastructure-as-code, deployment controls,
+  - action: own
+    object: production health and observability
+    evidence: • Own the production health of Marketplace applications and services, establishing observability, service levels, incident management, root cause analysis and
+  - action: champion
+    object: AI-assisted engineering standards
+    evidence: • Champion AI-assisted software engineering, establishing appropriate standards for the use of AI coding agents across analysis, development, testing and code
+  - action: manage
+    object: blended delivery model of staff and partners
+    evidence: • Manage a blended delivery model of employees, contractors and strategic partners, ensuring effective partner performance, knowledge transfer and appropriate
+  skills:
+  - name: Microsoft Fabric
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: responsibility
+      evidence: for secure, scalable and user-friendly applications and services. Working across a modern Azure and Microsoft Fabric ecosystem, you will oversee engineering
+      alternative_group: null
+    - context: preferred
+      evidence: • Experience delivering applications, APIs or services integrated with Microsoft Fabric or comparable enterprise data platforms.
+      alternative_group: null
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Own the architecture and deployment of containerised applications and services on Azure across development, test and production environments, balancing
+      alternative_group: null
+    - context: required
+      evidence: • Strong experience designing and delivering cloud-based software solutions within Microsoft Azure or comparably complex enterprise cloud environments.
+      alternative_group: null
+  - name: Azure DevOps
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: across a React front end, Python services, REST APIs, containerised workloads, Azure DevOps CI/CD and Entra-based identity.
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Experience establishing and managing mature CI/CD and DevOps practices, including automated testing, code review, release controls and production deployment.
+      alternative_group: null
+  - name: React
+    group: other
+    mentions:
+    - context: preferred
+      evidence: • Hands-on knowledge of React, Python and REST API engineering sufficient to guide architecture, engineering standards and technical decision-making.
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: preferred
+      evidence: • Hands-on knowledge of React, Python and REST API engineering sufficient to guide architecture, engineering standards and technical decision-making.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: across a React front end, Python services, REST APIs, containerised workloads, Azure DevOps CI/CD and Entra-based identity.
+      alternative_group: null
+  - name: Microsoft Entra ID
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Experience with Microsoft Entra ID, role-based access control and enterprise identity and access-management patterns.
+      alternative_group: null
+  - name: Microsoft Purview
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: • Experience integrating data catalogue, lineage or governance capabilities such as Microsoft Purview into end-user applications.
+      alternative_group: null
+  - name: Docker
+    group: cloud_and_infrastructure
+    mentions:
+    - context: responsibility
+      evidence: • Own the architecture and deployment of containerised applications and services on Azure across development, test and production environments, balancing
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: • Understanding of semantic models, AI Data Agents, conversational analytics or natural-language access to governed enterprise data.
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: • Ensure data products surface the context users and AI agents need to consume them responsibly, including descriptions, ownership, data quality, lineage and
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: • Ensure data products surface the context users and AI agents need to consume them responsibly, including descriptions, ownership, data quality, lineage and
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: • Demonstrated experience operating production services, including observability, incident management, root cause analysis, service levels and operational
+      alternative_group: null
+  seniority:
+    level: director
+    evidence: As the Director of Data Software Engineering, you will lead the team responsible for building and operating Darktrace’s internal Data & Insight Marketplace and
+  experience: []
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: manages_people
+  customer_facing: internal
+meta:
+  job_id: '12364781'
+  url: https://builtin.com/job/director-data-software-engineering/12364781
+  scraped_date: '2026-12-05'
+  raw_file: 12364781_Darktrace_Director_of_Data_Software_Engineering.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-20'
+  valid_through: '2026-12-20T08:21:23+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - London, England, GBR
+  - Cambridge, England, GBR
+  - Huntingdonshire, England, GBR
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 3739e014254f61bb8ea703a8786899b3ed2ddee87d6078e2c70cc9812431e2c6
+  extracted_at: '2026-12-05T13:16:16Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

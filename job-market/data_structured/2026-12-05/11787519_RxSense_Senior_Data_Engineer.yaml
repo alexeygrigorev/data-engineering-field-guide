@@ -1,0 +1,182 @@
+company:
+  name: RxSense
+  focus: Healthcare technology for pharmacy benefits management platforms
+position:
+  title: Senior Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - The Senior Data Engineer owns the data platform end to end — designing, building, and maintaining the infrastructure, pipelines, and governed data layers that
+  - power analytics and downstream consumers across the organization. This is a hands-on engineering role centered on cloud data platform development, pipeline
+  - The guiding principle is to build once, consume everywhere — define transformations and metrics a single time, governed and version-controlled in the warehouse,
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Governed cloud data platform with pipelines and gold-layer data models
+  consumer: BI tools, client-facing reporting, AI systems and analytics stakeholders
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Architect and implement end-to-end data flows from source ingestion through the silver and gold layers.'
+  - tag: modeling_and_metrics
+    evidence: '- Design, build, and maintain gold-layer data models and a governed metrics layer in Snowflake using dbt — clean, tested, documented, and version-controlled.'
+  - tag: warehousing_and_lakehouse
+    evidence: '- Design, build, and maintain scalable data pipelines and platform infrastructure on Snowflake.'
+  - tag: quality_and_reliability
+    evidence: '- Ensure pipeline reliability, observability, and failure recovery through alerting, logging, and automated retries.'
+  - tag: governance_and_security
+    evidence: '- Structure and document data models so they meet the governance and consistency requirements of AI agents and autonomous analytical systems.'
+  - tag: ai_ml_data
+    evidence: '- Structure and document data models so they meet the governance and consistency requirements of AI agents and autonomous analytical systems.'
+  - tag: ai_assisted_coding
+    evidence: '- Build with coding agents and AI-assisted tooling as a primary part of the workflow — accelerating pipeline development, data modeling, documentation, and'
+  duties:
+  - action: build
+    object: scalable data pipelines and platform infrastructure
+    evidence: '- Design, build, and maintain scalable data pipelines and platform infrastructure on Snowflake.'
+  - action: implement
+    object: end-to-end ingestion through silver and gold layers
+    evidence: '- Architect and implement end-to-end data flows from source ingestion through the silver and gold layers.'
+  - action: own
+    object: platform reliability, tuning and maintenance
+    evidence: '- Own platform reliability, performance tuning, and ongoing maintenance — treating the data platform as a product.'
+  - action: establish
+    object: engineering standards and CI/CD
+    evidence: '- Establish engineering standards: version control, CI/CD, testing frameworks, and documentation for all platform components.'
+  - action: maintain
+    object: Airflow orchestration workflows
+    evidence: '- Design and maintain orchestration workflows using Apache Airflow (or equivalent) to schedule, monitor, and manage data pipelines.'
+  - action: build
+    object: gold-layer data models and governed metrics layer
+    evidence: '- Design, build, and maintain gold-layer data models and a governed metrics layer in Snowflake using dbt — clean, tested, documented, and version-controlled.'
+  - action: document
+    object: data models for AI and analytical consumers
+    evidence: '- Structure and document data models so they meet the governance and consistency requirements of AI agents and autonomous analytical systems.'
+  - action: champion
+    object: data quality and consistency
+    evidence: '- Champion data quality, consistency, and trust across all platform layers — ensuring data holds up under scrutiny from any downstream consumer.'
+  skills:
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Snowflake: Proven, hands-on production experience building data models and transformations in Snowflake. Deep familiarity with Snowflake architecture,'
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: '- Workflow Orchestration (must have): Hands-on experience with Apache Airflow or an equivalent DAG-based orchestration platform (e.g., Prefect, Dagster, Mage).'
+      alternative_group: alt1
+  - name: Prefect
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: '- Workflow Orchestration (must have): Hands-on experience with Apache Airflow or an equivalent DAG-based orchestration platform (e.g., Prefect, Dagster, Mage).'
+      alternative_group: alt2
+  - name: Dagster
+    group: orchestration
+    mentions:
+    - context: mentioned
+      evidence: '- Workflow Orchestration (must have): Hands-on experience with Apache Airflow or an equivalent DAG-based orchestration platform (e.g., Prefect, Dagster, Mage).'
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- dbt: Demonstrated experience using dbt for transformation modeling, testing, and documentation in a production warehouse environment. Equivalent semantic'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Strong SQL proficiency — able to write, optimize, and review complex queries across large datasets.'
+      alternative_group: null
+  - name: Git
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with software engineering practices: version control (Git), CI/CD pipelines, automated testing, and code review.'
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Familiarity with software engineering practices: version control (Git), CI/CD pipelines, automated testing, and code review.'
+      alternative_group: null
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud infrastructure and data platform tooling (AWS, Azure, or GCP) alongside the data stack.'
+      alternative_group: alt3
+  - name: Azure
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud infrastructure and data platform tooling (AWS, Azure, or GCP) alongside the data stack.'
+      alternative_group: alt3
+  - name: GCP
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: '- Experience with cloud infrastructure and data platform tooling (AWS, Azure, or GCP) alongside the data stack.'
+      alternative_group: alt3
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming or near-real-time data pipelines (e.g., Kafka, Kinesis, Spark Streaming).'
+      alternative_group: alt4
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: preferred
+      evidence: '- Experience with streaming or near-real-time data pipelines (e.g., Kafka, Kinesis, Spark Streaming).'
+      alternative_group: alt4
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: preferred
+      evidence: '- Familiarity with data governance frameworks, data contracts, or data mesh principles.'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: Senior Data Engineer
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of hands-on experience in data engineering — building pipelines, data models, and platform infrastructure in a data-driven organization.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: unknown
+meta:
+  job_id: '11787519'
+  url: https://builtin.com/job/senior-data-engineer/11787519
+  scraped_date: '2026-12-05'
+  raw_file: 11787519_RxSense_Senior_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-10-21'
+  valid_through: '2026-11-20T12:20:26+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 375758dab17a178c58130b756b85121865f28dfc93e9041dbdae9af444d79c1a
+  extracted_at: '2026-12-05T13:00:01Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  - skill name 'Apache Airflow' mapped to 'Airflow'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

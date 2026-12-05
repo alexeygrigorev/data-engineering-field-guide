@@ -1,0 +1,147 @@
+company:
+  name: Parallel Web Systems
+  focus: Web infrastructure company providing programmatic web access for building AI agents
+position:
+  title: GTM Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - 'Job: You will own Parallel’s GTM data stack end to end, from ingestion and modeling to usage billing and analytics. As our first dedicated GTM Data Engineer,'
+  - 'you’ll make it the single source of truth for how Parallel understands its business: reliable, tested and documented, with the architecture and standards'
+  family: data_delivery
+  support_activity: null
+  primary_output: GTM data stack with modeled usage, billing and customer data for analytics
+  consumer: Finance, analysts and business stakeholders at Parallel
+  tags:
+  - tag: ingestion_and_integration
+    evidence: expansion and renewals across complex usage-based pricing, and own ingestion from our GTM, HR and Finance systems. You’ll build a semantic layer that puts
+  - tag: modeling_and_metrics
+    evidence: expansion and renewals across complex usage-based pricing, and own ingestion from our GTM, HR and Finance systems. You’ll build a semantic layer that puts
+  - tag: warehousing_and_lakehouse
+    evidence: a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to build custom instead. You’re strong in SQL, comfortable in Python,
+  - tag: quality_and_reliability
+    evidence: everyone else builds on. You’ll model our core usage, billing, product and customer data, and make sure the pipelines behind usage billing are correct, timely
+  - tag: governance_and_security
+    evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+  - tag: ai_ml_data
+    evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+  - tag: ai_assisted_coding
+    evidence: build with AI by default. You’ll start hands-on, then help scale the function and team as we grow.
+  duties:
+  - action: own
+    object: GTM data stack
+    evidence: 'Job: You will own Parallel’s GTM data stack end to end, from ingestion and modeling to usage billing and analytics. As our first dedicated GTM Data Engineer,'
+  - action: model
+    object: usage, billing, product and customer data
+    evidence: everyone else builds on. You’ll model our core usage, billing, product and customer data, and make sure the pipelines behind usage billing are correct, timely
+  - action: build
+    object: usage billing pipelines
+    evidence: everyone else builds on. You’ll model our core usage, billing, product and customer data, and make sure the pipelines behind usage billing are correct, timely
+  - action: connect
+    object: CRM, billing and product usage data
+    evidence: and auditable so Finance can trust them without manual reconciliation. You’ll connect CRM, billing and product usage data so we can see pipeline, bookings,
+  - action: own
+    object: ingestion from GTM, HR and Finance systems
+    evidence: expansion and renewals across complex usage-based pricing, and own ingestion from our GTM, HR and Finance systems. You’ll build a semantic layer that puts
+  - action: build
+    object: semantic layer of trusted metrics
+    evidence: expansion and renewals across complex usage-based pricing, and own ingestion from our GTM, HR and Finance systems. You’ll build a semantic layer that puts
+  - action: maintain
+    object: definitions, lineage, catalog and runbooks
+    evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+  - action: scale
+    object: the data function and team
+    evidence: build with AI by default. You’ll start hands-on, then help scale the function and team as we grow.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to build custom instead. You’re strong in SQL, comfortable in Python,
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to build custom instead. You’re strong in SQL, comfortable in Python,
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to build custom instead. You’re strong in SQL, comfortable in Python,
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to build custom instead. You’re strong in SQL, comfortable in Python,
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: everyone else builds on. You’ll model our core usage, billing, product and customer data, and make sure the pipelines behind usage billing are correct, timely
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: trusted metrics in front of people and AI agents wherever they work, and treat definitions, lineage, a data catalog and runbooks as core infrastructure. You’ll
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 6
+    max_years: null
+    scope: data_or_analytics
+    subject: null
+    requirement: required
+    evidence: 'You: Have 6+ years in data or analytics engineering and have been the senior-most or only data person somewhere before. You have deep production experience with'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12901007'
+  url: https://builtin.com/job/gtm-data-engineer/12901007
+  scraped_date: '2026-12-05'
+  raw_file: 12901007_Parallel_Web_Systems_GTM_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-12-05'
+  valid_through: '2027-01-04T01:21:59+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - Austin, Texas, USA
+  - New York, New York, USA
+  - Palo Alto, California, USA
+  - San Francisco, California, USA
+  remote: false
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8e8d5968105a820ff661574b1be2147125109f8f6a1c3d72716f701379f0fa00
+  extracted_at: '2026-12-05T13:23:38Z'
+  attempts: 1
+  normalization_notes:
+  - discarded fields outside the schema
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

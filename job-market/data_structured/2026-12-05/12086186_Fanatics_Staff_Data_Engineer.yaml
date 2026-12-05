@@ -1,0 +1,226 @@
+company:
+  name: Fanatics
+  focus: Global digital sports platform including betting, collectibles and commerce
+position:
+  title: Staff Data Engineer
+  role_type: data_engineering
+  role_evidence:
+  - Own the architecture and design of ingestion pipelines, orchestration frameworks, and data delivery systems, producing design docs that DE2s, DE3s, and senior
+  - technical direction for our stack (Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks) and make sure data moves reliably, securely, and
+  - Experience building data security and governance capabilities (PII masking, RBAC, catalog/lineage) and reusable pipeline frameworks that other engineers extend
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Architected ingestion, orchestration and data delivery platforms with reusable standards
+  consumer: BI, data science, product and business teams
+  tags:
+  - tag: ingestion_and_integration
+    evidence: Own the architecture and design of ingestion pipelines, orchestration frameworks, and data delivery systems, producing design docs that DE2s, DE3s, and senior
+  - tag: warehousing_and_lakehouse
+    evidence: Drive platform decisions on Snowflake, Databricks, and AWS, including cost optimization, capacity planning, and build-vs-buy evaluation
+  - tag: quality_and_reliability
+    evidence: Set and track reliability standards (SLOs, alerting, on-call health) and reduce operational toil
+  - tag: governance_and_security
+    evidence: Lead data security and governance strategy, including PII masking, RBAC, data classification, and lineage, in partnership with Security, Legal, and Compliance
+  - tag: self_service_platform
+    evidence: Define and evolve the team’s frameworks, conventions, and reference patterns for pipelines, Airflow DAGs, testing, monitoring, and catalog registration so new
+  duties:
+  - action: own
+    object: ingestion and delivery architecture
+    evidence: Own the architecture and design of ingestion pipelines, orchestration frameworks, and data delivery systems, producing design docs that DE2s, DE3s, and senior
+  - action: define
+    object: team pipeline frameworks and conventions
+    evidence: Define and evolve the team’s frameworks, conventions, and reference patterns for pipelines, Airflow DAGs, testing, monitoring, and catalog registration so new
+  - action: lead
+    object: data integrity and reliability escalations
+    evidence: Lead diagnosis of the novel data integrity, performance, and reliability problems that escalate past senior engineers, driving systemic fixes and turning
+  - action: set
+    object: reliability standards and SLOs
+    evidence: Set and track reliability standards (SLOs, alerting, on-call health) and reduce operational toil
+  - action: lead
+    object: data security and governance strategy
+    evidence: Lead data security and governance strategy, including PII masking, RBAC, data classification, and lineage, in partnership with Security, Legal, and Compliance
+  - action: design
+    object: reverse ETL and delivery integrations
+    evidence: Design reverse ETL and data delivery integrations (e.g., Segment, LaunchDarkly, Kafka, S3) with clear SLAs, downstream-impact analysis, and failure-handling
+  - action: drive
+    object: platform and cost decisions
+    evidence: Drive platform decisions on Snowflake, Databricks, and AWS, including cost optimization, capacity planning, and build-vs-buy evaluation
+  - action: review
+    object: specs and high-risk PRs
+    evidence: Lead spec and design review, anticipating downstream impact, race conditions, idempotency gaps, and failure modes before code is written, and review high-risk
+  - action: mentor
+    object: engineers at every level
+    evidence: Mentor engineers at every level, represent the team in cross-functional forums, pay down technical debt, and participate in hiring
+  skills:
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level Python and SQL, with deep experience in ETL/ELT patterns for complex, high-volume transformations
+      alternative_group: null
+    - context: team_stack
+      evidence: technical direction for our stack (Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks) and make sure data moves reliably, securely, and
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: Expert-level Python and SQL, with deep experience in ETL/ELT patterns for complex, high-volume transformations
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expert-level Python and SQL, with deep experience in ETL/ELT patterns for complex, high-volume transformations
+      alternative_group: null
+  - name: ELT
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Expert-level Python and SQL, with deep experience in ETL/ELT patterns for complex, high-volume transformations
+      alternative_group: null
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: required
+      evidence: Deep expertise in Airflow / Managed Workflows for Apache Airflow, including DAG design at scale and operational best practices
+      alternative_group: null
+    - context: team_stack
+      evidence: technical direction for our stack (Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks) and make sure data moves reliably, securely, and
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Drive platform decisions on Snowflake, Databricks, and AWS, including cost optimization, capacity planning, and build-vs-buy evaluation
+      alternative_group: alt2
+    - context: team_stack
+      evidence: technical direction for our stack (Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks) and make sure data moves reliably, securely, and
+      alternative_group: alt3
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Drive platform decisions on Snowflake, Databricks, and AWS, including cost optimization, capacity planning, and build-vs-buy evaluation
+      alternative_group: alt2
+    - context: team_stack
+      evidence: technical direction for our stack (Python ingestion pipelines, Airflow orchestration, and Snowflake/Databricks) and make sure data moves reliably, securely, and
+      alternative_group: alt3
+  - name: AWS
+    group: cloud_and_infrastructure
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+    - context: responsibility
+      evidence: Drive platform decisions on Snowflake, Databricks, and AWS, including cost optimization, capacity planning, and build-vs-buy evaluation
+      alternative_group: alt2
+  - name: dbt
+    group: modeling_and_transformation
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+  - name: MongoDB
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+  - name: PostgreSQL
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Hands-on experience with several of Snowflake, Databricks, AWS, dbt, Tableau, MongoDB, and PostgreSQL, with the judgment to choose the right tool for the job
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: Design reverse ETL and data delivery integrations (e.g., Segment, LaunchDarkly, Kafka, S3) with clear SLAs, downstream-impact analysis, and failure-handling
+      alternative_group: null
+    - context: preferred
+      evidence: Experience with reverse ETL, real-time or streaming data (e.g., Kafka), and observability tooling (e.g., Datadog)
+      alternative_group: null
+  - name: S3
+    group: storage_and_table_formats
+    mentions:
+    - context: responsibility
+      evidence: Design reverse ETL and data delivery integrations (e.g., Segment, LaunchDarkly, Kafka, S3) with clear SLAs, downstream-impact analysis, and failure-handling
+      alternative_group: null
+  - name: Datadog
+    group: testing_and_operations
+    mentions:
+    - context: preferred
+      evidence: Experience with reverse ETL, real-time or streaming data (e.g., Kafka), and observability tooling (e.g., Datadog)
+      alternative_group: null
+  - name: CI/CD
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: Strong testing, CI/CD, and code review practices, and the ability to set those standards for a team
+      alternative_group: null
+  - name: Segment
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design reverse ETL and data delivery integrations (e.g., Segment, LaunchDarkly, Kafka, S3) with clear SLAs, downstream-impact analysis, and failure-handling
+      alternative_group: null
+  - name: LaunchDarkly
+    group: ingestion_and_integration
+    mentions:
+    - context: responsibility
+      evidence: Design reverse ETL and data delivery integrations (e.g., Segment, LaunchDarkly, Kafka, S3) with clear SLAs, downstream-impact analysis, and failure-handling
+      alternative_group: null
+  seniority:
+    level: staff
+    evidence: This is a senior individual-contributor role with broad scope and influence. You’ll own the architecture of our most critical data systems, define the standards
+  experience:
+  - min_years: 8
+    max_years: null
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: 8+ years of professional software or data engineering experience, including significant experience owning production data platforms at scale
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12086186'
+  url: https://builtin.com/job/staff-data-engineer/12086186
+  scraped_date: '2026-12-05'
+  raw_file: 12086186_Fanatics_Staff_Data_Engineer.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-05'
+  valid_through: '2026-12-05T00:10:10+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 8188f3553bf9eb68bfac2a0853bdaf7f8675bf1e726599bc291b536bfef34ec6
+  extracted_at: '2026-12-05T13:06:19Z'
+  attempts: 2
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

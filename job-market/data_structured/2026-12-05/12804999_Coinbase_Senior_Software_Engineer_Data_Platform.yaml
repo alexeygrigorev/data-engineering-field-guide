@@ -1,0 +1,177 @@
+company:
+  name: Coinbase
+  focus: Crypto-first finance platform for trading, stablecoins, and AI agent connectivity
+position:
+  title: Senior Software Engineer - Data Platform
+  role_type: data_engineering
+  role_evidence:
+  - As a Senior Software Engineer on the Data Platform team within the Platform group, you will help build the systems that centralize all of Coinbase's internal
+  - and powering end-user experiences. You'll contribute to the full spectrum of our systems, from foundational data storage and processing to scalable pipelines,
+  - '- Own the design, development, and operation of foundational data services spanning cloud data warehouses, data lakes, orchestration (Airflow), batch processing'
+  - '- Build and maintain data integration and processing SDKs used by internal services and product teams throughout Coinbase to interact with the data platform'
+  family: shared_data_platform
+  support_activity: null
+  primary_output: Foundational data services, SDKs, and self-service tooling for the internal data platform
+  consumer: 'Internal teams across Coinbase: analysts, ML engineers, product teams'
+  tags:
+  - tag: warehousing_and_lakehouse
+    evidence: '- Own the design, development, and operation of foundational data services spanning cloud data warehouses, data lakes, orchestration (Airflow), batch processing'
+  - tag: streaming
+    evidence: (Spark, SQL), streaming (Kafka), query federation, and real-time event aggregation stores.
+  - tag: self_service_platform
+    evidence: '- Deliver self-service applications that empower users to manage, monitor, and troubleshoot their own data pipelines running on our platform infrastructure.'
+  - tag: governance_and_security
+    evidence: '- Architect end-to-end data security and observability services, including access controls across multiple storage and access layers, data quality tracking,'
+  - tag: quality_and_reliability
+    evidence: dataset cataloging, lineage, and usage auditing.
+  - tag: ai_ml_data
+    evidence: and third-party data. The Data Platform team makes it easy for teams across the company to access, process, and transform data for analytics, machine learning,
+  - tag: ai_assisted_coding
+    evidence: '- Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency,'
+  duties:
+  - action: own
+    object: foundational data services
+    evidence: '- Own the design, development, and operation of foundational data services spanning cloud data warehouses, data lakes, orchestration (Airflow), batch processing'
+  - action: build
+    object: data integration and processing SDKs
+    evidence: '- Build and maintain data integration and processing SDKs used by internal services and product teams throughout Coinbase to interact with the data platform'
+  - action: deliver
+    object: self-service pipeline management applications
+    evidence: '- Deliver self-service applications that empower users to manage, monitor, and troubleshoot their own data pipelines running on our platform infrastructure.'
+  - action: architect
+    object: data security and observability services
+    evidence: '- Architect end-to-end data security and observability services, including access controls across multiple storage and access layers, data quality tracking,'
+  - action: partner
+    object: with analysts and ML engineers on reusable patterns
+    evidence: '- Partner with data analysts, ML engineers, and security and compliance teams to convert functional requests into reusable, scalable patterns and assemble data'
+  - action: maintain
+    object: scalable pipelines and frameworks
+    evidence: frameworks, and internal applications that make data efficiently available to every team at Coinbase.
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: responsibility
+      evidence: (Spark, SQL), streaming (Kafka), query federation, and real-time event aggregation stores.
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience with SQL, Airflow, Spark, Kafka, or similar data processing and orchestration frameworks in production environments.'
+      alternative_group: alt1
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Go, or Java for backend development, with demonstrated ability to build services that process and serve data at scale.'
+      alternative_group: alt1
+  - name: Go
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Go, or Java for backend development, with demonstrated ability to build services that process and serve data at scale.'
+      alternative_group: alt2
+  - name: Java
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Proficiency in Python, Go, or Java for backend development, with demonstrated ability to build services that process and serve data at scale.'
+      alternative_group: alt3
+  - name: Airflow
+    group: orchestration
+    mentions:
+    - context: responsibility
+      evidence: '- Own the design, development, and operation of foundational data services spanning cloud data warehouses, data lakes, orchestration (Airflow), batch processing'
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience with SQL, Airflow, Spark, Kafka, or similar data processing and orchestration frameworks in production environments.'
+      alternative_group: alt1
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: (Spark, SQL), streaming (Kafka), query federation, and real-time event aggregation stores.
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience with SQL, Airflow, Spark, Kafka, or similar data processing and orchestration frameworks in production environments.'
+      alternative_group: alt1
+  - name: Kafka
+    group: processing_and_streaming
+    mentions:
+    - context: responsibility
+      evidence: (Spark, SQL), streaming (Kafka), query federation, and real-time event aggregation stores.
+      alternative_group: null
+    - context: required
+      evidence: '- Hands-on experience with SQL, Airflow, Spark, Kafka, or similar data processing and orchestration frameworks in production environments.'
+      alternative_group: alt1
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: '- Experience with data security, access control, or data observability systems, including cataloging, lineage, or quality monitoring.'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: dataset cataloging, lineage, and usage auditing.
+      alternative_group: null
+    - context: required
+      evidence: '- Experience with data security, access control, or data observability systems, including cataloging, lineage, or quality monitoring.'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- 5+ years of experience in backend software engineering, with hands-on experience building and operating data systems or data pipelines in production.'
+      alternative_group: null
+  - name: Observability
+    group: testing_and_operations
+    mentions:
+    - context: required
+      evidence: '- Experience with data security, access control, or data observability systems, including cataloging, lineage, or quality monitoring.'
+      alternative_group: null
+  - name: AI-assisted coding
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: '- Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency,'
+      alternative_group: null
+  seniority:
+    level: senior
+    evidence: As a Senior Software Engineer on the Data Platform team within the Platform group, you will help build the systems that centralize all of Coinbase's internal
+  experience:
+  - min_years: 5
+    max_years: null
+    scope: software_engineering
+    subject: null
+    requirement: required
+    evidence: '- 5+ years of experience in backend software engineering, with hands-on experience building and operating data systems or data pipelines in production.'
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12804999'
+  url: https://builtin.com/job/senior-software-engineer-data-platform/12804999
+  scraped_date: '2026-12-05'
+  raw_file: 12804999_Coinbase_Senior_Software_Engineer_Data_Platform.yaml
+  role_class: core
+  title_rule: C2-engineer-data
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T22:38:24+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 362bf25693ca73b0cc78afda47ea61b4108fdd0f14cd314723334a9868cdadf3
+  extracted_at: '2026-12-05T13:22:24Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

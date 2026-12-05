@@ -1,0 +1,152 @@
+company:
+  name: Bluesight
+  focus: Healthcare IT solutions for hospital pharmacy and pharmaceutical manufacturers
+position:
+  title: Customer Data Engineer - Pre-Sales
+  role_type: data_engineering_support
+  role_evidence:
+  - 'Pre-Sales Data Scope Development: Partner directly with the Sales teams during late-stage sales cycles to evaluate prospective clients'' data, sources, and'
+  - 'Implementation Handoff: Translate client data models into actionable integration blueprints. Facilitate a seamless handover of data assets, mapping'
+  - You'll spend roughly half your time in conversations with customers, maintaining/creating documentation and configuring the system.
+  family: null
+  support_activity: solutions_and_adoption
+  primary_output: Customer data scoping, integration blueprints, and implementation handoffs
+  consumer: Sales teams, implementation teams, and hospital customers
+  tags:
+  - tag: client_implementation
+    evidence: 'Data Discovery & Collection: Lead technical workshops with hospital IT departments to map their data structures to our SaaS platform’s requirements. Drive the'
+  - tag: ingestion_and_integration
+    evidence: 'Technical Consultation: Serve as the trusted data advisor to healthcare clients, explaining complex integration requirements, data formatting, and security'
+  - tag: governance_and_security
+    evidence: 'Security & Compliance: Ensure all data scoping and collection processes strictly adhere to HIPAA regulations, SOC2 standards, and best practices for handling'
+  - tag: ai_assisted_coding
+    evidence: A track record of building internal tools, leveraging AI-assisted development tooling or automating manual work to improve process efficiency.
+  duties:
+  - action: evaluate
+    object: prospective client data and sources
+    evidence: 'Pre-Sales Data Scope Development: Partner directly with the Sales teams during late-stage sales cycles to evaluate prospective clients'' data, sources, and'
+  - action: lead
+    object: technical workshops with hospital IT
+    evidence: 'Data Discovery & Collection: Lead technical workshops with hospital IT departments to map their data structures to our SaaS platform’s requirements. Drive the'
+  - action: advise
+    object: healthcare clients on integration requirements
+    evidence: 'Technical Consultation: Serve as the trusted data advisor to healthcare clients, explaining complex integration requirements, data formatting, and security'
+  - action: translate
+    object: client data models into integration blueprints
+    evidence: 'Implementation Handoff: Translate client data models into actionable integration blueprints. Facilitate a seamless handover of data assets, mapping'
+  - action: handoff
+    object: data assets and requirements to implementation teams
+    evidence: documentation, and integration requirements to the Implementation teams for go-live. Contribute to internal documentation, playbooks, and tooling that improve
+  - action: develop
+    object: data collection templates and pre-sales documentation
+    evidence: 'Process Optimization: Develop and refine standardized data collection templates, scripts, and pre-sales documentation to accelerate the onboarding timeline for'
+  - action: ensure
+    object: HIPAA and SOC2 compliance in data scoping
+    evidence: 'Security & Compliance: Ensure all data scoping and collection processes strictly adhere to HIPAA regulations, SOC2 standards, and best practices for handling'
+  skills:
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: SQL skills and demonstrated ability to analyze complex and sensitive datasets.
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: 'Implementation Handoff: Translate client data models into actionable integration blueprints. Facilitate a seamless handover of data assets, mapping'
+      alternative_group: null
+  - name: HL7
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with standard healthcare data interoperability frameworks and messaging protocols, specifically HL7 (v2 and v3) and FHIR.
+      alternative_group: null
+  - name: FHIR
+    group: ingestion_and_integration
+    mentions:
+    - context: preferred
+      evidence: Experience with standard healthcare data interoperability frameworks and messaging protocols, specifically HL7 (v2 and v3) and FHIR.
+      alternative_group: null
+  - name: SFTP
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong working knowledge of HIPAA compliance and secure data transfer protocols (SFTP, API security) for handling PHI.
+      alternative_group: null
+  - name: REST APIs
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: Strong working knowledge of HIPAA compliance and secure data transfer protocols (SFTP, API security) for handling PHI.
+      alternative_group: null
+  - name: Snowflake
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with cloud data warehousing (e.g., Snowflake, AWS Redshift, Google BigQuery).
+      alternative_group: alt1
+  - name: Redshift
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with cloud data warehousing (e.g., Snowflake, AWS Redshift, Google BigQuery).
+      alternative_group: alt1
+  - name: BigQuery
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: preferred
+      evidence: Familiarity with cloud data warehousing (e.g., Snowflake, AWS Redshift, Google BigQuery).
+      alternative_group: alt1
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: required
+      evidence: 'Security & Compliance: Ensure all data scoping and collection processes strictly adhere to HIPAA regulations, SOC2 standards, and best practices for handling'
+      alternative_group: null
+  - name: ai_assisted_development
+    group: ai_and_ml
+    mentions:
+    - context: required
+      evidence: A track record of building internal tools, leveraging AI-assisted development tooling or automating manual work to improve process efficiency.
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 4
+    max_years: null
+    scope: other
+    subject: null
+    requirement: required
+    evidence: 4+ years in a technical pre-sales, sales engineering, or technical implementation role within a B2B SaaS environment, preferably in the health tech space.
+  education:
+    degree: none_stated
+    requirement: null
+    experience_accepted_instead: null
+    evidence: null
+  management: individual_contributor
+  customer_facing: customer_facing
+meta:
+  job_id: '12130509'
+  url: https://builtin.com/job/customer-data-engineer-pre-sales/12130509
+  scraped_date: '2026-12-05'
+  raw_file: 12130509_Bluesight_Customer_Data_Engineer_Pre_Sales.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T04:45:19+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - USA
+  remote: true
+  work_type: FULL_TIME
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 4cb5b3f4d3e4f9f14948b2feaae33b34e97ab22375795641a48a62818d8ce549
+  extracted_at: '2026-12-05T13:06:51Z'
+  attempts: 1
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452

@@ -1,0 +1,182 @@
+company:
+  name: Locality
+  focus: Advertising audience data and identity solutions
+position:
+  title: Data Engineer (Contract to Perm)
+  role_type: data_engineering
+  role_evidence:
+  - Locality is seeking a Data Engineer whom will serve as the primary internal owner of our Audience Engine, spanning data ingestion, identity resolution,
+  - '- Establish and own technical management of the Audience Engine, transitioning knowledge from external partners and building a scalable, internally managed data'
+  - '- Architect, own, and continuously optimize Databricks Bronze → Silver → Gold pipelines to support large scale audience ingestion, enrichment, and activation'
+  - '- Lead identity resolution across datasets including HHID, DSID, MAID, IP, and campaign logs, improving matching logic to strengthen the Household Identity'
+  family: data_delivery
+  support_activity: null
+  primary_output: Audience Engine data platform with ingestion, identity resolution, and activation pipelines
+  consumer: Product, Analytics, Ad Operations teams and activation partners
+  tags:
+  - tag: ingestion_and_integration
+    evidence: '- Architect, own, and continuously optimize Databricks Bronze → Silver → Gold pipelines to support large scale audience ingestion, enrichment, and activation'
+  - tag: modeling_and_metrics
+    evidence: '- Design and implement scalable data models and query-ready datasets that power BI reporting, audience insights, and predictive modeling, ensuring alignment'
+  - tag: quality_and_reliability
+    evidence: '- Proactively monitor, troubleshoot, and resolve ingestion failures, schema drift, and data quality issues across batch and near real time data pipelines'
+  - tag: governance_and_security
+    evidence: '- Enforce data governance, lineage, and documentation standards while ensuring compliance with privacy, consent, and data usage regulations across all audience'
+  - tag: ai_ml_data
+    evidence: '- Support and operationalize applied AI/ML workflows within Databricks, including integration with tools like Akkio, and translate business needs into'
+  - tag: migration
+    evidence: '- Establish and own technical management of the Audience Engine, transitioning knowledge from external partners and building a scalable, internally managed data'
+  - tag: client_implementation
+    evidence: '- Own and maintain integrations with external data and activation partners (e.g., Experian, FreeWheel, DSPs), ensuring seamless data exchange and operational'
+  duties:
+  - action: own
+    object: Audience Engine data platform
+    evidence: '- Establish and own technical management of the Audience Engine, transitioning knowledge from external partners and building a scalable, internally managed data'
+  - action: build
+    object: Bronze to Silver to Gold pipelines
+    evidence: '- Architect, own, and continuously optimize Databricks Bronze → Silver → Gold pipelines to support large scale audience ingestion, enrichment, and activation'
+  - action: monitor
+    object: ingestion failures and data quality issues
+    evidence: '- Proactively monitor, troubleshoot, and resolve ingestion failures, schema drift, and data quality issues across batch and near real time data pipelines'
+  - action: lead
+    object: identity resolution across datasets
+    evidence: '- Lead identity resolution across datasets including HHID, DSID, MAID, IP, and campaign logs, improving matching logic to strengthen the Household Identity'
+  - action: maintain
+    object: downstream audience delivery and SLAs
+    evidence: '- Guarantee accurate and timely audience publication by maintaining robust downstream data delivery processes and SLAs across activation platforms and partners'
+  - action: own
+    object: integrations with external data and activation partners
+    evidence: '- Own and maintain integrations with external data and activation partners (e.g., Experian, FreeWheel, DSPs), ensuring seamless data exchange and operational'
+  - action: operationalize
+    object: AI/ML workflows in Databricks
+    evidence: '- Support and operationalize applied AI/ML workflows within Databricks, including integration with tools like Akkio, and translate business needs into'
+  - action: design
+    object: data models and query-ready datasets for BI
+    evidence: '- Design and implement scalable data models and query-ready datasets that power BI reporting, audience insights, and predictive modeling, ensuring alignment'
+  - action: enforce
+    object: governance, lineage, and privacy standards
+    evidence: '- Enforce data governance, lineage, and documentation standards while ensuring compliance with privacy, consent, and data usage regulations across all audience'
+  - action: reduce
+    object: reliance on third-party vendors
+    evidence: '- Reduce reliance on third-party vendors while maintaining high standards for platform reliability, uptime, and data integrity across all pipelines and'
+  skills:
+  - name: Databricks
+    group: databases_warehouses_lakehouses
+    mentions:
+    - context: required
+      evidence: '- Strong hands on experience with Databricks, Spark, and modern cloud data platforms'
+      alternative_group: null
+  - name: Spark
+    group: processing_and_streaming
+    mentions:
+    - context: required
+      evidence: '- Strong hands on experience with Databricks, Spark, and modern cloud data platforms'
+      alternative_group: null
+  - name: SQL
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in SQL and proficiency in Python or another scripting language'
+      alternative_group: null
+  - name: Python
+    group: languages_and_querying
+    mentions:
+    - context: required
+      evidence: '- Deep expertise in SQL and proficiency in Python or another scripting language'
+      alternative_group: alt1
+  - name: Power BI
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with one or more data visualization and dashboarding tools, such as Power BI, Tableau, or Looker.'
+      alternative_group: alt2
+  - name: Tableau
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with one or more data visualization and dashboarding tools, such as Power BI, Tableau, or Looker.'
+      alternative_group: alt2
+  - name: Looker
+    group: analytics_and_bi
+    mentions:
+    - context: preferred
+      evidence: '- Experience with one or more data visualization and dashboarding tools, such as Power BI, Tableau, or Looker.'
+      alternative_group: alt2
+  - name: Akkio
+    group: ai_and_ml
+    mentions:
+    - context: responsibility
+      evidence: '- Support and operationalize applied AI/ML workflows within Databricks, including integration with tools like Akkio, and translate business needs into'
+      alternative_group: null
+  - name: Data Modeling
+    group: modeling_and_transformation
+    mentions:
+    - context: required
+      evidence: '- Design and implement scalable data models and query-ready datasets that power BI reporting, audience insights, and predictive modeling, ensuring alignment'
+      alternative_group: null
+  - name: Data Quality
+    group: testing_and_operations
+    mentions:
+    - context: responsibility
+      evidence: '- Proactively monitor, troubleshoot, and resolve ingestion failures, schema drift, and data quality issues across batch and near real time data pipelines'
+      alternative_group: null
+  - name: Data Governance
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Enforce data governance, lineage, and documentation standards while ensuring compliance with privacy, consent, and data usage regulations across all audience'
+      alternative_group: null
+  - name: Data Lineage
+    group: governance_and_security
+    mentions:
+    - context: responsibility
+      evidence: '- Enforce data governance, lineage, and documentation standards while ensuring compliance with privacy, consent, and data usage regulations across all audience'
+      alternative_group: null
+  - name: ETL
+    group: ingestion_and_integration
+    mentions:
+    - context: required
+      evidence: '- Hands on experience building and managing automated data pipelines and third-party data integrations'
+      alternative_group: null
+  seniority:
+    level: unknown
+    evidence: null
+  experience:
+  - min_years: 2
+    max_years: 4
+    scope: data_engineering
+    subject: null
+    requirement: required
+    evidence: '- 2-4+ years of experience as a Data Engineer or Data Platform Engineer, ideally within advertising'
+  education:
+    degree: bachelor
+    requirement: required
+    experience_accepted_instead: null
+    evidence: '- Bachelor’s degree in a quantitative discipline such as Mathematics, Statistics, Computer Science, Data Science, Engineering, or a related field.'
+  management: individual_contributor
+  customer_facing: internal
+meta:
+  job_id: '12147265'
+  url: https://builtin.com/job/data-engineer-contract-perm/12147265
+  scraped_date: '2026-12-05'
+  raw_file: 12147265_Locality_Data_Engineer_Contract_to_Perm.yaml
+  role_class: core
+  title_rule: C1-data-engineer
+  date_posted: '2026-11-09'
+  valid_through: '2026-12-09T23:51:17+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
+  locations:
+  - New York, New York, USA
+  remote: false
+  work_type: CONTRACTOR
+  model: glm-5.3-flash
+  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
+  schema_version: 1
+  text_sha256: 96f4421a12f2a5fd21c27b4d176a1aca79937c348ed27d91577d8b34cc520864
+  extracted_at: '2026-12-05T13:07:23Z'
+  attempts: 1
+  normalization_notes:
+  - 'reused alternative labels split by context or source clause: alt1'
+  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
