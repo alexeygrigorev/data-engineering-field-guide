@@ -46,7 +46,7 @@ def listing_coverage(snapshot: Snapshot) -> tuple[list[dict], list[dict]]:
     if not_complete:
         checks.append(_check("fail", "Listing walk not complete for: " + "; ".join(f"{r['city']}/{r['query']} ({r['status']})" for r in not_complete)))
     else:
-        checks.append(_check("ok", f"All {len(rows)} (city, query) walks completed; {sum(r['unique_ids'] for r in rows)} unique ids before merging."))
+        checks.append(_check("ok", f"All {len(rows)} (city, query) walks completed; {sum(r['unique_ids'] for r in rows)} results counted across queries, including IDs seen in more than one query."))
     return rows, checks
 
 

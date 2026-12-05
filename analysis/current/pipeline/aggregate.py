@@ -83,7 +83,7 @@ def denominator_rows(snapshot, records: list[Record]) -> list[dict]:
         ("usable core postings", len(core), "title policy core and readable text"),
         ("minus management titles", -len(dropped["management_title"]), "people-management roles such as Manager, Data Engineer"),
         ("minus talent-pool ads", -len(dropped["talent_pool_ad"]), "collects candidates, not an open role"),
-        ("analysis set", len(n), "core individual-contributor postings; the denominator of every rate below"),
+        ("analysis set", len(n), "core individual-contributor postings in the all-visible tables"),
     ]
     return [{"step": step, "count": count, "note": note} for step, count, note in rows]
 

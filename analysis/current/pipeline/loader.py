@@ -396,6 +396,8 @@ def load_snapshot(directory: Path, min_chars: int = MIN_DESCRIPTION_CHARS, live:
                 dedup_group_size=int(row.get("dedup_group_size") or 1),
             ))
     snapshot.postings.sort(key=lambda p: p.job_id)
+    grouped_copies = sum(max(0, p.dedup_group_size - 1) for p in snapshot.postings)
+    snapshot.non_primary_rows = max(snapshot.non_primary_rows, grouped_copies)
     cards = load_cards(directory)
     snapshot.listing_cards = len(cards)
     snapshot.listing_unique_ids = len({c.job_id for c in cards})
