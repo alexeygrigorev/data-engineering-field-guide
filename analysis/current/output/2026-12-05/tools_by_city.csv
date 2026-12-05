@@ -1,0 +1,81 @@
+city,name,count,denominator,pct,ci_low,ci_high,small_cell,mandatory
+Amsterdam,Python,29,34,85.3,69.9,93.6,False,23
+Amsterdam,SQL,28,34,82.4,66.5,91.7,False,23
+Amsterdam,AWS,9,34,26.5,14.6,43.1,True,4
+Amsterdam,CI/CD,11,34,32.4,19.1,49.2,False,6
+Amsterdam,Apache Spark,16,34,47.1,31.5,63.3,False,11
+Amsterdam,Airflow,6,34,17.6,8.3,33.5,True,2
+Amsterdam,Snowflake,6,34,17.6,8.3,33.5,True,3
+Amsterdam,dbt,4,34,11.8,4.7,26.6,True,1
+Amsterdam,Databricks,8,34,23.5,12.4,40.0,True,5
+Amsterdam,Microsoft Azure,11,34,32.4,19.1,49.2,False,9
+Amsterdam,Terraform / IaC,12,34,35.3,21.5,52.1,False,6
+Amsterdam,Google Cloud (GCP),10,34,29.4,16.8,46.2,False,5
+Amsterdam,Kafka,10,34,29.4,16.8,46.2,False,8
+Amsterdam,Kubernetes,15,34,44.1,28.9,60.5,False,11
+Amsterdam,BigQuery,5,34,14.7,6.4,30.1,True,3
+Amsterdam,PostgreSQL,11,34,32.4,19.1,49.2,False,6
+Amsterdam,Docker / containers,8,34,23.5,12.4,40.0,True,7
+Amsterdam,Git,4,34,11.8,4.7,26.6,True,2
+Amsterdam,Amazon S3,1,34,2.9,0.5,14.9,True,0
+Amsterdam,Redshift,1,34,2.9,0.5,14.9,True,1
+Berlin,Python,44,57,77.2,64.8,86.2,False,33
+Berlin,SQL,42,57,73.7,61.0,83.4,False,32
+Berlin,AWS,23,57,40.4,28.6,53.3,False,11
+Berlin,CI/CD,22,57,38.6,27.1,51.6,False,13
+Berlin,Apache Spark,18,57,31.6,21.0,44.5,False,10
+Berlin,Airflow,24,57,42.1,30.2,55.0,False,15
+Berlin,Snowflake,21,57,36.8,25.5,49.8,False,14
+Berlin,dbt,21,57,36.8,25.5,49.8,False,10
+Berlin,Databricks,11,57,19.3,11.1,31.3,False,8
+Berlin,Microsoft Azure,7,57,12.3,6.1,23.2,True,5
+Berlin,Terraform / IaC,23,57,40.4,28.6,53.3,False,8
+Berlin,Google Cloud (GCP),14,57,24.6,15.2,37.1,False,4
+Berlin,Kafka,17,57,29.8,19.5,42.7,False,9
+Berlin,Kubernetes,21,57,36.8,25.5,49.8,False,13
+Berlin,BigQuery,13,57,22.8,13.8,35.2,False,10
+Berlin,PostgreSQL,10,57,17.5,9.8,29.4,False,7
+Berlin,Docker / containers,17,57,29.8,19.5,42.7,False,10
+Berlin,Git,6,57,10.5,4.9,21.1,True,4
+Berlin,Amazon S3,5,57,8.8,3.8,18.9,True,3
+Berlin,Redshift,7,57,12.3,6.1,23.2,True,4
+London,Python,165,218,75.7,69.6,80.9,False,119
+London,SQL,140,218,64.2,57.7,70.3,False,105
+London,AWS,100,218,45.9,39.4,52.5,False,59
+London,CI/CD,105,218,48.2,41.6,54.8,False,58
+London,Apache Spark,72,218,33.0,27.1,39.5,False,45
+London,Airflow,51,218,23.4,18.3,29.4,False,25
+London,Snowflake,34,218,15.6,11.4,21.0,False,25
+London,dbt,58,218,26.6,21.2,32.8,False,30
+London,Databricks,68,218,31.2,25.4,37.6,False,47
+London,Microsoft Azure,69,218,31.7,25.8,38.1,False,46
+London,Terraform / IaC,74,218,33.9,28.0,40.5,False,37
+London,Google Cloud (GCP),57,218,26.1,20.8,32.4,False,30
+London,Kafka,48,218,22.0,17.0,28.0,False,27
+London,Kubernetes,52,218,23.9,18.7,29.9,False,23
+London,BigQuery,44,218,20.2,15.4,26.0,False,23
+London,PostgreSQL,33,218,15.1,11.0,20.5,False,15
+London,Docker / containers,36,218,16.5,12.2,22.0,False,16
+London,Git,40,218,18.3,13.8,24.0,False,28
+London,Amazon S3,27,218,12.4,8.7,17.4,False,17
+London,Redshift,21,218,9.6,6.4,14.3,False,14
+New York,Python,424,572,74.1,70.4,77.5,False,332
+New York,SQL,392,572,68.5,64.6,72.2,False,308
+New York,AWS,283,572,49.5,45.4,53.6,False,181
+New York,CI/CD,184,572,32.2,28.5,36.1,False,101
+New York,Apache Spark,211,572,36.9,33.0,40.9,False,125
+New York,Airflow,214,572,37.4,33.5,41.4,False,120
+New York,Snowflake,210,572,36.7,32.9,40.7,False,124
+New York,dbt,173,572,30.2,26.6,34.1,False,103
+New York,Databricks,165,572,28.8,25.3,32.7,False,98
+New York,Microsoft Azure,155,572,27.1,23.6,30.9,False,102
+New York,Terraform / IaC,120,572,21.0,17.8,24.5,False,65
+New York,Google Cloud (GCP),141,572,24.7,21.3,28.3,False,84
+New York,Kafka,136,572,23.8,20.5,27.4,False,68
+New York,Kubernetes,98,572,17.1,14.3,20.4,False,52
+New York,BigQuery,99,572,17.3,14.4,20.6,False,55
+New York,PostgreSQL,96,572,16.8,13.9,20.1,False,59
+New York,Docker / containers,87,572,15.2,12.5,18.4,False,52
+New York,Git,80,572,14.0,11.4,17.1,False,56
+New York,Amazon S3,83,572,14.5,11.9,17.6,False,52
+New York,Redshift,89,572,15.6,12.8,18.8,False,49

@@ -1,0 +1,11 @@
+step,count,note
+"listing cards (one per search hit, repeats included)",2878,every card on every walked page
+distinct job ids in the listings,2406,a card found by several searches is one id
+ids dropped by the title policy,1157,never fetched; rule ids in the coverage report
+ids kept as core or adjacent,1249,fetched in the detail crawl
+primary postings after cross-posting dedup,1219,0 later copies set aside
+postings with a description,1216,"0 without text, 3 too short"
+usable core postings,934,title policy core and readable text
+minus management titles,-74,"people-management roles such as Manager, Data Engineer"
+minus talent-pool ads,-9,"collects candidates, not an open role"
+analysis set,851,core individual-contributor postings; the denominator of every rate below

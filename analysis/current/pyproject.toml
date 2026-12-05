@@ -1,0 +1,14 @@
+[project]
+name = "data-engineering-field-guide-current"
+version = "0.1.0"
+description = "Reproducible analysis of what employers currently require of data engineers"
+requires-python = ">=3.10"
+# PyYAML is needed only to read the sibling Field Guides' per-posting YAML records
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

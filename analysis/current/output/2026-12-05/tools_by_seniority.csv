@@ -1,0 +1,85 @@
+seniority,name,count,denominator,pct,ci_low,ci_high,small_cell
+intern,Python,4,6,66.7,30.0,90.3,True
+intern,SQL,3,6,50.0,18.8,81.2,True
+intern,AWS,1,6,16.7,3.0,56.4,True
+intern,CI/CD,0,6,0.0,0.0,39.0,True
+intern,Apache Spark,1,6,16.7,3.0,56.4,True
+intern,Airflow,0,6,0.0,0.0,39.0,True
+intern,Snowflake,0,6,0.0,0.0,39.0,True
+intern,dbt,0,6,0.0,0.0,39.0,True
+intern,Databricks,0,6,0.0,0.0,39.0,True
+intern,Microsoft Azure,0,6,0.0,0.0,39.0,True
+intern,Terraform / IaC,0,6,0.0,0.0,39.0,True
+intern,Google Cloud (GCP),0,6,0.0,0.0,39.0,True
+junior,Python,8,12,66.7,39.1,86.2,True
+junior,SQL,10,12,83.3,55.2,95.3,True
+junior,AWS,5,12,41.7,19.3,68.0,True
+junior,CI/CD,2,12,16.7,4.7,44.8,True
+junior,Apache Spark,5,12,41.7,19.3,68.0,True
+junior,Airflow,2,12,16.7,4.7,44.8,True
+junior,Snowflake,4,12,33.3,13.8,60.9,True
+junior,dbt,2,12,16.7,4.7,44.8,True
+junior,Databricks,5,12,41.7,19.3,68.0,True
+junior,Microsoft Azure,3,12,25.0,8.9,53.2,True
+junior,Terraform / IaC,0,12,0.0,0.0,24.3,True
+junior,Google Cloud (GCP),2,12,16.7,4.7,44.8,True
+mid,Python,4,5,80.0,37.6,96.4,True
+mid,SQL,5,5,100.0,56.6,100.0,True
+mid,AWS,1,5,20.0,3.6,62.4,True
+mid,CI/CD,2,5,40.0,11.8,76.9,True
+mid,Apache Spark,1,5,20.0,3.6,62.4,True
+mid,Airflow,3,5,60.0,23.1,88.2,True
+mid,Snowflake,3,5,60.0,23.1,88.2,True
+mid,dbt,3,5,60.0,23.1,88.2,True
+mid,Databricks,1,5,20.0,3.6,62.4,True
+mid,Microsoft Azure,0,5,0.0,0.0,43.4,True
+mid,Terraform / IaC,1,5,20.0,3.6,62.4,True
+mid,Google Cloud (GCP),0,5,0.0,0.0,43.4,True
+senior,Python,225,291,77.3,72.2,81.8,False
+senior,SQL,205,291,70.4,65.0,75.4,False
+senior,AWS,145,291,49.8,44.1,55.5,False
+senior,CI/CD,123,291,42.3,36.7,48.0,False
+senior,Apache Spark,133,291,45.7,40.1,51.4,False
+senior,Airflow,108,291,37.1,31.8,42.8,False
+senior,Snowflake,93,291,32.0,26.9,37.5,False
+senior,dbt,91,291,31.3,26.2,36.8,False
+senior,Databricks,94,291,32.3,27.2,37.9,False
+senior,Microsoft Azure,88,291,30.2,25.2,35.7,False
+senior,Terraform / IaC,91,291,31.3,26.2,36.8,False
+senior,Google Cloud (GCP),83,291,28.5,23.6,34.0,False
+staff+,Python,90,138,65.2,57.0,72.7,False
+staff+,SQL,70,138,50.7,42.5,58.9,False
+staff+,AWS,71,138,51.4,43.2,59.6,False
+staff+,CI/CD,44,138,31.9,24.7,40.1,False
+staff+,Apache Spark,55,138,39.9,32.1,48.2,False
+staff+,Airflow,50,138,36.2,28.7,44.5,False
+staff+,Snowflake,42,138,30.4,23.4,38.6,False
+staff+,dbt,46,138,33.3,26.0,41.6,False
+staff+,Databricks,41,138,29.7,22.7,37.8,False
+staff+,Microsoft Azure,26,138,18.8,13.2,26.2,False
+staff+,Terraform / IaC,40,138,29.0,22.1,37.0,False
+staff+,Google Cloud (GCP),32,138,23.2,16.9,30.9,False
+lead,Python,45,54,83.3,71.3,91.0,False
+lead,SQL,41,54,75.9,63.1,85.4,False
+lead,AWS,25,54,46.3,33.7,59.4,False
+lead,CI/CD,26,54,48.1,35.4,61.1,False
+lead,Apache Spark,21,54,38.9,27.0,52.2,False
+lead,Airflow,22,54,40.7,28.7,54.0,False
+lead,Snowflake,19,54,35.2,23.8,48.5,False
+lead,dbt,21,54,38.9,27.0,52.2,False
+lead,Databricks,15,54,27.8,17.6,40.9,False
+lead,Microsoft Azure,18,54,33.3,22.2,46.6,False
+lead,Terraform / IaC,11,54,20.4,11.8,32.9,False
+lead,Google Cloud (GCP),17,54,31.5,20.7,44.7,False
+unmarked,Python,266,345,77.1,72.4,81.2,False
+unmarked,SQL,248,345,71.9,66.9,76.4,False
+unmarked,AWS,161,345,46.7,41.5,51.9,False
+unmarked,CI/CD,117,345,33.9,29.1,39.1,False
+unmarked,Apache Spark,92,345,26.7,22.3,31.6,False
+unmarked,Airflow,102,345,29.6,25.0,34.6,False
+unmarked,Snowflake,104,345,30.1,25.5,35.2,False
+unmarked,dbt,86,345,24.9,20.7,29.8,False
+unmarked,Databricks,92,345,26.7,22.3,31.6,False
+unmarked,Microsoft Azure,103,345,29.9,25.3,34.9,False
+unmarked,Terraform / IaC,75,345,21.7,17.7,26.4,False
+unmarked,Google Cloud (GCP),81,345,23.5,19.3,28.2,False

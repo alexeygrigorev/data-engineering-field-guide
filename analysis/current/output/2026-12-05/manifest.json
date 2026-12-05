@@ -1,0 +1,14 @@
+{
+ "snapshot_date": "2026-12-05",
+ "input_sha256": "12d6fae68c7b5fac84c1d06b8243eaf6370abbea7fcc69b39bc0afae39410225",
+ "min_description_chars": 200,
+ "role_policy_sha256": "a00bac9724618690423d65a2f0ad46c54d694171084afb47e14497f9e35d5014",
+ "analysis_set": 851,
+ "valid_on_snapshot_date": 324,
+ "validity_rule": "validThrough calendar date on or after the snapshot date",
+ "small_cell_rule": {
+  "count_below": 10,
+  "denominator_below": 30
+ },
+ "interval": "95% Wilson"
+}
