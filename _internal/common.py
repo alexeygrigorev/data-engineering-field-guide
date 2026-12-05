@@ -19,7 +19,10 @@ def sha256_bytes(data: bytes) -> str:
 
 
 def sha256_file(path: Path) -> str:
-    return sha256_bytes(path.read_bytes())
+    data = path.read_bytes()
+    if path.suffix in {".csv", ".json", ".jsonl", ".md", ".yaml"}:
+        data = data.replace(b"\r\n", b"\n")
+    return sha256_bytes(data)
 
 
 class _Dumper(yaml.SafeDumper):

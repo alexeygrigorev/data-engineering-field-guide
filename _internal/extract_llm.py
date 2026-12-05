@@ -49,35 +49,23 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from claude_extract import ClaudeCodeProvider, FatalProviderError, ProviderReply, RateLimited, ZAI_BASE_URL  # noqa: E402
 from common import (RAW_DIR, ROOT, STRUCTURED_DIR, as_of_status, atomic_write_text, dump_yaml, sha256_bytes,  # noqa: E402
                     sha256_file)
 from extract_prompt import SYSTEM_PROMPT, prompt_sha  # noqa: E402
 from extract_schema import SCHEMA_VERSION, SENIORITY, Invalid, redact, text_sha256, validate_record, validate_reply  # noqa: E402
 
+from normalize_extraction import clean_reply_shape  # noqa: E402
+
 MODEL = "glm-5.3-flash"
-ENDPOINT = "https://api.z.ai/api/coding/paas/v4/chat/completions"
 TAXONOMY_FILE = Path(__file__).resolve().parent / "data-engineering-taxonomy.md"
 MIN_DESCRIPTION_CHARS = 200
-MAX_TOKENS = 12_000
 MAX_RATE_WAITS = 15
 LEDGER = "run-ledger.jsonl"
 MANIFEST = "manifest.json"
 
 
 # ---------- provider ----------
-
-class FatalProviderError(RuntimeError):
-    """Credential or access failure. Retrying cannot help; the run stops."""
-
-
-class RateLimited(ConnectionError):
-    """HTTP 429. Retried on a separate budget from invalid replies."""
-
-
-class ProviderReply:
-    def __init__(self, text: str, usage: dict, request_id: str | None, model: str, finish_reason: str | None):
-        self.text, self.usage, self.request_id, self.model, self.finish_reason = text, usage, request_id, model, finish_reason
-
 
 def read_dotenv_value(path: Path, name: str) -> str | None:
     """One value from a dotenv file without exporting the others."""
@@ -100,36 +88,6 @@ def load_key(env_file: str | None) -> str:
     return key
 
 
-class ZaiProvider:
-    """Z.ai Coding Plan chat completions, the route the Agentic extractor uses."""
-
-    def __init__(self, key: str, model: str = MODEL, endpoint: str = ENDPOINT, timeout: float = 180.0):
-        import requests
-        self._requests, self._key = requests, key
-        self.model, self.endpoint, self.timeout = model, endpoint, timeout
-
-    def complete(self, system: str, user: str) -> ProviderReply:
-        try:
-            resp = self._requests.post(
-                self.endpoint, headers={"Authorization": "Bearer " + self._key},
-                json={"model": self.model,
-                      "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-                      "response_format": {"type": "json_object"}, "reasoning_effort": "low", "max_tokens": MAX_TOKENS},
-                timeout=self.timeout)
-        except self._requests.RequestException as exc:
-            raise ConnectionError(type(exc).__name__) from None
-        if resp.status_code in (401, 403):
-            raise FatalProviderError(f"provider refused the credential (HTTP {resp.status_code})")
-        if resp.status_code == 429:
-            raise RateLimited("HTTP 429 rate limited")
-        if resp.status_code >= 400:
-            raise ConnectionError(f"HTTP {resp.status_code}")
-        body = resp.json()
-        choice = (body.get("choices") or [{}])[0]
-        return ProviderReply((choice.get("message") or {}).get("content") or "", body.get("usage") or {},
-                             body.get("request_id") or body.get("id"), body.get("model") or "", choice.get("finish_reason"))
-
-
 # ---------- input ----------
 
 def load_raw(date: str) -> dict[str, tuple[str, dict]]:
@@ -138,6 +96,8 @@ def load_raw(date: str) -> dict[str, tuple[str, dict]]:
     for path in sorted((RAW_DIR / date).glob("*.yaml")):
         rec = yaml.safe_load(path.read_text(encoding="utf-8"))
         out[rec["job_id"]] = (path.name, rec)
+    if not out:
+        raise SystemExit(f"No raw YAML for {date}. First run: python _internal/raw_yaml.py build {date}")
     return out
 
 
@@ -245,7 +205,9 @@ def extract_posting(raw: dict, provider, attempts: int, sleep=time.sleep) -> dic
                 parsed = parse_json(r.text)
             except ValueError:
                 raise Invalid("the reply was not valid JSON") from None
-            parsed, notes = normalize_reply(parsed)
+            parsed, notes = clean_reply_shape(parsed, raw["title"], source)
+            parsed, alias_notes = normalize_reply(parsed)
+            notes.extend(alias_notes)
             clean = validate_reply(parsed, raw["title"], source)
             notes += guard_reply(clean, raw["title"])
             return {"ok": True, "reply": clean, "notes": notes, "attempts": attempt, "usage": usage,
@@ -386,7 +348,7 @@ def cmd_run(a, provider=None) -> int:
                       "stale": state["stale"], "invalid_stored": state["invalid"]}), flush=True)
     if a.dry_run or not pending:
         return 0
-    provider = provider or ZaiProvider(load_key(a.env_file), a.model, a.endpoint)
+    provider = provider or ClaudeCodeProvider(load_key(a.env_file), a.model)
     ledger.add({"event": "run_start", "model": a.model, "prompt_sha": prompt_sha(), "schema_version": SCHEMA_VERSION,
                 "targets": len(todo), "to_extract": len(pending), "workers": a.workers, "limit": a.limit or None})
     started, results, fatal = time.time(), Counter(), []
@@ -496,13 +458,29 @@ def build_manifest(date: str, out: Path, model: str) -> dict:
                              "last_error": last_error.get(rec["job_id"]) or (detail or "not attempted")})
     posts = [e for e in ledger if e.get("event") == "posting"]
     usage = [u for e in posts for u in e.get("usage", [])]
+    if not ledger and (out / MANIFEST).is_file():
+        run = json.loads((out / MANIFEST).read_text(encoding="utf-8"))["run"]
+    else:
+        run = {
+            "runs": sum(1 for e in ledger if e.get("event") == "run_start"),
+            "postings_requested": len(posts),
+            "requests": sum(e.get("attempts", 0) for e in posts),
+            "request_failures": sum(1 for e in posts if not e["ok"]),
+            "retried_postings": sum(1 for e in posts if e.get("attempts", 1) > 1),
+            "prompt_tokens": sum(
+                u.get("prompt_tokens", 0) if "prompt_tokens" in u else
+                sum(u.get(k, 0) for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
+                for u in usage
+            ),
+            "completion_tokens": sum(u.get("completion_tokens", u.get("output_tokens", 0)) for u in usage),
+        }
     by = lambda f: tally(f(r) for r in records)
     cover = lambda r: r["meta"]["coverage"]["status"]
     skill_counts = [len(r["position"]["skills"]) for r in records]
     in_window = [r for r in records if cover(r) == "valid_on_as_of"]
     return {
         "schema_version": SCHEMA_VERSION, "date": date, "as_of": date,
-        "model": model, "endpoint": ENDPOINT, "prompt_sha256": prompt_sha(),
+        "model": model, "provider_tool": "Claude Code", "endpoint": ZAI_BASE_URL, "prompt_sha256": prompt_sha(),
         "taxonomy": {"file": "_internal/data-engineering-taxonomy.md", "version": 1,
                      "sha256": sha256_file(TAXONOMY_FILE)},
         "inputs": {"raw_manifest_sha256": sha256_file(raw_manifest), "raw_records": len(raw)},
@@ -533,16 +511,7 @@ def build_manifest(date: str, out: Path, model: str) -> dict:
             "skills_per_posting": {"min": min(skill_counts, default=0), "max": max(skill_counts, default=0),
                                    "mean": round(sum(skill_counts) / len(skill_counts), 1) if skill_counts else 0},
         },
-        "run": {
-            "runs": sum(1 for e in ledger if e.get("event") == "run_start"),
-            "postings_requested": len(posts),
-            "requests": sum(e.get("attempts", 0) for e in posts),
-            "request_failures": sum(1 for e in posts if not e["ok"]),
-            "retried_postings": sum(1 for e in posts if e.get("attempts", 1) > 1),
-            "prompt_tokens": sum(u.get("prompt_tokens", 0) for u in usage),
-            "completion_tokens": sum(u.get("completion_tokens", 0) for u in usage),
-            "billing": "existing Z.ai Coding Plan subscription; no purchase made",
-        },
+        "run": run,
         "files": {"count": len(files), "tree_sha256": sha256_bytes("".join(f"{n} {h}\n" for n, h in files).encode())},
     }
 
@@ -565,7 +534,6 @@ def parser() -> argparse.ArgumentParser:
     ap.add_argument("date")
     ap.add_argument("--out", help="staging root (dated subfolder inside); default job-market/data_structured")
     ap.add_argument("--model", default=MODEL)
-    ap.add_argument("--endpoint", default=ENDPOINT)
     ap.add_argument("--env-file", help="dotenv file holding ZAI_API_KEY when it is not exported")
     ap.add_argument("--limit", type=int, help="process only the first N pending postings by id")
     ap.add_argument("--ids", help="comma-separated job ids")

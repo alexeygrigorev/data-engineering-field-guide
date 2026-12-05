@@ -25,22 +25,20 @@ from common import DATA_DIR, RAW_DIR  # noqa: E402
 DATE = "2026-12-05"
 
 
+@pytest.fixture(scope="module", autouse=True)
 def ensure_raw():
-    """data_raw/ is generated and not committed; build it when absent."""
     if not any((RAW_DIR / DATE).glob("*.yaml")):
         assert raw_yaml.cmd_build(DATE) == 0
 
 
 @pytest.fixture(scope="module")
 def raw():
-    ensure_raw()
     return ex.load_raw(DATE)
 
 
 # ---------- raw conversion ----------
 
 def test_raw_yaml_matches_a_rebuild():
-    ensure_raw()
     files, man = raw_yaml.render(DATE)
     assert man["audit_problems"] == []
     on_disk = {p.name for p in (RAW_DIR / DATE).glob("*.yaml")}
@@ -377,3 +375,25 @@ def test_rate_limit_waits_do_not_use_up_attempts(tmp_path, raw):
     result = ex.extract_posting(rec, prov, attempts=2, sleep=lambda s: None)
     assert result["ok"] and result["attempts"] == 1 and prov.calls == 4
     assert result["errors"].count("HTTP 429 rate limited") == 3
+
+
+def test_shared_label_is_split_across_distinct_requirements():
+    mentions = [
+        {"alternative_group": "alt1", "context": "required", "evidence": evidence}
+        for evidence in (
+            "Proficiency in Python or Java.",
+            "Proficiency in Python or Java.",
+            "Experience with AWS or Azure.",
+            "Experience with AWS or Azure.",
+        )
+    ]
+    reply = {"skills": [{"mentions": [mention]} for mention in mentions]}
+    _, notes = ex.clean_reply_shape(reply, "")
+    assert [mention["alternative_group"] for mention in mentions] == ["alt1", "alt1", "alt2", "alt2"]
+    assert notes
+
+
+def test_excerpt_alignment_keeps_the_source_spelling():
+    reply = {"role_evidence": ["you will build Python pipelines", "you will manage the team"]}
+    cleaned, _ = ex.clean_reply_shape(reply, "", "You will build Python pipelines for customers.")
+    assert cleaned["role_evidence"] == ["You will build Python pipelines", "you will manage the team"]

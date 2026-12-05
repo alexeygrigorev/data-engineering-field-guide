@@ -6,7 +6,7 @@ The collector writes one raw record per posting. This pipeline turns each record
 job-market/data/<date>/            collector output (CSV, JSONL, gzip)
   │
   ├─ raw_yaml.py                   mechanical, no model
-  │   └─ job-market/data_raw/<date>/<job_id>_<company>_<title>.yaml   one per title-screened record (generated, git-ignored)
+  │   └─ job-market/data_raw/<date>/<job_id>_<company>_<title>.yaml   one per title-screened record
   │   └─ job-market/data_raw/<date>/manifest.json
   │
   └─ extract_llm.py                one model call per posting
@@ -16,18 +16,16 @@ job-market/data/<date>/            collector output (CSV, JSONL, gzip)
 
 ## Raw YAML
 
-The raw files hold the full posting text, so they are generated locally and not published. `job-market/data_raw/` is git-ignored; rebuild it from the committed collector files with the command below.
+`python _internal/raw_yaml.py build 2026-12-05` writes 1,249 files, one for every title-screened record, including the 30 cross-posted copies. The generated descriptions stay in the local working copy. Git tracks the raw manifest. `check` rebuilds in memory and fails on any difference.
 
-`python _internal/raw_yaml.py build 2026-12-05` writes 1,249 files, one for every title-screened record, including the 30 cross-posted copies. `check` rebuilds in memory and fails on any difference.
+Each file keeps the source record and the text the model will read.
 
-Each file keeps what the collector knew about the posting:
-
-- identity and link: `job_id` (a string), `title`, `company`, `source`, `url`, `scraped_date`, `fetched_at`
-- title screen: `role_class` and `title_rule`, a collection decision made from the title alone
-- dates exactly as Built In served them: `date_posted` and `valid_through`
+- Identity and source fields include `job_id` (a string), `title`, `company`, `source`, `url`, `scraped_date` and `fetched_at`.
+- `role_class` and `title_rule` record the original title screen.
+- `date_posted` and `valid_through` preserve the dates from Built In.
 - `locations`, `remote`, `applicant_countries`, `work_type`, `industry`, `salary`
-- search provenance: `search_cities`, `search_queries`, `in_city_location_match`, `location_overlap`
-- dedup fields: `dedup_group_size`, `is_primary`, `duplicate_of`
+- Search provenance includes `search_cities`, `search_queries`, `in_city_location_match` and `location_overlap`.
+- `dedup_group_size`, `is_primary` and `duplicate_of` identify postings collected more than once.
 - `description`, converted from the HTML with the analysis loader's `html_to_text`, plus `description_html_sha256` and `description_chars`
 
 The 1,157 search hits dropped by the title screen get no YAML. The raw manifest reconciles them: 2,406 distinct listing IDs are 1,249 kept plus 1,157 excluded, and `excluded_hits.csv` lists each excluded ID with its rule and link.
@@ -38,54 +36,56 @@ The raw manifest also separates two readings of the snapshot. All records are wh
 
 A record has three blocks.
 
-- `company`: `name` from the raw record and a short `focus` from the text.
-- `position`: the LLM fields, below.
-- `meta`: deterministic fields copied from the raw record (`job_id`, `url`, `role_class`, `title_rule`, `date_posted`, `valid_through`, `locations`), the as-of `coverage` (`as_of` and `status`: `valid_on_as_of` or `expired_before_as_of`), and the stamp of the run: `model`, `prompt_sha`, `schema_version`, `text_sha256`, `extracted_at`, `attempts`, and `normalization_notes` when a deterministic fix applied.
+- `company` contains the name from the raw record and a short description of the company when the posting supplies one.
+- `position` contains the fields extracted by the model.
+- `meta` contains the source identifiers, dates and locations, plus `coverage` with the as-of date and status. It also retains the model, prompt hash, schema version, source text hash, extraction time, attempt count and any normalization notes.
 
 `role_class` (the title screen) and `position.role_type` (read from the duties) are separate fields. Comparing them shows where the title and the work disagree.
 
-The LLM fields follow the [taxonomy](data-engineering-taxonomy.md):
+The model fields follow the [taxonomy](data-engineering-taxonomy.md).
 
-- `role_type`: `data_engineering`, `data_engineering_support`, `other` or `unclear`, with 1 to 4 `role_evidence` excerpts
+- `role_type` is one of `data_engineering`, `data_engineering_support`, `other` and `unclear`. `role_evidence` contains up to four excerpts.
 - `family`, only for data engineering: `data_delivery`, `shared_data_platform`, `data_integration_and_migration`, `mixed` or `unspecified`; `support_activity`, only for support
 - `primary_output`, `consumer`, and `tags` (each with an excerpt)
 - `duties`, each as `action`, `object` and an excerpt
-- `skills`: a name, one of 13 groups, and `mentions`. A mention has one `context` (`required`, `preferred`, `responsibility`, `team_stack` or `mentioned`), an excerpt and an `alternative_group`. Skills that the posting offers as options ("Python or Scala") share a label such as `alt1` within one context, so they are never counted as independently mandatory
-- `seniority`: only a level the posting states, with the excerpt; otherwise `unknown`
-- `experience`: one entry per years requirement, with `min_years`, `max_years`, `scope`, `subject`, `requirement` and an excerpt
-- `education`: `degree`, `requirement`, `experience_accepted_instead` and an excerpt
-- `management` and `customer_facing`: `unknown` unless the text gives evidence
+- Each skill has a name, one of 13 groups, and mentions. A mention carries a context, an excerpt and an alternative group when applicable. When a posting accepts Python or Scala, both options share a group.
+- `seniority` records a stated level and its excerpt, or `unknown`.
+- `experience` has an entry per years requirement, with the years, scope, subject, requirement context and excerpt.
+- `education` records the degree, requirement context, whether equivalent experience qualifies, and an excerpt.
+- `management` and `customer_facing` record what the text supports, and otherwise stay `unknown`.
 
 Unstated values stay `null`, `unknown` or an empty list.
 
 ## Contract and validation
 
-[extract_schema.py](extract_schema.py) is the contract; [extract_prompt.py](extract_prompt.py) is the prompt that encodes the taxonomy. A reply is accepted only when:
+The schema checks the following before a record is written. [Schema](extract_schema.py) · [Prompt](extract_prompt.py)
 
 - the keys, enum values and cross-field rules hold (a family only for data engineering, an alternative group names two or more skills, years in the reply appear in their excerpt)
 - every excerpt is a literal, single-line piece of the title or description, at most 200 characters, with no e-mail, phone number or link
 - no skill is listed twice
 
-Before a posting leaves for the provider, e-mail addresses and phone numbers in its text are replaced with `[email]` and `[phone]`. The structured record keeps only short excerpts and the model's own short phrases, not posting prose. A rejected reply goes back to the model with the error. After 5 attempts the posting is recorded as failed and no file is written. A rate limit (HTTP 429) waits and retries without using an attempt.
+Before a posting goes to the provider, the exporter replaces e-mail addresses and phone numbers with `[email]` and `[phone]`. The structured record keeps short excerpts and paraphrased duties. A rejected reply goes back to the model with the error. After five failed replies the posting is marked as failed. Rate limits use a separate retry budget.
 
-A stated seniority that neither the title nor its excerpt supports is reset to `unknown`, and skill spellings are mapped to one name (for example `Google Cloud Platform` to `GCP`). Both leave a note in `meta.normalization_notes`.
+A stated seniority that neither the title nor its excerpt supports is reset to `unknown`. Skill spellings are mapped to one name, such as `Google Cloud Platform` to `GCP`. When the model reuses an alternative label across distinct requirements, the options are grouped by their evidence clauses. The record lists adjustments in `meta.normalization_notes`.
 
 ## Running it
 
 ```bash
-python -m pytest -q _internal/test_extract.py                       # no network
+python _internal/raw_yaml.py build 2026-12-05
 python _internal/raw_yaml.py check 2026-12-05
+python -m pytest -q _internal/test_extract.py
 python _internal/extract_llm.py plan 2026-12-05                     # counts and stored state
 python _internal/extract_llm.py run 2026-12-05 --ids 12138830 --out .local/smoke   # one real request into staging
-python _internal/extract_llm.py run 2026-12-05 --workers 6          # the full resumable run
+python _internal/extract_llm.py run 2026-12-05 --workers 6
 python _internal/extract_llm.py validate 2026-12-05 --check-manifest
+python _internal/structured_summary.py 2026-12-05
 ```
 
-The provider is Z.ai's Coding Plan chat completions route with `glm-5.3-flash`, the route the Agentic guide's extractor uses. It is covered by an existing subscription, so a run makes no purchase. The key is read from `ZAI_API_KEY` or from the file named by `--env-file`, in memory only; nothing prints or logs it. The key sits on the Hetzner host, so a provider run happens there with `--env-file`. The reviewed full export is run by the operator, not by this code path's default; the prompt hash in the manifest identifies which prompt produced it.
+The extractor uses `glm-5.3-flash` through the Claude Code CLI with the Z.AI integration. Install `claude` on the machine that runs extraction. Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`. Each call runs with an isolated configuration and tools disabled. The key is passed in the child process environment. [Z.AI integration for Claude Code](https://docs.z.ai/devpack/tool/claude)
 
 Extraction targets are the primary postings with a description of at least 200 characters (1,216 of 1,249). The 30 cross-posted copies and the 3 short descriptions are listed in the manifest with their reason.
 
-Resuming is safe at any point:
+The run can resume from its saved state.
 
 - a stored file that validates against its raw record is skipped
 - a file from another model or prompt is reported as stale and kept; `--redo-stale` replaces it
@@ -93,8 +93,10 @@ Resuming is safe at any point:
 - writes go to a temporary file and are renamed, so a killed run leaves whole files or none
 - `run-ledger.jsonl` appends every request outcome and every run start and end
 
-Do not change the prompt or the schema between a trial and the full run. Trials go to a staging folder with `--out`, never over `job-market/data_structured/`.
+Use the same prompt and schema for a complete release. Use `--out` for trial runs to keep them in a separate folder.
 
 ## Manifest
 
-`job-market/data_structured/<date>/manifest.json` is computed from the files and the ledger, so its counts are the actual ones: model, endpoint, prompt hash, taxonomy file hash, targets, structured records, failures with the last error, postings set aside with their reason, the as-of coverage, distributions of every categorical field, request and token totals, and a hash over the file tree. `validate --check-manifest` fails when it differs from a rebuild.
+`job-market/data_structured/<date>/manifest.json` records the model, prompt hash, taxonomy hash, coverage, category counts, exclusions, and a hash of the structured files. Operational totals are computed from the local run ledger. The public verification rebuilds the data-derived fields and preserves the recorded operational totals.
+
+The [audit notes](extraction-audit.md) describe the two sets of manual labels. Their comparisons, the role counts, skill counts and tag counts are generated from the saved records. The structured folder's `index.csv` maps each job ID to its role, family and YAML file.

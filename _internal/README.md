@@ -16,7 +16,7 @@ All commands run from the repository root. Scripts stay where they were: `job-ma
 
 - Python 3.13 for the collector (the same version CI uses); Python 3.10 or later is enough for the analysis and trends code
 - `pip install pytest -r job-market/requirements.txt` installs the collector dependencies, including the pinned [Field Guide Core](https://github.com/alexeygrigorev/field-guide-core)
-- PyYAML is only needed by the analysis loader for the sibling guides' per-posting records
+- Install PyYAML for the current snapshot analysis and the YAML exporter. Running the LLM step also requires the Claude Code CLI and a Z.AI Coding Plan key.
 - `uv` can replace pip for the one-off commands below
 
 ## Current snapshot: collect and build

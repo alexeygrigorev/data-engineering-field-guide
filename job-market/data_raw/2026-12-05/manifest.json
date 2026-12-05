@@ -1,0 +1,60 @@
+{
+  "raw_schema_version": 1,
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "source": "Built In",
+  "inputs_sha256": {
+    "postings.csv.gz": "763e697444be1a2cb0127a6b897bf171b18f9b160bf017f10ceedff079ca8aba",
+    "detail.jsonl": "f631496728784cd2b27c06ec77d9923f922b0b72bfbf0bd9e16cc5649e5c1cbf",
+    "descriptions.jsonl.gz": "14d912c2d2e82578dacfb4816a5a9dc307e7bcfe8fbb8aa93cede8ec3da82f18",
+    "excluded_hits.csv": "5cada8a274f919934783cf0aef1066ed7ab992f938a341b22cb30d1ff50d869b",
+    "listing_cards.jsonl": "6b529435b91f13bb36e2fdfa33217f287e04f838a9d31d54c06782bf902b2170"
+  },
+  "records": 1249,
+  "by_role_class": {
+    "adjacent": 289,
+    "core": 960
+  },
+  "primary": 1219,
+  "set_aside_cross_postings": 30,
+  "short_description_primary": 3,
+  "extractable": 1216,
+  "exclusion_audit": {
+    "listing_cards": 2878,
+    "distinct_listing_ids": 2406,
+    "title_screen_kept": 1249,
+    "title_screen_excluded": 1157,
+    "excluded_by_rule": {
+      "X0-no-data-engineering-term": 1101,
+      "X1-analyst-scientist": 56
+    },
+    "excluded_hits_file": "job-market/data/2026-12-05/excluded_hits.csv",
+    "note": "Excluded ids get no YAML. excluded_hits.csv lists each with its rule and link."
+  },
+  "valid_through_coverage": {
+    "rule": "valid_through date on or after as_of; the time of day is ignored",
+    "all_records": {
+      "expired_before_as_of": 745,
+      "valid_on_as_of": 504
+    },
+    "primary": {
+      "expired_before_as_of": 731,
+      "valid_on_as_of": 488
+    },
+    "extractable": {
+      "expired_before_as_of": 730,
+      "valid_on_as_of": 486
+    },
+    "extractable_by_role_class": {
+      "adjacent": {
+        "expired_before_as_of": 161,
+        "valid_on_as_of": 121
+      },
+      "core": {
+        "expired_before_as_of": 569,
+        "valid_on_as_of": 365
+      }
+    }
+  },
+  "audit_problems": []
+}

@@ -1,0 +1,19 @@
+# Checking the Structured Postings
+
+The spot checks use the same job IDs as the December 5, 2026 extraction. They assess the categories and the handling of skill requirements separately.
+
+## Role Labels
+
+[Astra’s diagnostic labels](taxonomy-diagnostic.csv) cover 16 deliberately chosen cases. The examples include roles whose duties pull in different directions or whose titles suggest the wrong type of work. Thirteen have a definite expected label. Two boundary cases and one ambiguous case are recorded for inspection.
+
+The [held-out labels](taxonomy-holdout.csv) were recorded before checking the production replies. I sampled six postings from each of four groups formed by crossing the original title-screen class (core or adjacent) with the listed end date (on or after December 5, or earlier). I used a fixed seed of `20261205`, selected one row per duplicate cluster, and skipped the examples used to design the taxonomy. Seventeen have definite expected labels, six were marked as boundary cases, and one was ambiguous. These judgments reflect a small, stratified sample and are sensitive to how a person reads the duties.
+
+The published audit counts top-level agreement and joint agreement on the role and engineering family. It lists disagreements by job ID so readers can compare each judgment with the posting. Boundary and ambiguous cases are outside the agreement denominator.
+
+## Skill Context
+
+The work and skill descriptions come from the same raw YAML. Each published evidence excerpt can be checked against its posting. This checks that the evidence exists. Deciding whether a clause makes a skill mandatory remains a judgment.
+
+The [Huzzle posting](https://builtin.com/job/data-engineer/12126482) makes SQL an independent requirement and offers Python, Java or Scala for a programming-language requirement. It also offers separate choices of cloud providers, warehouses and orchestrators. Grouping all four lists together would incorrectly imply that one warehouse could satisfy a programming requirement. The extraction keeps each choice with its own clause.
+
+In the skill tables, each posting contributes at most once to a skill's count in any one context. A required option contributes to the option column. A separate required mention contributes to the standalone column. The dated cohort consists of postings with a Built In end date on or after December 5.

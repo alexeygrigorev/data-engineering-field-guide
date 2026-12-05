@@ -1,5 +1,5 @@
 __pycache__/
 .pytest_cache/
-
-# generated raw posting text, rebuilt by _internal/raw_yaml.py; not published
-job-market/data_raw/
+/job-market/data_raw/*/*.yaml
+/job-market/data_structured/*/.cache/
+/job-market/data_structured/*/run-ledger.jsonl
