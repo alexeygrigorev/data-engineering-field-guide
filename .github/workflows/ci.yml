@@ -1,0 +1,13 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  job-market:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pytest requests beautifulsoup4
+      - run: python -m py_compile job-market/scripts/*.py
+      - run: cd job-market/scripts && python -m pytest -q test_titles.py
