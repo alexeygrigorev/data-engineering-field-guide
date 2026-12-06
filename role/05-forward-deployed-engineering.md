@@ -25,6 +25,10 @@ Across all 1,031 ads classified as data engineering in the December sample, incl
 
 The original search returned 32 distinct FDE titles across all kinds of work. The title screen kept descriptions for 13 and excluded 19. The excluded listings include Data 360 at Salesforce and data and analytics titles at Humana and Hopper. Those 19 titles are in the CSV with their screening status. The counts above describe the data engineering ads we could classify from their descriptions.
 
+To estimate what share of FDE jobs involve data engineering, start with a broader set of FDE postings and review their descriptions across specialties. The December search started with data engineering.
+
 The historical Built In archive contains seven FDE titles among the 831 postings dated November 2025 through November 2026. There were two among 233 April–June postings and five among 138 July–September postings. BlackRock accounts for both in the first group. PwC accounts for four in the second, and Hilbert’s AI for one. Two PwC IDs also appear in the December snapshot. Archive coverage varies by month, and the historical and December collections use different search routes. [Historical coverage](../trends/03-provenance-and-limits.md)
 
 Forward deployed is a niche hiring label in this sample. There are more postings for customer-facing integrations under conventional titles, and employers also use the FDE label for internal delivery. The dated archive shows when the label appears in our collection. Its uneven coverage leaves the industry-wide growth rate unresolved.
+
+[Forward Deployed Engineering in Data webinar](https://datatalks.club/events/477/forward-deployed-engineering-in-data)
