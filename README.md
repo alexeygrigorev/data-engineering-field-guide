@@ -16,4 +16,8 @@ I pulled job ads from Built In in New York, London, Berlin and Amsterdam on Dece
 - [Historical archive](trends/README.md) (998 posts, 831 dated to the study period)
 - [Original Russian-language study](archive/README.md)
 
+## Live Sessions
+
+[Modern Data Engineering](events/README.md) is a free webinar series on the findings in this guide, with the schedule and registration links for each session.
+
 [Technical notes](_internal/README.md)

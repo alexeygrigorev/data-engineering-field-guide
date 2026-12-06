@@ -56,6 +56,7 @@ python analysis/current/run.py score --data job-market/data/2026-12-05     --lab
 
 ```bash
 python -m pytest -q _internal/test_extract.py
+python _internal/raw_yaml.py build 2026-12-05
 python _internal/raw_yaml.py check 2026-12-05
 python _internal/extract_llm.py plan 2026-12-05
 python _internal/extract_llm.py validate 2026-12-05 --check-manifest
