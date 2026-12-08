@@ -55,7 +55,7 @@ These four come from the December 5 snapshot:
 - Masabi's Data Engineer owns a curated data layer and business metrics, builds dashboards, and works with AI engineers to check the accuracy of an assistant's answers. [Masabi](https://builtin.com/job/data-engineer-ai-analytics-ftc/12538448)
 - Wise's Analytics Engineer role (an adjacent title, not counted in the figures on this page) works with product analysts on modeling, testing, monitoring and dbt adoption. [Wise](https://builtin.com/job/lead-analytics-engineer-product/12604263)
 
-The [industry overview](03-landscape.md) has more examples from postings that an earlier study read by hand.
+There are more examples from employers in the [industry overview](03-landscape.md).
 
 ## Keyword Counts for Responsibilities
 
@@ -92,4 +92,4 @@ These counts cover the 851 individual-contributor postings in the whole snapshot
 
 Only 23 postings (2.7%) have a junior, intern or mid label, and 40.5% have no level word at all. A title with no level word can hide an entry-level or mid-level opening, so these counts say little about demand at those levels. The table is [seniority.csv](../analysis/current/output/2026-12-05/seniority.csv).
 
-Levels also vary between employers. In the [earlier study](../archive/README.md), a Datashift junior role was open to a graduate intake. A Deutsche Glasfaser role asked for about one to three years of related experience. Read the level together with the responsibilities.
+The junior title covers different levels of experience. Datashift's September 2027 intake is for new graduates who know Python and SQL. Deutsche Glasfaser's junior posting asks for about one to three years in a related role and some experience building data models and pipelines. [Datashift](https://careers.datashift.eu/o/junior-data-engineer-start-in-september-2027) · [Deutsche Glasfaser](https://jobs.smartrecruiters.com/DeutscheGlasfaser/744000164976604)

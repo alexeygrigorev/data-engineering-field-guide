@@ -14,11 +14,9 @@ A later Uber case covers export queries that returned small results after scanni
 
 ## Examples from Job Ads
 
-The [archived study](../archive/README.md) read 26 descriptions from 25 employers across Europe, the US, Canada, Russia and India. Its examples cover different kinds of work and local requirements.
-
 - SiTime ties pipelines to reusable data products, historical records and semantic models. [SiTime](https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009)
-- Questrade lists platform components, onboarding, Terraform, data access, service-level objectives and user support. The posting lists at least three days a week in the office. [Questrade](https://job-boards.greenhouse.io/questrade/jobs/4529677009)
+- Questrade's platform engineer automates onboarding and data access, writes Terraform modules, and runs office hours for platform users. The Toronto job lists at least three days a week in the office. [Questrade](https://job-boards.greenhouse.io/questrade/jobs/4529677009)
 - Vattenfall's Berlin posting asks for German and English at C1 level alongside Azure, Databricks, Spark and SQL. [Vattenfall](https://careers.vattenfall.com/job/senior-data-engineer-in-berlin-jid-53503)
-- Flink expects daily use of coding tools. [Flink](https://jobs.smartrecruiters.com/Flink3/744000158245919)
+- Flink's Berlin posting calls for building batch and streaming pipelines into BigQuery and taking part in a rotation to keep data reliable. [Flink](https://jobs.smartrecruiters.com/Flink3/744000158245919)
 
 Tool frequencies come from the separate [Built In skills analysis](02-skills.md).

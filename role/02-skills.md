@@ -84,7 +84,7 @@ Within the 324 postings:
 
 The broad "artificial intelligence" keyword group appears in 222 of 324 postings (68.5%) and is mandatory in 93 (28.7%). It covers many kinds of mention, from a company description to a duty. Narrower groups are smaller. AI agents appear in 70 postings (21.6%), LLMs in 48 (14.8%) and machine learning in 106 (32.7%).
 
-These shares count mentions. They don't show that the work consists of building AI features. The [earlier study](../archive/README.md) read a few postings where AI means daily use of coding assistants. In a few others it means preparing governed data for AI agents. Those are different skills, and the keyword counts don't separate them.
+The counts group AI mentions together. Flink asks for daily use of AI coding tools. At Questrade, the engineer also builds ways for AI agents to query platform data with the same permissions and audit logging as direct access. [Flink](https://jobs.smartrecruiters.com/Flink3/744000158245919) · [Questrade](https://job-boards.greenhouse.io/questrade/jobs/4529677009)
 
 ### Years of Experience
 

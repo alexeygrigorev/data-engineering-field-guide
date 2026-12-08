@@ -1,8 +1,6 @@
-# Archive: the original ChatGPT study
+# Archival Copy
 
-[chatgpt-study-2026-12-05-ru.md](chatgpt-study-2026-12-05-ru.md) is the complete companion study. It is a Russian-language report written with ChatGPT, checked against its sources on December 5, 2026. I keep it unchanged so every claim I reuse can be traced to its original wording.
-
-The English article [Industry landscape](../role/03-landscape.md) carries the findings I reused, with the dates and denominators their sources give.
+The [Russian-language notes](chatgpt-study-2026-12-05-ru.md) are preserved verbatim from the upstream file.
 
 ## Pinned source
 
@@ -13,10 +11,3 @@ The English article [Industry landscape](../role/03-landscape.md) carries the fi
 - Git blob id: `fdaca2ddfd10b441dfb6e2a9de4156e611e78618`
 
 `.gitattributes` marks the file as non-text so line endings are never rewritten. `python _internal/check_docs.py` compares the copy with these values.
-
-## What the study contains
-
-- 26 job descriptions from 25 employers, read by hand: 22 in Europe, the US and Canada plus four in Russia and India. The sample was assembled to cover levels and tasks, so it says nothing about how common a tool is.
-- Official certification guides and platform documentation, which describe skills but do not measure employer demand.
-- A few outside reports and engineering blog posts, each with its own scope.
-- Sections on interviews, portfolio projects and a learning order. Most postings in the study give little detail on interviews. The portfolio section contains proposed projects.

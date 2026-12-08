@@ -14,7 +14,6 @@ I pulled job ads from Built In in New York, London, Berlin and Amsterdam on Dece
 
 - [Job postings and tables](job-market/README.md) (2,406 IDs from Built In)
 - [Historical archive](trends/README.md) (998 posts, 831 dated to the study period)
-- [Original Russian-language study](archive/README.md)
 
 ## Live Sessions
 

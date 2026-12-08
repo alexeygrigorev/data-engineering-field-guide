@@ -10,7 +10,7 @@ All commands run from the repository root. Scripts stay where they were: `job-ma
 - [extraction.md](extraction.md) - raw YAML, the LLM structured YAML, its contract, validation and how to run and resume it
 - [data-engineering-taxonomy.md](data-engineering-taxonomy.md) - the reviewed role, family, tag and skill rules the extraction follows
 - [classification.md](classification.md) - title rules, requirement-context rules, tool dictionary, seniority, years and responsibility patterns
-- [check_docs.py](check_docs.py) - checks Markdown links and anchors, and that the archived study matches its pinned source
+- [check_docs.py](check_docs.py) - checks Markdown links and anchors, archive integrity, and reported totals
 
 ## Requirements
 
@@ -96,7 +96,7 @@ python -m py_compile job-market/scripts/*.py
 python _internal/check_docs.py
 ```
 
-The script verifies that every relative Markdown link in the reader pages resolves to a file, that every `#anchor` exists in its target, that the Russian study under `archive/` is byte-identical to the pinned upstream file (SHA-256 recorded in [archive/README.md](../archive/README.md)), and that the headline totals on the reader pages match the generated files.
+The script checks relative Markdown links and anchors, verifies the archive checksum, and compares headline totals with the generated files.
 
 ## Prose checks
 
