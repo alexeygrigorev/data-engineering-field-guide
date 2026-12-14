@@ -1,9 +1,18 @@
-"""Rebuild role, skill and audit tables from the published structured postings."""
+"""Rebuild role, skill and audit tables from the published structured postings.
+
+The `de_*` tables describe the data engineering postings within their listed
+dates (role_type data_engineering, end date on or after the snapshot date). They
+join the structured records with the per-posting labels of the title-based
+analysis (`postings.jsonl.gz`: title seniority and responsibility keyword groups),
+so the keyword and seniority rules stay the ones in `analysis/current/pipeline`.
+"""
 from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -30,6 +39,20 @@ SKILL_ALIASES = {
 SKILL_CONTEXT_COLUMNS = (
     "any", "required_standalone", "required_option", "preferred_standalone",
     "preferred_option", "responsibility", "team_stack", "mentioned",
+)
+EARLY_LEVELS = ("intern", "junior", "mid")
+# position.seniority.level values in schema version 1 records
+SENIORITY_LEVELS = ("intern", "junior", "mid", "senior", "staff", "principal", "lead", "manager", "director", "unknown")
+TITLE_LEVELS = ("intern", "junior", "mid", "senior", "staff+", "lead", "management", "unmarked")
+# Keyword groups matched against the extracted `consumer` phrase (who uses the output).
+CONSUMER_GROUPS = (
+    ("analysts", "Analysts and analytics or BI teams", r"analyst|analytics|\bBI\b|business intelligence|reporting"),
+    ("data_scientists", "Data scientists", r"data scien"),
+    ("ml_ai", "Machine learning and AI teams or systems", r"machine learning|\bML\b|\bAI\b|\bLLM"),
+    ("product", "Product teams and product managers", r"\bproduct (?:teams?|managers?|owners?|engineer\w*|stakeholders?|leaders?|partners?|groups?|org\w*|functions?)|\bproduct(?:,| and)"),
+    ("engineers", "Software, platform and other engineering teams", r"engineer|developer"),
+    ("business", "Business functions (finance, operations, marketing, risk and similar)", r"business|financ|operations|marketing|sales|\brisk\b|executive|leadership|compliance|actuar|clinical|trading"),
+    ("customers", "External customers or clients", r"customer|client"),
 )
 
 
@@ -162,6 +185,88 @@ def write_rows(path, fields, rows):
         writer.writerows(rows)
 
 
+def load_labels(out):
+    """Per-posting labels of the title-based analysis, keyed by job ID."""
+    with gzip.open(out / "postings.jsonl.gz", "rt", encoding="utf-8") as stream:
+        return {row["job_id"]: row for row in map(json.loads, stream)}
+
+
+def responsibility_names(out):
+    with (out / "responsibilities_date_valid.csv").open(encoding="utf-8", newline="") as stream:
+        return {row["code"]: row["responsibility"] for row in csv.DictReader(stream)}
+
+
+def pct(count, total):
+    return round(100 * count / total, 1) if total else None
+
+
+def de_responsibility_rows(engineering, labels, names):
+    total = len(engineering)
+    counts, section = Counter(), Counter()
+    for posting in engineering:
+        label = labels[posting["meta"]["job_id"]]
+        for code in label["responsibilities"]:
+            counts[code] += 1
+            section[code] += label["responsibility_basis"] == "section"
+    return [
+        {"code": code, "responsibility": name, "count": counts[code], "postings": total,
+         "pct": pct(counts[code], total), "in_responsibilities_section": section[code],
+         "whole_description_fallback": counts[code] - section[code]}
+        for code, name in sorted(names.items(), key=lambda item: (-counts[item[0]], item[0]))
+    ]
+
+
+def de_seniority_rows(engineering, labels):
+    total = len(engineering)
+    title = Counter(labels[p["meta"]["job_id"]]["seniority"] for p in engineering)
+    stated = Counter(p["position"]["seniority"]["level"] for p in engineering)
+    rows = [{"source": "title", "level": level, "count": title[level], "postings": total,
+             "pct": pct(title[level], total)} for level in TITLE_LEVELS]
+    rows += [{"source": "stated", "level": level, "count": stated[level], "postings": total,
+              "pct": pct(stated[level], total)} for level in SENIORITY_LEVELS]
+    return rows
+
+
+def de_early_career_rows(engineering, labels, as_of):
+    """Every data engineering posting labeled intern, junior or mid by its title or by the extraction."""
+    rows = []
+    for posting in sorted(engineering, key=lambda p: int(p["meta"]["job_id"])):
+        meta, position = posting["meta"], posting["position"]
+        title_level = labels[meta["job_id"]]["seniority"]
+        stated = position["seniority"]["level"]
+        if title_level not in EARLY_LEVELS and stated not in EARLY_LEVELS:
+            continue
+        years = [e["min_years"] for e in position["experience"]
+                 if e["requirement"] == "required" and e["min_years"] is not None]
+        required = sorted({s["name"] for s in position["skills"]
+                           if any(m["context"] == "required" for m in s["mentions"])}, key=str.casefold)
+        rows.append({
+            "job_id": meta["job_id"],
+            "title": position["title"],
+            "company": posting["company"]["name"],
+            "within_dates": as_of_status(meta["valid_through"], as_of) == "valid_on_as_of",
+            "title_level": title_level,
+            "stated_level": stated,
+            "family": position["family"],
+            "min_years_required": min(years) if years else None,
+            "degree": position["education"]["degree"],
+            "degree_requirement": position["education"]["requirement"],
+            "required_skills": "|".join(required),
+            "url": meta["url"],
+        })
+    return rows
+
+
+def de_consumer_rows(engineering):
+    total = len(engineering)
+    rows = []
+    for code, name, pattern in CONSUMER_GROUPS:
+        rx = re.compile(pattern, re.I)
+        count = sum(bool(rx.search(p["position"]["consumer"] or "")) for p in engineering)
+        rows.append({"code": code, "consumer": name, "count": count, "postings": total, "pct": pct(count, total)})
+    return rows
+
+
 def write_index(folder, postings):
     rows = []
     for job_id, posting in sorted(postings.items(), key=lambda item: int(item[0])):
@@ -205,6 +310,10 @@ def main():
             for family in sorted({posting["position"]["family"] for posting in engineering}):
                 group = [posting for posting in engineering if posting["position"]["family"] == family]
                 skill_rows.extend(summarize_skills(group, f"{cohort}/{family}"))
+            for tag in ("streaming", "ai_ml_data"):
+                group = [p for p in engineering if tag in {t["tag"] for t in p["position"]["tags"]}]
+                skill_rows.extend(summarize_skills(group, f"{cohort}/tag:{tag}"))
+            within_engineering = engineering
             support = [p for p in records if p["position"]["role_type"] == "data_engineering_support"]
             skill_rows.extend(summarize_skills(support, f"{cohort}/data_engineering_support"))
         tags = Counter(
@@ -225,6 +334,20 @@ def main():
     write_rows(out / "llm_skill_contexts.csv",
                ("cohort", "skill", "skill_group", "postings", *SKILL_CONTEXT_COLUMNS), skill_rows)
     write_rows(out / "llm_tags.csv", ("cohort", "tag", "postings_with_tag", "postings"), tag_rows)
+    labels = load_labels(out)
+    write_rows(out / "de_responsibilities.csv",
+               ("code", "responsibility", "count", "postings", "pct", "in_responsibilities_section",
+                "whole_description_fallback"),
+               de_responsibility_rows(within_engineering, labels, responsibility_names(out)))
+    write_rows(out / "de_seniority.csv", ("source", "level", "count", "postings", "pct"),
+               de_seniority_rows(within_engineering, labels))
+    write_rows(out / "de_consumers.csv", ("code", "consumer", "count", "postings", "pct"),
+               de_consumer_rows(within_engineering))
+    all_engineering = [p for p in visible if p["position"]["role_type"] == "data_engineering"]
+    write_rows(out / "de_early_career.csv",
+               ("job_id", "title", "company", "within_dates", "title_level", "stated_level", "family",
+                "min_years_required", "degree", "degree_requirement", "required_skills", "url"),
+               de_early_career_rows(all_engineering, labels, args.date))
     write_index(folder, postings)
 
 

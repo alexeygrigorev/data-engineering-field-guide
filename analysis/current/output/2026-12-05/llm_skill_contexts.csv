@@ -2777,6 +2777,771 @@ within_dates/unspecified,Power BI,analytics_and_bi,4,1,0,0,1,0,0,0,0
 within_dates/unspecified,Redshift,databases_warehouses_lakehouses,4,1,0,0,0,1,0,0,0
 within_dates/unspecified,Scala,languages_and_querying,4,1,0,1,0,1,0,0,0
 within_dates/unspecified,Terraform,cloud_and_infrastructure,4,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,SQL,languages_and_querying,107,73,65,4,1,3,3,2,0
+within_dates/tag:streaming,Python,languages_and_querying,107,87,53,26,3,5,9,8,0
+within_dates/tag:streaming,Data Modeling,modeling_and_transformation,107,53,47,1,3,0,4,1,0
+within_dates/tag:streaming,CI/CD,testing_and_operations,107,46,29,0,4,0,12,2,0
+within_dates/tag:streaming,Data Quality,testing_and_operations,107,49,21,0,2,0,26,0,1
+within_dates/tag:streaming,Data Governance,governance_and_security,107,42,18,0,12,0,13,0,0
+within_dates/tag:streaming,ETL,ingestion_and_integration,107,37,18,3,2,0,13,0,1
+within_dates/tag:streaming,Git,testing_and_operations,107,20,18,0,0,0,2,0,0
+within_dates/tag:streaming,Airflow,orchestration,107,60,17,18,6,11,6,8,0
+within_dates/tag:streaming,Terraform,cloud_and_infrastructure,107,34,16,1,11,4,5,1,0
+within_dates/tag:streaming,Kafka,processing_and_streaming,107,70,15,19,10,15,10,9,0
+within_dates/tag:streaming,Apache Spark,processing_and_streaming,107,48,15,12,7,11,8,4,1
+within_dates/tag:streaming,Observability,testing_and_operations,107,41,15,0,6,3,17,1,0
+within_dates/tag:streaming,dbt,modeling_and_transformation,107,38,15,6,9,3,6,7,0
+within_dates/tag:streaming,Kubernetes,cloud_and_infrastructure,107,33,15,3,7,2,2,5,0
+within_dates/tag:streaming,AWS,cloud_and_infrastructure,107,60,13,26,3,14,6,1,2
+within_dates/tag:streaming,Databricks,databases_warehouses_lakehouses,107,42,13,9,7,10,11,1,2
+within_dates/tag:streaming,Docker,cloud_and_infrastructure,107,23,12,3,5,2,0,1,0
+within_dates/tag:streaming,Delta Lake,storage_and_table_formats,107,22,10,7,1,2,1,2,1
+within_dates/tag:streaming,Dimensional Modeling,modeling_and_transformation,107,13,10,1,1,0,2,0,0
+within_dates/tag:streaming,CDC,ingestion_and_integration,107,21,9,1,2,0,10,1,0
+within_dates/tag:streaming,ELT,ingestion_and_integration,107,17,9,4,0,0,4,0,0
+within_dates/tag:streaming,Microsoft Azure,cloud_and_infrastructure,107,40,8,19,1,12,1,0,0
+within_dates/tag:streaming,Google Cloud,cloud_and_infrastructure,107,58,7,24,5,16,7,2,2
+within_dates/tag:streaming,BigQuery,databases_warehouses_lakehouses,107,36,7,14,4,6,8,6,1
+within_dates/tag:streaming,REST APIs,ingestion_and_integration,107,16,7,0,2,0,7,0,0
+within_dates/tag:streaming,Snowflake,databases_warehouses_lakehouses,107,46,6,17,5,15,9,4,2
+within_dates/tag:streaming,Data Lineage,governance_and_security,107,19,6,0,4,0,9,0,0
+within_dates/tag:streaming,ClickHouse,databases_warehouses_lakehouses,107,17,6,4,3,3,5,1,0
+within_dates/tag:streaming,PostgreSQL,databases_warehouses_lakehouses,107,16,6,3,0,1,2,7,0
+within_dates/tag:streaming,S3,storage_and_table_formats,107,11,5,2,0,0,0,3,1
+within_dates/tag:streaming,Data Vault,modeling_and_transformation,107,5,5,0,0,0,0,0,0
+within_dates/tag:streaming,Flink,processing_and_streaming,107,22,4,8,1,6,4,3,1
+within_dates/tag:streaming,PySpark,processing_and_streaming,107,12,4,3,1,0,3,1,0
+within_dates/tag:streaming,Parquet,storage_and_table_formats,107,7,4,1,0,1,2,0,0
+within_dates/tag:streaming,Azure Data Factory,ingestion_and_integration,107,6,4,2,0,0,0,0,0
+within_dates/tag:streaming,Go,languages_and_querying,107,13,3,4,2,4,2,0,0
+within_dates/tag:streaming,TypeScript,languages_and_querying,107,7,3,1,0,1,2,1,0
+within_dates/tag:streaming,Unity Catalog,governance_and_security,107,7,3,0,4,0,0,1,0
+within_dates/tag:streaming,AI-assisted coding,ai_and_ml,107,4,3,0,1,0,0,0,0
+within_dates/tag:streaming,Beam,processing_and_streaming,107,11,2,4,1,2,0,2,1
+within_dates/tag:streaming,Polars,processing_and_streaming,107,4,2,1,0,1,0,0,0
+within_dates/tag:streaming,Ray,processing_and_streaming,107,4,2,1,0,1,0,0,1
+within_dates/tag:streaming,Azure DevOps,cloud_and_infrastructure,107,3,2,0,0,0,1,0,0
+within_dates/tag:streaming,FastAPI,other,107,3,2,0,0,0,0,1,0
+within_dates/tag:streaming,Great Expectations,testing_and_operations,107,3,2,0,1,0,0,0,0
+within_dates/tag:streaming,Linux,cloud_and_infrastructure,107,3,2,0,0,0,0,1,0
+within_dates/tag:streaming,Streamlit,analytics_and_bi,107,3,2,0,0,0,0,1,0
+within_dates/tag:streaming,HTML5,other,107,2,2,0,0,0,0,0,0
+within_dates/tag:streaming,Jupyter,analytics_and_bi,107,2,2,0,0,0,0,0,0
+within_dates/tag:streaming,Redshift,databases_warehouses_lakehouses,107,22,1,7,0,11,1,3,1
+within_dates/tag:streaming,Scala,languages_and_querying,107,22,1,18,2,5,1,1,0
+within_dates/tag:streaming,Apache Iceberg,storage_and_table_formats,107,15,1,9,1,2,3,4,0
+within_dates/tag:streaming,Debezium,ingestion_and_integration,107,11,1,2,3,2,0,4,0
+within_dates/tag:streaming,Rust,languages_and_querying,107,10,1,4,0,4,0,0,1
+within_dates/tag:streaming,DynamoDB,databases_warehouses_lakehouses,107,7,1,0,0,5,0,0,1
+within_dates/tag:streaming,AWS Glue,cloud_and_infrastructure,107,5,1,3,0,0,0,0,1
+within_dates/tag:streaming,Glue,ingestion_and_integration,107,5,1,1,0,3,0,0,0
+within_dates/tag:streaming,Datadog,testing_and_operations,107,4,1,0,1,0,2,0,0
+within_dates/tag:streaming,Grafana,testing_and_operations,107,4,1,1,1,0,0,1,0
+within_dates/tag:streaming,Power BI,analytics_and_bi,107,4,1,2,0,0,0,1,0
+within_dates/tag:streaming,Bash,languages_and_querying,107,3,1,1,1,0,0,0,0
+within_dates/tag:streaming,Pandas,processing_and_streaming,107,3,1,1,0,1,0,0,0
+within_dates/tag:streaming,Prometheus,testing_and_operations,107,3,1,0,1,0,0,1,0
+within_dates/tag:streaming,Temporal,orchestration,107,3,1,1,0,1,0,0,0
+within_dates/tag:streaming,Airbyte,ingestion_and_integration,107,2,1,0,1,0,0,0,0
+within_dates/tag:streaming,Databricks Workflows,orchestration,107,2,1,1,0,0,0,0,0
+within_dates/tag:streaming,GitHub,cloud_and_infrastructure,107,2,1,0,0,0,0,1,0
+within_dates/tag:streaming,GitHub Copilot,ai_and_ml,107,2,1,0,0,1,0,0,0
+within_dates/tag:streaming,Helm,cloud_and_infrastructure,107,2,1,1,1,0,0,0,0
+within_dates/tag:streaming,Lambda,cloud_and_infrastructure,107,2,1,0,0,0,0,0,1
+within_dates/tag:streaming,Microsoft Fabric,databases_warehouses_lakehouses,107,2,1,1,0,0,1,0,0
+within_dates/tag:streaming,MLOps,ai_and_ml,107,2,1,0,1,0,0,0,0
+within_dates/tag:streaming,RudderStack,ingestion_and_integration,107,2,1,0,1,0,0,0,0
+within_dates/tag:streaming,ADLS,storage_and_table_formats,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,AI coding tools,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,AI-assisted engineering tools,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,AlloyDB,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,AWS CDK,cloud_and_infrastructure,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Data Lake,storage_and_table_formats,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Data Lake Storage,storage_and_table_formats,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Databricks,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Functions,cloud_and_infrastructure,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Machine Learning,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Azure Synapse,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Databricks SQL,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Flask,other,107,1,1,0,0,0,0,1,0
+within_dates/tag:streaming,GDPR,governance_and_security,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Gradle,other,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Infrastructure-as-code,cloud_and_infrastructure,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,LLM APIs,ai_and_ml,107,1,1,0,0,0,0,1,0
+within_dates/tag:streaming,Node.js,languages_and_querying,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,NumPy,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Playwright,ingestion_and_integration,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,RAG data pipelines,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Redis,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,scikit-learn,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Step Functions,orchestration,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Treasure Data,databases_warehouses_lakehouses,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,vector databases,ai_and_ml,107,1,1,0,0,0,0,0,0
+within_dates/tag:streaming,Dagster,orchestration,107,23,0,10,1,9,4,2,0
+within_dates/tag:streaming,Java,languages_and_querying,107,22,0,18,0,6,1,3,1
+within_dates/tag:streaming,MongoDB,databases_warehouses_lakehouses,107,9,0,1,0,6,1,1,0
+within_dates/tag:streaming,Pub/Sub,processing_and_streaming,107,9,0,6,0,2,1,3,0
+within_dates/tag:streaming,Trino,processing_and_streaming,107,9,0,3,1,3,1,2,0
+within_dates/tag:streaming,Looker,analytics_and_bi,107,7,0,2,1,2,1,2,0
+within_dates/tag:streaming,Prefect,orchestration,107,7,0,5,0,2,0,2,0
+within_dates/tag:streaming,C++,languages_and_querying,107,6,0,2,0,3,0,0,1
+within_dates/tag:streaming,Cassandra,databases_warehouses_lakehouses,107,6,0,0,0,6,0,0,0
+within_dates/tag:streaming,Hudi,storage_and_table_formats,107,6,0,5,0,0,2,0,0
+within_dates/tag:streaming,Kinesis,processing_and_streaming,107,6,0,2,0,3,0,0,1
+within_dates/tag:streaming,Redpanda,processing_and_streaming,107,6,0,2,0,1,1,2,0
+within_dates/tag:streaming,Dataflow,processing_and_streaming,107,5,0,3,1,1,1,1,0
+within_dates/tag:streaming,DuckDB,processing_and_streaming,107,5,0,1,2,0,0,2,0
+within_dates/tag:streaming,MLflow,ai_and_ml,107,5,0,0,4,1,0,0,0
+within_dates/tag:streaming,EMR,processing_and_streaming,107,4,0,0,0,3,0,0,1
+within_dates/tag:streaming,Fivetran,ingestion_and_integration,107,4,0,0,2,0,1,1,0
+within_dates/tag:streaming,Presto,processing_and_streaming,107,4,0,0,0,2,0,2,0
+within_dates/tag:streaming,Azure Event Hubs,processing_and_streaming,107,3,0,2,0,0,1,0,0
+within_dates/tag:streaming,Bigtable,databases_warehouses_lakehouses,107,3,0,0,0,0,1,2,0
+within_dates/tag:streaming,Databricks Asset Bundles,other,107,3,0,0,1,2,0,0,0
+within_dates/tag:streaming,GraphQL,other,107,3,0,0,3,0,0,0,0
+within_dates/tag:streaming,Lightdash,analytics_and_bi,107,3,0,1,0,0,1,1,0
+within_dates/tag:streaming,pgvector,databases_warehouses_lakehouses,107,3,0,1,0,0,0,2,0
+within_dates/tag:streaming,Pulsar,processing_and_streaming,107,3,0,1,0,2,0,0,0
+within_dates/tag:streaming,Spanner,databases_warehouses_lakehouses,107,3,0,0,0,1,1,1,0
+within_dates/tag:streaming,SQL Server,databases_warehouses_lakehouses,107,3,0,1,1,0,0,2,0
+within_dates/tag:streaming,Tableau,analytics_and_bi,107,3,0,1,1,1,0,0,0
+within_dates/tag:streaming,Vertex AI,ai_and_ml,107,3,0,1,1,1,0,0,0
+within_dates/tag:streaming,Amazon Kinesis,processing_and_streaming,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,AWS Lambda,cloud_and_infrastructure,107,2,0,1,1,0,0,0,0
+within_dates/tag:streaming,AWS Step Functions,orchestration,107,2,0,1,1,0,0,0,0
+within_dates/tag:streaming,Claude Code,ai_and_ml,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,Cloud Composer,orchestration,107,2,0,1,0,0,1,0,0
+within_dates/tag:streaming,Cloud Storage,storage_and_table_formats,107,2,0,0,0,0,1,1,0
+within_dates/tag:streaming,Cursor,ai_and_ml,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,Dataform,modeling_and_transformation,107,2,0,0,0,1,1,0,0
+within_dates/tag:streaming,Dataproc,processing_and_streaming,107,2,0,0,0,1,0,1,0
+within_dates/tag:streaming,Datastream,ingestion_and_integration,107,2,0,1,1,0,0,1,0
+within_dates/tag:streaming,Druid,databases_warehouses_lakehouses,107,2,0,0,0,2,0,0,0
+within_dates/tag:streaming,Elasticsearch,other,107,2,0,0,1,0,0,1,0
+within_dates/tag:streaming,EventBridge,processing_and_streaming,107,2,0,1,0,0,0,0,1
+within_dates/tag:streaming,InfluxDB,databases_warehouses_lakehouses,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,LangChain,ai_and_ml,107,2,0,0,1,1,0,0,0
+within_dates/tag:streaming,LLMs,ai_and_ml,107,2,0,0,1,0,0,1,0
+within_dates/tag:streaming,Meltano,ingestion_and_integration,107,2,0,0,1,0,0,1,0
+within_dates/tag:streaming,MinIO,storage_and_table_formats,107,2,0,0,0,0,0,2,0
+within_dates/tag:streaming,Mixpanel,analytics_and_bi,107,2,0,0,1,0,0,0,1
+within_dates/tag:streaming,Monte Carlo,testing_and_operations,107,2,0,0,0,2,0,0,0
+within_dates/tag:streaming,MySQL,databases_warehouses_lakehouses,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,Salesforce,ingestion_and_integration,107,2,0,1,0,1,0,0,0
+within_dates/tag:streaming,SNS,processing_and_streaming,107,2,0,1,0,0,0,0,1
+within_dates/tag:streaming,Splunk,testing_and_operations,107,2,0,0,0,2,0,0,0
+within_dates/tag:streaming,SQS,processing_and_streaming,107,2,0,0,0,0,1,0,1
+within_dates/tag:streaming,Starburst,databases_warehouses_lakehouses,107,2,0,2,0,0,0,0,0
+within_dates/tag:streaming,Structured Streaming,processing_and_streaming,107,2,0,0,0,2,0,0,0
+within_dates/tag:streaming,AI-assisted coding tools,ai_and_ml,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Amazon EKS,cloud_and_infrastructure,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Amazon EMR,processing_and_streaming,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Amazon EventBridge,cloud_and_infrastructure,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Amplitude,analytics_and_bi,107,1,0,0,0,0,0,0,1
+within_dates/tag:streaming,Apache Hudi,storage_and_table_formats,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Apache NiFi,ingestion_and_integration,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Apache Superset,analytics_and_bi,107,1,0,0,1,0,0,1,0
+within_dates/tag:streaming,ArcticDB,databases_warehouses_lakehouses,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,ArgoCD,cloud_and_infrastructure,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Arrow,storage_and_table_formats,107,1,0,1,0,0,1,0,0
+within_dates/tag:streaming,Athena,databases_warehouses_lakehouses,107,1,0,0,0,0,0,0,1
+within_dates/tag:streaming,Avro,ingestion_and_integration,107,1,0,1,0,0,0,1,0
+within_dates/tag:streaming,AWS Bedrock,ai_and_ml,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,AWS Data Pipelines,orchestration,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,AWS Kinesis,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Azure Database for PostgreSQL,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Azure OpenAI,ai_and_ml,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Azure Synapse Analytics,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,C#,languages_and_querying,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Celery,orchestration,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Cloud SQL,databases_warehouses_lakehouses,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,CloudWatch,testing_and_operations,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Codex,ai_and_ml,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Confluent,processing_and_streaming,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Cosmos DB,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Cube Cloud,analytics_and_bi,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,DataHub,governance_and_security,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,dlt,ingestion_and_integration,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Domo,analytics_and_bi,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,EDI X12,other,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Elastic Search,databases_warehouses_lakehouses,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Entra ID,governance_and_security,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Event Hubs,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,FAISS,ai_and_ml,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,FHIR,other,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Firestore,databases_warehouses_lakehouses,107,1,0,0,0,0,1,0,0
+within_dates/tag:streaming,GCP Dataflow,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Golang,languages_and_querying,107,1,0,0,1,0,0,1,0
+within_dates/tag:streaming,Google Cloud Dataflow,processing_and_streaming,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Google Dataflow,processing_and_streaming,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Graph Analytics,analytics_and_bi,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,gRPC,ingestion_and_integration,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Hadoop,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Hasura,databases_warehouses_lakehouses,107,1,0,0,1,0,0,1,0
+within_dates/tag:streaming,HBase,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Hightouch,ingestion_and_integration,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,HIPAA,governance_and_security,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,HL7,other,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,HubSpot,ingestion_and_integration,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,IaC,cloud_and_infrastructure,107,1,0,0,0,0,1,0,0
+within_dates/tag:streaming,JavaScript,languages_and_querying,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Jenkins,cloud_and_infrastructure,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Kibana,analytics_and_bi,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Kotlin,languages_and_querying,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Kubeflow,orchestration,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Lakeflow,ingestion_and_integration,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Lakekeeper,governance_and_security,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,LanceDB,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,LLM evaluation,ai_and_ml,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,LookML,analytics_and_bi,107,1,0,0,0,0,0,0,1
+within_dates/tag:streaming,luigi,orchestration,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,MCP servers,ai_and_ml,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Milvus,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Neo4j,databases_warehouses_lakehouses,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Neptune,databases_warehouses_lakehouses,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Nessie,governance_and_security,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,NoSQL,databases_warehouses_lakehouses,107,1,0,0,0,0,1,0,0
+within_dates/tag:streaming,Omni,analytics_and_bi,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,OpenMetadata,governance_and_security,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,OpenTelemetry,testing_and_operations,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Oracle,databases_warehouses_lakehouses,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Pega,other,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Pinecone,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Pinot,databases_warehouses_lakehouses,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Polaris,governance_and_security,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,PostHog,analytics_and_bi,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Protobuf,ingestion_and_integration,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Pulumi,cloud_and_infrastructure,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Purview,governance_and_security,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Pyroscope,testing_and_operations,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,PyTorch,ai_and_ml,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Qdrant,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,RabbitMQ,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,RAG,ai_and_ml,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,React,other,107,1,0,0,0,0,1,0,0
+within_dates/tag:streaming,Reverse ETL,ingestion_and_integration,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,RisingWave,databases_warehouses_lakehouses,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,SageMaker,ai_and_ml,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Salt,cloud_and_infrastructure,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Segment,ingestion_and_integration,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Sentry,testing_and_operations,107,1,0,0,0,0,1,0,0
+within_dates/tag:streaming,Sigma,analytics_and_bi,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Snowplow,processing_and_streaming,107,1,0,0,0,0,0,1,1
+within_dates/tag:streaming,Spark Streaming,processing_and_streaming,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,SQLite,databases_warehouses_lakehouses,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,StarRocks,databases_warehouses_lakehouses,107,1,0,0,1,0,0,1,0
+within_dates/tag:streaming,Streaming,processing_and_streaming,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,Superset,analytics_and_bi,107,1,0,1,0,0,0,1,0
+within_dates/tag:streaming,T-SQL,languages_and_querying,107,1,0,0,1,0,0,0,0
+within_dates/tag:streaming,TensorFlow,ai_and_ml,107,1,0,1,0,0,0,0,0
+within_dates/tag:streaming,Tesseract,ai_and_ml,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Textract,ai_and_ml,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,TimescaleDB,databases_warehouses_lakehouses,107,1,0,0,0,1,0,0,0
+within_dates/tag:streaming,Vertex AI Feature Store,ai_and_ml,107,1,0,0,0,0,0,1,0
+within_dates/tag:streaming,Weaviate,databases_warehouses_lakehouses,107,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,SQL,languages_and_querying,246,192,172,7,8,2,14,4,0
+within_dates/tag:ai_ml_data,Python,languages_and_querying,246,205,138,46,15,8,25,10,0
+within_dates/tag:ai_ml_data,Data Modeling,modeling_and_transformation,246,111,97,0,7,1,10,0,0
+within_dates/tag:ai_ml_data,CI/CD,testing_and_operations,246,111,77,1,14,0,25,1,2
+within_dates/tag:ai_ml_data,Data Quality,testing_and_operations,246,132,56,0,8,0,68,0,1
+within_dates/tag:ai_ml_data,Git,testing_and_operations,246,70,55,2,7,1,4,0,1
+within_dates/tag:ai_ml_data,ETL,ingestion_and_integration,246,100,48,4,4,0,42,1,2
+within_dates/tag:ai_ml_data,AWS,cloud_and_infrastructure,246,117,45,34,12,22,11,7,2
+within_dates/tag:ai_ml_data,dbt,modeling_and_transformation,246,91,43,12,20,7,19,16,0
+within_dates/tag:ai_ml_data,Data Governance,governance_and_security,246,88,42,0,18,0,29,0,1
+within_dates/tag:ai_ml_data,Dimensional Modeling,modeling_and_transformation,246,45,37,1,3,0,6,0,0
+within_dates/tag:ai_ml_data,ELT,ingestion_and_integration,246,51,29,5,2,0,14,0,1
+within_dates/tag:ai_ml_data,Apache Spark,processing_and_streaming,246,80,28,14,16,14,14,4,1
+within_dates/tag:ai_ml_data,REST APIs,ingestion_and_integration,246,58,28,0,9,0,22,0,1
+within_dates/tag:ai_ml_data,Terraform,cloud_and_infrastructure,246,61,26,3,18,9,7,4,0
+within_dates/tag:ai_ml_data,Databricks,databases_warehouses_lakehouses,246,101,23,32,16,24,18,2,4
+within_dates/tag:ai_ml_data,Observability,testing_and_operations,246,61,23,0,13,2,24,0,1
+within_dates/tag:ai_ml_data,Docker,cloud_and_infrastructure,246,39,23,3,8,2,3,2,0
+within_dates/tag:ai_ml_data,Snowflake,databases_warehouses_lakehouses,246,106,22,38,17,30,15,6,3
+within_dates/tag:ai_ml_data,Kubernetes,cloud_and_infrastructure,246,49,21,3,15,2,6,8,0
+within_dates/tag:ai_ml_data,Airflow,orchestration,246,91,20,27,15,20,10,9,0
+within_dates/tag:ai_ml_data,Microsoft Azure,cloud_and_infrastructure,246,82,20,28,13,20,11,2,0
+within_dates/tag:ai_ml_data,Data Lineage,governance_and_security,246,55,19,0,7,0,28,0,1
+within_dates/tag:ai_ml_data,S3,storage_and_table_formats,246,36,16,6,2,3,2,7,1
+within_dates/tag:ai_ml_data,CDC,ingestion_and_integration,246,28,15,1,4,0,11,0,0
+within_dates/tag:ai_ml_data,Delta Lake,storage_and_table_formats,246,30,14,8,1,5,1,2,1
+within_dates/tag:ai_ml_data,Kafka,processing_and_streaming,246,70,12,18,12,16,11,8,1
+within_dates/tag:ai_ml_data,BigQuery,databases_warehouses_lakehouses,246,58,11,18,10,12,10,7,2
+within_dates/tag:ai_ml_data,PostgreSQL,databases_warehouses_lakehouses,246,31,11,5,4,1,3,10,0
+within_dates/tag:ai_ml_data,Power BI,analytics_and_bi,246,36,10,6,9,6,7,2,1
+within_dates/tag:ai_ml_data,Google Cloud,cloud_and_infrastructure,246,76,9,29,7,21,12,3,2
+within_dates/tag:ai_ml_data,Redshift,databases_warehouses_lakehouses,246,44,9,16,2,13,2,7,1
+within_dates/tag:ai_ml_data,PySpark,processing_and_streaming,246,21,8,5,2,1,5,1,0
+within_dates/tag:ai_ml_data,Parquet,storage_and_table_formats,246,13,7,1,2,2,2,0,0
+within_dates/tag:ai_ml_data,Microsoft Fabric,databases_warehouses_lakehouses,246,24,6,14,6,0,10,0,1
+within_dates/tag:ai_ml_data,Flink,processing_and_streaming,246,19,5,8,0,5,4,2,0
+within_dates/tag:ai_ml_data,Azure Data Factory,ingestion_and_integration,246,15,5,5,0,3,2,0,0
+within_dates/tag:ai_ml_data,TypeScript,languages_and_querying,246,15,5,1,2,2,3,4,0
+within_dates/tag:ai_ml_data,Scala,languages_and_querying,246,27,4,17,3,5,1,1,0
+within_dates/tag:ai_ml_data,Apache Iceberg,storage_and_table_formats,246,24,4,10,3,5,4,5,0
+within_dates/tag:ai_ml_data,ClickHouse,databases_warehouses_lakehouses,246,17,4,6,2,3,5,1,0
+within_dates/tag:ai_ml_data,Fivetran,ingestion_and_integration,246,12,4,1,4,1,3,2,0
+within_dates/tag:ai_ml_data,Athena,databases_warehouses_lakehouses,246,10,4,2,1,3,0,2,0
+within_dates/tag:ai_ml_data,SQL Server,databases_warehouses_lakehouses,246,10,4,2,3,0,1,2,0
+within_dates/tag:ai_ml_data,DAX,analytics_and_bi,246,8,4,0,4,0,1,0,0
+within_dates/tag:ai_ml_data,Streamlit,analytics_and_bi,246,6,4,1,0,0,0,1,0
+within_dates/tag:ai_ml_data,T-SQL,languages_and_querying,246,6,4,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,AI-assisted coding,ai_and_ml,246,5,4,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AWS Lambda,cloud_and_infrastructure,246,5,4,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Data Vault,modeling_and_transformation,246,5,4,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Jira,other,246,5,4,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Linux,cloud_and_infrastructure,246,5,4,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Java,languages_and_querying,246,28,3,21,0,6,1,1,1
+within_dates/tag:ai_ml_data,Looker,analytics_and_bi,246,25,3,6,4,8,4,2,0
+within_dates/tag:ai_ml_data,MongoDB,databases_warehouses_lakehouses,246,15,3,1,4,5,1,1,0
+within_dates/tag:ai_ml_data,Glue,ingestion_and_integration,246,11,3,3,1,3,0,1,1
+within_dates/tag:ai_ml_data,Salesforce,ingestion_and_integration,246,11,3,2,1,3,2,0,1
+within_dates/tag:ai_ml_data,AWS Glue,processing_and_streaming,246,9,3,2,1,3,0,0,0
+within_dates/tag:ai_ml_data,Oracle,databases_warehouses_lakehouses,246,9,3,2,2,1,0,0,1
+within_dates/tag:ai_ml_data,Unity Catalog,governance_and_security,246,9,3,0,3,1,1,1,1
+within_dates/tag:ai_ml_data,Cursor,ai_and_ml,246,7,3,1,0,1,2,0,0
+within_dates/tag:ai_ml_data,Pandas,processing_and_streaming,246,7,3,1,2,0,0,1,0
+within_dates/tag:ai_ml_data,Azure SQL,databases_warehouses_lakehouses,246,6,3,1,1,0,1,0,0
+within_dates/tag:ai_ml_data,CloudWatch,testing_and_operations,246,5,3,0,0,1,1,0,0
+within_dates/tag:ai_ml_data,Polars,processing_and_streaming,246,5,3,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,Amazon Bedrock,ai_and_ml,246,4,3,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,JavaScript,languages_and_querying,246,4,3,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,SQS,processing_and_streaming,246,4,3,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Confluence,other,246,3,3,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,EC2,cloud_and_infrastructure,246,3,3,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Metabase,analytics_and_bi,246,3,3,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,Power Automate,other,246,3,3,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Tableau,analytics_and_bi,246,23,2,6,3,8,1,1,2
+within_dates/tag:ai_ml_data,Beam,processing_and_streaming,246,10,2,4,1,1,0,1,1
+within_dates/tag:ai_ml_data,FastAPI,other,246,9,2,1,1,1,3,1,0
+within_dates/tag:ai_ml_data,EMR,cloud_and_infrastructure,246,8,2,0,1,3,0,1,1
+within_dates/tag:ai_ml_data,React,other,246,8,2,0,2,1,1,2,0
+within_dates/tag:ai_ml_data,Bash,languages_and_querying,246,7,2,2,1,2,0,0,0
+within_dates/tag:ai_ml_data,Kinesis,processing_and_streaming,246,7,2,1,0,3,1,0,0
+within_dates/tag:ai_ml_data,Azure Synapse,databases_warehouses_lakehouses,246,6,2,3,1,0,1,0,0
+within_dates/tag:ai_ml_data,GitHub Copilot,ai_and_ml,246,6,2,1,1,1,1,0,0
+within_dates/tag:ai_ml_data,Ray,processing_and_streaming,246,6,2,2,1,1,0,0,1
+within_dates/tag:ai_ml_data,SSIS,ingestion_and_integration,246,6,2,3,0,0,1,0,0
+within_dates/tag:ai_ml_data,Lambda,cloud_and_infrastructure,246,5,2,0,1,0,1,0,1
+within_dates/tag:ai_ml_data,Microsoft Purview,governance_and_security,246,5,2,0,3,0,0,0,0
+within_dates/tag:ai_ml_data,MySQL,databases_warehouses_lakehouses,246,5,2,1,0,1,0,1,0
+within_dates/tag:ai_ml_data,QuickSight,analytics_and_bi,246,5,2,0,2,0,1,1,1
+within_dates/tag:ai_ml_data,RAG data pipelines,ai_and_ml,246,4,2,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,AI,ai_and_ml,246,3,2,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Entra ID,governance_and_security,246,3,2,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Jupyter,analytics_and_bi,246,3,2,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Neo4j,databases_warehouses_lakehouses,246,3,2,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,PowerShell,languages_and_querying,246,3,2,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,SNS,processing_and_streaming,246,3,2,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,ADLS,storage_and_table_formats,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AI coding assistants,ai_and_ml,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Dataverse,databases_warehouses_lakehouses,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,ECS,cloud_and_infrastructure,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,HTML5,other,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,JSON,other,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Key Vault,governance_and_security,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,LLM APIs,ai_and_ml,246,2,2,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Node,other,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Node.js,languages_and_querying,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,NumPy,ai_and_ml,246,2,2,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Dagster,orchestration,246,32,1,14,1,12,4,5,0
+within_dates/tag:ai_ml_data,Trino,databases_warehouses_lakehouses,246,13,1,3,2,4,1,3,0
+within_dates/tag:ai_ml_data,Pub/Sub,processing_and_streaming,246,11,1,6,0,3,2,2,0
+within_dates/tag:ai_ml_data,Azure DevOps,cloud_and_infrastructure,246,10,1,2,2,1,4,0,0
+within_dates/tag:ai_ml_data,Debezium,ingestion_and_integration,246,10,1,2,3,2,0,3,0
+within_dates/tag:ai_ml_data,Azure OpenAI,ai_and_ml,246,7,1,1,1,1,3,0,0
+within_dates/tag:ai_ml_data,Dataflow,processing_and_streaming,246,7,1,3,1,1,2,1,0
+within_dates/tag:ai_ml_data,Cassandra,databases_warehouses_lakehouses,246,6,1,0,0,5,0,0,0
+within_dates/tag:ai_ml_data,GitHub Actions,cloud_and_infrastructure,246,6,1,1,1,0,1,2,0
+within_dates/tag:ai_ml_data,R,languages_and_querying,246,6,1,3,3,1,0,0,0
+within_dates/tag:ai_ml_data,Amplitude,analytics_and_bi,246,5,1,3,0,0,0,0,1
+within_dates/tag:ai_ml_data,Datadog,testing_and_operations,246,5,1,0,1,1,2,0,0
+within_dates/tag:ai_ml_data,Dataform,modeling_and_transformation,246,5,1,2,0,1,1,0,0
+within_dates/tag:ai_ml_data,DynamoDB,databases_warehouses_lakehouses,246,5,1,0,0,4,0,0,0
+within_dates/tag:ai_ml_data,Mixpanel,analytics_and_bi,246,5,1,1,1,0,1,0,1
+within_dates/tag:ai_ml_data,Snowflake Cortex,ai_and_ml,246,5,1,2,2,0,0,0,0
+within_dates/tag:ai_ml_data,Temporal,orchestration,246,5,1,1,1,2,0,0,0
+within_dates/tag:ai_ml_data,Cloud Composer,orchestration,246,4,1,1,0,1,1,0,0
+within_dates/tag:ai_ml_data,GitHub,other,246,4,1,1,0,2,0,0,0
+within_dates/tag:ai_ml_data,Grafana,testing_and_operations,246,4,1,0,1,1,0,1,0
+within_dates/tag:ai_ml_data,Machine Learning,ai_and_ml,246,4,1,0,1,0,2,0,0
+within_dates/tag:ai_ml_data,OpenTelemetry,testing_and_operations,246,4,1,0,2,0,1,1,0
+within_dates/tag:ai_ml_data,SageMaker,ai_and_ml,246,4,1,1,2,1,1,0,1
+within_dates/tag:ai_ml_data,SAS,languages_and_querying,246,4,1,1,2,1,1,0,0
+within_dates/tag:ai_ml_data,Amazon EMR,processing_and_streaming,246,3,1,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Functions,cloud_and_infrastructure,246,3,1,0,1,1,0,0,0
+within_dates/tag:ai_ml_data,Claude,ai_and_ml,246,3,1,1,0,0,1,0,0
+within_dates/tag:ai_ml_data,Elasticsearch,databases_warehouses_lakehouses,246,3,1,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,EventBridge,orchestration,246,3,1,0,0,1,0,1,0
+within_dates/tag:ai_ml_data,Flask,other,246,3,1,1,0,1,0,1,0
+within_dates/tag:ai_ml_data,GDPR,governance_and_security,246,3,1,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,Helm,cloud_and_infrastructure,246,3,1,1,0,0,0,2,0
+within_dates/tag:ai_ml_data,Hex,analytics_and_bi,246,3,1,1,0,0,0,1,0
+within_dates/tag:ai_ml_data,Microsoft Entra ID,governance_and_security,246,3,1,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,RAG,ai_and_ml,246,3,1,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,scikit-learn,ai_and_ml,246,3,1,0,1,1,0,0,0
+within_dates/tag:ai_ml_data,AWS Step Functions,orchestration,246,2,1,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Data Lake,storage_and_table_formats,246,2,1,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Azure Key Vault,governance_and_security,246,2,1,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Collibra,governance_and_security,246,2,1,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,FHIR,ingestion_and_integration,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,GitLab,testing_and_operations,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Great Expectations,testing_and_operations,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,HBase,databases_warehouses_lakehouses,246,2,1,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,HL7,ingestion_and_integration,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Kibana,analytics_and_bi,246,2,1,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,LLM,ai_and_ml,246,2,1,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,MLOps,ai_and_ml,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,OneLake,storage_and_table_formats,246,2,1,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Pinecone,databases_warehouses_lakehouses,246,2,1,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Playwright,ingestion_and_integration,246,2,1,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,PostHog,analytics_and_bi,246,2,1,0,0,0,0,2,0
+within_dates/tag:ai_ml_data,ADLS Gen2,storage_and_table_formats,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Agile,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AI coding tools,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AI tools,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AI-assisted engineering tools,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AI/ML data solutions,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AlloyDB,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,API Gateway,cloud_and_infrastructure,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,API Management,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Aurora/RDS,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AWS DataZone,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,AWS Neptune,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Analysis Services,analytics_and_bi,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Data Lake Storage,storage_and_table_formats,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Databricks,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Machine Learning,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Monitor,testing_and_operations,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure OpenSearch,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Azure SQL Database,databases_warehouses_lakehouses,246,1,1,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Bedrock,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Bitbucket Pipelines,testing_and_operations,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Blockchain transaction data,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,C#.net,languages_and_querying,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,CDISC,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Cloud KMS,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Cribl,processing_and_streaming,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Data Pipelines,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Databricks SQL,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Erwin,modeling_and_transformation,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,FERPA,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Gemini,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Google Analytics,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,GxP,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Identity-Aware Proxy,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Informatica,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Infrastructure-as-code,cloud_and_infrastructure,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Intelligent document processing,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,JSON/XML,languages_and_querying,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Knowledge Catalog,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Lake Formation,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Logic Apps,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Logstash,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,M,analytics_and_bi,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Maven,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Microsoft 365,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Microsoft Graph API,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Microsoft OneLake,storage_and_table_formats,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Model Context Protocol,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,MSK,processing_and_streaming,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Networking,cloud_and_infrastructure,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,OAuth 2.0,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,OpenSearch Serverless,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Power Apps,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Power BI DAX,modeling_and_transformation,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Power Query (M Language),modeling_and_transformation,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,RBAC,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Redis,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Ruby,languages_and_querying,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Secure file transfer,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Snowpark,processing_and_streaming,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,SOAP,ingestion_and_integration,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Spark SQL,processing_and_streaming,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Treasure Data,databases_warehouses_lakehouses,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,USDM,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,vector databases,ai_and_ml,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,VPC Service Controls,governance_and_security,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,YAML,other,246,1,1,0,0,0,0,0,0
+within_dates/tag:ai_ml_data,Go,languages_and_querying,246,15,0,8,3,4,0,0,0
+within_dates/tag:ai_ml_data,Prefect,orchestration,246,12,0,8,0,4,0,2,0
+within_dates/tag:ai_ml_data,Claude Code,ai_and_ml,246,9,0,3,2,1,2,1,0
+within_dates/tag:ai_ml_data,MLflow,ai_and_ml,246,8,0,0,6,2,1,0,0
+within_dates/tag:ai_ml_data,Rust,languages_and_querying,246,7,0,3,0,4,0,0,0
+within_dates/tag:ai_ml_data,HubSpot,ingestion_and_integration,246,6,0,1,0,2,2,3,0
+within_dates/tag:ai_ml_data,Hudi,storage_and_table_formats,246,6,0,5,0,0,2,0,0
+within_dates/tag:ai_ml_data,DuckDB,processing_and_streaming,246,5,0,1,2,0,0,2,0
+within_dates/tag:ai_ml_data,MCP,ai_and_ml,246,5,0,1,4,0,1,0,0
+within_dates/tag:ai_ml_data,Redpanda,processing_and_streaming,246,5,0,1,0,1,1,2,0
+within_dates/tag:ai_ml_data,Synapse,databases_warehouses_lakehouses,246,5,0,3,1,0,0,1,0
+within_dates/tag:ai_ml_data,Vertex AI,ai_and_ml,246,5,0,2,2,1,0,0,0
+within_dates/tag:ai_ml_data,C++,languages_and_querying,246,4,0,1,0,3,0,0,0
+within_dates/tag:ai_ml_data,Cube,analytics_and_bi,246,4,0,3,0,1,0,0,0
+within_dates/tag:ai_ml_data,dlt,ingestion_and_integration,246,4,0,0,1,0,0,3,0
+within_dates/tag:ai_ml_data,Jenkins,testing_and_operations,246,4,0,0,2,1,0,1,0
+within_dates/tag:ai_ml_data,LangChain,ai_and_ml,246,4,0,1,1,2,0,0,0
+within_dates/tag:ai_ml_data,Lightdash,analytics_and_bi,246,4,0,1,1,0,1,1,0
+within_dates/tag:ai_ml_data,LookML,analytics_and_bi,246,4,0,2,0,1,0,0,1
+within_dates/tag:ai_ml_data,Presto,processing_and_streaming,246,4,0,0,0,2,0,2,0
+within_dates/tag:ai_ml_data,Segment,ingestion_and_integration,246,4,0,2,0,2,0,0,0
+within_dates/tag:ai_ml_data,Sigma,analytics_and_bi,246,4,0,0,3,0,1,1,0
+within_dates/tag:ai_ml_data,AWS CDK,cloud_and_infrastructure,246,3,0,2,1,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Event Hubs,processing_and_streaming,246,3,0,2,0,0,1,0,0
+within_dates/tag:ai_ml_data,Bicep,cloud_and_infrastructure,246,3,0,0,0,3,0,0,0
+within_dates/tag:ai_ml_data,C#,languages_and_querying,246,3,0,3,0,0,0,0,0
+within_dates/tag:ai_ml_data,Databricks Asset Bundles,other,246,3,0,0,1,2,0,0,0
+within_dates/tag:ai_ml_data,DataHub,governance_and_security,246,3,0,0,3,0,0,1,0
+within_dates/tag:ai_ml_data,Datastream,ingestion_and_integration,246,3,0,1,1,0,1,1,0
+within_dates/tag:ai_ml_data,Hightouch,ingestion_and_integration,246,3,0,1,0,1,0,1,0
+within_dates/tag:ai_ml_data,Kubeflow,ai_and_ml,246,3,0,1,1,1,1,0,0
+within_dates/tag:ai_ml_data,LLMs,ai_and_ml,246,3,0,0,2,0,0,1,0
+within_dates/tag:ai_ml_data,Monte Carlo,testing_and_operations,246,3,0,0,1,2,0,0,0
+within_dates/tag:ai_ml_data,NetSuite,other,246,3,0,1,0,1,1,0,0
+within_dates/tag:ai_ml_data,Omni,analytics_and_bi,246,3,0,1,0,1,0,2,0
+within_dates/tag:ai_ml_data,OpenMetadata,governance_and_security,246,3,0,0,0,0,2,1,0
+within_dates/tag:ai_ml_data,pgvector,databases_warehouses_lakehouses,246,3,0,1,0,0,0,2,0
+within_dates/tag:ai_ml_data,Pulsar,processing_and_streaming,246,3,0,1,0,2,0,0,0
+within_dates/tag:ai_ml_data,SAP,other,246,3,0,0,0,1,0,0,2
+within_dates/tag:ai_ml_data,Splunk,testing_and_operations,246,3,0,1,1,2,0,0,0
+within_dates/tag:ai_ml_data,Step Functions,orchestration,246,3,0,0,0,1,0,2,0
+within_dates/tag:ai_ml_data,Stripe,ingestion_and_integration,246,3,0,1,0,0,1,2,0
+within_dates/tag:ai_ml_data,Airbyte,ingestion_and_integration,246,2,0,0,2,0,1,0,0
+within_dates/tag:ai_ml_data,Alation,governance_and_security,246,2,0,0,1,1,0,0,0
+within_dates/tag:ai_ml_data,Amazon Kinesis,processing_and_streaming,246,2,0,1,0,1,0,0,0
+within_dates/tag:ai_ml_data,Apache Hudi,storage_and_table_formats,246,2,0,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,AWS Bedrock,ai_and_ml,246,2,0,1,0,1,0,0,0
+within_dates/tag:ai_ml_data,Azure Synapse Analytics,databases_warehouses_lakehouses,246,2,0,2,0,0,0,0,0
+within_dates/tag:ai_ml_data,Bigtable,databases_warehouses_lakehouses,246,2,0,0,0,0,1,1,0
+within_dates/tag:ai_ml_data,Bitbucket,other,246,2,0,1,0,1,0,0,0
+within_dates/tag:ai_ml_data,Cloud Run,cloud_and_infrastructure,246,2,0,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,Cloud Storage,storage_and_table_formats,246,2,0,0,0,1,1,0,0
+within_dates/tag:ai_ml_data,Codex,ai_and_ml,246,2,0,1,0,0,1,0,0
+within_dates/tag:ai_ml_data,Dataplex,governance_and_security,246,2,0,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,Druid,databases_warehouses_lakehouses,246,2,0,0,0,2,0,0,0
+within_dates/tag:ai_ml_data,EDI X12,ingestion_and_integration,246,2,0,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,Estuary,ingestion_and_integration,246,2,0,0,0,0,0,2,0
+within_dates/tag:ai_ml_data,feature engineering,ai_and_ml,246,2,0,0,1,0,0,0,1
+within_dates/tag:ai_ml_data,GitLab CI,cloud_and_infrastructure,246,2,0,1,0,0,0,1,0
+within_dates/tag:ai_ml_data,GitLab CI/CD,testing_and_operations,246,2,0,0,1,1,0,0,0
+within_dates/tag:ai_ml_data,Golang,languages_and_querying,246,2,0,0,2,0,0,1,0
+within_dates/tag:ai_ml_data,GraphQL,other,246,2,0,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,InfluxDB,databases_warehouses_lakehouses,246,2,0,0,0,2,0,0,0
+within_dates/tag:ai_ml_data,Iterable,analytics_and_bi,246,2,0,0,1,1,1,0,0
+within_dates/tag:ai_ml_data,kdb+,databases_warehouses_lakehouses,246,2,0,0,1,1,0,0,0
+within_dates/tag:ai_ml_data,LangGraph,ai_and_ml,246,2,0,1,0,0,1,0,0
+within_dates/tag:ai_ml_data,Meltano,ingestion_and_integration,246,2,0,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,MetricFlow,modeling_and_transformation,246,2,0,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,MinIO,storage_and_table_formats,246,2,0,0,0,0,0,2,0
+within_dates/tag:ai_ml_data,OpenSearch,databases_warehouses_lakehouses,246,2,0,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,Pinot,databases_warehouses_lakehouses,246,2,0,0,0,1,0,1,0
+within_dates/tag:ai_ml_data,Prometheus,testing_and_operations,246,2,0,0,0,1,0,1,0
+within_dates/tag:ai_ml_data,Protobuf,ingestion_and_integration,246,2,0,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,PyTorch,ai_and_ml,246,2,0,1,0,1,0,0,0
+within_dates/tag:ai_ml_data,RudderStack,ingestion_and_integration,246,2,0,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,SFTP,ingestion_and_integration,246,2,0,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,Snowplow,ingestion_and_integration,246,2,0,1,0,0,0,1,1
+within_dates/tag:ai_ml_data,Spanner,databases_warehouses_lakehouses,246,2,0,0,0,1,1,0,0
+within_dates/tag:ai_ml_data,SPICE,analytics_and_bi,246,2,0,0,2,0,0,0,0
+within_dates/tag:ai_ml_data,SQLMesh,modeling_and_transformation,246,2,0,1,1,0,0,0,0
+within_dates/tag:ai_ml_data,Starburst,databases_warehouses_lakehouses,246,2,0,2,0,0,0,0,0
+within_dates/tag:ai_ml_data,Structured Streaming,processing_and_streaming,246,2,0,0,0,2,0,0,0
+within_dates/tag:ai_ml_data,Superset,analytics_and_bi,246,2,0,1,1,0,0,1,0
+within_dates/tag:ai_ml_data,TensorFlow,ai_and_ml,246,2,0,1,0,1,0,0,0
+within_dates/tag:ai_ml_data,TimescaleDB,databases_warehouses_lakehouses,246,2,0,0,0,2,0,0,0
+within_dates/tag:ai_ml_data,Workday,other,246,2,0,0,0,0,0,1,1
+within_dates/tag:ai_ml_data,.NET,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,A2A,other,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,ADO,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AI agents,ai_and_ml,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,AI coding agents,ai_and_ml,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,AI-assisted coding tools,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AI/ML,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,ai_assisted_coding,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Akkio,ai_and_ml,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Alteryx,analytics_and_bi,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Amazon Athena,databases_warehouses_lakehouses,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Amazon Aurora,databases_warehouses_lakehouses,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Amazon Bedrock Knowledge Bases,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Ansible,cloud_and_infrastructure,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Anthropic Claude,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Apache NiFi,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Apache Superset,analytics_and_bi,246,1,0,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,AppFlow,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AppsFlyer,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,ArcticDB,databases_warehouses_lakehouses,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Argo,orchestration,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Argo CD,cloud_and_infrastructure,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Arrow,storage_and_table_formats,246,1,0,1,0,0,1,0,0
+within_dates/tag:ai_ml_data,Asana,other,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Astrato,analytics_and_bi,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Auth0,ingestion_and_integration,246,1,0,0,0,0,1,1,0
+within_dates/tag:ai_ml_data,AUTO CDC,ingestion_and_integration,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Autogen,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Avro,ingestion_and_integration,246,1,0,1,0,0,0,1,0
+within_dates/tag:ai_ml_data,AWK,languages_and_querying,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,AWS Certified Data Engineer Associate,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AWS DMS,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,AWS Kinesis,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,AWS Macie,governance_and_security,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Azure AI Search,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Azure Blob,storage_and_table_formats,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Azure Container Apps,cloud_and_infrastructure,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Azure Database for PostgreSQL,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,bcftools,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,BGEN,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,BigQuery AI functions,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Boomi,ingestion_and_integration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Braze,analytics_and_bi,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,C# .NET,languages_and_querying,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Celery,orchestration,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Census,ingestion_and_integration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Cloud Build,cloud_and_infrastructure,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Cloud DLP,governance_and_security,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Cloudera,cloud_and_infrastructure,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,CloudFormation,cloud_and_infrastructure,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Computer Vision,ai_and_ml,246,1,0,0,1,0,1,0,0
+within_dates/tag:ai_ml_data,Confluent,processing_and_streaming,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Convey,other,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Copilot,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Copilot Studio,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Cosmos DB,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,CrowdStrike,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Cube Cloud,analytics_and_bi,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Customer.io,other,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,D3.js,analytics_and_bi,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Data Factory,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Data privacy compliance,governance_and_security,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Databricks Workflows,orchestration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Dataproc,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Dawiso,governance_and_security,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,DBOS,orchestration,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,dbt Semantic Layer,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Deephaven,databases_warehouses_lakehouses,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Django,other,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,DMS,ingestion_and_integration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,DocumentDB,databases_warehouses_lakehouses,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Domo,analytics_and_bi,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,EKS,cloud_and_infrastructure,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Elastic,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Elastic Search,databases_warehouses_lakehouses,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Elementary,testing_and_operations,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Epic,other,246,1,0,0,0,0,0,0,1
+within_dates/tag:ai_ml_data,Event Hubs,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,FAISS,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Figma,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Firestore,databases_warehouses_lakehouses,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,GA4,ingestion_and_integration,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,GCP Dataflow,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,GKE,cloud_and_infrastructure,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Google Cloud Dataflow,processing_and_streaming,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Google Data Studio,analytics_and_bi,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Google Dataflow,processing_and_streaming,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Google SecOps,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,GPUs,cloud_and_infrastructure,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Graph Analytics,analytics_and_bi,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,GraphDB,databases_warehouses_lakehouses,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,gRPC,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Hasura,databases_warehouses_lakehouses,246,1,0,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,HIPAA,governance_and_security,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,HIPAA/PHI handling,governance_and_security,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Hive,databases_warehouses_lakehouses,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,HuggingFace,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,IaC,cloud_and_infrastructure,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,IAM,governance_and_security,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,iManage,other,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Informatica PowerCenter,ingestion_and_integration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Inngest,orchestration,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Integration monitoring,testing_and_operations,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Jupyter Notebooks,other,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Kiro,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Knime,analytics_and_bi,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Kotlin,languages_and_querying,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,KQL,languages_and_querying,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Lakeflow,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Lakeflow Connect,ingestion_and_integration,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Lakekeeper,governance_and_security,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,LanceDB,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Langfuse,ai_and_ml,246,1,0,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,LLM evaluation,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,LLM-based classification tooling,ai_and_ml,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,luigi,orchestration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Lustre,storage_and_table_formats,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,MCP server,other,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,MCP servers,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Microsoft Dynamics 365,other,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Microsoft Sentinel,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Milvus,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,MWAA,orchestration,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Neptune,databases_warehouses_lakehouses,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Nessie,governance_and_security,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Netezza,databases_warehouses_lakehouses,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Nextflow,orchestration,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,NoSQL,databases_warehouses_lakehouses,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,OCSF,modeling_and_transformation,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,OpenAI APIs,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Oracle B2C Service,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Palantir,other,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Pega,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,PeopleSoft,other,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,PL/SQL,languages_and_querying,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,PLINK,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Polaris,governance_and_security,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Power Platform,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Power Query,analytics_and_bi,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Pulumi,cloud_and_infrastructure,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Purview,governance_and_security,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Pyroscope,testing_and_operations,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Qdrant,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,R2,storage_and_table_formats,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,RabbitMQ,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,RAG evaluation,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,RDS,databases_warehouses_lakehouses,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Reverse ETL,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,RisingWave,databases_warehouses_lakehouses,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,ROS,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Ruby on Rails,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Semantic Kernel,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,SentinelOne,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Sentry,testing_and_operations,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,SHAP,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Shopify,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Sigma Computing,analytics_and_bi,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Sitecore,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,SKAdNetwork,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,SLURM,cloud_and_infrastructure,246,1,0,0,0,1,0,1,0
+within_dates/tag:ai_ml_data,Snowflake Cortex Analyst,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Snowflake Horizon,governance_and_security,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Snowflake ML,ai_and_ml,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Snowflake SQL,languages_and_querying,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Snowpipe,ingestion_and_integration,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Spark Streaming,processing_and_streaming,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,SSAS,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,SSMS,databases_warehouses_lakehouses,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,SSRS,analytics_and_bi,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,StarRocks,databases_warehouses_lakehouses,246,1,0,0,1,0,0,1,0
+within_dates/tag:ai_ml_data,Stitch,ingestion_and_integration,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,Streaming,processing_and_streaming,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,SVN,testing_and_operations,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Teradata,databases_warehouses_lakehouses,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Tesseract,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,Textract,ai_and_ml,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,TFS,other,246,1,0,0,0,1,0,0,0
+within_dates/tag:ai_ml_data,The Trade Desk,other,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Twilio Segment,ingestion_and_integration,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,VCF,other,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Veeva CTMS,databases_warehouses_lakehouses,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Veeva DQS,databases_warehouses_lakehouses,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Veeva EDC,databases_warehouses_lakehouses,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Ventrata,ingestion_and_integration,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Vertex AI Feature Store,ai_and_ml,246,1,0,0,0,0,0,1,0
+within_dates/tag:ai_ml_data,VLMs,ai_and_ml,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Weaviate,databases_warehouses_lakehouses,246,1,0,1,0,0,0,0,0
+within_dates/tag:ai_ml_data,Weka,storage_and_table_formats,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Workflows,orchestration,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Workload Identity Federation,cloud_and_infrastructure,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,xgboost,ai_and_ml,246,1,0,0,1,0,0,0,0
+within_dates/tag:ai_ml_data,Yardi,ingestion_and_integration,246,1,0,0,0,0,1,0,0
+within_dates/tag:ai_ml_data,Zoho Analytics,analytics_and_bi,246,1,0,0,0,0,0,1,0
 within_dates/data_engineering_support,SQL,languages_and_querying,31,14,9,0,0,3,1,0,1
 within_dates/data_engineering_support,Data Governance,governance_and_security,31,11,6,0,1,0,4,0,0
 within_dates/data_engineering_support,REST APIs,ingestion_and_integration,31,7,6,0,0,1,0,0,0
