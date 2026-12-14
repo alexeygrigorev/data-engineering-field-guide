@@ -1,0 +1,156 @@
+"""Automatic support audit of schema version 2 records -> _internal/audit-v2.md.
+
+    python _internal/audit_v2.py 2026-12-05                      # 100 random records of the folder
+    python _internal/audit_v2.py 2026-12-05 --structured .local/v2-sample/2026-12-05 --out .local/audit.md
+
+Records no longer store evidence quotes, so quality is checked here instead.
+For a random sample (fixed seed) every skill name and every responsibility is
+looked up in the posting text the model saw:
+
+* a skill is supported when its name occurs (case, punctuation, inflection and
+  up to three words in between ignored) or a known text form of it occurs
+  (`extract_schema.TEXT_FORMS`, for example "Google Cloud Platform" for GCP);
+* a responsibility is literal when it occurs as a run of words, near-literal
+  when at least 80% of its content words occur in the posting, else flagged;
+* a responsibility that ends mid-sentence is flagged;
+* a skill whose category differs from the reviewed category map is flagged.
+
+Use cases are summaries of purpose, so they are reported (share of words found)
+but not counted in the flagged rate.
+"""
+from __future__ import annotations
+
+import argparse
+import random
+import sys
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import ROOT, STRUCTURED_DIR, as_of_status  # noqa: E402
+from extract_llm import load_raw, model_input  # noqa: E402
+from extract_schema import SKILL_CATEGORIES, Source, looks_cut_off, phrase_support, skill_support  # noqa: E402
+from normalize_extraction import CATEGORY  # noqa: E402
+
+SEED = 20261214
+
+
+def audit_record(record: dict, raw: dict) -> dict:
+    _, text = model_input(raw)
+    source = Source(raw["title"], text)
+    pos = record["position"]
+    flags, counts = [], Counter()
+    for category in SKILL_CATEGORIES:
+        for name in pos["skills"][category]:
+            counts["skills"] += 1
+            how = skill_support(name, source)
+            counts[f"skill_{how or 'unsupported'}"] += 1
+            if how is None:
+                flags.append(("skill not in text", name))
+            known = CATEGORY.get(name)
+            if known and known != category:
+                counts["category_misfiled"] += 1
+                flags.append(("category", f"{name}: {category}, expected {known}"))
+            elif not known:
+                counts["category_unreviewed"] += 1
+    for item in pos["responsibilities"]:
+        counts["responsibilities"] += 1
+        how, share = phrase_support(item, source)
+        counts[f"resp_{how}"] += 1
+        if how == "paraphrase":
+            flags.append(("responsibility not near-literal", f"{share:.0%}: {item}"))
+        if looks_cut_off(item) and not source.ends_line(item):
+            counts["resp_cut_off"] += 1
+            flags.append(("responsibility cut off", item))
+    use_share = [source.word_support(u) for u in pos["use_cases"]]
+    counts["use_cases"] += len(use_share)
+    counts["use_cases_below_80"] += sum(s < 0.8 for s in use_share)
+    return {"job_id": record["meta"]["job_id"], "title": pos["title"], "company": record["company"]["name"],
+            "flags": flags, "counts": counts}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("date")
+    ap.add_argument("--structured", type=Path)
+    ap.add_argument("--n", type=int, default=100)
+    ap.add_argument("--seed", type=int, default=SEED)
+    ap.add_argument("--all-types", action="store_true",
+                    help="sample every record; default: data engineering records within their listed dates")
+    ap.add_argument("--out", type=Path, default=ROOT / "_internal" / "audit-v2.md")
+    a = ap.parse_args(argv)
+    folder = a.structured or STRUCTURED_DIR / a.date
+    raw = load_raw(a.date)
+    records = [yaml.safe_load(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("*.yaml"))]
+    population = records if a.all_types else [
+        r for r in records if r["position"]["de_type"]["type"] == "data_engineering"
+        and as_of_status(r["meta"]["valid_through"], a.date) == "valid_on_as_of"]
+    population.sort(key=lambda r: int(r["meta"]["job_id"]))
+    sample = random.Random(a.seed).sample(population, min(a.n, len(population)))
+    results = [audit_record(r, raw[r["meta"]["job_id"]][1]) for r in sample]
+    total = sum((r["counts"] for r in results), Counter())
+    items = total["skills"] + total["responsibilities"]
+    flagged_items = total["skill_unsupported"] + total["resp_paraphrase"] + total["resp_cut_off"] + total["category_misfiled"]
+    flagged_postings = sum(1 for r in results if r["flags"])
+    models = Counter(r["meta"]["model"] for r in sample)
+    prompts = Counter(r["meta"]["prompt_sha"][:12] for r in sample)
+    pct = lambda n, d: f"{100 * n / d:.1f}%" if d else "n/a"
+    lines = [
+        "# Support audit of the structured records (schema version 2)",
+        "",
+        f"Generated by `python _internal/audit_v2.py {a.date}`. The method is in the script's docstring "
+        "and in [extraction.md](extraction.md#quality-audit).",
+        "",
+        f"- Folder: `{folder.relative_to(ROOT) if folder.is_relative_to(ROOT) else folder.name}`; "
+        f"population: {len(population)} {'records' if a.all_types else 'data engineering records within their listed dates'}; "
+        f"random sample of {len(sample)} (seed {a.seed})",
+        f"- Model: {', '.join(models)}; prompt {', '.join(prompts)}",
+        f"- **Flagged rate: {flagged_items} of {items} checked items ({pct(flagged_items, items)}); "
+        f"{flagged_postings} of {len(sample)} postings have at least one flag**",
+        "",
+        "| Check | Count | Share |",
+        "|---|---|---|",
+        f"| Skills | {total['skills']} | |",
+        f"| Skill name occurs in the text | {total['skill_literal']} | {pct(total['skill_literal'], total['skills'])} |",
+        f"| Skill found through a known text form | {total['skill_alias']} | {pct(total['skill_alias'], total['skills'])} |",
+        f"| Skill not found (flagged) | {total['skill_unsupported']} | {pct(total['skill_unsupported'], total['skills'])} |",
+        f"| Skill in a category other than the reviewed map (flagged) | {total['category_misfiled']} | {pct(total['category_misfiled'], total['skills'])} |",
+        f"| Skill outside the reviewed category map (listed below) | {total['category_unreviewed']} | {pct(total['category_unreviewed'], total['skills'])} |",
+        f"| Responsibilities | {total['responsibilities']} | |",
+        f"| Responsibility literal | {total['resp_literal']} | {pct(total['resp_literal'], total['responsibilities'])} |",
+        f"| Responsibility near-literal (80% or more of its words) | {total['resp_near_literal']} | {pct(total['resp_near_literal'], total['responsibilities'])} |",
+        f"| Responsibility below 80% (flagged) | {total['resp_paraphrase']} | {pct(total['resp_paraphrase'], total['responsibilities'])} |",
+        f"| Responsibility cut off (flagged) | {total['resp_cut_off']} | {pct(total['resp_cut_off'], total['responsibilities'])} |",
+        f"| Use cases (not in the rate) | {total['use_cases']} | |",
+        f"| Use cases with under 80% of their words in the text | {total['use_cases_below_80']} | {pct(total['use_cases_below_80'], total['use_cases'])} |",
+        "",
+        "## Flags",
+        "",
+    ]
+    for r in sorted(results, key=lambda r: int(r["job_id"])):
+        for kind, detail in r["flags"]:
+            lines.append(f"- {r['job_id']} {r['company']}, {r['title']}: {kind}: {detail}")
+    if not flagged_postings:
+        lines.append("None.")
+    unreviewed = Counter()
+    for r in sample:
+        for category in SKILL_CATEGORIES:
+            for name in r["position"]["skills"][category]:
+                if name not in CATEGORY:
+                    unreviewed[(name, category)] += 1
+    lines += ["", "## Skills outside the reviewed category map", "",
+              "Name, category the model chose, postings in the sample. Read for misfiles.", ""]
+    for category in SKILL_CATEGORIES:
+        names = sorted(((n, c) for (n, cat), c in unreviewed.items() if cat == category), key=lambda x: (-x[1], x[0]))
+        if names:
+            lines.append(f"- {category}: " + ", ".join(f"{n} ({c})" for n, c in names))
+    a.out.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    print(f"flagged {flagged_items}/{items} items ({pct(flagged_items, items)}), "
+          f"{flagged_postings}/{len(sample)} postings; wrote {a.out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

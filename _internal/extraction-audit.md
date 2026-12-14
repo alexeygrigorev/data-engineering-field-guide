@@ -14,11 +14,11 @@ The final extraction agreed on the top-level role for 16 of 17 scored holdout po
 
 ## Skill Context
 
-The work and skill descriptions come from the same raw YAML. Each published evidence excerpt can be checked against its posting. This checks that the evidence exists. Deciding whether a clause makes a skill mandatory remains a judgment.
+Records of schema version 2 store no evidence quotes. Every skill name and responsibility is checked against the posting during extraction, and [audit-v2.md](audit-v2.md) reports the automatic check of a random sample of 100 records after each run. Deciding whether a clause makes a skill mandatory remains a judgment of the model.
 
-The [Huzzle posting](https://builtin.com/job/data-engineer/12126482) makes SQL an independent requirement and offers Python, Java or Scala for a programming-language requirement. It also offers separate choices of cloud providers, warehouses and orchestrators. Grouping all four lists together would incorrectly imply that one warehouse could satisfy a programming requirement. The extraction keeps each choice with its own clause.
+The [Huzzle posting](https://builtin.com/job/data-engineer/12126482) makes SQL an independent requirement and offers Python, Java or Scala for a programming-language requirement. It also offers separate choices of cloud providers, warehouses and orchestrators. SQL is in `skills_required`; the offered languages, clouds, warehouses and orchestrators are in `skills` only, because no single one of them is required.
 
-In the skill tables, each posting contributes at most once to a skill's count in any one context. A required option contributes to the option column. A separate required mention contributes to the standalone column. The dated cohort consists of postings with a Built In end date on or after December 5.
+In the skill tables, each posting contributes at most once to a skill's count. `any` counts the postings that name the skill anywhere, `required` those that require it on its own. The dated cohort consists of postings with a Built In end date on or after December 5.
 
 ## Duty Tags
 

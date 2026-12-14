@@ -47,17 +47,17 @@ def snapshot():
             "mention" if TERM.search(text) else ""
         )
         proxy = False
-        if row.get("family") == "data_integration_and_migration":
+        if row.get("family") == "integration_migration":
             position = yaml.load(
                 (structured / row["yaml_file"]).read_text(encoding="utf-8"), Loader=loader
             )["position"]
-            proxy = position["management"] != "manages_people" and position["customer_facing"] == "customer_facing"
+            proxy = not position["is_management"] and position["is_customer_facing"]
         if title_match or mention or proxy:
             yield dict(
                 source="builtin_snapshot", job_id=job_id, company=card["company"], title=title,
                 posted_date=(page.get("date_posted_raw") or "")[:10],
                 coverage=row.get("coverage") or ("title_screen_excluded" if job_id in excluded else "unstructured"),
-                role=row.get("role_type", ""), family=row.get("family", ""),
+                role=row.get("de_type", ""), family=row.get("family", ""),
                 fde_title=int(title_match), fde_description=mention,
                 customer_integration_proxy=int(proxy), url=card["link"],
             )

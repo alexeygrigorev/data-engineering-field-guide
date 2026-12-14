@@ -16,7 +16,7 @@ the reason, not extracted.
 Safety properties:
 
 * A record is written only after the reply passes `extract_schema.validate_reply`
-  (enum values, literal evidence excerpts, no contact data). A reply that fails
+  (enum values, skills and duties supported by the text, no contact data). A reply that fails
   goes back to the model with the error, up to --attempts times. After that the
   posting is recorded as failed and no file is written. Nothing is filled in.
 * Writes are atomic. A killed run leaves whole files or none.
@@ -49,16 +49,16 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from claude_extract import ClaudeCodeProvider, FatalProviderError, ProviderReply, RateLimited, ZAI_BASE_URL  # noqa: E402
+from claude_extract import FatalProviderError, ProviderReply, RateLimited, ZAI_BASE_URL, ZaiProvider  # noqa: E402
 from common import (RAW_DIR, ROOT, STRUCTURED_DIR, as_of_status, atomic_write_text, dump_yaml, sha256_bytes,  # noqa: E402
                     sha256_file)
 from extract_prompt import SYSTEM_PROMPT, prompt_sha  # noqa: E402
-from extract_schema import SCHEMA_VERSION, SENIORITY, Invalid, redact, text_sha256, validate_record, validate_reply  # noqa: E402
-
-from normalize_extraction import clean_reply_shape  # noqa: E402
-from numbered_evidence import NumberedProvider, parse_json  # noqa: E402
+from extract_schema import (SCHEMA_VERSION, SKILL_CATEGORIES, Invalid, redact, text_sha256, to_structured,  # noqa: E402
+                            validate_record, validate_reply)
+from normalize_extraction import normalize_reply  # noqa: E402
 
 MODEL = "glm-5.3-flash"
+ROUTE = ZAI_BASE_URL.removeprefix("https://")
 TAXONOMY_FILE = Path(__file__).resolve().parent / "data-engineering-taxonomy.md"
 MIN_DESCRIPTION_CHARS = 200
 MAX_RATE_WAITS = 15
@@ -123,56 +123,14 @@ def model_input(raw: dict) -> tuple[str, str]:
     return user, source
 
 
-# ---------- reply normalization ----------
-
-ALIASES = {"google cloud platform": "GCP", "google cloud": "GCP", "amazon web services": "AWS",
-           "microsoft azure": "Azure", "amazon s3": "S3", "aws s3": "S3", "amazon redshift": "Redshift",
-           "apache spark": "Spark", "apache kafka": "Kafka", "apache airflow": "Airflow", "apache flink": "Flink",
-           "apache beam": "Beam", "postgres": "PostgreSQL", "k8s": "Kubernetes", "iceberg": "Apache Iceberg",
-           "ci/cd pipelines": "CI/CD", "rest api": "REST APIs", "rest apis": "REST APIs", "restful apis": "REST APIs",
-           "power bi": "Power BI", "powerbi": "Power BI", "dbt core": "dbt", "dbt cloud": "dbt"}
-PRE_RENAME_NOTE = "skill names mapped to one spelling"
+def parse_json(text):
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+    return json.loads(text)
 
 
-def normalize_reply(reply):
-    """Deterministic clean-up before validation: aliases and duplicate skill entries."""
-    if not isinstance(reply, dict) or not isinstance(reply.get("skills"), list):
-        return reply, []
-    notes, merged, order = [], {}, []
-    for s in reply["skills"]:
-        if not isinstance(s, dict) or not isinstance(s.get("name"), str):
-            return reply, []
-        name = " ".join(s["name"].split())
-        canon = ALIASES.get(name.casefold(), name)
-        if canon != name:
-            notes.append(f"skill name {name!r} mapped to {canon!r}")
-        key = canon.casefold()
-        s = {**s, "name": canon}
-        if key not in merged:
-            merged[key] = s
-            order.append(key)
-            continue
-        seen = {m.get("context") for m in merged[key].get("mentions", []) if isinstance(m, dict)}
-        extra = [m for m in s.get("mentions", []) if isinstance(m, dict) and m.get("context") not in seen]
-        merged[key] = {**merged[key], "mentions": list(merged[key].get("mentions", [])) + extra}
-        notes.append(f"duplicate skill entry {canon!r} merged")
-    return {**reply, "skills": [merged[k] for k in order]}, notes
-
-
-_LEVEL_WORDS = {"intern": r"intern|apprentice|working student|werkstudent", "junior": r"\bjuniors?\b|\bjr\b|entry[- ]level|graduate",
-                "mid": r"\bmid(?:dle)?[ -]?(?:level)?\b|\bintermediate\b", "senior": r"\bseniors?\b|\bsr\b",
-                "staff": r"\bstaff\b", "principal": r"\bprincipal\b", "lead": r"\blead\b",
-                "manager": r"\bmanager\b|\bmanaging\b|\bhead of\b", "director": r"\bdirector\b|\bvp\b|\bvice president\b"}
-
-
-def guard_reply(clean: dict, title: str) -> list[str]:
-    """Reset a stated seniority that neither the title nor its own excerpt supports."""
-    sen = clean["seniority"]
-    pattern = _LEVEL_WORDS.get(sen["level"])
-    if pattern and not re.search(pattern, f"{title} {sen['evidence'] or ''}", re.I):
-        clean["seniority"] = {"level": "unknown", "evidence": None}
-        return [f"seniority {sen['level']} not supported by its excerpt or the title; reset to unknown"]
-    return []
+def record_model(model: str) -> str:
+    """meta.model: the model id and the route that served it."""
+    return f"{model} via {ROUTE}"
 
 
 # ---------- one posting ----------
@@ -196,19 +154,18 @@ def extract_posting(raw: dict, provider, attempts: int, sleep=time.sleep) -> dic
             if r.model != provider.model:
                 raise FatalProviderError(f"provider answered with model {r.model!r}, expected {provider.model!r}")
             if r.finish_reason == "length":
-                raise Invalid("the reply was cut off; return fewer skills and shorter excerpts")
+                raise Invalid("the reply was cut off; return the JSON object only, without commentary")
             try:
                 parsed = parse_json(r.text)
             except ValueError:
                 raise Invalid("the reply was not valid JSON") from None
-            parsed, notes = clean_reply_shape(parsed, raw["title"], source)
-            parsed, alias_notes = normalize_reply(parsed)
-            notes.extend(alias_notes)
-            clean = validate_reply(parsed, raw["title"], source)
-            notes += guard_reply(clean, raw["title"])
+            parsed, notes = normalize_reply(parsed, raw["title"], source)
+            # the last attempts remove unsupported items instead of failing the posting
+            dropped = [] if attempt >= attempts - 1 and attempts > 2 else None
+            clean = validate_reply(parsed, raw["title"], source, dropped)
+            notes += [f"dropped: {d}" for d in dropped or []]
             return {"ok": True, "reply": clean, "notes": notes, "attempts": attempt, "usage": usage,
-                    "request_id": request_ids[-1] if request_ids else None, "extracted_at": utc_now(), "errors": errors,
-                    "evidence_prompt_sha256": getattr(provider, "evidence_prompt_sha256", None)}
+                    "request_id": request_ids[-1] if request_ids else None, "extracted_at": utc_now(), "errors": errors}
         except FatalProviderError:
             raise
         except RateLimited:
@@ -232,23 +189,18 @@ def extract_posting(raw: dict, provider, attempts: int, sleep=time.sleep) -> dic
 
 
 def build_record(raw: dict, raw_name: str, result: dict, model: str, as_of: str) -> dict:
-    reply, (_, source) = result["reply"], model_input(raw)
-    focus = reply["company_focus"]
+    _, source = model_input(raw)
+    company, position = to_structured(result["reply"], raw)
     meta = {
-        "job_id": raw["job_id"], "url": raw["url"], "scraped_date": raw["scraped_date"], "raw_file": raw_name,
-        "role_class": raw["role_class"], "title_rule": raw["title_rule"],
-        "date_posted": raw["date_posted"], "valid_through": raw["valid_through"],
+        "job_id": raw["job_id"], "url": raw["url"], "scraped_date": raw["scraped_date"],
+        "locations": raw["locations"], "date_posted": raw["date_posted"], "valid_through": raw["valid_through"],
         "coverage": {"as_of": as_of, "status": as_of_status(raw["valid_through"], as_of)},
-        "locations": raw["locations"], "remote": raw["remote"], "work_type": raw["work_type"],
-        "model": model, "prompt_sha": prompt_sha(), "schema_version": SCHEMA_VERSION,
-        "text_sha256": text_sha256(source), "extracted_at": result["extracted_at"], "attempts": result["attempts"],
+        "remote": raw["remote"], "work_type": raw["work_type"],
+        "role_class": raw["role_class"], "title_rule": raw["title_rule"],
+        "model": record_model(model), "prompt_sha": prompt_sha(), "schema_version": SCHEMA_VERSION,
+        "text_sha256": text_sha256(source), "extracted_at": result["extracted_at"],
     }
-    if result.get("notes"):
-        meta["normalization_notes"] = result["notes"]
-    if result.get("evidence_prompt_sha256"):
-        meta["evidence_prompt_sha256"] = result["evidence_prompt_sha256"]
-    position = {"title": raw["title"], **{k: v for k, v in reply.items() if k != "company_focus"}}
-    return {"company": {"name": raw["company"], "focus": focus}, "position": position, "meta": meta}
+    return {"company": company, "position": position, "meta": meta}
 
 
 # ---------- state ----------
@@ -290,14 +242,13 @@ def stored_status(path: Path, raw: dict, model: str) -> tuple[str, str]:
     except (Invalid, yaml.YAMLError, KeyError, TypeError, AttributeError) as exc:
         return "invalid", str(exc)[:160]
     meta = record["meta"]
-    if meta["model"] != model or meta["prompt_sha"] != prompt_sha():
+    if meta["model"] != record_model(model) or meta["prompt_sha"] != prompt_sha():
         return "stale", f"model {meta['model']}, prompt {meta['prompt_sha'][:12]}"
     return "done", ""
 
 
 def cache_path(cache: Path, raw: dict, provider) -> Path:
-    wire = getattr(provider, "evidence_prompt_sha256", None)
-    stamp = text_sha256(json.dumps([provider.model, prompt_sha(), wire]))[:12]
+    stamp = text_sha256(json.dumps([provider.model, prompt_sha(), SCHEMA_VERSION, getattr(provider, "thinking", True)]))[:12]
     return cache / f"{raw['job_id']}-{text_sha256(model_input(raw)[1])[:12]}-{stamp}.json"
 
 
@@ -320,7 +271,8 @@ def cmd_plan(a) -> int:
 
 def select(todo, a):
     if a.ids:
-        wanted = set(a.ids.split(","))
+        ids = Path(a.ids[1:]).read_text(encoding="utf-8") if a.ids.startswith("@") else a.ids
+        wanted = set(ids.replace("\n", ",").split(","))
         todo = [t for t in todo if t[1]["job_id"] in wanted]
     if a.limit:
         todo = todo[:a.limit]
@@ -350,10 +302,10 @@ def cmd_run(a, provider=None) -> int:
     if a.dry_run or not pending:
         return 0
     if provider is None:
-        backend = NumberedProvider if a.numbered_evidence else ClaudeCodeProvider
-        provider = backend(load_key(a.env_file), a.model)
+        provider = ZaiProvider(load_key(a.env_file), a.model, thinking=not a.no_thinking)
     ledger.add({"event": "run_start", "model": a.model, "prompt_sha": prompt_sha(), "schema_version": SCHEMA_VERSION,
-                "targets": len(todo), "to_extract": len(pending), "workers": a.workers, "limit": a.limit or None})
+                "targets": len(todo), "to_extract": len(pending), "workers": a.workers, "limit": a.limit or None,
+                "thinking": getattr(provider, "thinking", True)})
     started, results, fatal = time.time(), Counter(), []
     stop = threading.Event()
 
@@ -364,6 +316,14 @@ def cmd_run(a, provider=None) -> int:
         cp = cache_path(cache, rec, provider)
         if cp.exists():
             result = {**json.loads(cp.read_text(encoding="utf-8")), "ok": True, "usage": [], "from_cache": True}
+            # re-apply the current deterministic normalizer, so a cached reply follows its latest version
+            _, source = model_input(rec)
+            try:
+                result["reply"] = validate_reply(normalize_reply(result["reply"], rec["title"], source)[0],
+                                                 rec["title"], source)
+            except Invalid:
+                cp.unlink()
+                return work(item)
         else:
             t0 = time.time()
             result = extract_posting(rec, provider, a.attempts)
@@ -371,7 +331,8 @@ def cmd_run(a, provider=None) -> int:
                 atomic_write_text(cp, json.dumps(result, ensure_ascii=False))
             ledger.add({"event": "posting", "job_id": rec["job_id"], "ok": result["ok"], "attempts": result["attempts"],
                         "request_id": result.get("request_id"), "usage": result["usage"], "seconds": round(time.time() - t0, 1),
-                        **({} if result["ok"] else {"error": result["error"]})})
+                        "errors": result.get("errors", [])[:5],
+                        **({"notes": result.get("notes", [])} if result["ok"] else {"error": result["error"]})})
         if result["ok"]:
             record = build_record(rec, name, result, a.model, a.date)
             atomic_write_text(out / name, dump_yaml(record))
@@ -479,12 +440,15 @@ def build_manifest(date: str, out: Path, model: str) -> dict:
         }
     by = lambda f: tally(f(r) for r in records)
     cover = lambda r: r["meta"]["coverage"]["status"]
-    skill_counts = [len(r["position"]["skills"]) for r in records]
+    pos = lambda r: r["position"]
+    skill_counts = [sum(map(len, pos(r)["skills"].values())) for r in records]
     in_window = [r for r in records if cover(r) == "valid_on_as_of"]
     return {
         "schema_version": SCHEMA_VERSION, "date": date, "as_of": date,
-        "model": model, "provider_tool": "Claude Code", "endpoint": ZAI_BASE_URL, "prompt_sha256": prompt_sha(),
-        "taxonomy": {"file": "_internal/data-engineering-taxonomy.md", "version": 1,
+        "model": record_model(model), "provider_tool": "direct HTTP (Anthropic Messages API)", "endpoint": ZAI_BASE_URL,
+        "thinking": sorted({e.get("thinking", True) for e in ledger if e.get("event") == "run_start"}) or None,
+        "prompt_sha256": prompt_sha(),
+        "taxonomy": {"file": "_internal/data-engineering-taxonomy.md", "version": 2,
                      "sha256": sha256_file(TAXONOMY_FILE)},
         "inputs": {"raw_manifest_sha256": sha256_file(raw_manifest), "raw_records": len(raw)},
         "counts": {"raw_records": len(raw), "targets": len(todo), "structured": len(records),
@@ -497,23 +461,21 @@ def build_manifest(date: str, out: Path, model: str) -> dict:
         "coverage": {"visible": len(records), "within_valid_through": len(in_window),
                      "by_status": by(cover)},
         "distributions": {
-            "evidence_mode": by(lambda r: "numbered" if r["meta"].get("evidence_prompt_sha256") else "literal"),
-            "role_type": by(lambda r: r["position"]["role_type"]),
-            "role_type_within_valid_through": tally(r["position"]["role_type"] for r in in_window),
-            "family": by(lambda r: r["position"]["family"] or "n/a"),
-            "support_activity": by(lambda r: r["position"]["support_activity"] or "n/a"),
-            "title_screen_class_by_role_type": tally(f"{r['meta']['role_class']} -> {r['position']['role_type']}" for r in records),
-            "seniority": by(lambda r: r["position"]["seniority"]["level"]),
-            "management": by(lambda r: r["position"]["management"]),
-            "customer_facing": by(lambda r: r["position"]["customer_facing"]),
-            "tags": tally(t["tag"] for r in records for t in r["position"]["tags"]),
-            "with_experience_years": sum(1 for r in records if r["position"]["experience"]),
-            "with_degree_stated": sum(1 for r in records if r["position"]["education"]["degree"] != "none_stated"),
-            "with_alternative_groups": sum(1 for r in records if any(
-                m["alternative_group"] for s in r["position"]["skills"] for m in s["mentions"])),
-            "with_normalization_notes": sum(1 for r in records if r["meta"].get("normalization_notes")),
+            "de_type": by(lambda r: pos(r)["de_type"]["type"]),
+            "de_type_within_valid_through": tally(pos(r)["de_type"]["type"] for r in in_window),
+            "family": by(lambda r: pos(r)["family"] or "n/a"),
+            "title_screen_class_by_de_type": tally(f"{r['meta']['role_class']} -> {pos(r)['de_type']['type']}" for r in records),
+            "seniority": by(lambda r: pos(r)["seniority"]),
+            "is_management": by(lambda r: str(pos(r)["is_management"]).lower()),
+            "is_customer_facing": by(lambda r: str(pos(r)["is_customer_facing"]).lower()),
+            "tags": tally(t for r in records for t in pos(r)["tags"]),
+            "with_years_experience": sum(1 for r in records if pos(r)["years_experience"]["min"] is not None
+                                         or pos(r)["years_experience"]["max"] is not None),
+            "with_use_cases": sum(1 for r in records if pos(r)["use_cases"]),
+            "with_company_stage": sum(1 for r in records if r["company"]["stage"]),
             "skills_per_posting": {"min": min(skill_counts, default=0), "max": max(skill_counts, default=0),
                                    "mean": round(sum(skill_counts) / len(skill_counts), 1) if skill_counts else 0},
+            "skills_by_category": {c: sum(len(pos(r)["skills"][c]) for r in records) for c in SKILL_CATEGORIES},
         },
         "run": run,
         "files": {"count": len(files), "tree_sha256": sha256_bytes("".join(f"{n} {h}\n" for n, h in files).encode())},
@@ -538,10 +500,10 @@ def parser() -> argparse.ArgumentParser:
     ap.add_argument("date")
     ap.add_argument("--out", help="staging root (dated subfolder inside); default job-market/data_structured")
     ap.add_argument("--model", default=MODEL)
-    ap.add_argument("--numbered-evidence", action="store_true", help="decode source line references into literal excerpts")
     ap.add_argument("--env-file", help="dotenv file holding ZAI_API_KEY when it is not exported")
+    ap.add_argument("--no-thinking", action="store_true", help="ask the model to answer without its reasoning step")
     ap.add_argument("--limit", type=int, help="process only the first N pending postings by id")
-    ap.add_argument("--ids", help="comma-separated job ids")
+    ap.add_argument("--ids", help="comma-separated job ids, or @file holding them")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--attempts", type=int, default=5, help="requests per posting before it is recorded as failed")
     ap.add_argument("--cache", help="reply cache folder; default <out>/.cache")

@@ -34,39 +34,81 @@ The raw manifest also separates two readings of the snapshot. All records are wh
 
 ## Structured YAML
 
-A record has three blocks.
+Schema version 2 mirrors the record of the [AI Engineering Field Guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): the model returns one flat JSON object and `extract_schema.to_structured` turns it into the stored record, the same split as that guide's `final_structure.py`. Version 1 records (evidence excerpts on every field) are in the git history of `job-market/data_structured/`.
 
-- `company` contains the name from the raw record and a short description of the company when the posting supplies one.
-- `position` contains the fields extracted by the model.
-- `meta` contains the source identifiers, dates and locations, plus `coverage` with the as-of date and status. It also retains the model, prompt hash, schema version, source text hash, extraction time, attempt count and any normalization notes.
-
-`role_class` (the title screen) and `position.role_type` (read from the duties) are separate fields. Comparing them shows where the title and the work disagree.
+```yaml
+company:
+  name: Aker Systems
+  stage: null                      # only when the posting states it
+  focus: Ultra-secure, high performance, cloud-based data infrastructure for the enterprise
+position:
+  title: Lead Data Engineer (eDV)
+  de_type:
+    type: data_engineering         # data_engineering | data_engineering_support | other | unclear
+    reasoning: The role codes, tests and documents data pipelines ...
+  family: data_delivery            # only for data_engineering, else null
+  tags: [ingestion_and_integration, streaming]
+  responsibilities:                # every stated duty, cleaned, whole sentences
+  - Code, test, and document new or modified data pipelines ...
+  use_cases:                       # what the data work is for; empty when not stated
+  - Secure batch and real-time data platform for a government client
+  skills:                          # every skill the posting names, by category
+    languages: [Python]
+    data: [Data Modeling, Glue]
+    databases: [NoSQL, RDS, Athena]
+    cloud: [AWS, EC2, Lambda]
+    ops: [Test Driven Development, Jenkins, Terraform]
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: [Agile]
+  skills_required:                 # same map, only standalone requirements
+    languages: []
+    data: [Data Modeling]
+    ...
+  seniority: lead
+  years_experience: {min: null, max: null}
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '10002784'               # plus url, scraped_date, locations, date_posted, valid_through,
+  coverage: {as_of: '2026-12-05', status: expired_before_as_of}   # remote, work_type, role_class, title_rule
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: ...
+  schema_version: 2
+  text_sha256: ...                 # hash of the redacted text the model saw
+  extracted_at: ...
+```
 
 The model fields follow the [taxonomy](data-engineering-taxonomy.md).
 
-- `role_type` is one of `data_engineering`, `data_engineering_support`, `other` and `unclear`. `role_evidence` contains up to four excerpts.
-- `family`, only for data engineering: `data_delivery`, `shared_data_platform`, `data_integration_and_migration`, `mixed` or `unspecified`; `support_activity`, only for support
-- `primary_output`, `consumer`, and `tags` (each with an excerpt)
-- `duties`, each as `action`, `object` and an excerpt
-- Each skill has a name, one of 13 groups, and mentions. A mention carries a context, an excerpt and an alternative group when applicable. When a posting accepts Python or Scala, both options share a group.
-- `seniority` records a stated level and its excerpt, or `unknown`.
-- `experience` has an entry per years requirement, with the years, scope, subject, requirement context and excerpt.
-- `education` records the degree, requirement context, whether equivalent experience qualifies, and an excerpt.
-- `management` and `customer_facing` record what the text supports, and otherwise stay `unknown`.
+- `de_type` is one of `data_engineering`, `data_engineering_support`, `other` and `unclear`, with a short reasoning in the model's words. `role_class` in `meta` is the title screen; comparing the two shows where the title and the work disagree.
+- `family`, only for data engineering: `data_delivery`, `shared_data_platform`, `integration_migration`, `mixed` or `unspecified`.
+- `tags` is a plain list of the twelve duty tags.
+- `responsibilities` lists every duty the posting states, in its own words, with no cap. `use_cases` says what the data work is for, as the posting states it, and stays empty when it does not.
+- `skills` maps nine categories (`languages`, `data`, `databases`, `cloud`, `ops`, `analytics`, `ml_ai`, `domains`, `other`) to the skills named anywhere in the posting. `skills_required` is the same map limited to skills the posting requires on their own. A preferred skill, a skill used in a duty, and one accepted option ("Python or Scala", "a cloud such as AWS") are in `skills` only.
+- `seniority` is a stated level or `unknown`; `years_experience` holds the main years requirement or nulls.
+- `is_customer_facing` and `is_management` are true only when the posting says so.
 
-Unstated values stay `null`, `unknown` or an empty list.
+Nothing is guessed: unstated values stay `null`, `unknown`, `false` or an empty list.
 
 ## Contract and validation
 
-The schema checks the following before a record is written. [Schema](extract_schema.py) · [Prompt](extract_prompt.py)
+`extract_schema.validate_reply` checks every reply before a record is written. [Schema](extract_schema.py) · [Prompt](extract_prompt.py) · [Normalizer](normalize_extraction.py)
 
-- keys, enum values and cross-field rules agree. A lone option needs explicit alternative wording. Values for years appear in their excerpt.
-- every excerpt is a literal, single-line piece of the title or description, at most 200 characters, with no e-mail, phone number or link
-- no skill is listed twice
+- keys, enum values and the family rule agree;
+- every skill name occurs in the posting: as written, with case, punctuation, inflection, British spelling or up to three words in between ignored ("relational and NoSQL databases" supports `Relational Databases`), or through a known text form (`TEXT_FORMS`, for example "Google Cloud Platform" for `GCP`, "CI tools" for `CI/CD`);
+- at least 60% of the content words of each responsibility, and 50% of each use case, occur in the posting, and no responsibility ends mid-sentence (on a comma, "and", "e.g." or an open parenthesis);
+- `min_years` and `max_years` occur in a years phrase of the posting;
+- no contact data in any field.
 
-Before a posting goes to the provider, the exporter replaces e-mail addresses and phone numbers with `[email]` and `[phone]`. The structured record keeps short excerpts and paraphrased duties. A rejected reply goes back to the model with the error. After five failed replies the posting is marked as failed. Rate limits use a separate retry budget.
+A rejected reply goes back to the model with the error. After five failed replies the posting is marked as failed. Rate limits and server errors use a separate retry budget with backoff.
 
-A stated seniority that neither the title nor its excerpt supports is reset to `unknown`. Skill spellings are mapped to one name, such as `Google Cloud Platform` to `GCP`. When the model reuses an alternative label across distinct requirements, the options are grouped by their evidence clauses. The record lists adjustments in `meta.normalization_notes`.
+Before validation, `normalize_extraction.normalize_reply` makes deterministic fixes and lists them in the run ledger: skill spellings are mapped to one canonical name (`Google Cloud Platform` to `GCP`, `data modelling` to `Data Modeling`, plain lower-case phrases to title case), known skills are filed in their reviewed category whatever the model chose (`CATEGORY`: version 1 filed "Test Driven Development" as data quality; it is `ops`), duplicate skills are merged with the strongest requirement, and a seniority level that neither the title nor the text states is reset to `unknown`.
+
+## Quality audit
+
+Records no longer carry evidence quotes, so [audit_v2.py](audit_v2.py) checks them after each run and writes [audit-v2.md](audit-v2.md). It draws a random sample of 100 data engineering records within their listed dates (seed 20261214) and looks every skill name and responsibility up in the text the model saw. A skill must occur as described above; a responsibility counts as literal or near-literal when at least 80% of its content words occur; a cut-off sentence or a skill outside its reviewed category is flagged. The report gives the flagged rate and lists each flag and every skill outside the reviewed category map for reading.
 
 ## Running it
 
@@ -75,32 +117,31 @@ python _internal/raw_yaml.py build 2026-12-05
 python _internal/raw_yaml.py check 2026-12-05
 python -m pytest -q _internal/test_extract.py
 python _internal/extract_llm.py plan 2026-12-05                     # counts and stored state
-python _internal/extract_llm.py run 2026-12-05 --ids 12138830 --out .local/smoke   # one real request into staging
-python _internal/extract_llm.py run 2026-12-05 --workers 6 --numbered-evidence
+python _internal/extract_llm.py run 2026-12-05 --ids 12138830 --out .local/smoke --env-file .local/zai.env
+python _internal/extract_llm.py run 2026-12-05 --workers 12 --env-file .local/zai.env
 python _internal/extract_llm.py validate 2026-12-05 --check-manifest
+python _internal/audit_v2.py 2026-12-05
 python _internal/structured_summary.py 2026-12-05
 ```
 
-The extractor uses `glm-5.3-flash` through the Claude Code CLI with the Z.AI integration. Install `claude` on the machine that runs extraction. Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`. Each call runs with an isolated configuration and tools disabled. The key is passed in the child process environment. [Z.AI integration for Claude Code](https://docs.z.ai/devpack/tool/claude)
-
-`--numbered-evidence` lets the model point to numbered source excerpts. The extractor resolves each reference back to the posting before validation. The record carries a hash of the instructions for that response format. Both modes store literal excerpts in the same schema.
+The extractor calls `glm-5.3-flash` on the Z.AI Anthropic-compatible endpoint (`https://api.z.ai/api/anthropic`, the route version 1 reached through Claude Code) directly over HTTP, one request per posting, no tools, with the model's reasoning step on (`--no-thinking` turns it off; it is about five times faster but missed prose duties in testing). Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`; `.local/` is git-ignored. The key travels only in the request header. `meta.model` records the model and the route.
 
 Extraction targets are the primary postings with a description of at least 200 characters (1,216 of 1,249). The 30 cross-posted copies and the 3 short descriptions are listed in the manifest with their reason.
 
 The run can resume from its saved state.
 
-- a stored file that validates against its raw record is skipped
+- a stored file that validates against its raw record is skipped; a version 1 file does not validate and is replaced
 - a file from another model or prompt is reported as stale and kept; `--redo-stale` replaces it
-- validated replies are cached per posting, text and prompt, so deleting a record and rerunning costs no request
+- validated replies are cached per posting, text, model, prompt and schema version, so deleting a record and rerunning costs no request
 - writes go to a temporary file and are renamed, so a killed run leaves whole files or none
-- `run-ledger.jsonl` appends every request outcome and every run start and end
+- `run-ledger.jsonl` appends every request outcome, retry error and normalization note, and every run start and end
 
 Use the same prompt and schema for a complete release. Use `--out` for trial runs to keep them in a separate folder.
 
 ## Manifest
 
-`job-market/data_structured/<date>/manifest.json` records the model, prompt hash, taxonomy hash, coverage, category counts, exclusions, and a hash of the structured files. Operational totals are computed from the local run ledger. The public verification rebuilds the data-derived fields and preserves the recorded operational totals.
+`job-market/data_structured/<date>/manifest.json` records the model and route, prompt hash, taxonomy hash, coverage, category counts, exclusions, and a hash of the structured files. Operational totals are computed from the local run ledger. The public verification rebuilds the data-derived fields and preserves the recorded operational totals.
 
-The [audit notes](extraction-audit.md) describe the two sets of manual labels. Their comparisons, the role counts, skill counts and tag counts are generated from the saved records. The structured folder's `index.csv` maps each job ID to its role, family and YAML file.
+The [audit notes](extraction-audit.md) describe the two sets of manual labels. Their comparisons, the role counts, skill counts and tag counts are generated from the saved records. The structured folder's `index.csv` maps each job ID to its data engineering type, family and YAML file.
 
-`structured_summary.py` also writes the `de_*` tables in `analysis/current/output/<date>/` for the data engineering postings within their listed dates: responsibility keyword groups and title seniority (joined from the title-based analysis labels in `postings.jsonl.gz`), the level stated in the text, consumer groups matched on the `consumer` field, and every posting labeled intern, junior or mid. `llm_skill_contexts.csv` carries the same cohort split by the `streaming` and `ai_ml_data` tags. Run `analysis/current/run.py all` first, because the join reads its output.
+`structured_summary.py` also writes the `de_*` tables in `analysis/current/output/<date>/` for the data engineering postings within their listed dates: responsibility keyword groups and title seniority (joined from the title-based analysis labels in `postings.jsonl.gz`), the level stated in the text, consumer groups matched on the `use_cases` field, and every posting labeled intern, junior or mid. `llm_skill_contexts.csv` counts, per cohort, the postings that name each skill (`any`) and that require it on its own (`required`); the cohorts include the families and the `streaming` and `ai_ml_data` tags. Run `analysis/current/run.py all` first, because the join reads its output.

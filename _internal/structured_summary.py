@@ -1,7 +1,7 @@
 """Rebuild role, skill and audit tables from the published structured postings.
 
 The `de_*` tables describe the data engineering postings within their listed
-dates (role_type data_engineering, end date on or after the snapshot date). They
+dates (de_type data_engineering, end date on or after the snapshot date). They
 join the structured records with the per-posting labels of the title-based
 analysis (`postings.jsonl.gz`: title seniority and responsibility keyword groups),
 so the keyword and seniority rules stay the ones in `analysis/current/pipeline`.
@@ -19,32 +19,14 @@ from pathlib import Path
 import yaml
 
 from common import ROOT, STRUCTURED_DIR, as_of_status
-from extract_schema import ROLE_TYPES
+from extract_schema import DE_TYPES, SENIORITY as SENIORITY_LEVELS, SKILL_CATEGORIES
 
-SKILL_ALIASES = {
-    "amazon web services": "AWS",
-    "apache airflow": "Airflow",
-    "apache kafka": "Kafka",
-    "apache spark": "Apache Spark",
-    "azure": "Microsoft Azure",
-    "data modelling": "Data Modeling",
-    "gcp": "Google Cloud",
-    "google bigquery": "BigQuery",
-    "google cloud platform": "Google Cloud",
-    "google cloud (gcp)": "Google Cloud",
-    "microsoft sql server": "SQL Server",
-    "mssql": "SQL Server",
-    "spark": "Apache Spark",
-}
-SKILL_CONTEXT_COLUMNS = (
-    "any", "required_standalone", "required_option", "preferred_standalone",
-    "preferred_option", "responsibility", "team_stack", "mentioned",
-)
+# `any`: the posting names the skill anywhere; `required`: the posting requires it on its own
+# (schema version 2 `skills_required`; an accepted option such as "Python or Scala" is not counted).
+SKILL_COUNT_COLUMNS = ("any", "required")
 EARLY_LEVELS = ("intern", "junior", "mid")
-# position.seniority.level values in schema version 1 records
-SENIORITY_LEVELS = ("intern", "junior", "mid", "senior", "staff", "principal", "lead", "manager", "director", "unknown")
 TITLE_LEVELS = ("intern", "junior", "mid", "senior", "staff+", "lead", "management", "unmarked")
-# Keyword groups matched against the extracted `consumer` phrase (who uses the output).
+# Keyword groups matched against the extracted `use_cases` (what and whom the data work is for).
 CONSUMER_GROUPS = (
     ("analysts", "Analysts and analytics or BI teams", r"analyst|analytics|\bBI\b|business intelligence|reporting"),
     ("data_scientists", "Data scientists", r"data scien"),
@@ -56,7 +38,7 @@ CONSUMER_GROUPS = (
 )
 
 
-def load_postings(folder):
+def load_postings(folder, files=None):
     postings = {}
     for path in sorted(folder.glob("*.yaml")):
         posting = yaml.safe_load(path.read_text(encoding="utf-8"))
@@ -64,28 +46,28 @@ def load_postings(folder):
         if job_id in postings:
             raise ValueError(f"duplicate structured posting: {job_id}")
         postings[job_id] = posting
+        if files is not None:
+            files[job_id] = path.name
     if not postings:
         raise ValueError(f"no structured postings in {folder}")
     return postings
 
 
+def de_type(posting):
+    return posting["position"]["de_type"]["type"]
+
+
 def details(postings):
-    labels = Counter(posting["position"]["role_type"] for posting in postings)
+    labels = Counter(de_type(posting) for posting in postings)
     return {
         "postings": len(postings),
-        "role_types": {label: labels[label] for label in ROLE_TYPES},
+        "de_types": {label: labels[label] for label in DE_TYPES},
         "engineering_families": dict(sorted(Counter(
-            posting["position"]["family"] for posting in postings
-            if posting["position"]["role_type"] == "data_engineering"
+            posting["position"]["family"] for posting in postings if de_type(posting) == "data_engineering"
         ).items())),
-        "support_activities": dict(sorted(Counter(
-            posting["position"]["support_activity"] or "unspecified" for posting in postings
-            if posting["position"]["role_type"] == "data_engineering_support"
-        ).items())),
-        "role_types_by_title_screen": {
+        "de_types_by_title_screen": {
             title_class: dict(sorted(Counter(
-                posting["position"]["role_type"] for posting in postings
-                if posting["meta"]["role_class"] == title_class
+                de_type(posting) for posting in postings if posting["meta"]["role_class"] == title_class
             ).items()))
             for title_class in sorted({posting["meta"]["role_class"] for posting in postings})
         },
@@ -95,33 +77,26 @@ def details(postings):
 def summarize_skills(postings, cohort):
     counts = defaultdict(Counter)
     spellings = defaultdict(Counter)
-    groups = defaultdict(Counter)
+    categories = defaultdict(Counter)
     for posting in postings:
-        per_posting = defaultdict(set)
-        for skill in posting["position"]["skills"]:
-            name = SKILL_ALIASES.get(skill["name"].casefold(), skill["name"])
-            key = name.casefold()
-            spellings[key][name] += 1
-            groups[key][skill["group"]] += 1
-            for mention in skill["mentions"]:
-                context = mention["context"]
-                if context in ("required", "preferred"):
-                    kind = "option" if mention["alternative_group"] else "standalone"
-                    context = f"{context}_{kind}"
-                per_posting[key].add(context)
-        for key, contexts in per_posting.items():
-            counts[key].update(contexts | {"any"})
+        position = posting["position"]
+        for column, skills in (("any", position["skills"]), ("required", position["skills_required"])):
+            for category in SKILL_CATEGORIES:
+                for name in skills[category]:
+                    key = name.casefold()
+                    counts[key][column] += 1
+                    if column == "any":
+                        spellings[key][name] += 1
+                        categories[key][category] += 1
     return [
         {
             "cohort": cohort,
             "skill": spellings[key].most_common(1)[0][0],
-            "skill_group": groups[key].most_common(1)[0][0],
+            "category": categories[key].most_common(1)[0][0],
             "postings": len(postings),
-            **{name: tally[name] for name in SKILL_CONTEXT_COLUMNS},
+            **{name: tally[name] for name in SKILL_COUNT_COLUMNS},
         }
-        for key, tally in sorted(
-            counts.items(), key=lambda item: (-item[1]["required_standalone"], -item[1]["any"], item[0])
-        )
+        for key, tally in sorted(counts.items(), key=lambda item: (-item[1]["required"], -item[1]["any"], item[0]))
     ]
 
 
@@ -140,7 +115,9 @@ def compare_labels(postings, path):
         position = postings[job_id]["position"]
         expected = label["role_type"]
         family = label["de_family"] or None
-        actual = position["role_type"]
+        if family == "data_integration_and_migration":
+            family = "integration_migration"
+        actual = position["de_type"]["type"]
         actual_family = position["family"]
         role_matches = expected == actual
         family_matches = family == actual_family
@@ -219,7 +196,7 @@ def de_responsibility_rows(engineering, labels, names):
 def de_seniority_rows(engineering, labels):
     total = len(engineering)
     title = Counter(labels[p["meta"]["job_id"]]["seniority"] for p in engineering)
-    stated = Counter(p["position"]["seniority"]["level"] for p in engineering)
+    stated = Counter(p["position"]["seniority"] for p in engineering)
     rows = [{"source": "title", "level": level, "count": title[level], "postings": total,
              "pct": pct(title[level], total)} for level in TITLE_LEVELS]
     rows += [{"source": "stated", "level": level, "count": stated[level], "postings": total,
@@ -233,13 +210,10 @@ def de_early_career_rows(engineering, labels, as_of):
     for posting in sorted(engineering, key=lambda p: int(p["meta"]["job_id"])):
         meta, position = posting["meta"], posting["position"]
         title_level = labels[meta["job_id"]]["seniority"]
-        stated = position["seniority"]["level"]
+        stated = position["seniority"]
         if title_level not in EARLY_LEVELS and stated not in EARLY_LEVELS:
             continue
-        years = [e["min_years"] for e in position["experience"]
-                 if e["requirement"] == "required" and e["min_years"] is not None]
-        required = sorted({s["name"] for s in position["skills"]
-                           if any(m["context"] == "required" for m in s["mentions"])}, key=str.casefold)
+        required = sorted({n for names in position["skills_required"].values() for n in names}, key=str.casefold)
         rows.append({
             "job_id": meta["job_id"],
             "title": position["title"],
@@ -248,9 +222,7 @@ def de_early_career_rows(engineering, labels, as_of):
             "title_level": title_level,
             "stated_level": stated,
             "family": position["family"],
-            "min_years_required": min(years) if years else None,
-            "degree": position["education"]["degree"],
-            "degree_requirement": position["education"]["requirement"],
+            "min_years": position["years_experience"]["min"],
             "required_skills": "|".join(required),
             "url": meta["url"],
         })
@@ -262,12 +234,12 @@ def de_consumer_rows(engineering):
     rows = []
     for code, name, pattern in CONSUMER_GROUPS:
         rx = re.compile(pattern, re.I)
-        count = sum(bool(rx.search(p["position"]["consumer"] or "")) for p in engineering)
+        count = sum(bool(rx.search(" | ".join(p["position"]["use_cases"]))) for p in engineering)
         rows.append({"code": code, "consumer": name, "count": count, "postings": total, "pct": pct(count, total)})
     return rows
 
 
-def write_index(folder, postings):
+def write_index(folder, postings, files):
     rows = []
     for job_id, posting in sorted(postings.items(), key=lambda item: int(item[0])):
         position = posting["position"]
@@ -276,13 +248,12 @@ def write_index(folder, postings):
             "job_id": job_id,
             "title": position["title"],
             "company": posting["company"]["name"],
-            "role_type": position["role_type"],
+            "de_type": position["de_type"]["type"],
             "family": position["family"],
-            "support_activity": position["support_activity"],
             "coverage": meta["coverage"]["status"],
             "valid_through": meta["valid_through"],
             "url": meta["url"],
-            "yaml_file": meta["raw_file"],
+            "yaml_file": files[job_id],
         })
     write_rows(folder / "index.csv", rows[0].keys(), rows)
 
@@ -293,7 +264,8 @@ def main():
     parser.add_argument("--structured", type=Path)
     args = parser.parse_args()
     folder = args.structured or STRUCTURED_DIR / args.date
-    postings = load_postings(folder)
+    files = {}
+    postings = load_postings(folder, files)
     visible = list(postings.values())
     within_dates = [
         posting for posting in visible
@@ -303,7 +275,7 @@ def main():
     for cohort, records in (("visible", visible), ("within_dates", within_dates)):
         summary[cohort] = details(records)
         engineering = [
-            posting for posting in records if posting["position"]["role_type"] == "data_engineering"
+            posting for posting in records if de_type(posting) == "data_engineering"
         ]
         skill_rows.extend(summarize_skills(engineering, cohort))
         if cohort == "within_dates":
@@ -311,13 +283,13 @@ def main():
                 group = [posting for posting in engineering if posting["position"]["family"] == family]
                 skill_rows.extend(summarize_skills(group, f"{cohort}/{family}"))
             for tag in ("streaming", "ai_ml_data"):
-                group = [p for p in engineering if tag in {t["tag"] for t in p["position"]["tags"]}]
+                group = [p for p in engineering if tag in p["position"]["tags"]]
                 skill_rows.extend(summarize_skills(group, f"{cohort}/tag:{tag}"))
             within_engineering = engineering
-            support = [p for p in records if p["position"]["role_type"] == "data_engineering_support"]
+            support = [p for p in records if de_type(p) == "data_engineering_support"]
             skill_rows.extend(summarize_skills(support, f"{cohort}/data_engineering_support"))
         tags = Counter(
-            tag["tag"] for posting in engineering for tag in posting["position"]["tags"]
+            tag for posting in engineering for tag in posting["position"]["tags"]
         )
         tag_rows.extend(
             {"cohort": cohort, "tag": name, "postings_with_tag": count, "postings": len(engineering)}
@@ -332,7 +304,7 @@ def main():
     (out / "llm_roles.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
     (out / "llm_audit.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8", newline="\n")
     write_rows(out / "llm_skill_contexts.csv",
-               ("cohort", "skill", "skill_group", "postings", *SKILL_CONTEXT_COLUMNS), skill_rows)
+               ("cohort", "skill", "category", "postings", *SKILL_COUNT_COLUMNS), skill_rows)
     write_rows(out / "llm_tags.csv", ("cohort", "tag", "postings_with_tag", "postings"), tag_rows)
     labels = load_labels(out)
     write_rows(out / "de_responsibilities.csv",
@@ -343,12 +315,12 @@ def main():
                de_seniority_rows(within_engineering, labels))
     write_rows(out / "de_consumers.csv", ("code", "consumer", "count", "postings", "pct"),
                de_consumer_rows(within_engineering))
-    all_engineering = [p for p in visible if p["position"]["role_type"] == "data_engineering"]
+    all_engineering = [p for p in visible if de_type(p) == "data_engineering"]
     write_rows(out / "de_early_career.csv",
                ("job_id", "title", "company", "within_dates", "title_level", "stated_level", "family",
-                "min_years_required", "degree", "degree_requirement", "required_skills", "url"),
+                "min_years", "required_skills", "url"),
                de_early_career_rows(all_engineering, labels, args.date))
-    write_index(folder, postings)
+    write_index(folder, postings, files)
 
 
 if __name__ == "__main__":

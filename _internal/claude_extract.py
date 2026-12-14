@@ -1,4 +1,4 @@
-"""Use the Z.AI integration for Claude Code as the extraction backend."""
+"""Z.AI backends for the extraction: Claude Code (v1) and a direct HTTP client (v2)."""
 from __future__ import annotations
 
 import json
@@ -91,3 +91,51 @@ class ClaudeCodeProvider:
                                  ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens")),
             "completion_tokens": usage.get("output_tokens", 0),
         }, None, self.model, None)
+
+
+ZAI_MESSAGES_URL = f"{ZAI_BASE_URL}/v1/messages"
+
+
+class ZaiProvider:
+    """Direct HTTP call to the Z.AI Anthropic-compatible endpoint (the route Claude Code used in v1).
+
+    One request per call, no tools. The key travels only in the request header.
+    """
+
+    def __init__(self, key: str, model: str, max_tokens: int = 16000, timeout: float = 240.0, thinking: bool = True):
+        self.model, self._key, self.max_tokens, self.timeout = model, key, max_tokens, timeout
+        self.thinking = thinking
+
+    def complete(self, system: str, user: str) -> ProviderReply:
+        import urllib.error
+        import urllib.request
+        payload = {"model": self.model, "max_tokens": self.max_tokens, "system": system,
+                   "messages": [{"role": "user", "content": user}]}
+        if not self.thinking:
+            payload["thinking"] = {"type": "disabled"}
+        body = json.dumps(payload).encode("utf-8")
+        request = urllib.request.Request(ZAI_MESSAGES_URL, data=body, headers={
+            "x-api-key": self._key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        try:
+            with urllib.request.urlopen(request, timeout=self.timeout) as response:
+                reply = json.loads(response.read())
+                request_id = response.headers.get("request-id") or response.headers.get("x-request-id")
+        except urllib.error.HTTPError as exc:
+            text = exc.read()[:400].decode("utf-8", "replace").lower()
+            quota = re.search(r"\b(1113|1308|1309|1310|1311|1313|1316|1317|1318|1319|1320|1321)\b", text)
+            if exc.code == 429 and quota and "usage limit" in text:
+                raise FatalProviderError(f"Z.AI usage is unavailable (code {quota.group(1)})") from None
+            if exc.code in (429, 500, 502, 503, 504, 529) or "overloaded" in text:
+                raise RateLimited(f"HTTP {exc.code}") from None
+            if exc.code in (401, 403):
+                raise FatalProviderError("Z.AI refused the credential") from None
+            raise ConnectionError(f"Z.AI HTTP {exc.code}: {text[:120]}") from None
+        except (OSError, ValueError) as exc:  # timeouts, resets, a cut-off body
+            raise ConnectionError(f"Z.AI request failed: {type(exc).__name__}") from None
+        text = "".join(block.get("text", "") for block in reply.get("content", []) if block.get("type") == "text")
+        usage = reply.get("usage", {})
+        finish = "length" if reply.get("stop_reason") == "max_tokens" else reply.get("stop_reason")
+        return ProviderReply(text, {
+            "prompt_tokens": usage.get("input_tokens", 0) + usage.get("cache_read_input_tokens", 0),
+            "completion_tokens": usage.get("output_tokens", 0),
+        }, request_id, reply.get("model", ""), finish)
