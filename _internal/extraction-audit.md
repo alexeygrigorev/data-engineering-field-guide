@@ -10,7 +10,7 @@ The [held-out labels](taxonomy-holdout.csv) were recorded before checking the pr
 
 The published audit counts top-level agreement and joint agreement on the role and engineering family. It lists disagreements by job ID so readers can compare each judgment with the posting. Boundary and ambiguous cases are outside the agreement denominator.
 
-The final extraction agreed on the top-level role for 16 of 17 scored holdout postings and on both role and family for 14. In the diagnostic set, both labels agreed on all 13 scored postings. The holdout disagreements concern an architecture posting with sparse duties and two delivery roles with shared infrastructure in scope. [Audit results](../analysis/current/output/2026-12-05/llm_audit.json)
+The schema version 2 extraction agreed on the top-level role for 15 of 17 scored holdout postings and on both role and family for 12 (version 1: 16 and 14). In the diagnostic set it agreed on the role for all 13 scored postings and on both labels for 12 (version 1: 13). Two holdout disagreements are on the role: a posting labeled unclear and one labeled other were read as data engineering. Three are delivery roles read as shared platform or unspecified. The diagnostic miss is the Daintta junior role, read as integration and migration instead of data delivery. [Audit results](../analysis/current/output/2026-12-05/llm_audit.json)
 
 ## Skill Context
 

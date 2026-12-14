@@ -119,7 +119,16 @@ CATEGORY = {
     **{n: "other" for n in ("HubSpot", "NetSuite", "Marketo", "Salesforce CRM", "Salesforce Marketing Cloud", "Stripe",
                             "CrowdStrike", "SentinelOne", "Okta", "Microsoft Sentinel", "Google SecOps", "Jupyter",
                             "Jupyter Notebook", "GraphQL", "German", "English", "SAP", "Workday", "ServiceNow",
-                            "Confluence")},
+                            "Confluence", "Power Automate")},
+    # reviewed after the full version 2 run (audit-v2.md list of unreviewed skills)
+    **{n: "languages" for n in ("SAS", "PowerShell", "KQL")},
+    **{n: "ops" for n in ("Access Controls", "ABAC", "FinOps", "Cloud Cost Optimization", "pytest", "Kibana")},
+    **{n: "data" for n in ("Time-series", "Entity Resolution", "Big Data", "Distributed Data Processing",
+                           "Logstash", "Kimball", "Data Mesh", "Redpanda", "RudderStack", "Pulsar", "NiFi", "Hadoop")},
+    **{n: "analytics" for n in ("Cube", "Hex", "Domo", "Lightdash", "SSRS")},
+    **{n: "ml_ai" for n in ("Recommendation Systems", "SageMaker", "FAISS", "Gemini", "Codex")},
+    **{n: "databases" for n in ("Milvus", "Pinecone", "Qdrant", "Weaviate", "pgvector", "LanceDB", "Bigtable",
+                                "Spanner", "AlloyDB", "DB2", "Starburst")},
 }
 ALIASES.update({
     "jira": "Jira", "agile/scrum": "Agile", "role-based access": "RBAC", "role-based access control": "RBAC",
@@ -132,6 +141,8 @@ ALIASES.update({
     "model context protocol (mcp)": "MCP", "model context protocol": "MCP", "aws bedrock": "Amazon Bedrock",
     "bedrock": "Amazon Bedrock", "microsoft fabric": "Microsoft Fabric", "fabric": "Microsoft Fabric",
     "apache hadoop": "Hadoop", "apache nifi": "NiFi", "nifi": "NiFi", "pandas": "pandas",
+    "pytest": "pytest", "azure event hubs": "Event Hubs", "azure adls gen 2": "ADLS", "adls gen2": "ADLS",
+    "anthropic claude": "Claude", "pgvector": "pgvector", "access control": "Access Controls",
 })
 
 _LEVEL_WORDS = {"intern": r"intern|apprentice|working student|werkstudent", "junior": r"\bjuniors?\b|\bjr\b|entry[- ]level|graduate",
@@ -143,7 +154,7 @@ _RANK = {r: i for i, r in enumerate(REQUIREMENTS)}
 
 # lower-case product names that keep their spelling
 LOWERCASE_NAMES = {"dbt", "pandas", "numpy", "scikit-learn", "polars", "pytest", "uv", "kubectl", "dlt", "boto3",
-                   "pyarrow", "duckdb", "jq", "cron", "awk", "sed", "vim", "pip", "conda", "terraform"}
+                   "pyarrow", "duckdb", "pgvector", "jq", "cron", "awk", "sed", "vim", "pip", "conda", "terraform"}
 SMALL_WORDS = {"and", "or", "of", "for", "to", "in", "on", "as", "with", "the", "a", "an", "via"}
 US_SPELLING = ((re.compile(r"isation"), "ization"), (re.compile(r"Isation"), "Ization"),
                (re.compile(r"(?<=[aeiou])lling"), "ling"), (re.compile(r"(?<=[aeiou])lled(?![a-z])"), "led"))

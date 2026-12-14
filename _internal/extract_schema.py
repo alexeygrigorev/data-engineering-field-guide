@@ -32,7 +32,7 @@ SKILL_CATEGORIES = ("languages", "data", "databases", "cloud", "ops", "analytics
 REQUIREMENTS = ("required", "required_option", "preferred", "other")
 SENIORITY = ("intern", "junior", "mid", "senior", "staff", "principal", "lead", "manager", "director", "unknown")
 
-MAX_PHRASE_CHARS = 300
+MAX_PHRASE_CHARS = 600
 MAX_REASONING_CHARS = 600
 MAX_SKILLS = 90
 MAX_ITEMS = 40
@@ -361,7 +361,7 @@ def validate_reply(reply, title: str, description: str, dropped: list | None = N
     for i, s in enumerate(skills):
         _need(isinstance(s, dict) and set(s) == {"name", "category", "requirement"},
               f"skill {i}: needs name, category and requirement")
-        name = _phrase(s["name"], f"skill {i} name", limit=60)
+        name = _phrase(s["name"], f"skill {i} name", limit=90)
         _need(name.casefold() not in names, f"skill {name!r} is listed twice")
         names.add(name.casefold())
         _enum(s["category"], SKILL_CATEGORIES, f"skill {name} category")

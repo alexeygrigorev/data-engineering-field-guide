@@ -102,7 +102,7 @@ Nothing is guessed: unstated values stay `null`, `unknown`, `false` or an empty 
 - `min_years` and `max_years` occur in a years phrase of the posting;
 - no contact data in any field.
 
-A rejected reply goes back to the model with the error. After five failed replies the posting is marked as failed. Rate limits and server errors use a separate retry budget with backoff.
+A rejected reply goes back to the model with the error. On the last two of five attempts, a skill, responsibility or use case the posting does not support, and a years value it does not state, are removed instead of failing the posting; the run ledger lists each removal. Removing an unsupported item never adds a guess. In the December 5 release run (1,119 requests for postings; the other 97 came from the sample run cache), 628 postings needed a second reply and 108 had items removed this way. A posting that still fails is marked as failed. Rate limits and server errors use a separate retry budget with backoff.
 
 Before validation, `normalize_extraction.normalize_reply` makes deterministic fixes and lists them in the run ledger: skill spellings are mapped to one canonical name (`Google Cloud Platform` to `GCP`, `data modelling` to `Data Modeling`, plain lower-case phrases to title case), known skills are filed in their reviewed category whatever the model chose (`CATEGORY`: version 1 filed "Test Driven Development" as data quality; it is `ops`), duplicate skills are merged with the strongest requirement, and a seniority level that neither the title nor the text states is reset to `unknown`.
 
@@ -118,13 +118,13 @@ python _internal/raw_yaml.py check 2026-12-05
 python -m pytest -q _internal/test_extract.py
 python _internal/extract_llm.py plan 2026-12-05                     # counts and stored state
 python _internal/extract_llm.py run 2026-12-05 --ids 12138830 --out .local/smoke --env-file .local/zai.env
-python _internal/extract_llm.py run 2026-12-05 --workers 12 --env-file .local/zai.env
+python _internal/extract_llm.py run 2026-12-05 --workers 10 --no-thinking --env-file .local/zai.env
 python _internal/extract_llm.py validate 2026-12-05 --check-manifest
 python _internal/audit_v2.py 2026-12-05
 python _internal/structured_summary.py 2026-12-05
 ```
 
-The extractor calls `glm-5.3-flash` on the Z.AI Anthropic-compatible endpoint (`https://api.z.ai/api/anthropic`, the route version 1 reached through Claude Code) directly over HTTP, one request per posting, no tools, with the model's reasoning step on (`--no-thinking` turns it off; it is about five times faster but missed prose duties in testing). Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`; `.local/` is git-ignored. The key travels only in the request header. `meta.model` records the model and the route.
+The extractor calls `glm-5.3-flash` on the Z.AI Anthropic-compatible endpoint (`https://api.z.ai/api/anthropic`, the route version 1 reached through Claude Code) directly over HTTP, one request per posting, no tools. The December 5 release ran with `--no-thinking` (the model's reasoning step off) and 10 workers: about 23 postings a minute, 49 minutes for the 1,116 postings not already extracted by the 100-posting sample, with occasional HTTP 429 waits. With reasoning on, a call took 75 to 110 seconds and the Z.AI rate limits held a 12-worker run near two postings a minute; reasoning also found two prose duties more in one test posting, so the prompt now asks for duties written as prose. Set `ZAI_API_KEY` or pass a dotenv file with `--env-file`; `.local/` is git-ignored. The key travels only in the request header. `meta.model` records the model and the route.
 
 Extraction targets are the primary postings with a description of at least 200 characters (1,216 of 1,249). The 30 cross-posted copies and the 3 short descriptions are listed in the manifest with their reason.
 
