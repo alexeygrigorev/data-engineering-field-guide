@@ -1,116 +1,87 @@
 company:
   name: Oscar Health
-  focus: Consumer-focused health insurance built on a technology platform
+  stage: null
+  focus: Consumer health insurance company built around a full stack technology platform
 position:
   title: Staff Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - In this role, you will build the trusted member-context and event-data foundation that powers personalization, predictive models, and LLM-enabled experiences.
-  - '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  family: data_delivery
-  support_activity: null
-  primary_output: Member-context and event-data pipelines powering personalization and ML/LLM systems
-  consumer: ML teams, personalization systems, LLM experiences, internal partners
+  de_type:
+    type: data_engineering
+    reasoning: The role builds the member-context and event-data foundation powering personalization, predictive models, and LLM experiences, with hands-on pipeline building duties. It is clearly building production data, not supporting others.
+  family: shared_data_platform
   tags:
-  - tag: streaming
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - tag: ai_ml_data
-    evidence: '- Architect data for both traditional ML inference and LLM consumption'
-  - tag: quality_and_reliability
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  duties:
-  - action: build
-    object: batch and streaming member-context pipelines
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - action: architect
-    object: data for ML and LLM consumption
-    evidence: '- Architect data for both traditional ML inference and LLM consumption'
-  - action: lead
-    object: complex cross-team technical projects
-    evidence: '- Lead the planning, execution and release of complex technical projects across multiple teams, including owning medium to large features or infrastructure'
-  - action: mentor
-    object: engineers and engineering teams
-    evidence: '- Lead and mentor engineers and engineering teams to improve technology, apply best practices and set overall team direction'
-  - action: guide
-    object: service-level objectives
-    evidence: '- Guide the development of Service-Level Objectives (SLOs) for systems they and their team are responsible for'
-  - action: reduce
-    object: failure domains
-    evidence: '- Actively identifies and reduces failure domains while working with their team to do the same'
+  - streaming
+  - ai_ml_data
+  - quality_and_reliability
+  - modeling_and_metrics
+  responsibilities:
+  - Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts
+  - Architect data for both traditional ML inference and LLM consumption
+  - Serve as the subject matter expert on business and technical domains
+  - Lead the planning, execution and release of complex technical projects across multiple teams, including owning medium to large features or infrastructure projects from technical design through completion
+  - Work with partners, product managers, and designers to solve challenging problems
+  - Lead and mentor engineers and engineering teams to improve technology, apply best practices and set overall team direction
+  - Ensure the team's delivery of large or complex technology capabilities within their team's domain or spanning multiple domains
+  - Facilitate, encourage, and enhance a culture of collaboration within the engineering team and its internal customers, recognizing when cross-team projects are at risk and actively mitigating risk to deliver on time
+  - Be a prolific contributor to the objectives of their functional group and play a key role in driving outcomes for organization-wide projects
+  - Work with leadership to assign prioritization of technical roadmap and influence prioritization of product roadmap and process enhancements within their area and across related areas
+  - Actively identify and reduce failure domains while working with their team to do the same
+  - Build software to minimize effort and business impact during maintenance and failures
+  - Guide the development of Service-Level Objectives for systems they and their team are responsible for
+  - Comply with all applicable laws and regulations
+  use_cases:
+  - Personalization platform combining longitudinal member context with real-time behavioral signals to forecast member needs and determine next best actions
+  - Powering personalization, predictive models, and LLM-enabled experiences across web and app, the member-facing health AI agent (Oswell), internal teammate tools, and outbound engagement
   skills:
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: GCP Dataflow
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: AWS Kinesis
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: '- Expert-level fluency in Python'
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: Staff Data Engineer
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: '- 7+ years of professional software engineering experience'
-  - min_years: 5
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience as a leader of cross-pod or cross-company deliverables'
-  - min_years: 5
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience leading technical teams including mentoring and training more junior engineers'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    data:
+    - Kafka
+    - Dataflow
+    - Kinesis
+    - Data Quality
+    - Data Lineage
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - LLMs
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: staff
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12304572'
   url: https://builtin.com/job/staff-data-engineer/12304572
   scraped_date: '2026-12-05'
-  raw_file: 12304572_Oscar_Health_Staff_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-18'
   valid_through: '2026-12-18T02:31:39+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: e544cf81c759a0a45e82f45513cd281fd2f98aa69e9ce31cc8fa9c4339871fcc
-  extracted_at: '2026-12-05T13:12:43Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:20:45Z'

@@ -1,161 +1,124 @@
 company:
   name: Mulberry England
-  focus: British luxury fashion and lifestyle brand
+  stage: null
+  focus: British luxury lifestyle brand known for quality and design
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - and build robust data pipelines, models and integration patterns that improve the quality, accessibility and trusted use of data.
-  - '- Design, build, test and maintain robust ETL and ELT pipelines across our core business systems and third-party data sources.'
-  - '- Develop and optimise data structures, datasets and transformation processes, primarily within Google Cloud Platform (GCP) and BigQuery.'
-  - '- Design logical and physical data models that support trusted reporting, analytics and operational use cases.'
+  de_type:
+    type: data_engineering
+    reasoning: The role designs and builds data pipelines, models, integration patterns and the target data platform architecture, with hands-on ownership of delivery. It is primarily accountable for building production data capabilities, so it is data engineering rather than support.
   family: data_delivery
-  support_activity: null
-  primary_output: Cloud data platform with pipelines, models and semantic layer for reporting and insight
-  consumer: Internal business teams, analysts and future AI use cases
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Design, build, test and maintain robust ETL and ELT pipelines across our core business systems and third-party data sources.'
-  - tag: modeling_and_metrics
-    evidence: '- Design logical and physical data models that support trusted reporting, analytics and operational use cases.'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Develop and optimise data structures, datasets and transformation processes, primarily within Google Cloud Platform (GCP) and BigQuery.'
-  - tag: quality_and_reliability
-    evidence: '- Implement data quality controls, validation and monitoring to improve the accuracy, completeness and consistency of our data.'
-  - tag: governance_and_security
-    evidence: '- Enable data lineage, metadata and auditability across priority data domains.'
-  - tag: ai_ml_data
-    evidence: customer insight and future artificial intelligence use cases.
-  - tag: self_service_platform
-    evidence: '- Build a semantic layer to support self-service reporting tools and an MCP layer for natural language interrogation.'
-  duties:
-  - action: design
-    object: target data platform architecture
-    evidence: '- Working with the Head of Data, design and document our target data platform architecture in line with the Data Foundations roadmap and wider technology'
-  - action: build
-    object: ETL and ELT pipelines
-    evidence: '- Design, build, test and maintain robust ETL and ELT pipelines across our core business systems and third-party data sources.'
-  - action: develop
-    object: data structures and transformations in GCP and BigQuery
-    evidence: '- Develop and optimise data structures, datasets and transformation processes, primarily within Google Cloud Platform (GCP) and BigQuery.'
-  - action: design
-    object: logical and physical data models
-    evidence: '- Design logical and physical data models that support trusted reporting, analytics and operational use cases.'
-  - action: build
-    object: semantic layer and MCP layer
-    evidence: '- Build a semantic layer to support self-service reporting tools and an MCP layer for natural language interrogation.'
-  - action: implement
-    object: data quality controls and monitoring
-    evidence: '- Implement data quality controls, validation and monitoring to improve the accuracy, completeness and consistency of our data.'
-  - action: enable
-    object: data lineage, metadata and auditability
-    evidence: '- Enable data lineage, metadata and auditability across priority data domains.'
-  - action: produce
-    object: technical documentation and architecture diagrams
-    evidence: '- Produce clear technical documentation, including architecture diagrams, data flows, mappings, standards and support information.'
-  - action: provide
-    object: technical guidance and code reviews
-    evidence: '- Provide technical guidance across data engineering and platform delivery, including reviewing third-party designs and code.'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  - self_service_platform
+  responsibilities:
+  - Design and document the target data platform architecture in line with the Data Foundations roadmap and wider technology standards
+  - Develop engineering principles, integration patterns, data models and technical standards covering data ingestion, transformation, storage and access
+  - Assess the integration of source systems, platforms and services to create a coherent and scalable data architecture
+  - Identify architectural risks, technical debt and dependencies, recommending practical solutions
+  - Design, build, test and maintain robust ETL and ELT pipelines across core business systems and third-party data sources
+  - Develop and optimise data structures, datasets and transformation processes, primarily within Google Cloud Platform and BigQuery
+  - Create reusable integration components and engineering patterns that improve consistency and delivery
+  - Ensure data pipelines are effectively monitored, documented and supported throughout their lifecycle
+  - Investigate and resolve complex data, integration and platform issues, partnering with internal teams and external specialists
+  - Design logical and physical data models that support trusted reporting, analytics and operational use cases
+  - Build a semantic layer to support self-service reporting tools and an MCP layer for natural language interrogation
+  - Implement data quality controls, validation and monitoring to improve accuracy, completeness and consistency of data
+  - Enable data lineage, metadata and auditability across priority data domains
+  - Partner with data owners and stakeholders to establish clear definitions, ownership and appropriate access
+  - Ensure solutions support data protection, retention, security and relevant regulatory requirements
+  - Turn business and architectural requirements into clear technical designs and practical engineering solutions
+  - Build relationships across the business, Technology teams and specialist partners to understand requirements and deliver solutions
+  - Provide technical guidance across data engineering and platform delivery, including reviewing third-party designs and code
+  - Produce technical documentation including architecture diagrams, data flows, mappings, standards and support information
+  - Support knowledge transfer and capability development across internal Technology teams
+  - Help shape the priorities and ongoing evolution of the data platform roadmap
+  use_cases:
+  - Reporting, analytics and insight capabilities across the business
+  - Customer insight and future artificial intelligence use cases
+  - Self-service reporting tools and natural language data interrogation
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL capability and experience working with structured and semi-structured data.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Experience with dbt or comparable data transformation and orchestration tooling.'
-      alternative_group: alt2
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: preferred
-      evidence: '- Experience with dbt or comparable data transformation and orchestration tooling.'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Proven experience designing, developing and supporting enterprise data pipelines using ETL and ELT techniques.'
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Proven experience designing, developing and supporting enterprise data pipelines using ETL and ELT techniques.'
-      alternative_group: null
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Strong hands-on experience with Google Cloud Platform, particularly BigQuery and associated data services.'
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Strong hands-on experience with Google Cloud Platform, particularly BigQuery and associated data services.'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Experience in data architecture, data modelling, integration architecture and data warehousing.'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Experience implementing data quality controls, lineage, metadata and governance requirements within technical solutions.'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Experience implementing data quality controls, lineage, metadata and governance requirements within technical solutions.'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Experience implementing data quality controls, lineage, metadata and governance requirements within technical solutions.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    - Data Quality
+    - Data Lineage
+    - Data Governance
+    - Data Warehousing
+    - Data Architecture
+    - Integration Architecture
+    - dbt
+    - Semantic Layer
+    databases:
+    - BigQuery
+    cloud:
+    - GCP
+    - Google Cloud Certification
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - Artificial Intelligence
+    - MCP
+    domains:
+    - ERP
+    - Point of Sale
+    - Ecommerce
+    - Retail
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    - Data Quality
+    - Data Lineage
+    - Data Governance
+    - Data Warehousing
+    - Data Architecture
+    - Integration Architecture
+    databases:
+    - BigQuery
+    cloud:
+    - GCP
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12187370'
   url: https://builtin.com/job/data-engineer/12187370
   scraped_date: '2026-12-05'
-  raw_file: 12187370_Mulberry_England_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - London, England, GBR
   date_posted: '2026-11-12'
   valid_through: '2026-12-12T02:06:14+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: a1b19c0e591775a566627b3f42969634dbd447dfd758dcd60a2121cd30f9608e
-  extracted_at: '2026-12-05T13:08:34Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:07:19Z'

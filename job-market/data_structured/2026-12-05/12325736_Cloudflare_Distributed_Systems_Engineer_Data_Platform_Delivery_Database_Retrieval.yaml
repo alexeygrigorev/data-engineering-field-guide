@@ -1,172 +1,84 @@
 company:
   name: Cloudflare
-  focus: Global network that protects and accelerates Internet properties
+  stage: null
+  focus: Protects and accelerates Internet applications through its global network
 position:
   title: Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)
-  role_type: data_engineering
-  role_evidence:
-  - We are looking for systems-oriented backend engineers who enjoy solving distributed-systems problems at large scale. You will build primarily in Go, operate the
-  - '- Data delivery and retrieval: Building streaming pipelines, public APIs, log delivery integrations, and alerting systems that make customer data accessible and'
-  - '- Design, build, and operate reliable distributed systems that process very large volumes of data.'
-  - '- Develop data delivery pipelines that route data from Cloudflare''s global network to customer destinations.'
+  de_type:
+    type: data_engineering
+    reasoning: 'The role builds and operates production distributed data systems: streaming pipelines, ClickHouse analytical clusters, GraphQL APIs, and alerting products that deliver customer data. The engineer owns building and operating the data output, so this is data engineering.'
   family: mixed
-  support_activity: null
-  primary_output: Distributed data systems for ingestion, analytical storage, and customer data delivery
-  consumer: Customers needing visibility into their Internet properties, plus internal product teams
   tags:
-  - tag: streaming
-    evidence: '- Data delivery and retrieval: Building streaming pipelines, public APIs, log delivery integrations, and alerting systems that make customer data accessible and'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Analytical database systems: Building and operating our ClickHouse-based analytical platform, improving database performance, reliability, and scalability.'
-  - tag: operational_data_serving
-    evidence: '- Build and scale GraphQL APIs, log delivery integrations, and near real-time alerting products.'
-  - tag: quality_and_reliability
-    evidence: '- Define service-level objectives, monitor production health, plan capacity, and respond to incidents.'
-  duties:
-  - action: build and operate
-    object: large-scale distributed data systems
-    evidence: '- Design, build, and operate reliable distributed systems that process very large volumes of data.'
-  - action: develop
-    object: backend services in Go
-    evidence: '- Develop and optimise backend services and data platform components, primarily in Go.'
-  - action: operate
-    object: ClickHouse analytical clusters
-    evidence: '- Build and operate large-scale ClickHouse clusters and contribute improvements to the ClickHouse ecosystem.'
-  - action: build
-    object: data delivery pipelines to customer destinations
-    evidence: '- Develop data delivery pipelines that route data from Cloudflare''s global network to customer destinations.'
-  - action: build and scale
-    object: GraphQL APIs and alerting products
-    evidence: '- Build and scale GraphQL APIs, log delivery integrations, and near real-time alerting products.'
-  - action: define
-    object: service-level objectives and capacity plans
-    evidence: '- Define service-level objectives, monitor production health, plan capacity, and respond to incidents.'
-  - action: respond to
-    object: production incidents via on-call
-    evidence: '- Participate in an on-call rotation for the production systems owned by your team.'
-  - action: improve
-    object: data integrity and query performance
-    evidence: '- Improve data integrity, delivery latency, query performance, availability, and operational efficiency.'
+  - streaming
+  - operational_data_serving
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - client_implementation
+  responsibilities:
+  - Design, build, and operate reliable distributed systems that process very large volumes of data
+  - Develop and optimise backend services and data platform components, primarily in Go
+  - Improve data integrity, delivery latency, query performance, availability, and operational efficiency
+  - Build systems that handle failure safely through techniques such as backpressure, retries, idempotency, replication, and graceful degradation
+  - Define service-level objectives, monitor production health, plan capacity, and respond to incidents
+  - Diagnose performance bottlenecks across ingestion, processing, storage, and retrieval
+  - Build and operate large-scale ClickHouse clusters and contribute improvements to the ClickHouse ecosystem
+  - Develop data delivery pipelines that route data from Cloudflare's global network to customer destinations
+  - Build and scale GraphQL APIs, log delivery integrations, and near real-time alerting products
+  - Collaborate with product and engineering teams to understand their data needs and design pragmatic solutions
+  - Evaluate technologies and contribute to the next generation of Cloudflare's data platform
+  - Participate in an on-call rotation for the production systems owned by your team
+  use_cases:
+  - Logs, analytics, and alerts that give customers near real-time visibility into the security, reliability, and performance of their Internet properties
   skills:
-  - name: Go
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong Go programming skills, or substantial systems programming experience (Rust, C++) with the ability to become productive in Go quickly.'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Develop and optimise backend services and data platform components, primarily in Go.'
-      alternative_group: null
-  - name: Rust
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong Go programming skills, or substantial systems programming experience (Rust, C++) with the ability to become productive in Go quickly.'
-      alternative_group: alt1
-  - name: C++
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong Go programming skills, or substantial systems programming experience (Rust, C++) with the ability to become productive in Go quickly.'
-      alternative_group: alt1
-  - name: ClickHouse
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Database systems: SQL, analytical databases, database internals, query optimisation, performance tuning, or operating large database clusters.'
-      alternative_group: null
-    - context: preferred
-      evidence: '- ClickHouse or another large-scale analytical database.'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Database systems: SQL, analytical databases, database internals, query optimisation, performance tuning, or operating large database clusters.'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Kafka, Flink, or similar streaming technologies.'
-      alternative_group: alt2
-  - name: Flink
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Kafka, Flink, or similar streaming technologies.'
-      alternative_group: alt2
-  - name: GraphQL
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: '- GraphQL or other high-volume API technologies.'
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Terraform, Salt, or other Infrastructure as Code tooling.'
-      alternative_group: alt3
-  - name: Salt
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Terraform, Salt, or other Infrastructure as Code tooling.'
-      alternative_group: alt3
-  - name: Docker
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Docker, Kubernetes, or Linux container technologies.'
-      alternative_group: alt4
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Docker, Kubernetes, or Linux container technologies.'
-      alternative_group: alt4
-  - name: Prometheus
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with observability tools such as Prometheus and Grafana, including monitoring high-cardinality workloads.'
-      alternative_group: null
-  - name: Grafana
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with observability tools such as Prometheus and Grafana, including monitoring high-cardinality workloads.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 3
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: '- At least three years of professional software engineering experience building backend, infrastructure, database, or distributed-data systems.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - Go
+    - Rust
+    - C++
+    - SQL
+    data:
+    - Kafka
+    - Flink
+    databases:
+    - ClickHouse
+    cloud: []
+    ops:
+    - Prometheus
+    - Grafana
+    - Terraform
+    - Salt
+    - Infrastructure as Code
+    - Docker
+    - Kubernetes
+    - Linux
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - GraphQL
+    - Distributed Systems
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops:
+    - Prometheus
+    - Grafana
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Distributed Systems
+  seniority: unknown
+  years_experience:
+    min: 3
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12325736'
   url: https://builtin.com/job/distributed-systems-engineer-data-platform-delivery-database-retrieval/12325736
   scraped_date: '2026-12-05'
-  raw_file: 12325736_Cloudflare_Distributed_Systems_Engineer_Data_Platform_Delivery_Database_Retrieval.yaml
-  role_class: core
-  title_rule: C2-engineer-data
-  date_posted: '2026-11-19'
-  valid_through: '2026-12-19T00:15:09+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - Lisbon, Lisbon, PRT
   - Austin, Texas, USA
@@ -174,12 +86,17 @@ meta:
   - Toronto, Ontario, CAN
   - New York, New York, USA
   - San Francisco, California, USA
+  date_posted: '2026-11-19'
+  valid_through: '2026-12-19T00:15:09+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 302c532616cf89dd783e79df8e3cc732bf070be951bb83e01b0c25eeb17e82b3
-  extracted_at: '2026-12-05T13:16:26Z'
-  attempts: 3
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:21:00Z'

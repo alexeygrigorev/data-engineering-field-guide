@@ -1,153 +1,140 @@
 company:
   name: Curinos
-  focus: Data and analytics platform provider for financial institutions
+  stage: null
+  focus: Empowers financial institutions with data-driven recommendations for customer decisions
 position:
   title: Senior Product Manager, Data Platform
-  role_type: data_engineering
-  role_evidence:
-  - We are seeking a Senior Product Manager to lead the Data Platform pod and own the vision, roadmap and outcomes for the full Curinos Lakehouse on Databricks. The
-  - 'The pod''s mandate is to own the Curinos Lakehouse end to end: the shared foundation where Curinos data is ingested, modeled, governed and made available to'
-  - '- Own the Data Platform vision, roadmap and quarterly outcomes across the full Databricks Lakehouse, from ingestion and modeling to governance, data products'
-  - Own the Curinos Lakehouse end to end as a product, including ingestion, the bronze, silver and gold layers, data modeling standards and shared, domain-based
+  de_type:
+    type: data_engineering
+    reasoning: The role is accountable for the outcomes of the Data Platform pod that owns the Curinos Databricks Lakehouse end to end, from ingestion and modeling to governance and data products. As the pod's product owner with roadmap and quarterly outcome accountability, they are accountable for delivering a shared data engineering capability, even though the hands-on building is done by the pod.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Governed, shared Lakehouse data platform and reusable data products
-  consumer: internal product pods, advisory and analytics teams, AI platform
   tags:
-  - tag: self_service_platform
-    evidence: '- Partner with the AI Platform, App & API Platform, product pods, Data Strategy, Engineering and Advisory to define reusable patterns that pods can adopt and'
-  - tag: warehousing_and_lakehouse
-    evidence: Own the Curinos Lakehouse end to end as a product, including ingestion, the bronze, silver and gold layers, data modeling standards and shared, domain-based
-  - tag: modeling_and_metrics
-    evidence: '- Bring data from across pods together into trusted, well-modeled data products across business domains, including Customer 360 gold assets, with a central'
-  - tag: governance_and_security
-    evidence: is promoted to production. Continue to grow the number of documented and certified assets in Unity Catalog, with clear human ownership and certification,
-  - tag: quality_and_reliability
-    evidence: '- Make data AI-ready by default through data contracts, complete metadata, in-pipeline data quality checks and governed semantic layers'
-  - tag: ai_ml_data
-    evidence: Partner closely with the AI Platform team to make Curinos data ready to power models, agents and AI-assisted experiences, with the same governance and access
-  - tag: ingestion_and_integration
-    evidence: '- Own the Data Platform vision, roadmap and quarterly outcomes across the full Databricks Lakehouse, from ingestion and modeling to governance, data products'
-  duties:
-  - action: own
-    object: Data Platform vision and roadmap
-    evidence: '- Own the Data Platform vision, roadmap and quarterly outcomes across the full Databricks Lakehouse, from ingestion and modeling to governance, data products'
-  - action: build
-    object: Customer 360 unified customer data layer
-    evidence: As a key part of the Lakehouse, grow the breadth and depth of the Customer 360 data layer by bringing Curinos datasets together into a unified, customer-level
-  - action: define
-    object: data modeling and promotion standards
-    evidence: data products that serve every Curinos One product, Advisory and analytics use case. Set the standards for how data lands, is modeled and is promoted to
-  - action: establish
-    object: data contracts and quality checks
-    evidence: '- Make data AI-ready by default through data contracts, complete metadata, in-pipeline data quality checks and governed semantic layers'
-  - action: manage
-    object: Databricks platform operations
-    evidence: '- Ensure Databricks operations are well managed at scale, including compute, permissions, cost allocation and compliance, partnering with the teams that run the'
-  - action: prototype
-    object: POCs for new data assets
-    evidence: Partner with the Head of Data Strategy on POCs for new data assets, such as client-contributed, partner and third-party data. Get hands-on in discovery where
-  - action: lead
-    object: one direct report on semantic governance
-    evidence: '- Lead and develop one direct report focused on methodology and semantic governance'
-  - action: expose
-    object: governed data products for AI consumption
-    evidence: assets and metadata, including Customer 360 and Lakehouse assets, through standardized interfaces that models, agents and MCP-enabled experiences can safely
-  - action: track
-    object: platform success measures
-    evidence: Define and track product success measures for the platform, such as time-to-value for new data use cases, adoption and reuse of shared assets, metadata and
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - governance_and_security
+  - self_service_platform
+  - ai_ml_data
+  responsibilities:
+  - Own the Data Platform vision, roadmap and quarterly outcomes across the full Databricks Lakehouse, from ingestion and modeling to governance, data products and shared enterprise data assets, including the Customer 360 data layer
+  - Bring data from across pods together into trusted, well-modeled data products across business domains, including Customer 360 gold assets, with a central catalog
+  - Make data AI-ready by default through data contracts, complete metadata, in-pipeline data quality checks and governed semantic layers
+  - Partner with the AI Platform, App & API Platform, product pods, Data Strategy, Engineering and Advisory to define reusable patterns that pods can adopt and build on
+  - Lead and develop one direct report focused on methodology and semantic governance
+  - Partner with the Head of Data Strategy on POCs for new data assets, including hands-on discovery
+  - Ensure Databricks operations are well managed at scale, including compute, permissions, cost allocation and compliance
+  - Partner with Databricks to align the enterprise data platform strategy and maturity roadmap with industry direction and Databricks platform evolution
+  - Own the product vision and roadmap for the full Data Platform and prioritize investments against strategic pillars including AI-ready decisioning, customer-level decisioning, centralizing institutional knowledge and reliable Databricks operations
+  - Adopt native Databricks capabilities where they offer long-term value, reducing custom engineering over time
+  - Drive platform decisions balancing scalability, reliability and cost efficiency, and define how success is measured for every data platform product
+  - Own the Curinos Lakehouse end to end as a product, including ingestion, the bronze, silver and gold layers, data modeling standards and shared domain-based data products
+  - Set standards for how data lands, is modeled and is promoted to production
+  - Make sure the Lakehouse serves established analytics and benchmarking workloads as well as newer ones, such as customer-level decision making and AI
+  - Grow the breadth and depth of the Customer 360 data layer by bringing Curinos datasets together into a unified, customer-level view, in line with client agreements and data-use permissions
+  - Define and run a repeatable intake and operating model for Customer 360
+  - Integrate client-contributed and third-party data and work with business, legal, compliance and risk leaders on identity, linkage, privacy and data-use controls
+  - 'Partner on POCs for new data assets: explore sample data, test linkage to existing Curinos and Customer 360 data, prototype in Databricks and size potential value'
+  - Turn successful POCs into production-ready Lakehouse assets with clear owners, contracts and a path onto the roadmap
+  - Run discovery with Curinos One product managers on how data use cases are identified and delivered, promote shared aggregation and pipeline patterns, and organize data by business domain
+  - Help lead cross-team data architecture reviews for cross-pod data requests and new Customer 360, Curinos One and Copilot use cases
+  - Partner with the AI Platform team to make Curinos data ready to power models, agents and AI-assisted experiences with governance and access controls
+  - Ensure governed semantic layers keep business meaning in the platform rather than in prompts
+  - Expose governed data products, semantic assets and metadata through standardized interfaces that models, agents and MCP-enabled experiences can safely consume
+  - Make machine-readable data contracts based on the Open Data Contract Standard, complete metadata and in-pipeline data quality checks a standard part of production promotion
+  - Grow the number of documented and certified assets in Unity Catalog with clear ownership, certification, lineage and access controls
+  - Partner with the teams handling day-to-day platform operations on compute management, workspace setup, permissions, catalog structure, cost allocation and compliance
+  - Stay current on the Databricks roadmap and translate new capabilities into a unified Data and AI roadmap
+  - Define and track product success measures such as time-to-value, adoption and reuse of shared assets, metadata and contract completeness, certified data products, reliability and cost efficiency
+  - Use success measures, stakeholder feedback and adoption data to show progress against quarterly goals and guide investment
+  use_cases:
+  - AI-ready customer-level decisioning across Curinos products
+  - Customer 360 unified customer-level data layer
+  - Analytics and benchmarking workloads
+  - Powering models, agents and AI-assisted experiences on the Curinos AI Platform
   skills:
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Deep, hands-on understanding of Databricks, including Lakehouse architecture, Unity Catalog, Delta Lake, Databricks SQL, Lake flow pipelines and jobs, and'
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: '- Deep, hands-on understanding of Databricks, including Lakehouse architecture, Unity Catalog, Delta Lake, Databricks SQL, Lake flow pipelines and jobs, and'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong technical fluency to partner with data engineers, architects and data scientists, including comfort with SQL, data modeling and Lakehouse design'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience with other modern data platforms such as Snowflake'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong technical fluency to partner with data engineers, architects and data scientists, including comfort with SQL, data modeling and Lakehouse design'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Experience with data governance at scale, including catalogs, metadata, lineage, access controls, data contracts and data quality frameworks'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Experience with data governance at scale, including catalogs, metadata, lineage, access controls, data contracts and data quality frameworks'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Experience with data governance at scale, including catalogs, metadata, lineage, access controls, data contracts and data quality frameworks'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Product Manager, Data Platform
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of Product Management experience, including 3+ years of owning data platform, data infrastructure or analytics platform products'
-  - min_years: 3
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of Product Management experience, including 3+ years of owning data platform, data infrastructure or analytics platform products'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - Unity Catalog
+    - Delta Lake
+    - Data Governance
+    - Data Quality
+    - Data Modeling
+    - Medallion Architecture
+    - Data Contracts
+    - Open Data Contract Standard
+    - Data Lineage
+    - Lake Flow Pipelines
+    - Semantic Layer
+    - Metric Views
+    - Delta Sharing
+    databases:
+    - Databricks
+    - Databricks SQL
+    - Snowflake
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Vector Search
+    domains:
+    - Identity Resolution
+    - Financial Services
+    - Third-party Data
+    other:
+    - Databricks Notebooks
+    - Genie
+    - Model Serving
+    - MCP-based data access
+    - Databricks Certifications
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Unity Catalog
+    - Delta Lake
+    - Data Governance
+    - Data Quality
+    - Data Modeling
+    - Medallion Architecture
+    - Data Contracts
+    - Open Data Contract Standard
+    - Data Lineage
+    - Lake Flow Pipelines
+    databases:
+    - Databricks
+    - Databricks SQL
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Identity Resolution
+    other: []
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12138639'
   url: https://builtin.com/job/senior-product-manager-data-platform/12138639
   scraped_date: '2026-12-05'
-  raw_file: 12138639_Curinos_Senior_Product_Manager_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-09'
   valid_through: '2026-12-09T17:16:35+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 503161789e49924d164c651bf237cd9d2a388d6440ba08226f2d23def997c966
-  extracted_at: '2026-12-05T13:07:04Z'
-  attempts: 2
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:06:37Z'

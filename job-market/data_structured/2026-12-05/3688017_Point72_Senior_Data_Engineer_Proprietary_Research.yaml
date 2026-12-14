@@ -1,102 +1,78 @@
 company:
   name: Point72
-  focus: Global alternative investment (hedge) fund manager
+  stage: null
+  focus: global alternative investment firm
 position:
   title: Senior Data Engineer, Proprietary Research
-  role_type: data_engineering
-  role_evidence:
-  - Senior Data Engineers on the Proprietary Research team design and build solutions that enable investment professionals to effortlessly extract insights
-  - work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end data pipelines
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds, and supports end-to-end big data processing pipelines (ingestion, transformation, delivery) and cloud infrastructure for extracting insights from Point72's data assets. The engineer is directly accountable for delivering production data pipelines and tooling.
   family: data_delivery
-  support_activity: null
-  primary_output: End-to-end big data pipelines and exploration tools delivering investment research insights
-  consumer: Investment professionals, researchers, and data scientists
   tags:
-  - tag: ingestion_and_integration
-    evidence: Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
-  - tag: warehousing_and_lakehouse
-    evidence: Build out cloud-based infrastructure using distributed techniques for other data engineers / data scientists / researchers
-  - tag: quality_and_reliability
-    evidence: Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
-  - tag: ai_ml_data
-    evidence: Transforming large unstructured, data sets into valuable investment research inputs
-  duties:
-  - action: develop
-    object: big data processing pipelines
-    evidence: Develop and support big data processing pipelines including but not limited to ingestion, transformation, and end-customer delivery
-  - action: build
-    object: cloud-based infrastructure
-    evidence: Build out cloud-based infrastructure using distributed techniques for other data engineers / data scientists / researchers
-  - action: evaluate
-    object: new big data technologies
-    evidence: conduct proof of concepts evaluations of new technologies
-  - action: build
-    object: visualization and exploration capabilities
-    evidence: Build and support visualization and exploration capabilities around our big data sets
-  - action: set
-    object: technical direction
-    evidence: you will help set technical direction
+  - ingestion_and_integration
+  - self_service_platform
+  - ai_ml_data
+  responsibilities:
+  - Develop and support big data processing pipelines including ingestion, transformation, and end-customer delivery
+  - Build out cloud-based infrastructure using distributed techniques for other data engineers, data scientists, and researchers
+  - Stay at the forefront of new technology developments for handling and processing big data and conduct proof of concept evaluations of new technologies
+  - Build and support visualization and exploration capabilities around big data sets
+  - Help set technical direction and work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end data pipelines and tools
+  - Transform large unstructured data sets into valuable investment research inputs
+  use_cases:
+  - Enable investment professionals to extract insights from large, complex structured and unstructured data sets
+  - Build compliant research products answering questions investment professionals care about
+  - Support fundamental research and data science on alternative data sets
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong experience in Python development
-      alternative_group: null
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Experience with Spark and Cloud computing is a plus
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with Spark and Cloud computing is a plus
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Experience with system design and leading multi-person development efforts
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer, Proprietary Research
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: 5+ years of experience in Data Engineering or related development work with distributed data technology
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    data:
+    - Spark
+    databases:
+    - Graph Databases
+    cloud:
+    - Cloud Computing
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - System Design
+  skills_required:
+    languages:
+    - Python
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - System Design
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '3688017'
   url: https://builtin.com/job/senior-data-engineer-proprietary-research/3688017
   scraped_date: '2026-12-05'
-  raw_file: 3688017_Point72_Senior_Data_Engineer_Proprietary_Research.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-08-22'
   valid_through: '2026-09-21T00:20:51+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 598a0083ed5ff2f7d551288b40c02127d51b397e3b4ab84c23265f36c0f3754a
-  extracted_at: '2026-12-05T12:13:32Z'
-  attempts: 3
+  extracted_at: '2026-12-14T10:32:32Z'

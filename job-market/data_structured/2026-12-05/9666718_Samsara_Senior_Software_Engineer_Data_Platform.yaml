@@ -1,251 +1,113 @@
 company:
   name: Samsara
-  focus: Connected Operations Cloud for IoT data from physical operations industries
+  stage: publicly traded
+  focus: Connected Operations Cloud harnessing IoT data for physical operations
 position:
   title: Senior Software Engineer - Data Platform
-  role_type: data_engineering
-  role_evidence:
-  - Design, build, and operate high-scale data ingestion and replication systems from Samsara’s primary production data stores, including RDS, DynamoDB, internal APIs, and event-driven systems, into our
-  - Build and maintain reliable, scalable, and modern data platform infrastructure capable of handling petabytes of data
-  - This team builds and maintains the infrastructure that powers Samsara’s data lake, distributed compute platform
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds, and operates the data lake, lakehouse, ingestion/replication systems and Spark/Databricks platform that power analytics, AI and product teams across Samsara — a shared data platform built by the engineer.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Scalable data lakehouse platform and ingestion infrastructure used across the company
-  consumer: Engineers, data scientists, analysts, and product teams across Samsara
   tags:
-  - tag: ingestion_and_integration
-    evidence: Design, build, and operate high-scale data ingestion and replication systems from Samsara’s primary production data stores
-  - tag: warehousing_and_lakehouse
-    evidence: Work on foundational data lake and lakehouse technologies, including Delta Lake on S3, data catalogs, metadata services
-  - tag: streaming
-    evidence: Experience with streaming data, event-driven architectures, or systems that handle late-arriving or mutable data.
-  - tag: self_service_platform
-    evidence: Develop internal libraries, APIs, frameworks, and tooling in languages such as Go and Python to help teams across Samsara move, process, discover, and access data safely
-  - tag: governance_and_security
-    evidence: Improve the reliability, observability, scalability, security, and developer experience of Samsara’s Spark and Databricks-based data processing platform
-  - tag: ai_ml_data
-    evidence: support the company’s long-term AI and analytics roadmap
-  duties:
-  - action: build
-    object: ingestion and replication systems
-    evidence: Design, build, and operate high-scale data ingestion and replication systems from Samsara’s primary production data stores
-  - action: maintain
-    object: data platform infrastructure
-    evidence: Build and maintain reliable, scalable, and modern data platform infrastructure capable of handling petabytes of data
-  - action: improve
-    object: Spark and Databricks processing platform
-    evidence: Improve the reliability, observability, scalability, security, and developer experience of Samsara’s Spark and Databricks-based data processing platform.
-  - action: develop
-    object: internal libraries and tooling
-    evidence: Develop internal libraries, APIs, frameworks, and tooling in languages such as Go and Python
-  - action: work on
-    object: lakehouse and metadata technologies
-    evidence: Work on foundational data lake and lakehouse technologies, including Delta Lake on S3, data catalogs, metadata services, orchestration systems
-  - action: collaborate
-    object: cross-functional platform needs
-    evidence: Collaborate closely with infrastructure, product engineering, data science, analytics, security, and data engineering teams to understand platform needs
-  - action: shape
-    object: data infrastructure roadmap
-    evidence: help shape Samsara’s long-term data infrastructure roadmap, including support for AI, privacy, security, global scale
+  - ingestion_and_integration
+  - warehousing_and_lakehouse
+  - streaming
+  - operational_data_serving
+  - self_service_platform
+  - quality_and_reliability
+  - ai_ml_data
+  responsibilities:
+  - Design, build, and operate high-scale data ingestion and replication systems from primary production data stores, including RDS, DynamoDB, internal APIs, and event-driven systems, into the data lakehouse
+  - Build and maintain reliable, scalable, and modern data platform infrastructure capable of handling petabytes of data across analytics, AI, product, and operational use cases
+  - Improve the reliability, observability, scalability, security, and developer experience of the Spark and Databricks-based data processing platform
+  - Develop internal libraries, APIs, frameworks, and tooling to help teams across Samsara move, process, discover, and access data safely and efficiently
+  - Work on foundational data lake and lakehouse technologies, including Delta Lake on S3, data catalogs, metadata services, orchestration systems, and platform automation
+  - Collaborate closely with infrastructure, product engineering, data science, analytics, security, and data engineering teams to understand platform needs and deliver durable, scalable solutions
+  - Stay connected to modern data platform technologies and help shape the long-term data infrastructure roadmap, including support for AI, privacy, security, global scale, and customer-facing data products
+  - Champion, role model, and embed Samsara's cultural principles while scaling globally and across new offices
+  use_cases:
+  - Enable engineers, data scientists, analysts, and product teams to build customer-facing features, train models, develop operational insights, and support AI and analytics roadmap
+  - Data infrastructure for customer-facing data products across analytics, AI, product, and operational use cases
   skills:
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Strong experience with Apache Spark or similar distributed data processing systems.
-      alternative_group: null
-    - context: responsibility
-      evidence: Improve the reliability, observability, scalability, security, and developer experience of Samsara’s Spark and Databricks-based data processing platform.
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience with Databricks, Delta Lake, or similar lakehouse technologies such as Iceberg or Hudi.
-      alternative_group: null
-    - context: responsibility
-      evidence: Samsara’s Spark and Databricks-based data processing platform
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with Databricks, Delta Lake, or similar lakehouse technologies such as Iceberg or Hudi.
-      alternative_group: null
-  - name: Apache Iceberg
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with Databricks, Delta Lake, or similar lakehouse technologies such as Iceberg or Hudi.
-      alternative_group: alt1
-  - name: Hudi
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with Databricks, Delta Lake, or similar lakehouse technologies such as Iceberg or Hudi.
-      alternative_group: alt1
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
-      alternative_group: null
-  - name: RDS
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
-      alternative_group: null
-  - name: DynamoDB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Experience with streaming data, event-driven architectures, or systems that handle late-arriving or mutable data.
-      alternative_group: null
-  - name: Kinesis
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
-      alternative_group: null
-  - name: Go
-    group: languages_and_querying
-    mentions:
-    - context: responsibility
-      evidence: Develop internal libraries, APIs, frameworks, and tooling in languages such as Go and Python
-      alternative_group: alt2
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: responsibility
-      evidence: Develop internal libraries, APIs, frameworks, and tooling in languages such as Go and Python
-      alternative_group: alt2
-    - context: required
-      evidence: Proficiency in at least one production programming language such as Go, Python, Scala, or Java.
-      alternative_group: alt3
-  - name: Scala
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in at least one production programming language such as Go, Python, Scala, or Java.
-      alternative_group: alt3
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in at least one production programming language such as Go, Python, Scala, or Java.
-      alternative_group: alt3
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with Infrastructure-as-Code tools such as Terraform or CloudFormation.
-      alternative_group: alt1
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with orchestration systems such as Airflow, Dagster, or Prefect.
-      alternative_group: alt1
-  - name: Dagster
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with orchestration systems such as Airflow, Dagster, or Prefect.
-      alternative_group: alt1
-  - name: Prefect
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with orchestration systems such as Airflow, Dagster, or Prefect.
-      alternative_group: alt1
-  - name: Docker
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Familiarity with containerization or orchestration technologies such as Docker, Kubernetes, ECS, or Fargate.
-      alternative_group: alt1
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Familiarity with containerization or orchestration technologies such as Docker, Kubernetes, ECS, or Fargate.
-      alternative_group: alt1
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience designing, building, and operating reliable systems with strong ownership of scalability, observability, security, and operational excellence.
-      alternative_group: null
-  - name: CDC
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: Experience building data replication or ingestion systems from OLTP data stores into a data lake or lakehouse.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: Familiarity with data catalogs, metadata systems, and data discovery tools such as Unity Catalog, Hive Metastore, DataHub, or Amundsen.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Software Engineer - Data Platform
-  experience:
-  - min_years: 4
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: 4+ years of professional software engineering experience in production environments.
-  - min_years: 4
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: 4+ years of experience building or maintaining large-scale production data infrastructure, data platforms, distributed systems, or data lake systems.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Go
+    - Python
+    - Scala
+    - Java
+    data:
+    - Spark
+    - Kinesis
+    - Delta Lake
+    - Apache Iceberg
+    - Hudi
+    - Unity Catalog
+    - Hive Metastore
+    - DataHub
+    - Amundsen
+    - Airflow
+    - Dagster
+    - Prefect
+    databases:
+    - RDS
+    - DynamoDB
+    - Databricks
+    cloud:
+    - AWS
+    - S3
+    - SQS
+    - Lambda
+    - ECS
+    - Fargate
+    ops:
+    - Terraform
+    - CloudFormation
+    - Docker
+    - Kubernetes
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Spark
+    - Kinesis
+    databases:
+    - RDS
+    - DynamoDB
+    cloud:
+    - AWS
+    - S3
+    - SQS
+    - Lambda
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 4
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '9666718'
   url: https://builtin.com/job/senior-software-engineer-data-platform/9666718
   scraped_date: '2026-12-05'
-  raw_file: 9666718_Samsara_Senior_Software_Engineer_Data_Platform.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - USA
   date_posted: '2026-08-20'
   valid_through: '2026-09-19T00:26:33+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 984335afa2715cd4330811bfd9730ec9bdd7d5ad499df168af6dd465f1afe92c
-  extracted_at: '2026-12-05T12:46:10Z'
-  attempts: 2
-  normalization_notes:
-  - discarded fields outside the schema
-  - 'reused alternative labels split by context or source clause: alt1'
+  extracted_at: '2026-12-14T10:37:55Z'

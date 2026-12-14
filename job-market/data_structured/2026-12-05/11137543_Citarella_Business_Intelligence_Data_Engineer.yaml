@@ -1,166 +1,100 @@
 company:
   name: Citarella
+  stage: null
   focus: null
 position:
   title: Business Intelligence - Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Create and maintain data pipelines and transformation processes.
-  - Build and maintain reporting and data solutions used across the business.
-  - Prepare, clean, combine, and validate data before it is used for reporting.
+  de_type:
+    type: data_engineering
+    reasoning: The role builds and maintains data pipelines, transformation processes, semantic models and reporting solutions used across the business, taking ownership through implementation and validation. That is direct responsibility for delivering production data and reporting outputs.
   family: data_delivery
-  support_activity: null
-  primary_output: Reporting solutions, data pipelines, semantic models and dashboards for business users
-  consumer: business departments and stakeholders
   tags:
-  - tag: ingestion_and_integration
-    evidence: Work with data from ERP systems, Excel files, SharePoint, Microsoft Lists, third-party platforms, and other operational sources.
-  - tag: modeling_and_metrics
-    evidence: Build and maintain Power BI reports, dashboards, semantic models, and KPIs.
-  - tag: quality_and_reliability
-    evidence: Troubleshoot data issues and reconcile differences between systems.
-  - tag: warehousing_and_lakehouse
-    evidence: The role works primarily within the Microsoft data and reporting ecosystem.
-  duties:
-  - action: build
-    object: data pipelines and transformations
-    evidence: Create and maintain data pipelines and transformation processes.
-  - action: prepare
-    object: source data for reporting
-    evidence: Prepare, clean, combine, and validate data before it is used for reporting.
-  - action: build
-    object: Power BI reports and semantic models
-    evidence: Build and maintain Power BI reports, dashboards, semantic models, and KPIs.
-  - action: integrate
-    object: data from ERP and operational sources
-    evidence: Work with data from ERP systems, Excel files, SharePoint, Microsoft Lists, third-party platforms, and other operational sources.
-  - action: automate
-    object: repetitive reporting and operational tasks
-    evidence: Automate repetitive reporting and operational tasks.
-  - action: troubleshoot
-    object: data issues and reconciliation
-    evidence: Troubleshoot data issues and reconcile differences between systems.
-  - action: document
-    object: processes and reporting logic
-    evidence: Document important processes, business rules, and reporting logic.
-  - action: own
-    object: reporting projects end to end
-    evidence: Take ownership of projects from understanding the problem through implementation and validation.
+  - modeling_and_metrics
+  - quality_and_reliability
+  - ingestion_and_integration
+  responsibilities:
+  - Build and maintain reporting and data solutions used across the business
+  - Work with data from ERP systems, Excel files, SharePoint, Microsoft Lists, third-party platforms, and other operational sources
+  - Prepare, clean, combine, and validate data before it is used for reporting
+  - Build and maintain Power BI reports, dashboards, semantic models, and KPIs
+  - Create and maintain data pipelines and transformation processes
+  - Automate repetitive reporting and operational tasks
+  - Troubleshoot data issues and reconcile differences between systems
+  - Support recurring reporting as well as ad hoc business requests
+  - Work with different departments to understand their needs and turn them into useful reporting or automation solutions
+  - Improve existing processes by simplifying them, removing unnecessary manual work, and finding more reliable ways of doing things
+  - Document important processes, business rules, and reporting logic
+  - Take ownership of projects from understanding the problem through implementation and validation
+  use_cases:
+  - Reporting and data solutions used across the business
   skills:
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: responsibility
-      evidence: Build and maintain Power BI reports, dashboards, semantic models, and KPIs.
-      alternative_group: null
-  - name: Microsoft Fabric
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Main tools
-      alternative_group: null
-  - name: Power Query
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Power Query / M
-      alternative_group: null
-  - name: DAX
-    group: languages_and_querying
-    mentions:
-    - context: responsibility
-      evidence: DAX
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: SQL
-      alternative_group: null
-  - name: Power Automate
-    group: orchestration
-    mentions:
-    - context: responsibility
-      evidence: Automate repetitive reporting and operational tasks.
-      alternative_group: null
-  - name: SharePoint
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Work with data from ERP systems, Excel files, SharePoint, Microsoft Lists, third-party platforms, and other operational sources.
-      alternative_group: null
-  - name: Microsoft Lists
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Work with data from ERP systems, Excel files, SharePoint, Microsoft Lists, third-party platforms, and other operational sources.
-      alternative_group: null
-  - name: Excel
-    group: analytics_and_bi
-    mentions:
-    - context: responsibility
-      evidence: Excel files
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Python / Pandas
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: preferred
-      evidence: Data modeling
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: ETL / ELT
-      alternative_group: alt1
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: ETL / ELT
-      alternative_group: alt1
-  - name: Pandas
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Python / Pandas
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - pandas
+    - Data Modeling
+    - ETL
+    - ELT
+    databases:
+    - Microsoft Fabric
+    cloud: []
+    ops: []
+    analytics:
+    - Power BI
+    - Power Query
+    - DAX
+    - Excel
+    - Forecasting
+    ml_ai: []
+    domains: []
+    other:
+    - Power Automate
+    - SharePoint
+    - Microsoft Lists
+    - Microsoft Power Platform
+  skills_required:
+    languages:
+    - SQL
+    data: []
+    databases:
+    - Microsoft Fabric
+    cloud: []
+    ops: []
+    analytics:
+    - Power BI
+    - Power Query
+    - DAX
+    - Excel
+    ml_ai: []
+    domains: []
+    other:
+    - Power Automate
+    - SharePoint
+    - Microsoft Lists
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11137543'
   url: https://builtin.com/job/business-intelligence-data-engineer/11137543
   scraped_date: '2026-12-05'
-  raw_file: 11137543_Citarella_Business_Intelligence_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-19'
   valid_through: '2026-12-19T18:21:15+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 0e99ac99d5dfdca0f1332f17e8f16c31134ba4ac36984699357303091e42bec3
-  extracted_at: '2026-12-05T12:45:31Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:24:37Z'

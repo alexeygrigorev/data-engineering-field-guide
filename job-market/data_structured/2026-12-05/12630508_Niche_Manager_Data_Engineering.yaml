@@ -1,163 +1,107 @@
 company:
   name: Niche
-  focus: School search platform connecting students with schools and colleges
+  stage: null
+  focus: Leader in school search, helping people research and enroll in schools
 position:
   title: Manager, Data Engineering
-  role_type: data_engineering
-  role_evidence:
-  - We are looking for a Manager, Data Engineering to lead a team of highly skilled data engineers in building and scaling our modern data platform. You’ll drive
-  - '- Lead and manage a team of 3-5 data/software engineers to execute on the data product roadmap'
-  - '- Oversee the design, development, and maintenance of scalable, secure, and observable data pipelines and warehouse layers using Python, SQL, Snowflake, DBT,'
+  de_type:
+    type: data_engineering
+    reasoning: The role oversees design, development, and maintenance of production data pipelines and warehouse layers, and manages the team accountable for delivering the data platform; a manager accountable for a team that builds a data platform counts as data_engineering.
   family: shared_data_platform
-  support_activity: null
-  primary_output: A modern data platform and pipelines delivered by a led team
-  consumer: Analytics, Product, Engineering, and operational systems
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Experience of the ingestion and processing of third-party data sources (e.g., CRMs, Google Analytics, ad platforms, social media), lead delivery pipelines,'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Oversee the design, development, and maintenance of scalable, secure, and observable data pipelines and warehouse layers using Python, SQL, Snowflake, DBT,'
-  - tag: modeling_and_metrics
-    evidence: '- Strong skills in Python, SQL, and data modeling (3NF, dimensional, data vault)'
-  - tag: quality_and_reliability
-    evidence: '- Guide the team on data quality, pipeline reliability, and operational excellence'
-  - tag: streaming
-    evidence: Airflow, and Kafka to support content delivery, analytics, reporting, and operational systems
-  duties:
-  - action: lead
-    object: data engineering team
-    evidence: '- Lead and manage a team of 3-5 data/software engineers to execute on the data product roadmap'
-  - action: oversee
-    object: data pipelines and warehouse layers
-    evidence: '- Oversee the design, development, and maintenance of scalable, secure, and observable data pipelines and warehouse layers using Python, SQL, Snowflake, DBT,'
-  - action: manage
-    object: sprint planning and delivery rituals
-    evidence: '- Drive a strong execution culture by managing sprint planning, work estimation, standups, and retrospectives'
-  - action: collaborate
-    object: cross-functional data requirements
-    evidence: '- Collaborate closely with cross-functional partners in Analytics, Product, and Engineering to understand data requirements and deliver solutions aligned with'
-  - action: ensure
-    object: production monitoring and issue resolution
-    evidence: '- Ensure operational excellence by guiding the team on monitoring, troubleshooting, and resolving production issues'
-  - action: uphold
-    object: engineering best practices
-    evidence: '- Implement and uphold engineering best practices including testing, CI/CD, code reviews, and documentation'
-  - action: mentor
-    object: team members
-    evidence: '- Coach and mentor team members on technical execution, communication, and career development'
-  - action: remove
-    object: process bottlenecks
-    evidence: '- Identify and remove process bottlenecks to improve development velocity, delivery quality, system performance, and overall cost efficiency across the data'
-  - action: participate
-    object: hiring and onboarding
-    evidence: '- Participate in hiring efforts and help onboard new team members'
-  - action: guide
-    object: data quality and pipeline reliability
-    evidence: '- Guide the team on data quality, pipeline reliability, and operational excellence'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  responsibilities:
+  - Lead and manage a team of 3-5 data/software engineers to execute on the data product roadmap
+  - Oversee the design, development, and maintenance of scalable, secure, and observable data pipelines and warehouse layers using Python, SQL, Snowflake, DBT, Airflow, and Kafka to support content delivery, analytics, reporting, and operational systems
+  - Drive a strong execution culture by managing sprint planning, work estimation, standups, and retrospectives
+  - Collaborate closely with cross-functional partners in Analytics, Product, and Engineering to understand data requirements and deliver solutions aligned with business priorities
+  - Ensure operational excellence by guiding the team on monitoring, troubleshooting, and resolving production issues
+  - Implement and uphold engineering best practices including testing, CI/CD, code reviews, and documentation
+  - Coach and mentor team members on technical execution, communication, and career development
+  - Identify and remove process bottlenecks to improve development velocity, delivery quality, system performance, and overall cost efficiency across the data platform
+  - Participate in hiring efforts and help onboard new team members
+  - Review current data systems, pipelines, and platform architecture
+  - Lead team rituals (standups, planning, retros) with consistency and clarity
+  - Oversee day-to-day execution of data platform and pipeline projects
+  - Drive accountability and delivery for key roadmap initiatives
+  - Guide the team on data quality, pipeline reliability, and operational excellence
+  - Serve as a strategic partner across Niche to improve how data is acquired, transformed, governed, and delivered
+  use_cases:
+  - Support content delivery, analytics, reporting, and operational systems
+  - Help millions of people find the right school for them and help schools recruit more best-fit students
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong skills in Python, SQL, and data modeling (3NF, dimensional, data vault)'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong skills in Python, SQL, and data modeling (3NF, dimensional, data vault)'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: Airbyte
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: RudderStack
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of modern data platforms (Snowflake, DBT, Airflow, Airbyte, RudderStack, Kafka, etc.)'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong skills in Python, SQL, and data modeling (3NF, dimensional, data vault)'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: '- Implement and uphold engineering best practices including testing, CI/CD, code reviews, and documentation'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: We are looking for a Manager, Data Engineering to lead a team of highly skilled data engineers in building and scaling our modern data platform. You’ll drive
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of experience in data engineering, with 1–2 years of team leadership experience'
-  - min_years: 1
-    max_years: 2
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of experience in data engineering, with 1–2 years of team leadership experience'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - dbt
+    - Airflow
+    - Kafka
+    - Airbyte
+    - RudderStack
+    - Data Modeling
+    - Data Quality
+    databases:
+    - Snowflake
+    cloud: []
+    ops:
+    - CI/CD
+    analytics:
+    - Google Analytics
+    ml_ai: []
+    domains:
+    - Geospatial Data
+    - Marketing Attribution
+    other:
+    - Agile
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - dbt
+    - Airflow
+    - Kafka
+    - Airbyte
+    - RudderStack
+    - Data Modeling
+    databases:
+    - Snowflake
+    cloud: []
+    ops:
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Agile
+  seniority: manager
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12630508'
   url: https://builtin.com/job/manager-data-engineering/12630508
   scraped_date: '2026-12-05'
-  raw_file: 12630508_Niche_Manager_Data_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-12-01'
   valid_through: '2026-12-31T10:51:10+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 574c5f1b850b68384a1a9a6d046d393a9950d3ea2964132ec9264b95eea7ccb1
-  extracted_at: '2026-12-05T13:20:36Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:17:12Z'

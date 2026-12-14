@@ -1,92 +1,76 @@
 company:
   name: DWS Group
+  stage: null
   focus: Global asset manager
 position:
   title: DWS – Principal Engineer - Data Platforms (m/f/d)
-  role_type: data_engineering
-  role_evidence:
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the end-to-end architecture and key technical decisions for the enterprise data platform from ingestion through distribution, contributing directly to architecture and implementation. That is accountability for building and delivering a reusable data platform.
+  family: shared_data_platform
+  tags:
+  - governance_and_security
+  - self_service_platform
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  responsibilities:
+  - Define the long-term technical vision and roadmap for the data platform in partnership with the Head of Technology and architecture leadership
   - Own the end-to-end architecture and key technical decisions across the platform and its supporting systems, from ingestion through distribution
   - Set and evolve engineering standards for platform infrastructure, data modeling, testing, observability, and lineage
-  - Define the long-term technical vision and roadmap for the data platform in partnership with the Head of Technology and architecture leadership
-  family: shared_data_platform
-  support_activity: null
-  primary_output: Enterprise data platform architecture, standards, and key technical decisions
-  consumer: Multiple engineering teams, product owners, and internal customers
-  tags:
-  - tag: self_service_platform
-    evidence: Work with product owners and internal customers to translate product vision and demand into platform capabilities
-  - tag: governance_and_security
-    evidence: Collaborate with architects, security engineers, control functions, the Chief Data Office, and other stakeholders to improve compliance, security posture, and reliability
-  - tag: quality_and_reliability
-    evidence: Set and evolve engineering standards for platform infrastructure, data modeling, testing, observability, and lineage
-  duties:
-  - action: define
-    object: data platform technical vision and roadmap
-    evidence: Define the long-term technical vision and roadmap for the data platform in partnership with the Head of Technology and architecture leadership
-  - action: own
-    object: end-to-end platform architecture
-    evidence: Own the end-to-end architecture and key technical decisions across the platform and its supporting systems, from ingestion through distribution
-  - action: set
-    object: engineering standards
-    evidence: Set and evolve engineering standards for platform infrastructure, data modeling, testing, observability, and lineage
-  - action: mentor
-    object: senior and staff engineers
-    evidence: Mentor senior and staff engineers through design leadership, code reviews, and hands-on technical guidance
-  - action: collaborate
-    object: compliance and security improvements
-    evidence: Collaborate with architects, security engineers, control functions, the Chief Data Office, and other stakeholders to improve compliance, security posture, and reliability
-  - action: translate
-    object: product demand into platform capabilities
-    evidence: Work with product owners and internal customers to translate product vision and demand into platform capabilities
+  - Mentor senior and staff engineers through design leadership, code reviews, and hands-on technical guidance
+  - Collaborate with architects, security engineers, control functions, the Chief Data Office, and other stakeholders to improve compliance, security posture, and reliability
+  - Work with product owners and internal customers to translate product vision and demand into platform capabilities
+  use_cases:
+  - Secure, scalable, and trustworthy foundation for storing, processing, and distributing critical enterprise data
   skills:
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Deep expertise in modern data platforms, preferably Snowflake and its ecosystem
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: responsibility
-      evidence: Extensive experience running production data platforms and cloud infrastructure at enterprise scale
-      alternative_group: null
-  seniority:
-    level: principal
-    evidence: Principal Engineer - Data Platforms (m/f/d)
-  experience:
-  - min_years: 12
-    max_years: null
-    scope: specific_skill
-    subject: platform engineering
-    requirement: required
-    evidence: 12+ years in platform engineering, ideally on enterprise data platforms
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages: []
+    data:
+    - Data Modeling
+    - Data Governance
+    - Data Lineage
+    databases:
+    - Snowflake
+    cloud: []
+    ops:
+    - Observability
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Data Governance
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: principal
+  years_experience:
+    min: 12
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10188615'
   url: https://builtin.com/job/dws-principal-engineer-data-platforms-m-f-d/10188615
   scraped_date: '2026-12-05'
-  raw_file: 10188615_DWS_Group_DWS_Principal_Engineer_Data_Platforms_m_f_d.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - Berlin, Berlin, DEU
   date_posted: '2026-08-09'
   valid_through: '2026-09-08T00:04:37+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - Berlin, Berlin, DEU
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 92b8ca9f9b8c71074e315eaef878a81330949b764314a3774363930ca809b31c
-  extracted_at: '2026-12-05T12:29:14Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:39:50Z'

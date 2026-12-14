@@ -1,127 +1,87 @@
 company:
   name: Prove
-  focus: phone-centric identity verification and fraud prevention platform
+  stage: pre-IPO
+  focus: Phone-centric identity tokenization and passive cryptographic authentication solutions
 position:
   title: Lead Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - You will spearhead the development and maintenance of high-throughput data pipelines that power our core inference systems, taking raw intelligence and refining
-  - '- Architect, build, and maintain resilient data pipelines that power real-time and batch inference, moving data from raw intelligence to verifiable scientific'
-  - '- Partner closely with data science, informatics, and product engineering teams to serve high-integrity data extracts that directly power revenue-generating'
-  - '- Optimize distributed data processing pipelines for high availability, computational efficiency, and cost governance.'
+  de_type:
+    type: data_engineering
+    reasoning: The role architects, builds and maintains the pipelines and DAGs powering Prove's real-time and batch inference products, with direct responsibility for data delivery to revenue-generating systems.
   family: data_delivery
-  support_activity: null
-  primary_output: high-throughput data pipelines powering real-time and batch inference products
-  consumer: data science, informatics, product engineering and revenue-generating products
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Architect, build, and maintain resilient data pipelines that power real-time and batch inference, moving data from raw intelligence to verifiable scientific'
-  - tag: streaming
-    evidence: '- Architect, build, and maintain resilient data pipelines that power real-time and batch inference, moving data from raw intelligence to verifiable scientific'
-  - tag: modeling_and_metrics
-    evidence: '- Proactively implement and advocate for robust data governance frameworks, metadata management, and semantic data ontologies.'
-  - tag: governance_and_security
-    evidence: '- Proactively implement and advocate for robust data governance frameworks, metadata management, and semantic data ontologies.'
-  - tag: quality_and_reliability
-    evidence: '- Optimize distributed data processing pipelines for high availability, computational efficiency, and cost governance.'
-  - tag: ai_ml_data
-    evidence: You will spearhead the development and maintenance of high-throughput data pipelines that power our core inference systems, taking raw intelligence and refining
-  duties:
-  - action: build
-    object: real-time and batch inference pipelines
-    evidence: '- Architect, build, and maintain resilient data pipelines that power real-time and batch inference, moving data from raw intelligence to verifiable scientific'
-  - action: translate
-    object: domain logic into DAGs and workflows
-    evidence: '- Translate complex, multidisciplinary domain logic into efficient, maintainable, and modular directed acyclic graphs (DAGs) and execution workflows.'
-  - action: implement
-    object: data governance and metadata frameworks
-    evidence: '- Proactively implement and advocate for robust data governance frameworks, metadata management, and semantic data ontologies.'
-  - action: serve
-    object: high-integrity data extracts for products
-    evidence: '- Partner closely with data science, informatics, and product engineering teams to serve high-integrity data extracts that directly power revenue-generating'
-  - action: evaluate
-    object: new data engineering tools and frameworks
-    evidence: '- Continuously evaluate, benchmark, and adopt cutting-edge data engineering tools, frameworks, and storage paradigms.'
-  - action: optimize
-    object: distributed pipelines for availability and cost
-    evidence: '- Optimize distributed data processing pipelines for high availability, computational efficiency, and cost governance.'
-  - action: champion
-    object: code reviews, testing and CI/CD
-    evidence: '- Champion engineering excellence across the team through code reviews, architectural discussions, automated testing, and CI/CD practices.'
+  - modeling_and_metrics
+  - governance_and_security
+  - quality_and_reliability
+  - ai_ml_data
+  responsibilities:
+  - Architect, build, and maintain resilient data pipelines that power real-time and batch inference, moving data from raw intelligence to verifiable scientific statements
+  - Translate complex, multidisciplinary domain logic into efficient, maintainable, and modular directed acyclic graphs (DAGs) and execution workflows
+  - Proactively implement and advocate for robust data governance frameworks, metadata management, and semantic data ontologies
+  - Partner closely with data science, informatics, and product engineering teams to serve high-integrity data extracts that directly power revenue-generating products
+  - Continuously evaluate, benchmark, and adopt cutting-edge data engineering tools, frameworks, and storage paradigms
+  - Optimize distributed data processing pipelines for high availability, computational efficiency, and cost governance
+  - Champion engineering excellence across the team through code reviews, architectural discussions, automated testing, and CI/CD practices
+  use_cases:
+  - Real-time and batch inference systems securing transactions and preventing fraud for enterprise customers
+  - Identity resolution analytical products built on identity data
   skills:
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data orchestration (e.g., Airflow, Dagster, Prefect) and large-scale distributed frameworks.'
-      alternative_group: alt1
-  - name: Dagster
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data orchestration (e.g., Airflow, Dagster, Prefect) and large-scale distributed frameworks.'
-      alternative_group: alt1
-  - name: Prefect
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data orchestration (e.g., Airflow, Dagster, Prefect) and large-scale distributed frameworks.'
-      alternative_group: alt1
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Deep, first-principles understanding of data systems, distributed compute engines, data modeling, and modern pipeline architecture.'
-      alternative_group: null
-  - name: Bash
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: '- Fluent and terminal-native in Linux/Unix environments, command-line utilities, and shell scripting.'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: '- Champion engineering excellence across the team through code reviews, architectural discussions, automated testing, and CI/CD practices.'
-      alternative_group: null
-  seniority:
-    level: lead
-    evidence: Lead Data Engineer
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 7+ years of professional experience in data engineering or developing complex, data-driven software products.'
-  education:
-    degree: master
-    requirement: preferred
-    experience_accepted_instead: null
-    evidence: '- Advanced degree (Master’s or Ph.D.) in Computer Science, Mathematics, Statistics, Physics, or a related quantitative field.'
-  management: individual_contributor
-  customer_facing: unknown
+    languages: []
+    data:
+    - Data Modeling
+    - Airflow
+    - Dagster
+    - Prefect
+    - Distributed Data Processing
+    - Graph Data Structures
+    databases: []
+    cloud: []
+    ops:
+    - CI/CD
+    - Automated Testing
+    - Linux/Unix environments
+    - Command-line Utilities
+    - Shell Scripting
+    analytics: []
+    ml_ai: []
+    domains:
+    - Identity Resolution
+    - Fraud Prevention
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Data Modeling
+    - Distributed Data Processing
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: lead
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12306429'
   url: https://builtin.com/job/lead-data-engineer/12306429
   scraped_date: '2026-12-05'
-  raw_file: 12306429_Prove_Lead_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-18'
   valid_through: '2026-12-18T04:09:11+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 3cada08e491a688c431fdf428982f587b82586565ef4089e33ff48a39363d959
-  extracted_at: '2026-12-05T13:15:12Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:10:08Z'

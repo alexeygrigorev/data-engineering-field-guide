@@ -1,106 +1,89 @@
 company:
   name: Anthropic
-  focus: AI safety research building reliable, steerable AI systems
+  stage: null
+  focus: Creating reliable, interpretable, and steerable AI systems
 position:
   title: Staff+ Research Engineer, RL Data Platform
-  role_type: data_engineering
-  role_evidence:
-  - build the backend services and data pipelines behind them
-  - Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
-  - Design the data model for a kind of feedback we haven't collected before, and ship the pipeline that gets it into the training mix.
-  family: data_delivery
-  support_activity: null
-  primary_output: Pipelines and interfaces turning human feedback into RL training data
-  consumer: RL researchers and training systems
+  de_type:
+    type: data_engineering
+    reasoning: The engineer builds and owns the pipelines, backend services, and data models that turn raw human feedback into training-ready data for RL runs. This is direct responsibility for delivering production data outputs, making it data engineering.
+  family: shared_data_platform
   tags:
-  - tag: ingestion_and_integration
-    evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
-  - tag: quality_and_reliability
-    evidence: Own the reliability, latency, and usability of systems that run continuously against live model endpoints.
-  - tag: ai_ml_data
-    evidence: the pipelines that turn raw feedback into training signal
-  - tag: self_service_platform
-    evidence: Build a campaign launcher that lets a researcher stand up a new data collection effort (task, rubric, population, quality checks) without writing code.
-  - tag: ai_assisted_coding
-    evidence: Effective use of AI tools in your own day-to-day work.
-  duties:
-  - action: build
-    object: annotator feedback interfaces
-    evidence: Design, build, and operate the feedback and data collection interfaces used by human annotators, domain experts, and internal researchers.
-  - action: maintain
-    object: backend services and feedback pipelines
-    evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
-  - action: own
-    object: reliability of live systems
-    evidence: Own the reliability, latency, and usability of systems that run continuously against live model endpoints.
-  - action: partner
-    object: RL researchers on data needs
-    evidence: Partner with RL researchers to translate loosely specified data needs into well-scoped collection campaigns and the tooling to run them.
-  - action: build
-    object: data quality dashboards and monitoring
-    evidence: Build dashboards, monitoring, and inspection tools so researchers can see data quality and throughput without asking an engineer.
-  - action: design
-    object: feedback data models and training-ready pipelines
-    evidence: Design the data model for a kind of feedback we haven't collected before, and ship the pipeline that gets it into the training mix.
-  - action: instrument
-    object: annotator behaviour for quality detection
-    evidence: Instrument annotator behaviour to detect low-effort or adversarial work and surface it to the quality team automatically.
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - quality_and_reliability
+  - self_service_platform
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Design, build, and operate the feedback and data collection interfaces used by human annotators, domain experts, and internal researchers
+  - Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training
+  - Own the reliability, latency, and usability of systems that run continuously against live model endpoints
+  - Partner with RL researchers to translate loosely specified data needs into well-scoped collection campaigns and the tooling to run them
+  - Build dashboards, monitoring, and inspection tools so researchers can see data quality and throughput without asking an engineer
+  - Identify and remove the bottlenecks between wanting data and having it in the training mix
+  - Scope own projects, make architectural calls, and see them through to production
+  - Build an interface that lets a domain expert review a long agentic transcript, flag the step where things went wrong, and write a corrected continuation, landing in a training-ready format
+  - Rework the sampling path between feedback interfaces and model endpoints to cut time-to-first-sample for annotators
+  - Build a campaign launcher that lets a researcher stand up a new data collection effort without writing code
+  - Instrument annotator behaviour to detect low-effort or adversarial work and surface it to the quality team automatically
+  - Design the data model for new kinds of feedback and ship the pipeline that gets it into the training mix
+  use_cases:
+  - Producing the human data Claude learns from, including human feedback, expert demonstrations, and graded transcripts for RL training
   skills:
-  - name: TypeScript
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
-      alternative_group: null
-  - name: React
-    group: other
-    mentions:
-    - context: required
-      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: production experience in TypeScript/React on the frontend and Python on the backend.
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Build and maintain the backend services, APIs, and pipelines that route model samples to humans and return structured feedback to training.
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: Staff+ Research Engineer, RL Data Platform
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor’s degree or an equivalent combination of education, training, and/or experience
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - TypeScript
+    - Python
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI tools
+    - LLMs
+    - RLHF
+    domains: []
+    other:
+    - React
+  skills_required:
+    languages:
+    - TypeScript
+    - Python
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI tools
+    domains: []
+    other:
+    - React
+  seniority: staff
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10890262'
   url: https://builtin.com/job/staff-research-engineer-rl-data-platform/10890262
   scraped_date: '2026-12-05'
-  raw_file: 10890262_Anthropic_Staff_Research_Engineer_RL_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A6-data-platform-role
+  locations:
+  - New York, New York, USA
+  - San Francisco, California, USA
   date_posted: '2026-08-27'
   valid_through: '2026-09-26T20:58:15+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
-  - San Francisco, California, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 57f205030988d52719c5552db468fe1f3d664fbe8ae8380f38b31782b70a6704
-  extracted_at: '2026-12-05T12:40:54Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:45:30Z'

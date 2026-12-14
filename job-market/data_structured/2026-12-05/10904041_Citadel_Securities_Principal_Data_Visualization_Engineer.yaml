@@ -1,117 +1,80 @@
 company:
   name: Citadel Securities
-  focus: securities trading and market making
+  stage: null
+  focus: client-facing analytics and data visualization for a financial markets firm
 position:
   title: Principal Data Visualization Engineer
-  role_type: other
-  role_evidence:
-  - Design and build the core visualization platform for client-facing analytics and experiences across the firm.
-  - Develop reusable visualization frameworks, design systems, and tooling that enable teams to rapidly develop high-quality data products.
-  family: null
-  support_activity: null
-  primary_output: client-facing data visualization applications and reusable visualization frameworks
-  consumer: external clients and internal product and engineering teams
+  de_type:
+    type: data_engineering
+    reasoning: The role builds a core visualization platform and reusable frameworks/tooling that enable teams to develop high-quality data products, making the engineer accountable for delivering a reusable data engineering capability. It also delivers client-facing analytics applications, but the platform/framework mandate is primary.
+  family: shared_data_platform
   tags:
-  - tag: self_service_platform
-    evidence: Develop reusable visualization frameworks, design systems, and tooling that enable teams to rapidly develop high-quality data products.
-  duties:
-  - action: build
-    object: core client-facing visualization platform
-    evidence: Design and build the core visualization platform for client-facing analytics and experiences across the firm.
-  - action: develop
-    object: reusable visualization frameworks and design systems
-    evidence: Develop reusable visualization frameworks, design systems, and tooling that enable teams to rapidly develop high-quality data products.
-  - action: partner
-    object: with business, product, engineering and design teams
-    evidence: Partner closely with Sales, Business Leaders, Engineering, Product Management, and Design to translate complex business problems into clear technical solutions.
-  - action: evaluate
-    object: emerging visualization technologies
-    evidence: Evaluate emerging technologies to continually improve the visualization platform.
-  - action: drive
-    object: innovation in exploring market and client data
-    evidence: Drive innovation in how market, trading, and client data are explored, understood, and communicated.
-  - action: provide
-    object: technical leadership, reviews and mentoring
-    evidence: Provide technical leadership through hands-on development, design reviews, and mentoring.
+  - self_service_platform
+  - ai_ml_data
+  responsibilities:
+  - Design and build the core visualization platform for client-facing analytics and experiences across the firm
+  - Develop reusable visualization frameworks, design systems, and tooling that enable teams to rapidly develop high-quality data products
+  - Partner closely with Sales, Business Leaders, Engineering, Product Management, and Design to translate complex business problems into clear technical solutions
+  - Evaluate emerging technologies to continually improve the visualization platform
+  - Drive innovation in how market, trading, and client data are explored, understood, and communicated
+  - Provide technical leadership through hands-on development, design reviews, and mentoring
+  use_cases:
+  - Client-facing analytics and experiences for Citadel Securities' client-facing products
+  - Exploring and communicating market, trading, and client data
   skills:
-  - name: D3.js
-    group: analytics_and_bi
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: Observable
-    group: analytics_and_bi
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: WebGL
-    group: other
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: Three.js
-    group: other
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: Vega
-    group: analytics_and_bi
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: React
-    group: other
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: TypeScript
-    group: languages_and_querying
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: mentioned
-      evidence: Expertise in modern visualization technologies (e.g., D3.js, Observable, WebGL, Three.js, Vega, React, TypeScript, Python).
-      alternative_group: null
-  seniority:
-    level: principal
-    evidence: The Principal Engineer will partner closely with product and engineering teams
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: Bachelor's degree or above in Computer Science, Design, Human-Computer Interaction, Cognitive Science, Engineering, or related discipline.
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - WebGL
+    - TypeScript
+    - Python
+    data:
+    - D3.js
+    - Observable
+    - Three.js
+    - Vega
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Human-Computer Interaction
+    other:
+    - React
+    - Visual Design
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Visual Design
+  seniority: principal
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10904041'
   url: https://builtin.com/job/principal-data-visualization-engineer/10904041
   scraped_date: '2026-12-05'
-  raw_file: 10904041_Citadel_Securities_Principal_Data_Visualization_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-08-28'
   valid_through: '2026-09-27T04:02:31+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: af31df7ff912fcc7f85d88dfd806c1af0cc0b2bf8e56e4eb4520ce75597fa9f9
-  extracted_at: '2026-12-05T12:43:39Z'
-  attempts: 2
+  extracted_at: '2026-12-14T10:45:30Z'

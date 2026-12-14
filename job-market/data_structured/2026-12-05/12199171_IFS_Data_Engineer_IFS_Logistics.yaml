@@ -1,251 +1,121 @@
 company:
   name: IFS
-  focus: Enterprise software with AI-driven logistics solutions
+  stage: null
+  focus: AI-driven enterprise software solutions
 position:
   title: Data Engineer - IFS Logistics
-  role_type: data_engineering
-  role_evidence:
-  - We're hiring a Data Engineer to help build and run that platform. This is a hands-on, individual-contributor role — you'll own delivery of pipelines and
-  - '- Pipelines and ingestion — build and maintain ETL/ELT pipelines that turn carrier, shipment, invoice and ERP data into the canonical Data Connect model; work'
-  - '- Owns and reliably operates a defined slice of the pipeline estate, within its SLAs'
+  de_type:
+    type: data_engineering
+    reasoning: The role is hands-on, owning delivery of ETL/ELT pipelines and platform features end-to-end that turn carrier, shipment, invoice and ERP data into the canonical Data Connect model. That is direct responsibility for building production data, so it is data engineering, with data_delivery as the primary family since it serves the Data Connect logistics data layer used by other IFS teams.
   family: data_delivery
-  support_activity: null
-  primary_output: ETL/ELT pipelines and the canonical logistics data model for the Data Connect platform
-  consumer: Transport Planning & Optimization, Shipper TMS, analysts, Data Scientists, Customer Success
   tags:
-  - tag: ingestion_and_integration
-    evidence: on document data extraction (OCR/parsing for airway bills, POs, commercial invoices); extend carrier and ERP integrations and help onboard new data sources;
-  - tag: warehousing_and_lakehouse
-    evidence: '- Warehouse/lakehouse: BigQuery.'
-  - tag: modeling_and_metrics
-    evidence: down in a couple of hours, not days; contribute to dimensional models (star/snowflake schemas) to a design set by a senior/lead; follow the team's standards for
-  - tag: streaming
-    evidence: '- Familiar with streaming/event tooling (Pub/Sub, Kafka, Datastream or similar) — you don''t need to have designed one from scratch'
-  - tag: quality_and_reliability
-    evidence: implement data contract checks, validation and reconciliation so downstream teams can trust what they consume
-  - tag: ai_ml_data
-    evidence: Data Connect is the trusted, unified logistics data layer that everything else at IFS.ai Logistics depends on — carrier, shipment, invoice and ERP data from
-  - tag: ai_assisted_coding
-    evidence: '- Comfortable using LLMs and AI coding tools for rapid debugging and prototyping'
-  duties:
-  - action: build and maintain
-    object: ETL/ELT pipelines into the canonical Data Connect model
-    evidence: '- Pipelines and ingestion — build and maintain ETL/ELT pipelines that turn carrier, shipment, invoice and ERP data into the canonical Data Connect model; work'
-  - action: develop
-    object: document data extraction (OCR/parsing)
-    evidence: on document data extraction (OCR/parsing for airway bills, POs, commercial invoices); extend carrier and ERP integrations and help onboard new data sources;
-  - action: extend
-    object: carrier and ERP integrations, onboard new sources
-    evidence: on document data extraction (OCR/parsing for airway bills, POs, commercial invoices); extend carrier and ERP integrations and help onboard new data sources;
-  - action: implement
-    object: data contract checks, validation and reconciliation
-    evidence: implement data contract checks, validation and reconciliation so downstream teams can trust what they consume
-  - action: operate
-    object: owned pipelines within performance and quality SLAs
-    evidence: '- Platform and data quality — keep the pipelines you own within their performance and quality SLAs; when something breaks in your area, you can typically run it'
-  - action: contribute to
-    object: dimensional models (star/snowflake schemas)
-    evidence: down in a couple of hours, not days; contribute to dimensional models (star/snowflake schemas) to a design set by a senior/lead; follow the team's standards for
-  - action: follow
-    object: team standards for testing, version control and observability
-    evidence: testing, version control and observability
-  - action: document
-    object: what you build for self-serve analysts
-    evidence: across Product, Data Science and Customer Success can self-serve rather than asking you
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Build and maintain ETL/ELT pipelines that turn carrier, shipment, invoice and ERP data into the canonical Data Connect model
+  - Work on document data extraction (OCR/parsing for airway bills, POs, commercial invoices)
+  - Extend carrier and ERP integrations and help onboard new data sources
+  - Implement data contract checks, validation and reconciliation so downstream teams can trust what they consume
+  - Keep the pipelines you own within their performance and quality SLAs
+  - Run down debugging and data-quality issues in your area quickly
+  - Contribute to dimensional models (star/snowflake schemas) to a design set by a senior/lead
+  - Follow the team's standards for testing, version control and observability
+  - Work closely with the Lead Data Engineer, Data Scientists and Software Engineers on pipeline design
+  - Document what you build so analysts across Product, Data Science and Customer Success can self-serve
+  - Own and reliably operate a defined slice of the pipeline estate within its SLAs
+  - Ship pipeline and data features on the roadmap without needing close supervision
+  use_cases:
+  - Data Connect, the trusted, unified logistics data layer that everything at IFS.ai Logistics depends on, built on by Transport Planning & Optimization and Shipper TMS
+  - Enable analysts across Product, Data Science and Customer Success to self-serve
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong in SQL, comfortable with dimensional data modelling (Kimball star schema, normal forms)'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong in Python, including unit testing, functional testing and data quality checks'
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong in SQL, comfortable with dimensional data modelling (Kimball star schema, normal forms)'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Experience with a cloud data platform (BigQuery, Snowflake or similar) and an ELT tool such as dbt'
-      alternative_group: alt1
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Experience with a cloud data platform (BigQuery, Snowflake or similar) and an ELT tool such as dbt'
-      alternative_group: alt1
-    - context: team_stack
-      evidence: '- Warehouse/lakehouse: BigQuery.'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Experience with a cloud data platform (BigQuery, Snowflake or similar) and an ELT tool such as dbt'
-      alternative_group: alt1
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Experience with a cloud data platform (BigQuery, Snowflake or similar) and an ELT tool such as dbt'
-      alternative_group: null
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience with BI tools (Superset, Looker, Power BI)'
-      alternative_group: alt2
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience with BI tools (Superset, Looker, Power BI)'
-      alternative_group: alt2
-  - name: Superset
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience with BI tools (Superset, Looker, Power BI)'
-      alternative_group: alt2
-    - context: team_stack
-      evidence: '- Visualisation: Cube Cloud, Superset.'
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Experience building APIs and comfortable reading Django or FastAPI source code'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Familiar with streaming/event tooling (Pub/Sub, Kafka, Datastream or similar) — you don''t need to have designed one from scratch'
-      alternative_group: alt3
-  - name: Pub/Sub
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Familiar with streaming/event tooling (Pub/Sub, Kafka, Datastream or similar) — you don''t need to have designed one from scratch'
-      alternative_group: alt3
-    - context: team_stack
-      evidence: '- Streaming/integration: Pub/Sub, Datastream.'
-      alternative_group: null
-  - name: Git
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Uses version control properly (GitHub/GitLab) and writes tests for pipeline logic'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Strong in Python, including unit testing, functional testing and data quality checks'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: testing, version control and observability
-      alternative_group: null
-  - name: CI/CD
-    group: cloud_and_infrastructure
-    mentions:
-    - context: team_stack
-      evidence: '- Infra: GCP, Kubernetes, Terraform, CI/CD, K8s.'
-      alternative_group: null
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: team_stack
-      evidence: '- Infra: GCP, Kubernetes, Terraform, CI/CD, K8s.'
-      alternative_group: null
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Exposure to infrastructure-as-code (Terraform) or Kubernetes'
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Exposure to infrastructure-as-code (Terraform) or Kubernetes'
-      alternative_group: null
-  - name: Tesseract
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with OCR/document-parsing tools (Tesseract, Textract) or supply chain documents (POs, invoices, airway bills)'
-      alternative_group: alt4
-  - name: Textract
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with OCR/document-parsing tools (Tesseract, Textract) or supply chain documents (POs, invoices, airway bills)'
-      alternative_group: alt4
-  - name: Datastream
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Familiar with streaming/event tooling (Pub/Sub, Kafka, Datastream or similar) — you don''t need to have designed one from scratch'
-      alternative_group: alt3
-    - context: team_stack
-      evidence: '- Streaming/integration: Pub/Sub, Datastream.'
-      alternative_group: null
-  - name: Cube Cloud
-    group: analytics_and_bi
-    mentions:
-    - context: team_stack
-      evidence: '- Visualisation: Cube Cloud, Superset.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 2
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- ~2 years'' production experience as a Data Engineer or in a closely adjacent backend/data role'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - Dimensional Modeling
+    - Data Quality
+    - dbt
+    - Pub/Sub
+    - Kafka
+    - Datastream
+    - ETL
+    - ELT
+    databases:
+    - BigQuery
+    - Snowflake
+    cloud:
+    - GCP
+    ops:
+    - Git
+    - Unit Testing
+    - Kubernetes
+    - Terraform
+    - CI/CD
+    analytics:
+    - Superset
+    - Looker
+    - Power BI
+    - Cube Cloud
+    ml_ai:
+    - LLMs
+    - Machine Learning
+    - NLP
+    domains:
+    - Logistics
+    - Supply Chain
+    - B2B SaaS
+    other:
+    - Django
+    - FastAPI
+    - Tesseract
+    - Textract
+  skills_required:
+    languages:
+    - SQL
+    - Python
+    data:
+    - Dimensional Modeling
+    - Data Quality
+    - dbt
+    - ETL
+    - ELT
+    databases: []
+    cloud: []
+    ops:
+    - Git
+    - Unit Testing
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: 2
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12199171'
   url: https://builtin.com/job/data-engineer-ifs-logistics/12199171
   scraped_date: '2026-12-05'
-  raw_file: 12199171_IFS_Data_Engineer_IFS_Logistics.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - Staines-upon-Thames, England, GBR
   date_posted: '2026-11-12'
   valid_through: '2026-12-12T12:01:57+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - Staines-upon-Thames, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 28b1f7ea98c98e7415496bef870d5e250d8faa80e6bfe43aeeb445710d96de6f
-  extracted_at: '2026-12-05T13:08:47Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:07:22Z'

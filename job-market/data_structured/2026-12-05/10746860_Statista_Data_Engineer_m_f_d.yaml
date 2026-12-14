@@ -1,135 +1,90 @@
 company:
   name: Statista
-  focus: business data and statistics platform
+  stage: null
+  focus: world's leading business data platform providing reliable data and analytics products
 position:
   title: Data Engineer (m/f/d)
-  role_type: data_engineering
-  role_evidence:
-  - Work closely with analysts, stakeholders, and engineers to design, build, and improve modeled data workflows.
-  - Build and maintain backend services, data pipelines, AI agents, and workflow orchestration systems.
-  - We build the tools and platforms behind some of Statista’s core data workflows
+  de_type:
+    type: data_engineering
+    reasoning: The role builds and maintains modeled data workflows, backend services, data pipelines and a centralized platform for survey and modeled market data production. The engineer owns technical solutions from idea to production, so primary responsibility for delivering data capabilities is clear.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Centralized platform and tools for building modeled market and survey data
-  consumer: analysts and researchers across markets
   tags:
-  - tag: ingestion_and_integration
-    evidence: Build and maintain backend services, data pipelines, AI agents, and workflow orchestration systems.
-  - tag: modeling_and_metrics
-    evidence: Work closely with analysts, stakeholders, and engineers to design, build, and improve modeled data workflows.
-  - tag: self_service_platform
-    evidence: Standardize and consolidate fragmented workflows and standalone tools into a centralized platform.
-  - tag: quality_and_reliability
-    evidence: Contribute to platform architecture, operational reliability, and the continuous automation and optimization of analytical workflows.
-  - tag: ai_ml_data
-    evidence: creating tools and data infrastructure that support our global survey workflows
-  duties:
-  - action: build
-    object: modeled data workflows
-    evidence: Work closely with analysts, stakeholders, and engineers to design, build, and improve modeled data workflows.
-  - action: maintain
-    object: backend services, pipelines and AI agents
-    evidence: Build and maintain backend services, data pipelines, AI agents, and workflow orchestration systems.
-  - action: consolidate
-    object: fragmented workflows into a platform
-    evidence: Standardize and consolidate fragmented workflows and standalone tools into a centralized platform.
-  - action: support
-    object: production internal tools
-    evidence: Support, maintain, and continuously improve production-grade internal tools and workflows.
-  - action: contribute
-    object: platform architecture and reliability
-    evidence: Contribute to platform architecture, operational reliability, and the continuous automation and optimization of analytical workflows.
-  - action: translate
-    object: analyst requirements into solutions
-    evidence: Collaborate with cross-functional teams to translate evolving business and analyst/researcher requirements into practical technical solutions.
+  - self_service_platform
+  - modeling_and_metrics
+  - ai_ml_data
+  - ai_assisted_coding
+  - operational_data_serving
+  responsibilities:
+  - Work closely with analysts, stakeholders, and engineers to design, build, and improve modeled data workflows
+  - Build and maintain backend services, data pipelines, AI agents, and workflow orchestration systems
+  - Standardize and consolidate fragmented workflows and standalone tools into a centralized platform
+  - Support, maintain, and continuously improve production-grade internal tools and workflows
+  - Contribute to platform architecture, operational reliability, and the continuous automation and optimization of analytical workflows
+  - Collaborate with cross-functional teams to translate evolving business and analyst/researcher requirements into practical technical solutions
+  - Take ownership of technical solutions from idea to production
+  use_cases:
+  - Shared platform for building and updating modeled market data used by analysts across markets and industries
+  - Tools and data infrastructure supporting global survey workflows
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong Python skills with experience in backend systems, data pipelines, workflow automation, or internal tooling
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Solid understanding of SQL, databases, and data modeling concepts
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Solid understanding of SQL, databases, and data modeling concepts
-      alternative_group: null
-  - name: Git
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience with Git and writing clean, maintainable, and well-structured code
-      alternative_group: null
-  - name: Docker
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Understanding of containerization and cloud environments, such as Docker or AWS, is a plus
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Understanding of containerization and cloud environments, such as Docker or AWS, is a plus
-      alternative_group: alt1
-  - name: AI APIs
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Hands-on experience developing AI-powered applications using LLMs, AI agents, and modern AI APIs.
-      alternative_group: null
-  - name: AI agents
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Hands-on experience developing AI-powered applications using LLMs, AI agents, and modern AI APIs.
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Support, maintain, and continuously improve production-grade internal tools and workflows.
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - Data Modeling
+    - Workflow Orchestration
+    databases: []
+    cloud:
+    - AWS
+    ops:
+    - Git
+    - Docker
+    analytics: []
+    ml_ai:
+    - LLMs
+    - AI agents
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - Data Modeling
+    - Workflow Orchestration
+    databases: []
+    cloud: []
+    ops:
+    - Git
+    analytics: []
+    ml_ai:
+    - LLMs
+    - AI agents
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10746860'
   url: https://builtin.com/job/data-engineer-m-f-d/10746860
   scraped_date: '2026-12-05'
-  raw_file: 10746860_Statista_Data_Engineer_m_f_d.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - Hamburg, Hamburg, DEU
+  - Berlin, Berlin, DEU
   date_posted: '2026-08-19'
   valid_through: '2026-09-18T08:49:57+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - Hamburg, Hamburg, DEU
-  - Berlin, Berlin, DEU
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 2fba4e1ecebe6e1b0d63e5ace9de459d6c6167ce2d402b1212218a9536a603ad
-  extracted_at: '2026-12-05T12:38:06Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:44:19Z'

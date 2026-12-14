@@ -1,174 +1,99 @@
 company:
   name: Braze
-  focus: Customer engagement platform for brands
+  stage: null
+  focus: customer engagement platform empowering brands to deliver personalized experiences
 position:
   title: Senior Analytics Engineer I
-  role_type: data_engineering
-  role_evidence:
-  - 'Most of your time will go to designing and building dbt models in Snowflake. The rest goes to the work around the models: pinning down definitions, writing'
-  - '- Design and build dbt models in Snowflake for sales pipeline, marketing lifecycle, partnerships, professional services, and customer success. Every significant'
-  - ambiguous ask to a tested, documented data product with little supervision.
+  de_type:
+    type: data_engineering
+    reasoning: The role's primary work is designing and building dbt models in Snowflake that deliver certified, decision-ready data products for business teams, owning metric definitions end to end. This is direct accountability for production data deliverables, so it is data engineering rather than support.
   family: data_delivery
-  support_activity: null
-  primary_output: Certified dbt data models and metric definitions for business teams
-  consumer: Sales, Marketing, Customer Experience, Partnerships and their operations teams
   tags:
-  - tag: modeling_and_metrics
-    evidence: '- Own metric definitions end to end. Get the teams involved to agree on one canonical definition, document it, and state plainly what each model measures and'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Design and build dbt models in Snowflake for sales pipeline, marketing lifecycle, partnerships, professional services, and customer success. Every significant'
-  - tag: quality_and_reliability
-    evidence: '- dbt and SQL in Snowflake: expert SQL and modular, DRY dbt development, including dimensional modeling, snapshots and incremental models, tests beyond'
-  - tag: ai_ml_data
-    evidence: '- You''ve built semantic models or certified metric definitions used by AI or conversational analytics (for example Snowflake Cortex Analyst or the dbt Semantic'
-  - tag: ai_assisted_coding
-    evidence: '- AI that makes your team better: you''ve shipped reusable workflows, skills, or tools that teammates adopted and that measurably improved how the team works.'
-  duties:
-  - action: design and build
-    object: dbt models in Snowflake
-    evidence: '- Design and build dbt models in Snowflake for sales pipeline, marketing lifecycle, partnerships, professional services, and customer success. Every significant'
-  - action: model
-    object: historical data with snapshots and SCD attributes
-    evidence: '- Model history so operators can see what was true at any point in time, using quarter-end snapshots, slowly changing attributes, and event time series'
-  - action: own
-    object: canonical metric definitions
-    evidence: '- Own metric definitions end to end. Get the teams involved to agree on one canonical definition, document it, and state plainly what each model measures and'
-  - action: trace and fix
-    object: issues in models owned by sister teams
-    evidence: '- Fix problems wherever they live. When the issue sits in a model another team owns, trace the lineage, write the requirements, and get the fix made with that'
-  - action: set
-    object: development, testing and code review standards
-    evidence: '- Shape how the team builds. Help set and evolve our development, testing, and code review standards. Review pull requests, mentor teammates, and consolidate'
-  - action: review
-    object: pull requests and mentor teammates
-    evidence: '- Shape how the team builds. Help set and evolve our development, testing, and code review standards. Review pull requests, mentor teammates, and consolidate'
-  - action: translate
-    object: loose stakeholder questions into precise data asks
-    evidence: '- Cut through ambiguity in both directions. Help stakeholders turn loose questions into precise asks. Help our data teams align on what a request means, which'
-  - action: make
-    object: light Looker changes for model changes
-    evidence: build starts with a written design that gets reviewed. You'll also make light Looker changes when a model change requires them
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - ai_ml_data
+  - governance_and_security
+  responsibilities:
+  - Design and build dbt models in Snowflake for sales pipeline, marketing lifecycle, partnerships, professional services, and customer success
+  - Start every significant build with a written design that gets reviewed
+  - Make light Looker changes when a model change requires them
+  - Model history so operators can see what was true at any point in time, using quarter-end snapshots, slowly changing attributes, and event time series
+  - Own metric definitions end to end, getting teams to agree on one canonical definition, documenting it, and stating what each model measures and where it stops
+  - Fix problems wherever they live; when an issue sits in a model another team owns, trace the lineage, write the requirements, and get the fix made with that team
+  - Help set and evolve the team's development, testing, and code review standards
+  - Review pull requests, mentor teammates, and consolidate models that past projects left redundant
+  - Help stakeholders turn loose questions into precise asks
+  - Help data teams align on what a request means, which model it belongs in, and who should build it
+  - Scope, sequence, and communicate own projects, including status and trade-offs
+  use_cases:
+  - Certified, decision-ready data products and business definitions for Sales, Marketing, Customer Experience, and Partnerships operations teams
+  - Certified metrics delivered through semantic models and AI agents in Snowflake
   skills:
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: 'Most of your time will go to designing and building dbt models in Snowflake. The rest goes to the work around the models: pinning down definitions, writing'
-      alternative_group: null
-    - context: required
-      evidence: '- dbt and SQL in Snowflake: expert SQL and modular, DRY dbt development, including dimensional modeling, snapshots and incremental models, tests beyond'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- dbt and SQL in Snowflake: expert SQL and modular, DRY dbt development, including dimensional modeling, snapshots and incremental models, tests beyond'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: 'Most of your time will go to designing and building dbt models in Snowflake. The rest goes to the work around the models: pinning down definitions, writing'
-      alternative_group: null
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: responsibility
-      evidence: build starts with a written design that gets reviewed. You'll also make light Looker changes when a model change requires them
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: '- You have working Python for ad-hoc analysis, diagnosing data quality issues, and analytical edge cases that go beyond SQL'
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- dbt and SQL in Snowflake: expert SQL and modular, DRY dbt development, including dimensional modeling, snapshots and incremental models, tests beyond'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- You have working Python for ad-hoc analysis, diagnosing data quality issues, and analytical edge cases that go beyond SQL'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- You''ve worked with data observability or data catalog tools'
-      alternative_group: null
-  - name: Snowflake Cortex Analyst
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- You''ve built semantic models or certified metric definitions used by AI or conversational analytics (for example Snowflake Cortex Analyst or the dbt Semantic'
-      alternative_group: alt1
-  - name: dbt Semantic Layer
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- You''ve built semantic models or certified metric definitions used by AI or conversational analytics (for example Snowflake Cortex Analyst or the dbt Semantic'
-      alternative_group: alt1
-  - name: AI
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: '- AI that makes your team better: you''ve shipped reusable workflows, skills, or tools that teammates adopted and that measurably improved how the team works.'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Fix problems wherever they live. When the issue sits in a model another team owns, trace the lineage, write the requirements, and get the fix made with that'
-      alternative_group: null
-  - name: Git
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Shape how the team builds. Help set and evolve our development, testing, and code review standards. Review pull requests, mentor teammates, and consolidate'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: We're looking for a Senior Analytics Engineer who has worked closely with operations teams at a B2B SaaS company. You should be able to take a project from an
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- Experience: typically 6+ years in data roles, with deep hands-on analytics engineering or data modeling work and direct partnership with operations teams at a'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - Dimensional Modeling
+    - Data Modeling
+    - Snowflake Cortex Analyst
+    - dbt Semantic Layer
+    - Data Quality
+    - Data Lineage
+    databases:
+    - Snowflake
+    cloud: []
+    ops: []
+    analytics:
+    - Looker
+    ml_ai: []
+    domains:
+    - GTM operations
+    - CRM opportunities and accounts
+    - Customer Success Platforms
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Dimensional Modeling
+    - Data Modeling
+    databases:
+    - Snowflake
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - GTM operations
+    - CRM opportunities and accounts
+    - Customer Success Platforms
+    other: []
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12422222'
   url: https://builtin.com/job/senior-analytics-engineer-i/12422222
   scraped_date: '2026-12-05'
-  raw_file: 12422222_Braze_Senior_Analytics_Engineer_I.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-23'
   valid_through: '2026-12-23T22:10:44+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: ac77c71bbebe15f2f8adc3c212b51e20cf47533c8185733c6aa361066a8278e4
-  extracted_at: '2026-12-05T13:16:06Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:13:40Z'

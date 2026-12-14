@@ -1,262 +1,138 @@
 company:
   name: Life360
-  focus: Family safety app with location sharing and tracking devices
+  stage: null
+  focus: Family location sharing app, Tile tracking devices, and Pet GPS tracker services
 position:
   title: Senior Data Engineer, Ads Data (AI Native)
-  role_type: data_engineering
-  role_evidence:
-  - and in production, and the demand for new datasets, metrics, and self-serve access is growing. As a Senior Ads Data Engineer, you will own that platform on
-  - '- Enhance, extend, and operate our existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion,'
-  - '- Build and maintain dbt models and tests for curated Silver/Gold datasets, and own the semantic layer and core business metrics so every team works from a'
+  de_type:
+    type: data_engineering
+    reasoning: The role owns and extends production batch and streaming pipelines, dbt models, Delta Lake tables, and the semantic layer for ads data, with direct accountability for datasets, metrics, and platform performance on Databricks.
   family: data_delivery
-  support_activity: null
-  primary_output: Ads datasets, pipelines, and semantic metrics on Databricks
-  consumer: Analysts, ad strategists, sales team
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Integrate and reconcile data from ad platforms, CRM, partner feeds, and internal systems, including migrations off legacy tools and reports.'
-  - tag: modeling_and_metrics
-    evidence: '- Build and maintain dbt models and tests for curated Silver/Gold datasets, and own the semantic layer and core business metrics so every team works from a'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Enhance, extend, and operate our existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion,'
-  - tag: streaming
-    evidence: '- Enhance, extend, and operate our existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion,'
-  - tag: quality_and_reliability
-    evidence: '- Implement data quality tests, monitoring, lineage, SLAs, and alerting, and define data contracts with upstream producers, leading root-cause analysis when'
-  - tag: governance_and_security
-    evidence: '- Apply data governance, privacy, and access controls (PII, GDPR, CCPA, SOX) across the platform.'
-  - tag: ai_ml_data
-    evidence: '- Enhance our LLM development support capabilities by creating tools, skills, and agents that give our LLMs more context and help us debug, build, and maintain'
-  - tag: ai_assisted_coding
-    evidence: '- Experience using AI/LLM coding assistants (for example, GitHub Copilot, Cursor, or Claude Code), with a disciplined approach to reviewing, testing, and owning'
-  duties:
-  - action: enhance and operate
-    object: batch and streaming pipelines and Delta Lake tables
-    evidence: '- Enhance, extend, and operate our existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion,'
-  - action: build and maintain
-    object: dbt models and Silver/Gold datasets
-    evidence: '- Build and maintain dbt models and tests for curated Silver/Gold datasets, and own the semantic layer and core business metrics so every team works from a'
-  - action: own
-    object: semantic layer and core business metrics
-    evidence: '- Build and maintain dbt models and tests for curated Silver/Gold datasets, and own the semantic layer and core business metrics so every team works from a'
-  - action: manage
-    object: infrastructure as code with Terraform
-    evidence: '- Manage Databricks and AWS infrastructure as code with Terraform.'
-  - action: integrate and reconcile
-    object: ad platform, CRM, and partner feed data
-    evidence: '- Integrate and reconcile data from ad platforms, CRM, partner feeds, and internal systems, including migrations off legacy tools and reports.'
-  - action: implement
-    object: data quality tests, monitoring, lineage, and SLAs
-    evidence: '- Implement data quality tests, monitoring, lineage, SLAs, and alerting, and define data contracts with upstream producers, leading root-cause analysis when'
-  - action: tune
-    object: Spark and Databricks workloads for cost
-    evidence: '- Tune Spark and Databricks workloads for performance and cost (query plans, partitioning, shuffle and skew, cluster sizing), and make cost-aware design'
-  - action: apply
-    object: data governance, privacy, and access controls
-    evidence: '- Apply data governance, privacy, and access controls (PII, GDPR, CCPA, SOX) across the platform.'
-  - action: build
-    object: tools and agents supporting LLM development
-    evidence: '- Enhance our LLM development support capabilities by creating tools, skills, and agents that give our LLMs more context and help us debug, build, and maintain'
+  - warehousing_and_lakehouse
+  - modeling_and_metrics
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  - migration
+  - ai_ml_data
+  - ai_assisted_coding
+  - self_service_platform
+  responsibilities:
+  - Enhance, extend, and operate existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion, orchestration, storage, and serving
+  - Partner with business analysts, ad strategists, and the sales team to turn their questions into durable data and insights products, such as campaign performance, audience, and revenue reporting
+  - Build and maintain dbt models and tests for curated Silver/Gold datasets
+  - Own the semantic layer and core business metrics so every team works from a single, trusted definition of performance
+  - Manage Databricks and AWS infrastructure as code with Terraform
+  - Integrate and reconcile data from ad platforms, CRM, partner feeds, and internal systems, including migrations off legacy tools and reports
+  - Implement data quality tests, monitoring, lineage, SLAs, and alerting, and define data contracts with upstream producers
+  - Lead root-cause analysis when data breaks
+  - Tune Spark and Databricks workloads for performance and cost (query plans, partitioning, shuffle and skew, cluster sizing) and make cost-aware design decisions
+  - Establish engineering best practices (version control, CI/CD, code review, testing, documentation)
+  - Mentor engineers and help shape the team's technical roadmap
+  - Apply data governance, privacy, and access controls (PII, GDPR, CCPA, SOX) across the platform
+  - Enhance LLM development support capabilities by creating tools, skills, and agents that give LLMs more context and help debug, build, and maintain systems faster
+  use_cases:
+  - Campaign performance, audience, and revenue reporting for analysts, ad strategists, and the sales team
+  - Self-serve access so stakeholders can answer their own questions without waiting on the data team
+  - LLM development support capabilities for debugging, building, and maintaining systems
   skills:
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Deep, hands-on expertise with Apache Spark (PySpark and/or Scala), including partitioning and shuffle behavior, joins, skew handling, caching, and diagnosing'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Tune Spark and Databricks workloads for performance and cost (query plans, partitioning, shuffle and skew, cluster sizing), and make cost-aware design'
-      alternative_group: null
-  - name: Scala
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL and Python (or Scala) skills for pipeline development, automation, and query optimization.'
-      alternative_group: alt1
-  - name: PySpark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Deep, hands-on expertise with Apache Spark (PySpark and/or Scala), including partitioning and shuffle behavior, joins, skew handling, caching, and diagnosing'
-      alternative_group: alt3
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of the Databricks platform, including Delta Lake, Unity Catalog, Jobs/Workflows, Databricks Asset Bundles, Structured Streaming, and SQL'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Enhance, extend, and operate our existing batch and streaming pipelines and Delta Lake tables on Databricks, evolving the platform across ingestion,'
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of the Databricks platform, including Delta Lake, Unity Catalog, Jobs/Workflows, Databricks Asset Bundles, Structured Streaming, and SQL'
-      alternative_group: null
-  - name: Unity Catalog
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Deep knowledge of the Databricks platform, including Delta Lake, Unity Catalog, Jobs/Workflows, Databricks Asset Bundles, Structured Streaming, and SQL'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL and Python (or Scala) skills for pipeline development, automation, and query optimization.'
-      alternative_group: alt3
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL and Python (or Scala) skills for pipeline development, automation, and query optimization.'
-      alternative_group: alt3
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Hands-on production experience with dbt, including model design, testing, documentation, and incremental strategies, running on Databricks in CI/CD-driven'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Build and maintain dbt models and tests for curated Silver/Gold datasets, and own the semantic layer and core business metrics so every team works from a'
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with Terraform for managing cloud and data platform infrastructure as code, and with AWS (S3, IAM, and networking fundamentals as they'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Manage Databricks and AWS infrastructure as code with Terraform.'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with Terraform for managing cloud and data platform infrastructure as code, and with AWS (S3, IAM, and networking fundamentals as they'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Manage Databricks and AWS infrastructure as code with Terraform.'
-      alternative_group: null
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with Terraform for managing cloud and data platform infrastructure as code, and with AWS (S3, IAM, and networking fundamentals as they'
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Strong experience with orchestration frameworks (Airflow, Databricks Workflows, or similar), Git, and CI/CD, and with building reliable, observable pipelines.'
-      alternative_group: alt3
-  - name: Databricks Workflows
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Strong experience with orchestration frameworks (Airflow, Databricks Workflows, or similar), Git, and CI/CD, and with building reliable, observable pipelines.'
-      alternative_group: alt1
-  - name: Git
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Strong experience with orchestration frameworks (Airflow, Databricks Workflows, or similar), Git, and CI/CD, and with building reliable, observable pipelines.'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Strong experience with orchestration frameworks (Airflow, Databricks Workflows, or similar), Git, and CI/CD, and with building reliable, observable pipelines.'
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Solid understanding of data modeling (dimensional modeling, star schemas, medallion architecture) and experience building semantic layers or metric'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: '- Implement data quality tests, monitoring, lineage, SLAs, and alerting, and define data contracts with upstream producers, leading root-cause analysis when'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Implement data quality tests, monitoring, lineage, SLAs, and alerting, and define data contracts with upstream producers, leading root-cause analysis when'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Apply data governance, privacy, and access controls (PII, GDPR, CCPA, SOX) across the platform.'
-      alternative_group: null
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with data governance and compliance requirements (GDPR, CCPA, SOX) and with BI tools (Domo, Tableau, Looker, or similar).'
-      alternative_group: alt4
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with data governance and compliance requirements (GDPR, CCPA, SOX) and with BI tools (Domo, Tableau, Looker, or similar).'
-      alternative_group: alt2
-  - name: Domo
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with data governance and compliance requirements (GDPR, CCPA, SOX) and with BI tools (Domo, Tableau, Looker, or similar).'
-      alternative_group: alt5
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Integrate and reconcile data from ad platforms, CRM, partner feeds, and internal systems, including migrations off legacy tools and reports.'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer, Ads Data (AI Native)
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience in data engineering building production data platforms at enterprise scale, with demonstrated ownership of data products and'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Bachelor’s degree or equivalent experience in Computer Science, Engineering, or a related field.'
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    - Scala
+    data:
+    - PySpark
+    - Spark
+    - Delta Lake
+    - dbt
+    - Airflow
+    - Data Modeling
+    - Dimensional Modeling
+    - Data Quality
+    - Data Lineage
+    - Data Governance
+    - Unity Catalog
+    - Structured Streaming
+    databases:
+    - Databricks
+    cloud:
+    - AWS
+    - S3
+    ops:
+    - Terraform
+    - Git
+    - CI/CD
+    analytics:
+    - Domo
+    - Tableau
+    - Looker
+    ml_ai:
+    - LLMs
+    - GitHub Copilot
+    - Cursor
+    - Claude
+    domains:
+    - Advertising, Ad Tech, or Media Data
+    - GDPR
+    - CCPA
+    - SOX
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Spark
+    - Delta Lake
+    - dbt
+    - Data Modeling
+    - Dimensional Modeling
+    - Data Quality
+    - Data Lineage
+    - Data Governance
+    - Unity Catalog
+    - Structured Streaming
+    databases:
+    - Databricks
+    cloud:
+    - AWS
+    - S3
+    ops:
+    - Terraform
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai:
+    - LLMs
+    domains:
+    - GDPR
+    - CCPA
+    - SOX
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12155566'
   url: https://builtin.com/job/senior-data-engineer-ads-data-ai-native/12155566
   scraped_date: '2026-12-05'
-  raw_file: 12155566_Life360_Senior_Data_Engineer_Ads_Data_AI_Native.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - CAN
+  - USA
   date_posted: '2026-11-10'
   valid_through: '2026-12-10T04:07:19+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - CAN
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: ecb70ac2ee85af8cc3eea869fa07eca5de6e270715678eab5eccd2d8bafc9954
-  extracted_at: '2026-12-05T13:11:05Z'
-  attempts: 3
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt2, alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:06:48Z'

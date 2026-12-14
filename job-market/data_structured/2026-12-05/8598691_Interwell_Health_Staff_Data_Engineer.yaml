@@ -1,243 +1,117 @@
 company:
   name: Interwell Health
-  focus: Kidney care management company partnering with physicians to improve patient outcomes
+  stage: null
+  focus: Kidney care management company partnering with physicians to reimagine healthcare
 position:
   title: Staff Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Design and implement batch and streaming data pipelines for healthcare data sources
-  - Produce clean, analytics‑ready datasets and data models for BI, analytics, and machine learning workloads
-  - Design and evolve a scalable, secure, cloud‑native lakehouse platform leveraging Databricks, Microsoft Fabric (OneLake, Lakehouse, Data Factory), and dbt.
-  family: mixed
-  support_activity: null
-  primary_output: Governed lakehouse platform and analytics-ready healthcare data pipelines and models
-  consumer: BI, analytics, ML teams, clinicians, and business stakeholders
+  de_type:
+    type: data_engineering
+    reasoning: The role designs and implements batch and streaming pipelines, builds analytics-ready datasets and data models, and architects the lakehouse platform, making the engineer directly responsible for building production data capability.
+  family: shared_data_platform
   tags:
-  - tag: ingestion_and_integration
-    evidence: Design and implement batch and streaming data pipelines for healthcare data sources (EHR, claims, HL7/FHIR, APIs, flat files, databases)
-  - tag: modeling_and_metrics
-    evidence: Define modeling patterns, governance frameworks, and engineering best practices across the data lifecycle.
-  - tag: warehousing_and_lakehouse
-    evidence: Advanced data platform architecture and Lakehouse design expertise.
-  - tag: streaming
-    evidence: Design and implement batch and streaming data pipelines
-  - tag: quality_and_reliability
-    evidence: Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains.
-  - tag: governance_and_security
-    evidence: Implement HIPAA‑aligned access patterns and secure handling of PHI.
-  - tag: ai_ml_data
-    evidence: Produce clean, analytics‑ready datasets and data models for BI, analytics, and machine learning workloads.
-  - tag: self_service_platform
-    evidence: Drive roadmap planning, platform evolution, and long-term data strategy.
-  duties:
-  - action: design
-    object: cloud-native lakehouse platform
-    evidence: Design and evolve a scalable, secure, cloud‑native lakehouse platform leveraging Databricks, Microsoft Fabric (OneLake, Lakehouse, Data Factory), and dbt.
-  - action: build
-    object: batch and streaming healthcare data pipelines
-    evidence: Design and implement batch and streaming data pipelines for healthcare data sources (EHR, claims, HL7/FHIR, APIs, flat files, databases)
-  - action: develop
-    object: quality, lineage, and observability frameworks
-    evidence: Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains.
-  - action: produce
-    object: analytics-ready datasets and data models
-    evidence: Produce clean, analytics‑ready datasets and data models for BI, analytics, and machine learning workloads.
-  - action: implement
-    object: HIPAA-aligned access controls for PHI
-    evidence: Implement HIPAA‑aligned access patterns and secure handling of PHI.
-  - action: architect
-    object: Databricks workloads and Delta Lake assets
-    evidence: Architect Databricks workloads (clusters, jobs, Unity Catalog, Delta Lake) for reliability, performance, and cost efficiency.
-  - action: mentor
-    object: senior and mid-level engineers
-    evidence: Mentor senior and mid-level engineers; elevate team capability through technical coaching and standards.
-  - action: drive
-    object: platform roadmap and long-term data strategy
-    evidence: Drive roadmap planning, platform evolution, and long-term data strategy.
-  - action: lead
-    object: design reviews and architecture standards
-    evidence: Lead design reviews and guide teams in adopting scalable architectural patterns.
-  - action: integrate
-    object: Databricks and Fabric with Azure services
-    evidence: Integrate Databricks and Microsoft Fabric with Azure services and enterprise systems.
+  - warehousing_and_lakehouse
+  - modeling_and_metrics
+  - streaming
+  - governance_and_security
+  - ingestion_and_integration
+  - ai_ml_data
+  - operational_data_serving
+  responsibilities:
+  - Design and evolve a scalable, secure, cloud-native lakehouse platform leveraging Databricks, Microsoft Fabric (OneLake, Lakehouse, Data Factory), and dbt
+  - Define modeling patterns, governance frameworks, and engineering best practices across the data lifecycle
+  - Lead design reviews and guide teams in adopting scalable architectural patterns
+  - Drive long-term platform strategy and evaluate emerging technologies
+  - Design and implement batch and streaming data pipelines for healthcare data sources (EHR, claims, HL7/FHIR, APIs, flat files, databases)
+  - Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains
+  - Produce clean, analytics-ready datasets and data models for BI, analytics, and machine learning workloads
+  - Implement HIPAA-aligned access patterns and secure handling of PHI
+  - Architect Databricks workloads (clusters, jobs, Unity Catalog, Delta Lake) for reliability, performance, and cost efficiency
+  - Integrate Databricks and Microsoft Fabric with Azure services and enterprise systems
+  - Partner with product managers, data scientists, analysts, clinicians, and business stakeholders to translate healthcare data needs into scalable solutions
+  - Lead cross functional initiatives that modernize and unify the organization's data ecosystem
+  - Mentor senior and mid-level engineers; elevate team capability through technical coaching and standards
+  - Drive roadmap planning, platform evolution, and long-term data strategy
+  - Champion engineering excellence, reliability practices, documentation quality, and governance
+  use_cases:
+  - High quality data products that power clinical, operational, financial, and analytical outcomes
   skills:
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep hands-on proficiency with Databricks, Spark, Delta Lake, dbt, and Python.
-      alternative_group: null
-    - context: team_stack
-      evidence: 'Our Tech Stack: Databricks, Delta Lake, Unity Catalog, Microsoft Fabric (OneLake, Lakehouse, Data Factory), Azure, dbt, Python, PySpark, Spark SQL.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Deep hands-on proficiency with Databricks, Spark, Delta Lake, dbt, and Python.
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Deep hands-on proficiency with Databricks, Spark, Delta Lake, dbt, and Python.
-      alternative_group: null
-  - name: Microsoft Fabric
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep experience with Databricks, Python, dbt, and Microsoft Fabric, along with strong fluency in healthcare data and compliance standards, is essential.
-      alternative_group: null
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Deep hands-on proficiency with Databricks, Spark, Delta Lake, dbt, and Python.
-      alternative_group: null
-  - name: PySpark
-    group: processing_and_streaming
-    mentions:
-    - context: team_stack
-      evidence: 'Our Tech Stack: Databricks, Delta Lake, Unity Catalog, Microsoft Fabric (OneLake, Lakehouse, Data Factory), Azure, dbt, Python, PySpark, Spark SQL.'
-      alternative_group: null
-  - name: Spark SQL
-    group: languages_and_querying
-    mentions:
-    - context: team_stack
-      evidence: 'Our Tech Stack: Databricks, Delta Lake, Unity Catalog, Microsoft Fabric (OneLake, Lakehouse, Data Factory), Azure, dbt, Python, PySpark, Spark SQL.'
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Deep hands-on proficiency with Databricks, Spark, Delta Lake, dbt, and Python.
-      alternative_group: null
-  - name: Unity Catalog
-    group: governance_and_security
-    mentions:
-    - context: team_stack
-      evidence: 'Our Tech Stack: Databricks, Delta Lake, Unity Catalog, Microsoft Fabric (OneLake, Lakehouse, Data Factory), Azure, dbt, Python, PySpark, Spark SQL.'
-      alternative_group: null
-  - name: OneLake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Hands on experience with Data Engineering, Data Factory, Lakehouse, OneLake.
-      alternative_group: null
-  - name: Data Factory
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Hands on experience with Data Engineering, Data Factory, Lakehouse, OneLake.
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Proven ability to design and operate largescale cloud data platforms (Azure preferred).
-      alternative_group: null
-  - name: HL7/FHIR
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: healthcare data sources (EHR, claims, HL7/FHIR, APIs, flat files, databases)
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: healthcare data sources (EHR, claims, HL7/FHIR, APIs, flat files, databases)
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience with platform reliability, CI/CD for data pipelines, and infrastructure as code.
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Define modeling patterns, governance frameworks, and engineering best practices across the data lifecycle.
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Develop modular ingestion, quality, lineage, metadata, and observability frameworks that scale across domains.
-      alternative_group: null
-  - name: Infrastructure as Code
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience with platform reliability, CI/CD for data pipelines, and infrastructure as code.
-      alternative_group: null
-  - name: Epic
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Experienced in implementing and supporting Epic integrations, leveraging Cogito Cloud and Caboodle data models
-      alternative_group: null
-  - name: Lakehouse Design
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Advanced data platform architecture and Lakehouse design expertise.
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: 2+ years operating in a senior or staff level engineering role.
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: 7+ years of experience in data engineering.
-  - min_years: 2
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: 2+ years operating in a senior or staff level engineering role.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: Bachelor's degree in Computer Science, Engineering, or a related field.
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - Spark SQL
+    data:
+    - Spark
+    - Delta Lake
+    - dbt
+    - PySpark
+    - Data Factory
+    - Lakehouse
+    - Unity Catalog
+    databases:
+    - Databricks
+    - Microsoft Fabric
+    - OneLake
+    cloud:
+    - Azure
+    ops:
+    - CI/CD
+    - Infrastructure as Code
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains:
+    - HIPAA
+    - PHI
+    - HL7/FHIR
+    - Epic
+    - Cogito Cloud
+    - Caboodle
+    - Clarity
+    other: []
+  skills_required:
+    languages:
+    - Python
+    data:
+    - Spark
+    - Delta Lake
+    - dbt
+    - Data Factory
+    - Lakehouse
+    databases:
+    - Databricks
+    - OneLake
+    cloud: []
+    ops:
+    - CI/CD
+    - Infrastructure as Code
+    analytics: []
+    ml_ai: []
+    domains:
+    - HIPAA
+    - PHI
+    other: []
+  seniority: staff
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '8598691'
   url: https://builtin.com/job/staff-data-engineer/8598691
   scraped_date: '2026-12-05'
-  raw_file: 8598691_Interwell_Health_Staff_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-09-11'
   valid_through: '2026-10-11T22:48:20+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 37987ccde666d0d10521107fa8b68b984c07863a5828117e1b5a608d49de526b
-  extracted_at: '2026-12-05T12:19:30Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:34:47Z'

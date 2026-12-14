@@ -1,89 +1,89 @@
 company:
   name: Qube Research & Technologies
-  focus: global quantitative and systematic investment manager
+  stage: null
+  focus: Global quantitative and systematic investment manager
 position:
   title: 2027 - Internship, Data Engineering
-  role_type: unclear
-  role_evidence: []
-  family: null
-  support_activity: null
-  primary_output: null
-  consumer: null
+  de_type:
+    type: data_engineering
+    reasoning: The intern joins data teams building production-ready datasets, data stores, APIs and ingestion infrastructure for research and trading, which is direct data engineering ownership under supervision.
+  family: data_delivery
   tags:
-  - tag: ai_ml_data
-    evidence: Source and evaluate new datasets based on priorities from our trading desks
-  - tag: quality_and_reliability
-    evidence: monitor data processes and build production-ready datasets
-  - tag: ingestion_and_integration
-    evidence: Build and maintain the infrastructure used to ingest, process and serve data
-  duties:
-  - action: source and evaluate
-    object: new datasets
-    evidence: Source and evaluate new datasets based on priorities from our trading desks.
-  - action: design
-    object: data stores and APIs
-    evidence: You’ll design and implement data stores and APIs, monitor data processes and build production-ready datasets
-  - action: maintain
-    object: data ingestion and processing infrastructure
-    evidence: Build and maintain the infrastructure used to ingest, process and serve data across our research environment.
-  - action: work on
-    object: real-time and batch workflows
-    evidence: You’ll work on real-time and batch workflows, with a focus on reliability, latency and efficiently handling growing volumes of complex data.
+  - ingestion_and_integration
+  - streaming
+  - operational_data_serving
+  - warehousing_and_lakehouse
+  responsibilities:
+  - Source and evaluate new datasets based on priorities from trading desks
+  - Manage data sourcing projects from acquisition through to design
+  - Work with Data Engineers to bring useful datasets into production at scale
+  - Work with large datasets across QRT's research and trading platforms
+  - Design and implement data stores and APIs
+  - Monitor data processes
+  - Build production-ready datasets that researchers and traders can use effectively
+  - Build and maintain the infrastructure used to ingest, process and serve data across the research environment
+  - Work on real-time and batch workflows with a focus on reliability, latency and handling growing volumes of complex data
+  use_cases:
+  - Data behind quantitative research and trading
+  - Datasets that researchers and traders use effectively
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Programming – Experience with Python and an interest in using software to solve data or infrastructure problems.
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Knowledge of SQL or NoSQL databases.
-      alternative_group: alt1
-  - name: NoSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Knowledge of SQL or NoSQL databases.
-      alternative_group: alt1
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: You’ll design and implement data stores and APIs
-      alternative_group: null
-  seniority:
-    level: intern
-    evidence: 2027 - Internship, Data Engineering
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: Penultimate or final year students completing a Bachelor's, Master's.
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data: []
+    databases:
+    - NoSQL
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Financial Markets
+    - Algorithmic Trading
+    other:
+    - Algorithms
+    - Data Structures
+    - Parallel Programming
+    - Object-oriented Programming
+    - Front-end Development
+  skills_required:
+    languages:
+    - Python
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Algorithms
+    - Data Structures
+    - Parallel Programming
+    - Object-oriented Programming
+  seniority: intern
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11070035'
   url: https://builtin.com/job/2027-internship-data-engineering/11070035
   scraped_date: '2026-12-05'
-  raw_file: 11070035_Qube_Research_Technologies_2027_Internship_Data_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - London, England, GBR
   date_posted: '2026-09-09'
   valid_through: '2026-10-09T09:23:27+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: INTERN
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: fc536d1dee6f80bfa525484b4f702554476b63f4ba6e0dac383252aaf1d043c4
-  extracted_at: '2026-12-05T12:46:56Z'
-  attempts: 3
+  extracted_at: '2026-12-14T10:47:25Z'

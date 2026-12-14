@@ -1,177 +1,94 @@
 company:
   name: Care Access
-  focus: community-based clinical research and health services
+  stage: null
+  focus: Clinical research and health services delivered directly to communities
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - The Senior Data Engineer is responsible for designing, developing, implementing, and maintaining scalable data pipelines and enterprise data solutions that
-  - support the organization's operational, analytical, and reporting needs. This position oversees the ingestion, transformation, integration, and delivery of
-  - '- Design and implement scalable, reliable, and efficient data pipelines to support clinical, operational, and business needs.'
-  - '- Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions.'
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, develops, and maintains scalable data pipelines and enterprise data solutions, owning ingestion, transformation, integration, and delivery of data assets. This is primary responsibility for production data delivery, not support or operations.
   family: data_delivery
-  support_activity: null
-  primary_output: scalable data pipelines and enterprise data solutions
-  consumer: analysts, data scientists, business stakeholders
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Build automated systems for data ingestion, transformation, and orchestration leveraging cloud-native and open-source tools.'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Optimize data storage and processing in data lakes and cloud data warehouses (Azure, Databricks).'
-  - tag: streaming
-    evidence: '- Develop and monitor batch and streaming data processes to ensure data accuracy, consistency, and timeliness.'
-  - tag: modeling_and_metrics
-    evidence: '- Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions.'
-  - tag: governance_and_security
-    evidence: '- Maintain documentation and lineage tracking across datasets and pipelines to support transparency and governance.'
-  - tag: quality_and_reliability
-    evidence: '- Develop and monitor batch and streaming data processes to ensure data accuracy, consistency, and timeliness.'
-  duties:
-  - action: design and implement
-    object: scalable data pipelines
-    evidence: '- Design and implement scalable, reliable, and efficient data pipelines to support clinical, operational, and business needs.'
-  - action: develop
-    object: architecture standards and reusable frameworks
-    evidence: '- Develop and maintain architecture standards, reusable frameworks, and best practices across data engineering workflows.'
-  - action: build
-    object: automated ingestion and orchestration systems
-    evidence: '- Build automated systems for data ingestion, transformation, and orchestration leveraging cloud-native and open-source tools.'
-  - action: optimize
-    object: data lakes and cloud warehouses
-    evidence: '- Optimize data storage and processing in data lakes and cloud data warehouses (Azure, Databricks).'
-  - action: develop and monitor
-    object: batch and streaming processes
-    evidence: '- Develop and monitor batch and streaming data processes to ensure data accuracy, consistency, and timeliness.'
-  - action: maintain
-    object: documentation and lineage tracking
-    evidence: '- Maintain documentation and lineage tracking across datasets and pipelines to support transparency and governance.'
-  - action: integrate
-    object: APIs and third-party systems
-    evidence: '- Integrate APIs, structured/unstructured data sources, and third-party systems into centralized data platforms.'
-  - action: mentor
-    object: junior team members
-    evidence: '- Provide technical mentorship to junior team members and collaborate with contractors and third-party vendors to extend engineering capacity.'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  responsibilities:
+  - Design and implement scalable, reliable, and efficient data pipelines to support clinical, operational, and business needs
+  - Develop and maintain architecture standards, reusable frameworks, and best practices across data engineering workflows
+  - Build automated systems for data ingestion, transformation, and orchestration leveraging cloud-native and open-source tools
+  - Optimize data storage and processing in data lakes and cloud data warehouses (Azure, Databricks)
+  - Develop and monitor batch and streaming data processes to ensure data accuracy, consistency, and timeliness
+  - Maintain documentation and lineage tracking across datasets and pipelines to support transparency and governance
+  - Work cross-functionally with analysts, data scientists, software engineers, and business stakeholders to understand data requirements and deliver fit-for-purpose data solutions
+  - Review and refine work completed by other team members, ensuring quality and performance standards are met
+  - Provide technical mentorship to junior team members and collaborate with contractors and third-party vendors to extend engineering capacity
+  - Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions
+  - Integrate APIs, structured/unstructured data sources, and third-party systems into centralized data platforms
+  - Evaluate and implement new technologies to enhance the scalability, observability, and automation of data operations
+  - Proactively suggest improvements to infrastructure, processes, and automation to improve system efficiency, reduce costs, and enhance performance
+  use_cases:
+  - Clinical, operational, and business data needs enabling informed business decision-making
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: responsibility
-      evidence: '- Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions.'
-      alternative_group: null
-    - context: required
-      evidence: '- Strong expertise in Databricks, SQL, dbt, Python, and cloud data ecosystems such as Azure.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong expertise in Databricks, SQL, dbt, Python, and cloud data ecosystems such as Azure.'
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: '- Optimize data storage and processing in data lakes and cloud data warehouses (Azure, Databricks).'
-      alternative_group: null
-    - context: required
-      evidence: '- Strong expertise in Databricks, SQL, dbt, Python, and cloud data ecosystems such as Azure.'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: responsibility
-      evidence: '- Optimize data storage and processing in data lakes and cloud data warehouses (Azure, Databricks).'
-      alternative_group: null
-    - context: required
-      evidence: '- Strong expertise in Databricks, SQL, dbt, Python, and cloud data ecosystems such as Azure.'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: '- Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions.'
-      alternative_group: null
-    - context: required
-      evidence: '- Strong expertise in Databricks, SQL, dbt, Python, and cloud data ecosystems such as Azure.'
-      alternative_group: null
-  - name: Azure Data Factory
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Use Databricks, DBT, Azure Data Factory, and SQL to architect and deploy robust data engineering solutions.'
-      alternative_group: null
-    - context: preferred
-      evidence: '- Familiarity with CI/CD pipelines, orchestration tools (e.g., Airflow, Azure Data Factory), and modern software engineering practices.'
-      alternative_group: alt2
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with CI/CD pipelines, orchestration tools (e.g., Airflow, Azure Data Factory), and modern software engineering practices.'
-      alternative_group: alt1
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with CI/CD pipelines, orchestration tools (e.g., Airflow, Azure Data Factory), and modern software engineering practices.'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: support the organization's operational, analytical, and reporting needs. This position oversees the ingestion, transformation, integration, and delivery of
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Integrate APIs, structured/unstructured data sources, and third-party systems into centralized data platforms.'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Maintain documentation and lineage tracking across datasets and pipelines to support transparency and governance.'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience in data engineering with a proven track record of building cloud-based, production-grade data pipelines.'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: '- Bachelor’s or master’s degree in computer science, Information Systems, Engineering, or a related field.'
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - Azure Data Factory
+    - Airflow
+    - Data Lineage
+    - Data Quality
+    databases:
+    - Databricks
+    cloud:
+    - Azure
+    ops:
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    databases:
+    - Databricks
+    cloud:
+    - Azure
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11986396'
   url: https://builtin.com/job/senior-data-engineer/11986396
   scraped_date: '2026-12-05'
-  raw_file: 11986396_Care_Access_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-10-30'
   valid_through: '2026-11-29T14:47:04+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b5ff5c0e0f5a35512c8c3a1f31f4aedb4f11eada2f1a2338da23f53dac81b7db
-  extracted_at: '2026-12-05T13:03:42Z'
-  attempts: 1
-  normalization_notes:
-  - duplicate skill entry 'Azure Data Factory' merged
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:02:50Z'

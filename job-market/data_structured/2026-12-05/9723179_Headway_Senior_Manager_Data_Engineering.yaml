@@ -1,129 +1,83 @@
 company:
   name: Headway
-  focus: Mental healthcare software platform automating insurance and practice operations
+  stage: Series D
+  focus: Building a new mental healthcare system accessible via insurance
 position:
   title: Senior Manager, Data Engineering
-  role_type: data_engineering
-  role_evidence:
-  - Own the architecture and reliability of Headway's data platform — including our data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems.
-  - Lead and grow a high-performing team of Data Engineers, fostering a culture of technical excellence, ownership, and craftsmanship.
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the architecture and reliability of the data platform including the warehouse, ingestion pipelines, dbt transformation layer, and orchestration; as a manager accountable for a team that builds this, it counts as data engineering. It also manages the Data Engineers themselves, making it a management role.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Reliable, scalable data platform powering analytics, ML, and operations
-  consumer: Data Science, Analytics, Product, Engineering, and executive stakeholders
   tags:
-  - tag: warehousing_and_lakehouse
-    evidence: Own the architecture and reliability of Headway's data platform — including our data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems.
-  - tag: ingestion_and_integration
-    evidence: including our data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems
-  - tag: quality_and_reliability
-    evidence: 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring.'
-  - tag: self_service_platform
-    evidence: Identify and prioritize platform projects that enable better self-service and standardization across teams and pods
-  - tag: ai_ml_data
-    evidence: Partner cross-functionally to design and build the data infrastructure that powers analytics, experimentation, ML models, and operational tooling at scale.
-  - tag: modeling_and_metrics
-    evidence: 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring.'
-  duties:
-  - action: lead and grow
-    object: data engineering team
-    evidence: Lead and grow a high-performing team of Data Engineers, fostering a culture of technical excellence, ownership, and craftsmanship.
-  - action: own
-    object: data platform architecture and reliability
-    evidence: Own the architecture and reliability of Headway's data platform — including our data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems.
-  - action: develop
-    object: quarterly roadmaps with cross-functional partners
-    evidence: Develop quarterly roadmaps with cross-functional partners on Data Science, Operations and Engineering, align Data Engineering resources, and oversee execution of timely, high-quality work.
-  - action: prioritize
-    object: self-service platform projects
-    evidence: Identify and prioritize platform projects that enable better self-service and standardization across teams and pods, reducing bottlenecks
-  - action: define
-    object: engineering standards
-    evidence: 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring.'
-  - action: build
-    object: data infrastructure for analytics and ML
-    evidence: Partner cross-functionally to design and build the data infrastructure that powers analytics, experimentation, ML models, and operational tooling at scale.
-  - action: apply
-    object: AI in data engineering workflows
-    evidence: Lead the team in finding practical ways to leverage AI in data engineering workflows, with a clear view of what’s feasible today and what isn’t yet.
-  - action: translate
-    object: data decisions for executives
-    evidence: Translate complex data decisions into clear, actionable recommendations for executive stakeholders.
+  - self_service_platform
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - governance_and_security
+  - ai_assisted_coding
+  - modeling_and_metrics
+  responsibilities:
+  - Lead and grow a high-performing team of Data Engineers, fostering a culture of technical excellence, ownership, and craftsmanship
+  - Develop quarterly roadmaps with cross-functional partners on Data Science, Operations and Engineering, align Data Engineering resources, and oversee execution of timely, high-quality work
+  - Own the architecture and reliability of Headway's data platform, including the data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems
+  - Identify and prioritize platform projects that enable better self-service and standardization across teams and pods, reducing bottlenecks and empowering stakeholders to get the data they need on their own
+  - 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring'
+  - Partner cross-functionally to design and build the data infrastructure that powers analytics, experimentation, ML models, and operational tooling at scale
+  - Lead the team in finding practical ways to leverage AI in data engineering workflows, with a clear view of what's feasible today and what isn't yet
+  - Stay close to the work by engaging directly with strategic technical challenges, surfacing gaps in platform capabilities before they become bottlenecks
+  - Translate complex data decisions into clear, actionable recommendations for executive stakeholders
+  use_cases:
+  - Reliable, scalable data systems powering analytics, machine learning, and operational decision-making across the company
+  - Data infrastructure powering analytics, experimentation, ML models, and operational tooling at scale
   skills:
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: including our data warehouse, ingestion pipelines, transformation layer (dbt), and orchestration systems
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring.'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: 'Define and champion engineering standards: data modeling conventions, pipeline observability, SLA frameworks, and data quality monitoring.'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: pipeline observability, SLA frameworks, and data quality monitoring
-      alternative_group: null
-  - name: AI-assisted coding
-    group: ai_and_ml
-    mentions:
-    - context: responsibility
-      evidence: Lead the team in finding practical ways to leverage AI in data engineering workflows, with a clear view of what’s feasible today and what isn’t yet.
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: Senior Manager, Data Engineering
-  experience:
-  - min_years: 8
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: You have 8+ years of experience in data engineering or related roles
-  - min_years: 3
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: You have 3+ years of experience managing and developing teams
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: internal
+    languages: []
+    data:
+    - dbt
+    - Data Modeling
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 8
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '9723179'
   url: https://builtin.com/job/senior-manager-data-engineering/9723179
   scraped_date: '2026-12-05'
-  raw_file: 9723179_Headway_Senior_Manager_Data_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - Seattle, Washington, USA
+  - New York, New York, USA
+  - San Francisco, California, USA
   date_posted: '2026-08-02'
   valid_through: '2026-09-01T00:18:47+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - Seattle, Washington, USA
-  - New York, New York, USA
-  - San Francisco, California, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 34a3d59f49ab014dade0699ca84b78780c24ea53772e6f843abf07034aed2026
-  extracted_at: '2026-12-05T12:23:55Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:37:57Z'

@@ -1,143 +1,97 @@
 company:
   name: Nationwide Building Society
-  focus: Mutual building society providing banking, savings and mortgages
+  stage: null
+  focus: Mutual building society owned by its members, providing banking, savings and mortgages
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - You will develop and maintain data pipelines to ingest, transform and deliver data, writing clean, reliable and maintainable code in line with agreed
-  - engineering standards. The role involves building and supporting data tables, models and data products based on defined requirements, while performing data
-  - validation and quality checks to ensure outputs are accurate and complete. You will investigate and resolve data issues and pipeline failures, escalating more
-  - Success in this role means delivering reliable, high-quality data solutions while continually developing your technical and business knowledge. You’ll take
+  de_type:
+    type: data_engineering
+    reasoning: The role builds and maintains data pipelines, tables, models and data products and resolves pipeline failures, making it accountable for delivering production data solutions.
   family: data_delivery
-  support_activity: null
-  primary_output: Reliable data pipelines, tables, models and data products
-  consumer: Engineers, analysts, product teams and business stakeholders
   tags:
-  - tag: ingestion_and_integration
-    evidence: You will develop and maintain data pipelines to ingest, transform and deliver data, writing clean, reliable and maintainable code in line with agreed
-  - tag: modeling_and_metrics
-    evidence: • Strong understanding of data modelling, semantic layers, metrics and data governance principles
-  - tag: quality_and_reliability
-    evidence: validation and quality checks to ensure outputs are accurate and complete. You will investigate and resolve data issues and pipeline failures, escalating more
-  - tag: governance_and_security
-    evidence: part of the role is understanding and applying data security, access and governance requirements while working collaboratively with engineers, analysts, product
-  - tag: ai_ml_data
-    evidence: AI and analytics, translating relevant advances into practical opportunities for Nationwide.
-  duties:
-  - action: develop and maintain
-    object: data pipelines
-    evidence: You will develop and maintain data pipelines to ingest, transform and deliver data, writing clean, reliable and maintainable code in line with agreed
-  - action: build
-    object: data tables, models and data products
-    evidence: engineering standards. The role involves building and supporting data tables, models and data products based on defined requirements, while performing data
-  - action: perform
-    object: data validation and quality checks
-    evidence: validation and quality checks to ensure outputs are accurate and complete. You will investigate and resolve data issues and pipeline failures, escalating more
-  - action: resolve
-    object: data issues and pipeline failures
-    evidence: validation and quality checks to ensure outputs are accurate and complete. You will investigate and resolve data issues and pipeline failures, escalating more
-  - action: apply
-    object: data security, access and governance requirements
-    evidence: part of the role is understanding and applying data security, access and governance requirements while working collaboratively with engineers, analysts, product
-  - action: participate in
-    object: code reviews, testing and team delivery
-    evidence: teams and business stakeholders. You will participate in code reviews, testing and team delivery activities, taking ownership of well-defined engineering tasks
-  - action: create and maintain
-    object: technical documentation
-    evidence: You will follow established development, testing, deployment and change-control processes and create and maintain appropriate technical documentation. A key
-  - action: translate
-    object: AI and analytics advances into opportunities
-    evidence: AI and analytics, translating relevant advances into practical opportunities for Nationwide.
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Develop and maintain data pipelines to ingest, transform and deliver data, writing clean, reliable and maintainable code in line with agreed engineering standards
+  - Build and support data tables, models and data products based on defined requirements
+  - Perform data validation and quality checks to ensure outputs are accurate and complete
+  - Investigate and resolve data issues and pipeline failures, escalating more complex problems when required
+  - Use engineering tools and platforms such as SQL, Python, Databricks and cloud technologies
+  - Follow established development, testing, deployment and change-control processes
+  - Create and maintain appropriate technical documentation
+  - Understand and apply data security, access and governance requirements
+  - Collaborate with engineers, analysts, product teams and business stakeholders
+  - Participate in code reviews, testing and team delivery activities, taking ownership of well-defined engineering tasks and delivering them to agreed quality standards and timelines
+  - Develop a strong understanding of the business domain and underlying data
+  - Build technical capability through learning, feedback and hands-on delivery
+  - Contribute ideas for automation, simplification and continuous improvement
+  - Stay connected to developments in AI and analytics, translating relevant advances into practical opportunities for Nationwide
+  use_cases:
+  - Data products that drive Nationwide's day-to-day decision making
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: • Proven experience developing and deploying production solutions using Python and SQL
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: • Proven experience developing and deploying production solutions using Python and SQL
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: • Experience with Databricks, dbt, Azure or similar data platforms
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: • Experience with Databricks, dbt, Azure or similar data platforms
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: • Experience with Databricks, dbt, Azure or similar data platforms
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: • Strong understanding of data modelling, semantic layers, metrics and data governance principles
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: • Strong understanding of data modelling, semantic layers, metrics and data governance principles
-      alternative_group: null
-  - name: Git
-    group: other
-    mentions:
-    - context: required
-      evidence: • Experience using GitHub (or equivalent) with version control, code reviews, testing and CI/CD practices
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: • Experience using GitHub (or equivalent) with version control, code reviews, testing and CI/CD practices
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - dbt
+    - Data Modeling
+    - Data Governance
+    databases:
+    - Databricks
+    cloud:
+    - Azure
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Agile
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - Data Modeling
+    - Data Governance
+    databases: []
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Agile
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12619979'
   url: https://builtin.com/job/data-engineer/12619979
   scraped_date: '2026-12-05'
-  raw_file: 12619979_Nationwide_Building_Society_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - GBR
+  - Northampton, England, GBR
   date_posted: '2026-12-01'
   valid_through: '2026-12-31T01:30:50+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - GBR
-  - Northampton, England, GBR
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 4c1ade5bdbde1cf8801dbb6cd9067d2a8ce9863b58ca81468f1be1bc6817a4ef
-  extracted_at: '2026-12-05T13:20:13Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:22:20Z'

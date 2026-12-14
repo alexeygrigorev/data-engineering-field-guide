@@ -1,15 +1,18 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "date": "2026-12-05",
   "as_of": "2026-12-05",
-  "model": "glm-5.3-flash",
-  "provider_tool": "Claude Code",
+  "model": "glm-5.3-flash via api.z.ai/api/anthropic",
+  "provider_tool": "direct HTTP (Anthropic Messages API)",
   "endpoint": "https://api.z.ai/api/anthropic",
-  "prompt_sha256": "cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f",
+  "thinking": [
+    false
+  ],
+  "prompt_sha256": "f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4",
   "taxonomy": {
     "file": "_internal/data-engineering-taxonomy.md",
-    "version": 1,
-    "sha256": "6523b04567d71c8699177b646ccd2f99634801956ad8fec33391eb32ac5e37e2"
+    "version": 2,
+    "sha256": "8dd8e3158693ab39751d0f0d0ec1ea5b8222edb27bd0bb34610eb2c7f5ba67d4"
   },
   "inputs": {
     "raw_manifest_sha256": "8ce6b7582ef045d9cea54f86c8a85624390471c5dbc6909c95bc3241ec385d75",
@@ -75,105 +78,101 @@
     }
   },
   "distributions": {
-    "evidence_mode": {
-      "numbered": 742,
-      "literal": 474
+    "de_type": {
+      "data_engineering": 1019,
+      "other": 103,
+      "data_engineering_support": 80,
+      "unclear": 14
     },
-    "role_type": {
-      "data_engineering": 1031,
-      "other": 105,
-      "data_engineering_support": 69,
-      "unclear": 11
-    },
-    "role_type_within_valid_through": {
-      "data_engineering": 408,
-      "other": 45,
-      "data_engineering_support": 31,
+    "de_type_within_valid_through": {
+      "data_engineering": 402,
+      "other": 47,
+      "data_engineering_support": 35,
       "unclear": 2
     },
     "family": {
-      "data_delivery": 646,
-      "shared_data_platform": 237,
-      "n/a": 185,
-      "data_integration_and_migration": 75,
-      "mixed": 57,
-      "unspecified": 16
+      "data_delivery": 585,
+      "shared_data_platform": 269,
+      "n/a": 197,
+      "integration_migration": 72,
+      "mixed": 70,
+      "unspecified": 23
     },
-    "support_activity": {
-      "n/a": 1147,
-      "solutions_and_adoption": 26,
-      "governance_and_quality_enablement": 14,
-      "reliability_and_infrastructure": 14,
-      "mixed": 9,
-      "technical_delivery_coordination": 6
-    },
-    "title_screen_class_by_role_type": {
-      "core -> data_engineering": 818,
-      "adjacent -> data_engineering": 213,
-      "core -> other": 65,
-      "core -> data_engineering_support": 41,
+    "title_screen_class_by_de_type": {
+      "core -> data_engineering": 812,
+      "adjacent -> data_engineering": 207,
+      "core -> other": 63,
+      "core -> data_engineering_support": 49,
       "adjacent -> other": 40,
-      "adjacent -> data_engineering_support": 28,
+      "adjacent -> data_engineering_support": 31,
       "core -> unclear": 10,
-      "adjacent -> unclear": 1
+      "adjacent -> unclear": 4
     },
     "seniority": {
-      "unknown": 460,
-      "senior": 427,
-      "staff": 86,
-      "lead": 75,
-      "manager": 61,
+      "unknown": 451,
+      "senior": 419,
+      "staff": 90,
+      "lead": 78,
+      "manager": 66,
       "principal": 56,
-      "director": 19,
-      "mid": 13,
+      "director": 24,
+      "mid": 14,
       "junior": 11,
-      "intern": 8
+      "intern": 7
     },
-    "management": {
-      "individual_contributor": 1072,
-      "manages_people": 114,
-      "unknown": 30
+    "is_management": {
+      "false": 1102,
+      "true": 114
     },
-    "customer_facing": {
-      "internal": 693,
-      "unknown": 273,
-      "customer_facing": 250
+    "is_customer_facing": {
+      "false": 974,
+      "true": 242
     },
     "tags": {
-      "quality_and_reliability": 994,
-      "ingestion_and_integration": 814,
-      "modeling_and_metrics": 701,
-      "ai_ml_data": 685,
-      "warehousing_and_lakehouse": 684,
-      "governance_and_security": 629,
-      "streaming": 313,
+      "quality_and_reliability": 933,
+      "warehousing_and_lakehouse": 778,
+      "modeling_and_metrics": 718,
+      "ingestion_and_integration": 679,
+      "governance_and_security": 652,
+      "ai_ml_data": 633,
+      "streaming": 365,
       "ai_assisted_coding": 287,
-      "self_service_platform": 210,
-      "client_implementation": 198,
-      "migration": 171,
-      "operational_data_serving": 121
+      "self_service_platform": 277,
+      "operational_data_serving": 211,
+      "migration": 179,
+      "client_implementation": 147
     },
-    "with_experience_years": 879,
-    "with_degree_stated": 484,
-    "with_alternative_groups": 832,
-    "with_normalization_notes": 508,
+    "with_years_experience": 862,
+    "with_use_cases": 1153,
+    "with_company_stage": 157,
     "skills_per_posting": {
       "min": 0,
-      "max": 51,
-      "mean": 13.1
+      "max": 62,
+      "mean": 17.0
+    },
+    "skills_by_category": {
+      "languages": 2345,
+      "data": 6758,
+      "databases": 2336,
+      "cloud": 1730,
+      "ops": 2460,
+      "analytics": 739,
+      "ml_ai": 1369,
+      "domains": 1556,
+      "other": 1394
     }
   },
   "run": {
-    "runs": 6,
-    "postings_requested": 1250,
-    "requests": 1964,
-    "request_failures": 34,
-    "retried_postings": 419,
-    "prompt_tokens": 7281757,
-    "completion_tokens": 2684024
+    "runs": 3,
+    "postings_requested": 1119,
+    "requests": 2018,
+    "request_failures": 3,
+    "retried_postings": 628,
+    "prompt_tokens": 6802722,
+    "completion_tokens": 1734240
   },
   "files": {
     "count": 1216,
-    "tree_sha256": "bd5d499c523635a5c99ac77ef25f7e699537fb7d9ebc92f1b2329addb03c00c6"
+    "tree_sha256": "2dcb0109f1b69b8474396873b3b3f897b73196bc31b912e75ab6678d867423c7"
   }
 }

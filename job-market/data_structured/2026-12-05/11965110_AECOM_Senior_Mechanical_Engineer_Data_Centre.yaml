@@ -1,70 +1,74 @@
 company:
   name: AECOM
-  focus: Infrastructure consulting and engineering services firm
+  stage: publicly traded
+  focus: Infrastructure consulting firm delivering design, engineering and program management services
 position:
   title: Senior Mechanical Engineer (Data Centre)
-  role_type: other
-  role_evidence:
-  - AECOM is seeking a Senior Mechanical Engineer to join our Buildings & Places sector, specializing in data centre design and delivery.
-  - network. You'll lead mechanical engineering projects within multidisciplinary teams, drawing on your proven experience delivering complex data centre facilities
-  - '- Undertake the technical delivery experience on data centre projects for technology firms'
-  - '- Proven experience working on complex data centre projects.'
+  de_type:
+    type: other
+    reasoning: 'The role is mechanical building-services engineering for data centre facilities: designing HVAC/mechanical systems and leading multidisciplinary design teams. There is no duty building or operating data pipelines, platforms or migrations.'
   family: null
-  support_activity: null
-  primary_output: Mechanical engineering design and delivery for data centre facilities
-  consumer: Technology and data centre clients
   tags: []
-  duties:
-  - action: lead
-    object: mechanical engineering projects
-    evidence: network. You'll lead mechanical engineering projects within multidisciplinary teams, drawing on your proven experience delivering complex data centre facilities
-  - action: deliver
-    object: data centre projects
-    evidence: '- Undertake the technical delivery experience on data centre projects for technology firms'
-  - action: lead
-    object: technical teams
-    evidence: '- The ability to lead technical teams and collaborate across geographies'
-  - action: contribute
-    object: thought leadership and strategy
-    evidence: '- Ambition to contribute to thought leadership and strategic growth'
+  responsibilities:
+  - Undertake the technical delivery experience on data centre projects for technology firms
+  - Lead technical teams and collaborate across geographies
+  - Contribute to thought leadership and strategic growth of the data centre practice
+  - Represent AECOM's data centre expertise across the EMEA region and global network
+  - Deliver mechanical engineering projects within multidisciplinary teams for Hyperscale and Co-location markets
+  use_cases:
+  - Mechanical design and delivery of data centre facilities for technology clients
   skills:
-  - name: Revit
-    group: other
-    mentions:
-    - context: preferred
-      evidence: '- Working knowledge of Revit and digital design workflows.'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: AECOM is seeking a Senior Mechanical Engineer to join our Buildings & Places sector, specializing in data centre design and delivery.
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: '- Degree in Architecture, Mechanical or Electrical Engineering or related field.'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Data Centre Design
+    other:
+    - Revit
+    - Building Systems
+    - Construction Methodologies
+    - Project Management
+    - Uptime Institute Accredited Tier Designer
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Data Centre Design
+    other:
+    - Building Systems
+    - Construction Methodologies
+  seniority: senior
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11965110'
   url: https://builtin.com/job/senior-mechanical-engineer-data-centre/11965110
   scraped_date: '2026-12-05'
-  raw_file: 11965110_AECOM_Senior_Mechanical_Engineer_Data_Centre.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - London, England, GBR
   date_posted: '2026-11-11'
   valid_through: '2026-12-11T17:58:46+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 59d87aca1c3f5c6d7b14d2d55b6298ef70981ced419a3cb262d87e21bb5eb77e
-  extracted_at: '2026-12-05T13:03:05Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:02:25Z'

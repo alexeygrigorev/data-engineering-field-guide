@@ -1,99 +1,101 @@
 company:
   name: Energy Vault
-  focus: Energy storage and power infrastructure, developing and operating energy assets as an IPP
+  stage: null
+  focus: global energy storage and power infrastructure company
 position:
   title: Lead Power Systems Engineer, Data Centers
-  role_type: other
-  role_evidence:
-  - responsible for leading the design of power architecture from grid to data center load
-  - This role owns the design, reliability philosophy, and technical integration of utility interconnections, high-reliability substations, medium- and low-voltage distribution systems
+  de_type:
+    type: other
+    reasoning: 'The role is power systems design for data centers: substations, distribution, DERs, interconnections and reliability studies. There is no duty involving building, operating, or supporting data pipelines, platforms, or data engineering capability.'
   family: null
-  support_activity: null
-  primary_output: Power system architecture and designs for data center electrical infrastructure
-  consumer: data center projects, EPCs, utilities, operational teams
   tags: []
-  duties:
-  - action: define
-    object: overall data center power system architecture
-    evidence: Define and own the overall power system architecture for data centers from utility point of interconnection through IT load.
-  - action: design
-    object: high-reliability substations
-    evidence: Design high-reliability substations aligned with Tier III / Tier IV reliability standards for up to 50MW data centers.
-  - action: lead
-    object: failure and reliability studies
-    evidence: Lead failure modes and effects analysis (FMEA), short-circuit studies, coordination studies, and reliability assessments.
-  - action: design
-    object: on-site or co-located generation assets
-    evidence: 'Design on-site or co-located generation, including: diesel or gas turbine generators; Battery energy storage systems (BESS)'
-  - action: define
-    object: dispatch and islanding control strategies
-    evidence: Define control strategies for dispatch, load-shedding, islanding, resynchronization, and grid interaction.
-  - action: lead
-    object: utility and interconnection engagement
-    evidence: Lead technical engagement with utilities, ISOs/RTOs, and interconnection authorities.
-  - action: maintain
-    object: design standards and reference architectures
-    evidence: Establish and maintain design standards, reference architectures, and technical guidelines across multiple sites or regions.
-  - action: provide
-    object: technical oversight of commissioning
-    evidence: Provide technical oversight during design reviews, FATs, SATs, commissioning, and energization.
+  responsibilities:
+  - Identify relevant design criteria for high availability power system supplying data centers
+  - Define and own the overall power system architecture for data centers from utility point of interconnection through IT load
+  - Design high-reliability substations aligned with Tier III / Tier IV reliability standards for up to 50MW data centers
+  - Lead failure modes and effects analysis (FMEA), short-circuit studies, coordination studies, and reliability assessments
+  - Ensure systems are designed for maintainability without downtime, including concurrent maintenance strategies
+  - Support black-start, islanded operation, and degraded-mode operating scenarios where applicable
+  - Design on-site or co-located generation, including diesel or gas turbine generators, battery energy storage systems (BESS), and co-located or on-site photovoltaic (PV) systems
+  - Define control strategies for dispatch, load-shedding, islanding, resynchronization, and grid interaction
+  - Coordinate integration of DERs with UPS systems, static switches, and data hall distribution
+  - Lead technical engagement with utilities, ISOs/RTOs, and interconnection authorities
+  - Support interconnection studies, protection coordination with utility systems, and compliance with grid requirements
+  - Interface with EPCs, OEMs, and equipment suppliers to ensure design intent is preserved through execution
+  - Establish and maintain design standards, reference architectures, and technical guidelines across multiple sites or regions
+  - Provide technical oversight during design reviews, FATs, SATs, commissioning, and energization
+  - Support operational teams with troubleshooting, root-cause analysis, and system upgrades over the asset lifecycle
+  - Work cross-functionally with engineering, legal, commercial, and executive teams to align project goals
+  use_cases:
+  - Power architecture from grid to data center load with individual site loads of approximately 50MW
   skills:
-  - name: Power system analysis tools
-    group: other
-    mentions:
-    - context: required
-      evidence: Proficiency with power system analysis tools (e.g., load flow, short-circuit, protection coordination, arc-flash).
-      alternative_group: null
-  - name: Electrical codes and standards
-    group: other
-    mentions:
-    - context: required
-      evidence: Deep understanding of electrical codes, standards, and best practices applicable to data centers.
-      alternative_group: null
-  seniority:
-    level: lead
-    evidence: Lead Power Systems Engineer, Data Centers
-  experience:
-  - min_years: 8
-    max_years: null
-    scope: specific_skill
-    subject: power system design
-    requirement: required
-    evidence: 8+ years of experience in power system design for mission-critical, industrial, utility-scale, or data center environments.
-  - min_years: 3
-    max_years: null
-    scope: specific_skill
-    subject: BESS or PV projects
-    requirement: preferred
-    evidence: 3+ years of BESS or PV project experience, preferred.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: Bachelor’s degree in Electrical or Power Systems engineering, Master’s preferred.
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Power System Design
+    - high-reliability substations and MV/LV distribution
+    - Protection and Control Systems
+    - generator and UPS systems
+    - DER and microgrid architectures
+    - Battery energy storage systems (BESS)
+    - photovoltaic (PV) systems
+    - Grid-interactive or Grid-forming Power Systems
+    - Electrical or Power Systems engineering
+    other:
+    - Power System Analysis Tools
+    - Load Flow
+    - Short-circuit Studies
+    - Protection Coordination
+    - Arc-flash
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Power System Design
+    - high-reliability substations and MV/LV distribution
+    - Protection and Control Systems
+    - generator and UPS systems
+    - DER and microgrid architectures
+    - Electrical or Power Systems engineering
+    other:
+    - Power System Analysis Tools
+    - Load Flow
+    - Short-circuit Studies
+    - Protection Coordination
+    - Arc-flash
+  seniority: lead
+  years_experience:
+    min: 8
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '8501491'
   url: https://builtin.com/job/lead-power-systems-engineer-data-centers/8501491
   scraped_date: '2026-12-05'
-  raw_file: 8501491_Energy_Vault_Lead_Power_Systems_Engineer_Data_Centers.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - USA
   date_posted: '2026-08-22'
   valid_through: '2026-09-21T00:19:23+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 45b0e331f20e0b872e2079de6db001dddd9277a014aad366fc233a99b0db2d41
-  extracted_at: '2026-12-05T12:19:59Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:42:44Z'

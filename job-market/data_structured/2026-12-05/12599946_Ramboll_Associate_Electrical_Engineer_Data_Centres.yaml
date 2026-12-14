@@ -1,94 +1,92 @@
 company:
   name: Ramboll
-  focus: Engineering and sustainability consultancy
+  stage: null
+  focus: Global architecture, engineering and consultancy company delivering sustainable solutions
 position:
   title: Associate Electrical Engineer - Data Centres
-  role_type: other
-  role_evidence:
-  - '- HV and LV power system design and specification associated with data centre and mission critical facilities including technical peer reviews.'
-  - '- Managing, preparing, and producing conceptual through to detailed designs of data centre and mission critical electrical systems.'
+  de_type:
+    type: other
+    reasoning: The role is electrical engineering design for data centre facilities (HV/LV power systems, ETAP modelling, building services), not building or operating data pipelines or data platforms. No data engineering deliverables are stated.
   family: null
-  support_activity: null
-  primary_output: Electrical power and building services designs for data centre facilities
-  consumer: Clients and multidisciplinary design teams
-  tags:
-  - tag: quality_and_reliability
-    evidence: '- Attendance at factory and site acceptance testing.'
-  duties:
-  - action: design
-    object: HV and LV power systems
-    evidence: '- HV and LV power system design and specification associated with data centre and mission critical facilities including technical peer reviews.'
-  - action: produce
-    object: conceptual to detailed electrical designs
-    evidence: '- Managing, preparing, and producing conceptual through to detailed designs of data centre and mission critical electrical systems.'
-  - action: produce
-    object: electrical calculations and specifications
-    evidence: '- Production of associated electrical calculations, schedules, and specifications.'
-  - action: model
-    object: power systems in ETAP
-    evidence: '- Power system modelling utilising ETAP including technical report production.'
-  - action: coordinate
-    object: power system designs with stakeholders
-    evidence: '- Proactively co-ordinating power system designs with internal and external stakeholders.'
-  - action: conduct
-    object: site inspections and commissioning attendance
-    evidence: '- Conducting site inspections surveys.'
-  - action: perform
-    object: technical due diligence and feasibility studies
-    evidence: '- Technical due diligence and feasibility studies associated with data centre and mission critical facilities.'
-  - action: mentor
-    object: electrical engineering team
-    evidence: '- Mentor, develop and support an established and stable team of Data Centre Electrical Engineers.'
+  tags: []
+  responsibilities:
+  - HV and LV power system design and specification for data centre and mission critical facilities including technical peer reviews
+  - Managing, preparing, and producing conceptual through to detailed designs of data centre and mission critical electrical systems
+  - Production of electrical calculations, schedules, and specifications
+  - Technical evaluation of electrical OEM/contractor supplied equipment
+  - Attendance at factory and site acceptance testing
+  - Conducting site inspections surveys
+  - Attendance on site during commissioning activities
+  - Co-ordinating power system designs with internal and external stakeholders
+  - Use of ETAP and Trimble design software for short circuit analysis, protection and co-ordination, arc flash studies, harmonic analysis, Neher-McGrath, cable sizing and load flow
+  - Power system modelling utilising ETAP including technical report production
+  - Electrical building services design including lighting, small power, containment, cable routing, fire detection, security, lightning protection and earthing
+  - Protect and develop design quality and provide technical and pastoral mentoring to the electrical team
+  - Technical due diligence and feasibility studies for data centre and mission critical facilities
+  - Communicating and presenting engineering concepts and solutions to internal and external stakeholders
+  - Liaise with other teams to optimise technical direction and use of standard procedures and digital tools
+  - Deliver quality projects profitably and to client satisfaction
+  - Manage technical risks, negotiate scope of services and prepare fee proposals
+  - Mentor, develop and support a team of Data Centre Electrical Engineers
+  - Complete business development in the local market
+  use_cases:
+  - Electrical power system design for data centres and mission critical facilities
   skills:
-  - name: ETAP
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Proficient in the use of proprietary design software (ETAP and Trimble). This will include but not be limited to short circuit analysis, protection and'
-      alternative_group: null
-  - name: Trimble
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Proficient in the use of proprietary design software (ETAP and Trimble). This will include but not be limited to short circuit analysis, protection and'
-      alternative_group: null
-  - name: AutoCAD
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Proficient in the use of AutoCAD for developing detailed electrical single line diagrams.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Chartered Engineer with a Bachelor’s degree in Electrical Engineering or equivalent.'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Electrical Engineering
+    - Power Systems Engineering
+    - Net Zero Carbon Design
+    - Data Centre and Mission Critical Design
+    other:
+    - ETAP
+    - Trimble
+    - AutoCAD
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Electrical Engineering
+    - Power Systems Engineering
+    - Data Centre and Mission Critical Design
+    other:
+    - ETAP
+    - Trimble
+    - AutoCAD
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '12599946'
   url: https://builtin.com/job/associate-electrical-engineer-data-centres/12599946
   scraped_date: '2026-12-05'
-  raw_file: 12599946_Ramboll_Associate_Electrical_Engineer_Data_Centres.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - London, England, GBR
   date_posted: '2026-11-30'
   valid_through: '2026-12-30T09:13:49+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b854569c2db1d426f737bdfbcac1896a3c95b5944a6beb7d98626d217da6e6dd
-  extracted_at: '2026-12-05T13:19:13Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:16:19Z'

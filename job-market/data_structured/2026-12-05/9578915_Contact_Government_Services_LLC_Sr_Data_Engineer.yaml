@@ -1,153 +1,100 @@
 company:
   name: Contact Government Services, LLC
-  focus: Government contracting firm providing technology solutions to federal clients
+  stage: null
+  focus: Government contracting delivering technology solutions for federal customers
 position:
   title: Sr. Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Complete development efforts across data pipeline to store, manage, store, and provision to data consumers.
-  - Write code to ensure the performance and reliability of data extraction and processing.
-  - Proficiency in developing ETL processes, and performing test and validation steps.
+  de_type:
+    type: data_engineering
+    reasoning: The role builds and develops data pipelines end to end, including extraction, processing, ETL and provisioning data to consumers, making it primary data engineering work.
   family: data_delivery
-  support_activity: null
-  primary_output: ETL data pipelines provisioning data to a government BI platform
-  consumer: federal customers and data consumers
   tags:
-  - tag: ingestion_and_integration
-    evidence: Support continuous process automation for data ingest.
-  - tag: quality_and_reliability
-    evidence: Write code to ensure the performance and reliability of data extraction and processing.
-  - tag: modeling_and_metrics
-    evidence: experience in design, management, and solutioning of large, complex data sets and models.
-  duties:
-  - action: build
-    object: ETL pipelines from varied sources
-    evidence: Experience with developing data pipelines from many sources from structured and unstructured data sets in a variety of formats.
-  - action: automate
-    object: data ingest processes
-    evidence: Support continuous process automation for data ingest.
-  - action: ensure
-    object: extraction and processing reliability
-    evidence: Write code to ensure the performance and reliability of data extraction and processing.
-  - action: test and validate
-    object: ETL processes
-    evidence: Proficiency in developing ETL processes, and performing test and validation steps.
-  - action: document
-    object: complex requirements
-    evidence: Work with program management and engineers to implement and document complex and evolving requirements.
-  - action: provision
-    object: data for data consumers
-    evidence: Complete development efforts across data pipeline to store, manage, store, and provision to data consumers.
+  - ingestion_and_integration
+  - quality_and_reliability
+  - ai_ml_data
+  responsibilities:
+  - Complete development efforts across data pipeline to store, manage, and provision data to data consumers.
+  - Write code to ensure the performance and reliability of data extraction and processing.
+  - Support continuous process automation for data ingest.
+  - Advocate for and adhere to lean-agile engineering principles and practices such as API-first design, simple design, continuous integration, version control, and automated testing.
+  - Work with program management and engineers to implement and document complex and evolving requirements.
+  - Collaborate with others as part of a cross-functional team that includes user experience researchers and designers, product managers, engineers, and other functional specialists.
+  - Be an active and collaborating member of an Agile/Scrum team following Agile/Scrum best practices.
+  - Help cultivate an environment that promotes customer service excellence, innovation, collaboration, and teamwork.
+  use_cases:
+  - Data Analytics and Business Intelligence platform that empowers federal customers to turn data into actionable insights
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency to manipulate data (Python, R, SQL, SAS).
-      alternative_group: alt1
-  - name: R
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency to manipulate data (Python, R, SQL, SAS).
-      alternative_group: alt1
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency to manipulate data (Python, R, SQL, SAS).
-      alternative_group: alt1
-  - name: SAS
-    group: other
-    mentions:
-    - context: required
-      evidence: Proficiency to manipulate data (Python, R, SQL, SAS).
-      alternative_group: alt1
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience with relational database, such as, PostgreSQL.
-      alternative_group: null
-  - name: Git
-    group: other
-    mentions:
-    - context: required
-      evidence: Work comfortably in version control systems, such as, Git Repositories.
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Proficiency in developing ETL processes, and performing test and validation steps.
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Strong understanding of the CI/CD pipelines and ability to apply them.
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: Experience creating and consuming APIs.
-      alternative_group: null
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Ability to develop visualizations utilizing Tableau or PowerBI.
-      alternative_group: alt2
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Ability to develop visualizations utilizing Tableau or PowerBI.
-      alternative_group: alt2
-  - name: Bash
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Experience in developing Shell scripts on Linux.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Sr. Data Engineer
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: 7+ years of IT experience including experience in design, management, and solutioning of large, complex data sets and models.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - Python
+    - R
+    - SQL
+    - SAS
+    data:
+    - ETL
+    - Data Modeling
+    databases:
+    - PostgreSQL
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    - Linux
+    - Shell Scripts
+    analytics:
+    - Tableau
+    - Power BI
+    ml_ai: []
+    domains:
+    - DHS standards
+    - Big Data Analysis and Storage
+    other:
+    - APIs
+    - Agile
+  skills_required:
+    languages:
+    - Python
+    - R
+    - SQL
+    - SAS
+    data:
+    - ETL
+    - Data Modeling
+    databases:
+    - PostgreSQL
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains:
+    - Big Data Analysis and Storage
+    other:
+    - Agile
+  seniority: senior
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '9578915'
   url: https://builtin.com/job/sr-data-engineer/9578915
   scraped_date: '2026-12-05'
-  raw_file: 9578915_Contact_Government_Services_LLC_Sr_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - Albany, New York, USA
+  - New York, New York, USA
   date_posted: '2026-08-12'
   valid_through: '2026-09-11T00:26:01+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - Albany, New York, USA
-  - New York, New York, USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: cff465c10dab373b4870faa01f063fd4579236a413242e7ba8bf7b36200d8f33
-  extracted_at: '2026-12-05T12:23:10Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:39:16Z'

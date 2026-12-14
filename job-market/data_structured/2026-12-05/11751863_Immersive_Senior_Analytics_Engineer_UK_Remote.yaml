@@ -1,150 +1,93 @@
 company:
   name: Immersive
-  focus: cyber resilience training and readiness platform
+  stage: null
+  focus: Cyber resilience platform for testing people and AI under pressure
 position:
   title: Senior Analytics Engineer - UK (Remote)
-  role_type: data_engineering
-  role_evidence:
-  - refactor analytical data models within our data warehouse.
-  - Design, build and maintain high quality datasets for engineers to build robust customer facing reporting
-  - Apply domain knowledge to develop semantic layers for business intelligence
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds and maintains analytical data models and datasets in the data warehouse and develops semantic layers, making the person accountable for delivering production data outputs. Collaboration and mentoring are secondary to building the models.
   family: data_delivery
-  support_activity: null
-  primary_output: analytical data models and datasets in the warehouse
-  consumer: engineers building customer-facing reporting and BI users
   tags:
-  - tag: modeling_and_metrics
-    evidence: refactor analytical data models within our data warehouse.
-  - tag: warehousing_and_lakehouse
-    evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
-  - tag: quality_and_reliability
-    evidence: As a Senior Analytics Engineer within our team, you will lead initiatives on topics such as data quality, observability and model optimisation. Typical
-  duties:
-  - action: develop
-    object: analytical data models
-    evidence: refactor analytical data models within our data warehouse.
-  - action: maintain
-    object: high quality datasets
-    evidence: Design, build and maintain high quality datasets for engineers to build robust customer facing reporting
-  - action: build
-    object: semantic layers for BI
-    evidence: Apply domain knowledge to develop semantic layers for business intelligence
-  - action: mitigate
-    object: impact of upstream product changes
-    evidence: Collaborate closely with engineers to assess and mitigate the impact of upstream product changes
-  - action: lead
-    object: data quality and observability initiatives
-    evidence: As a Senior Analytics Engineer within our team, you will lead initiatives on topics such as data quality, observability and model optimisation. Typical
-  - action: mentor
-    object: junior engineers
-    evidence: Mentor junior engineers and, teaching them the SDLC process and engineering best practices
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - ai_ml_data
+  responsibilities:
+  - Design, build and maintain high quality datasets for engineers to build robust customer facing reporting
+  - Collaborate closely with engineers to assess and mitigate the impact of upstream product changes
+  - Apply domain knowledge to develop semantic layers for business intelligence
+  - Mentor junior engineers, teaching them the SDLC process and engineering best practices
+  - Develop, maintain and refactor analytical data models within the data warehouse
+  - Lead initiatives on topics such as data quality, observability and model optimisation
+  - Transform, test and document data while maintaining robust data lineage
+  use_cases:
+  - Robust customer facing reporting
+  - Deliver valuable insights to customers
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: You have strong proficiency using SQL in cloud data warehouses (we use Snowflake) and are comfortable with performance optimization, data partitioning, and
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Experience with dbt for data transformation layer
-      alternative_group: null
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Experience with BI tooling such as Power BI or Looker
-      alternative_group: alt1
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Experience with BI tooling such as Power BI or Looker
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with AWS, Azure or GCP is a plus
-      alternative_group: alt2
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with AWS, Azure or GCP is a plus
-      alternative_group: alt2
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with AWS, Azure or GCP is a plus
-      alternative_group: alt2
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: You are knowledgeable in data modelling, data access, and data storage techniques
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: You are proficient in transforming, testing, and documenting data while maintaining a robust data lineage.
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: You have experience following software engineering best practices like version control and continuous integration
-      alternative_group: null
-  - name: Git
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: You have experience following software engineering best practices like version control and continuous integration
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Analytics Engineer - UK (Remote)
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Data Modeling
+    - Data Lineage
+    - Data Quality
+    databases:
+    - Snowflake
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops:
+    - Git
+    - CI/CD
+    analytics:
+    - Power BI
+    - Looker
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Data Modeling
+    - Data Lineage
+    databases:
+    - Snowflake
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11751863'
   url: https://builtin.com/job/senior-analytics-engineer-uk-remote/11751863
   scraped_date: '2026-12-05'
-  raw_file: 11751863_Immersive_Senior_Analytics_Engineer_UK_Remote.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - GBR
+  - Bristol, England, GBR
   date_posted: '2026-10-19'
   valid_through: '2026-11-18T17:17:50+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - GBR
-  - Bristol, England, GBR
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 4a31e96c07cdaec291db5f1604f806205c2f5af69c933b1960915df480aac9ed
-  extracted_at: '2026-12-05T12:59:31Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:57:38Z'

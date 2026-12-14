@@ -1,72 +1,58 @@
 {
   "visible": {
     "postings": 1216,
-    "role_types": {
-      "data_engineering": 1031,
-      "data_engineering_support": 69,
-      "other": 105,
-      "unclear": 11
+    "de_types": {
+      "data_engineering": 1019,
+      "data_engineering_support": 80,
+      "other": 103,
+      "unclear": 14
     },
     "engineering_families": {
-      "data_delivery": 646,
-      "data_integration_and_migration": 75,
-      "mixed": 57,
-      "shared_data_platform": 237,
-      "unspecified": 16
+      "data_delivery": 585,
+      "integration_migration": 72,
+      "mixed": 70,
+      "shared_data_platform": 269,
+      "unspecified": 23
     },
-    "support_activities": {
-      "governance_and_quality_enablement": 14,
-      "mixed": 9,
-      "reliability_and_infrastructure": 14,
-      "solutions_and_adoption": 26,
-      "technical_delivery_coordination": 6
-    },
-    "role_types_by_title_screen": {
+    "de_types_by_title_screen": {
       "adjacent": {
-        "data_engineering": 213,
-        "data_engineering_support": 28,
+        "data_engineering": 207,
+        "data_engineering_support": 31,
         "other": 40,
-        "unclear": 1
+        "unclear": 4
       },
       "core": {
-        "data_engineering": 818,
-        "data_engineering_support": 41,
-        "other": 65,
+        "data_engineering": 812,
+        "data_engineering_support": 49,
+        "other": 63,
         "unclear": 10
       }
     }
   },
   "within_dates": {
     "postings": 486,
-    "role_types": {
-      "data_engineering": 408,
-      "data_engineering_support": 31,
-      "other": 45,
+    "de_types": {
+      "data_engineering": 402,
+      "data_engineering_support": 35,
+      "other": 47,
       "unclear": 2
     },
     "engineering_families": {
-      "data_delivery": 256,
-      "data_integration_and_migration": 34,
-      "mixed": 22,
-      "shared_data_platform": 92,
-      "unspecified": 4
+      "data_delivery": 226,
+      "integration_migration": 36,
+      "mixed": 24,
+      "shared_data_platform": 108,
+      "unspecified": 8
     },
-    "support_activities": {
-      "governance_and_quality_enablement": 6,
-      "mixed": 5,
-      "reliability_and_infrastructure": 6,
-      "solutions_and_adoption": 11,
-      "technical_delivery_coordination": 3
-    },
-    "role_types_by_title_screen": {
+    "de_types_by_title_screen": {
       "adjacent": {
-        "data_engineering": 88,
-        "data_engineering_support": 12,
-        "other": 21
+        "data_engineering": 85,
+        "data_engineering_support": 13,
+        "other": 23
       },
       "core": {
-        "data_engineering": 320,
-        "data_engineering_support": 19,
+        "data_engineering": 317,
+        "data_engineering_support": 22,
         "other": 24,
         "unclear": 2
       }

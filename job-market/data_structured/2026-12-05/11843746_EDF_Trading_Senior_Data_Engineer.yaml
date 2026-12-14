@@ -1,196 +1,102 @@
 company:
   name: EDF Trading
-  focus: Commodities and energy trading across power, gas, LNG, oil and environmental products
+  stage: null
+  focus: Energy trading across power, gas, LNG, LPG, oil and environmental products
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - We are looking for a hands-on Senior Data Engineer to join our team to accelerate the delivery of high-value data products to the business. This person will be
-  - '- Build and maintain data pipelines that integrate with existing trading workflows and business processes, including operational ownership (monitoring,'
-  - of different internal and external data sources, building and maintaining data pipelines, data models, and data products to support trading decisions and
-  - '- Design database schemas and SQLAlchemy ORM models to support our data needs and cater for data quality and data governance requirements.'
+  de_type:
+    type: data_engineering
+    reasoning: The role builds and maintains data pipelines, data models and data products supporting trading decisions, with end-to-end operational ownership. That is primary responsibility for delivering production data.
   family: data_delivery
-  support_activity: null
-  primary_output: Data pipelines, models, dashboards and data products for trading
-  consumer: traders, risk and senior management in the front office
   tags:
-  - tag: ingestion_and_integration
-    evidence: of different internal and external data sources, building and maintaining data pipelines, data models, and data products to support trading decisions and
-  - tag: modeling_and_metrics
-    evidence: '- Design database schemas and SQLAlchemy ORM models to support our data needs and cater for data quality and data governance requirements.'
-  - tag: streaming
-    evidence: '- Utilise streaming technologies and event driven architecture to build real time visualisations'
-  - tag: quality_and_reliability
-    evidence: alerting, incident support) and embedding data quality controls (validation, anomaly detection).
-  - tag: operational_data_serving
-    evidence: '- Develop dashboards and data products using Python UI tools (Plotly Dash, Streamlit or similar)'
-  duties:
-  - action: build and maintain
-    object: data pipelines for trading workflows
-    evidence: '- Build and maintain data pipelines that integrate with existing trading workflows and business processes, including operational ownership (monitoring,'
-  - action: embed
-    object: data quality controls
-    evidence: alerting, incident support) and embedding data quality controls (validation, anomaly detection).
-  - action: design
-    object: database schemas and ORM models
-    evidence: '- Design database schemas and SQLAlchemy ORM models to support our data needs and cater for data quality and data governance requirements.'
-  - action: develop
-    object: Python dashboards and data products
-    evidence: '- Develop dashboards and data products using Python UI tools (Plotly Dash, Streamlit or similar)'
-  - action: build
-    object: real-time visualisations with streaming
-    evidence: '- Utilise streaming technologies and event driven architecture to build real time visualisations'
-  - action: optimise
-    object: SQL query performance
-    evidence: '- Tune and optimise SQL queries for performance'
-  - action: contribute to
-    object: pipeline and system architecture decisions
-    evidence: '- Contribute to architectural decisions on how to implement pipelines and systems'
-  - action: own
-    object: work end-to-end with stakeholders
-    evidence: '- Take ownership of work end-to-end: prioritise effectively, communicate with stakeholders, plan out the work, manage risks and dependencies, and drive tasks'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  responsibilities:
+  - Build and maintain data pipelines that integrate with existing trading workflows and business processes, including operational ownership (monitoring, alerting, incident support)
+  - Embed data quality controls (validation, anomaly detection) in pipelines
+  - Collaborate with stakeholders across the front office to understand requirements, translate business needs into technical tasks, and deliver high-quality data products
+  - Contribute to architectural decisions on how to implement pipelines and systems
+  - Design database schemas and SQLAlchemy ORM models to support data needs and cater for data quality and data governance requirements
+  - Utilise streaming technologies and event driven architecture to build real time visualisations
+  - Develop dashboards and data products using Python UI tools (Plotly Dash, Streamlit or similar)
+  - Participate in peer reviews and uphold engineering standards (coding conventions, testing, CI/CD, observability, security-by-design)
+  - Tune and optimise SQL queries for performance
+  - Work with DevOps processes (Azure DevOps, CI/CD pipelines, Docker, Kubernetes)
+  - 'Take ownership of work end-to-end: prioritise, communicate with stakeholders, plan work, manage risks and dependencies, and drive tasks to completion'
+  - Be a role model for Python and data engineering best practices in the team
+  use_cases:
+  - Support trading decisions and critical business processes for traders, risk and senior management
+  - Real-time use cases alongside existing batch processing workflows
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong Python and SQL experience'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong Python and SQL experience'
-      alternative_group: null
-    - context: preferred
-      evidence: '- SQL query performance tuning and optimisation'
-      alternative_group: null
-  - name: SQLAlchemy
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Designing database schemas and ORM models (e.g. SQLAlchemy)'
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Data orchestration tools (Airflow, Dagster, Prefect)'
-      alternative_group: alt1
-  - name: Dagster
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Data orchestration tools (Airflow, Dagster, Prefect)'
-      alternative_group: alt1
-    - context: preferred
-      evidence: '- Dagster'
-      alternative_group: null
-  - name: Prefect
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Data orchestration tools (Airflow, Dagster, Prefect)'
-      alternative_group: alt1
-  - name: Plotly Dash
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Python UI/dashboard tools (Plotly Dash, Streamlit or similar)'
-      alternative_group: alt1
-    - context: responsibility
-      evidence: '- Develop dashboards and data products using Python UI tools (Plotly Dash, Streamlit or similar)'
-      alternative_group: null
-  - name: Streamlit
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Python UI/dashboard tools (Plotly Dash, Streamlit or similar)'
-      alternative_group: alt1
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Tableau experience'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- DevOps experience (CI/CD pipelines, Azure DevOps or similar)'
-      alternative_group: null
-  - name: Azure DevOps
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- DevOps experience (CI/CD pipelines, Azure DevOps or similar)'
-      alternative_group: alt1
-    - context: responsibility
-      evidence: '- Work with DevOps processes (Azure DevOps, CI/CD pipelines, Docker, Kubernetes)'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Kafka or other streaming technologies (e.g. Azure Event Hubs)'
-      alternative_group: alt2
-  - name: Azure Event Hubs
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Kafka or other streaming technologies (e.g. Azure Event Hubs)'
-      alternative_group: alt2
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Kubernetes'
-      alternative_group: null
-  - name: Docker
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Docker and containerisation'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Azure Cloud services (Blob Storage, Application Insights, KeyVault, Azure DevOps)'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: We are looking for a hands-on Senior Data Engineer to join our team to accelerate the delivery of high-value data products to the business. This person will be
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - Airflow
+    - Dagster
+    - Prefect
+    - SQLAlchemy
+    - Data Modeling
+    - Data Quality
+    - Data Governance
+    - Kafka
+    - Event Hubs
+    databases: []
+    cloud:
+    - Azure
+    ops:
+    - CI/CD
+    - Azure DevOps
+    - Docker
+    - Kubernetes
+    analytics:
+    - Plotly Dash
+    - Streamlit
+    - Tableau
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops:
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11843746'
   url: https://builtin.com/job/senior-data-engineer/11843746
   scraped_date: '2026-12-05'
-  raw_file: 11843746_EDF_Trading_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - London, England, GBR
   date_posted: '2026-10-23'
   valid_through: '2026-11-22T17:01:51+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 470567205985b34d2ee9ed88135f893ad30f863617c62b1dcb934d7cc5001202
-  extracted_at: '2026-12-05T13:04:00Z'
-  attempts: 2
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:59:40Z'

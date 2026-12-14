@@ -1,94 +1,57 @@
 company:
   name: Coralogix
-  focus: Observability platform for logs, metrics, traces and security events
+  stage: null
+  focus: Full-stack observability platform for logs, metrics, traces and security events
 position:
   title: Software Engineering Manager, Data pipeline
-  role_type: data_engineering
-  role_evidence:
-  - We are looking for a Software Engineering Manager guide a talented team, building and evolving our Data pipeline team. This team develops modern, cloud-native
-  - production systems that process terabytes of data daily. This role will be at least 50% hands on.
+  de_type:
+    type: data_engineering
+    reasoning: The manager guides a Data pipeline team that builds cloud-native production systems processing terabytes of data daily, and the role is at least 50% hands-on, so the person directly builds and evolves production data systems.
   family: data_delivery
-  support_activity: null
-  primary_output: Cloud-native data pipeline systems processing terabytes daily
-  consumer: Coralogix observability platform and its customers
   tags:
-  - tag: streaming
-    evidence: '- Experience with kafka'
-  - tag: operational_data_serving
-    evidence: '- Experience using ClickHouse in production- an advantage'
-  duties:
-  - action: lead
-    object: data pipeline engineering team
-    evidence: We are looking for a Software Engineering Manager guide a talented team, building and evolving our Data pipeline team. This team develops modern, cloud-native
-  - action: build
-    object: cloud-native production data systems
-    evidence: production systems that process terabytes of data daily. This role will be at least 50% hands on.
-  - action: develop
-    object: Rust-based production systems
-    evidence: '- At least 2 years of experience developing and operating Rust-based systems in production-MUST'
-  - action: operate
-    object: high-volume data processing systems
-    evidence: production systems that process terabytes of data daily. This role will be at least 50% hands on.
+  - streaming
+  responsibilities:
+  - Guide a talented team, building and evolving the Data pipeline team
+  - Develop modern, cloud-native production systems that process terabytes of data daily (at least 50% hands on)
+  - Develop and operate Rust-based systems in production
+  - Work on data-intensive applications
+  use_cases:
+  - Observability platform data pipeline for in-stream analytics of logs, metrics, traces and security events
   skills:
-  - name: Rust
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- At least 2 years of experience developing and operating Rust-based systems in production-MUST'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Experience with kafka'
-      alternative_group: null
-  - name: ClickHouse
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience using ClickHouse in production- an advantage'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: We are looking for a Software Engineering Manager guide a talented team, building and evolving our Data pipeline team. This team develops modern, cloud-native
-  experience:
-  - min_years: 2
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- At least 2 years of experience in a managerial role.'
-  - min_years: 5
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: '- At least 5 years of software development experience'
-  - min_years: 2
-    max_years: null
-    scope: specific_skill
-    subject: Rust
-    requirement: required
-    evidence: '- At least 2 years of experience developing and operating Rust-based systems in production-MUST'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: unknown
+    languages:
+    - Rust
+    data:
+    - Kafka
+    databases:
+    - ClickHouse
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - Rust
+    data:
+    - Kafka
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12413852'
   url: https://builtin.com/job/software-engineering-manager-data-pipeline/12413852
   scraped_date: '2026-12-05'
-  raw_file: 12413852_Coralogix_Software_Engineering_Manager_Data_pipeline.yaml
-  role_class: adjacent
-  title_rule: A6-data-platform-role
-  date_posted: '2026-11-23'
-  valid_through: '2026-12-23T17:01:14+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - GRC
   - NOR
@@ -117,12 +80,17 @@ meta:
   - NLD
   - IRL
   - CZE
+  date_posted: '2026-11-23'
+  valid_through: '2026-12-23T17:01:14+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b3d5672798a2a96869afcf91147faeac2dd5c3029a95fdbe8efc2e522fae91c8
-  extracted_at: '2026-12-05T13:15:44Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:13:31Z'

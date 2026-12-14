@@ -1,129 +1,87 @@
 company:
   name: Deduction
-  focus: Consumer fintech startup offering AI-assisted tax services
+  stage: startup
+  focus: consumer fintech startup reimagining tax with agentic AI and CPA expertise
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - You’ll have broad ownership to design and build systems that ingest, transform, and operationalize data—powering both user-facing features and internal
-  - Develop and operate production-grade data pipelines powering both user-facing features and internal systems
-  family: data_delivery
-  support_activity: null
-  primary_output: Production data pipelines and backend systems powering product features and internal intelligence
-  consumer: User-facing features and internal intelligence systems
+  de_type:
+    type: data_engineering
+    reasoning: The duties center on designing and building production data pipelines and data models that power user-facing features and internal systems, giving direct ownership of data delivery alongside backend and AI workflow work.
+  family: mixed
   tags:
-  - tag: ingestion_and_integration
-    evidence: Strong experience with data pipelines (ETL/ELT, event-driven, or workflow-based systems)
-  - tag: modeling_and_metrics
-    evidence: Generalist mindset with strong data modeling and system design instincts
-  - tag: quality_and_reliability
-    evidence: Improve reliability, observability, and performance across services
-  - tag: ai_ml_data
-    evidence: You’ll have broad ownership to design and build systems that ingest, transform, and operationalize data—powering both user-facing features and internal
-  - tag: ai_assisted_coding
-    evidence: Use AI-assisted development as a default—from prototyping to debugging to system design
-  duties:
-  - action: develop and operate
-    object: production data pipelines
-    evidence: Develop and operate production-grade data pipelines powering both user-facing features and internal systems
-  - action: design
-    object: data models and system architecture
-    evidence: Generalist mindset with strong data modeling and system design instincts
-  - action: build
-    object: backend services
-    evidence: Build backend services primarily in TypeScript, with pragmatic use of Python where appropriate
-  - action: design
-    object: APIs and system boundaries
-    evidence: Design APIs and system boundaries that enable modular, composable AI and data workflows
-  - action: build
-    object: agentic AI workflows
-    evidence: Design and build agentic AI systems that reason, take actions, and orchestrate multi-step workflows (not just simple LLM integrations)
-  - action: improve
-    object: reliability and observability
-    evidence: Improve reliability, observability, and performance across services
-  - action: own
-    object: architectural decisions
-    evidence: Own architectural decisions within your domain, balancing speed and long-term maintainability
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Turn ambiguous product and operational workflows into well-structured systems combining data pipelines, backend services, and AI-driven logic
+  - Design and build agentic AI systems that reason, take actions, and orchestrate multi-step workflows
+  - Develop and operate production-grade data pipelines powering both user-facing features and internal systems
+  - Build backend services primarily in TypeScript, with pragmatic use of Python where appropriate
+  - Design APIs and system boundaries that enable modular, composable AI and data workflows
+  - Partner with product and operations to translate real-world processes into AI-augmented, scalable systems
+  - Use AI-assisted development as a default, from prototyping to debugging to system design
+  - Improve reliability, observability, and performance across services
+  - Own architectural decisions within your domain, balancing speed and long-term maintainability
+  use_cases:
+  - Powering user-facing tax features and internal intelligence systems
   skills:
-  - name: TypeScript
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in TypeScript (primary language); other typed language experience is a plus
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: responsibility
-      evidence: Build backend services primarily in TypeScript, with pragmatic use of Python where appropriate
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Strong experience with data pipelines (ETL/ELT, event-driven, or workflow-based systems)
-      alternative_group: alt1
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Strong experience with data pipelines (ETL/ELT, event-driven, or workflow-based systems)
-      alternative_group: alt1
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Generalist mindset with strong data modeling and system design instincts
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Improve reliability, observability, and performance across services
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Design APIs and system boundaries that enable modular, composable AI and data workflows
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: Familiarity with security and compliance considerations (sensitive data, auditability, access controls) a strong plus.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - TypeScript
+    - Python
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - LLMs
+    - AI-assisted development
+    domains:
+    - Fintech
+    - Tax
+    other: []
+  skills_required:
+    languages:
+    - TypeScript
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI-assisted development
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11590881'
   url: https://builtin.com/job/senior-data-engineer/11590881
   scraped_date: '2026-12-05'
-  raw_file: 11590881_Deduction_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-10-09'
   valid_through: '2026-11-08T12:25:00+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 5a77bac38b74774106c60f23f77b017e21086d63f82f4841828a0b0e7e736b83
-  extracted_at: '2026-12-05T12:56:54Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:54:25Z'

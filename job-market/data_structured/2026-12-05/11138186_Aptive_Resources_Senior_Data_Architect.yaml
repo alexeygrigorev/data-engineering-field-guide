@@ -1,183 +1,106 @@
 company:
   name: Aptive Resources
-  focus: Consulting partner supporting federal agencies with technology and mission delivery services
+  stage: null
+  focus: Partners with federal agencies to improve performance and service delivery
 position:
   title: Senior Data Architect
-  role_type: data_engineering
-  role_evidence:
-  - Design and maintain enterprise data architecture to support EHRM reporting platforms, data integration pipelines, and analytical tools.
-  - Develop and maintain logical and physical data models, ensuring scalability, consistency, and alignment with VHA standards.
-  - Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems
+  de_type:
+    type: data_engineering
+    reasoning: The architect designs, develops, and maintains the enterprise data architecture, data models, integration frameworks, and ETL processes that deliver reporting and analytics for VHA initiatives, so the primary deliverable is production data architecture and pipelines.
   family: data_delivery
-  support_activity: null
-  primary_output: Enterprise data architecture, data models, and integration frameworks for VHA reporting and analytics
-  consumer: Reporting and analysis teams, data scientists, analysts, business stakeholders
   tags:
-  - tag: modeling_and_metrics
-    evidence: Develop and maintain logical and physical data models, ensuring scalability, consistency, and alignment with VHA standards.
-  - tag: ingestion_and_integration
-    evidence: Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems
-  - tag: governance_and_security
-    evidence: Define and enforce data governance practices including metadata management, data lineage, and master data management strategies.
-  - tag: warehousing_and_lakehouse
-    evidence: Proven experience with data modeling, enterprise data warehousing, and cloud-based data infrastructure
-  - tag: quality_and_reliability
-    evidence: Define and oversee data quality and integrity frameworks, including data validation rules and automated checks across the data lifecycle.
-  duties:
-  - action: design
-    object: enterprise data architecture
-    evidence: Design and maintain enterprise data architecture to support EHRM reporting platforms, data integration pipelines, and analytical tools.
-  - action: develop
-    object: logical and physical data models
-    evidence: Develop and maintain logical and physical data models, ensuring scalability, consistency, and alignment with VHA standards.
-  - action: define
-    object: data governance practices
-    evidence: Define and enforce data governance practices including metadata management, data lineage, and master data management strategies.
-  - action: establish
-    object: data integration frameworks
-    evidence: Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems
-  - action: oversee
-    object: data quality frameworks
-    evidence: Define and oversee data quality and integrity frameworks, including data validation rules and automated checks across the data lifecycle.
-  - action: translate
-    object: business requirements into data designs
-    evidence: Partner with technical and functional stakeholders to translate business requirements into sound data design strategies.
-  - action: optimize
-    object: compute resources and processing
-    evidence: Demonstrated experience designing data architecture with compute performance in mind, including the ability to manage and optimize compute resources
-  - action: evaluate
-    object: new technologies and platforms
-    evidence: Evaluate and recommend new technologies, platforms, or methods that enhance data architecture and overall performance.
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - quality_and_reliability
+  - ingestion_and_integration
+  responsibilities:
+  - Design and maintain enterprise data architecture to support EHRM reporting platforms, data integration pipelines, and analytical tools
+  - Develop and maintain logical and physical data models, ensuring scalability, consistency, and alignment with VHA standards
+  - Define and enforce data governance practices including metadata management, data lineage, and master data management strategies
+  - Collaborate with data scientists, developers, and analysts to ensure consistent data availability, quality, and structure for analytics and decision-making
+  - Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems (e.g., clinical, operational, performance)
+  - Partner with technical and functional stakeholders to translate business requirements into sound data design strategies
+  - Define and oversee data quality and integrity frameworks, including data validation rules and automated checks across the data lifecycle
+  - Participate in sprint planning, backlog grooming, and Agile ceremonies to prioritize and deliver architectural enhancements
+  - Evaluate and recommend new technologies, platforms, or methods that enhance data architecture and overall performance
+  use_cases:
+  - Analytics platforms, clinical systems, and enterprise reporting for Veterans Health Administration initiatives under the Electronic Health Record Modernization program
   skills:
-  - name: SQL Server
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Proficiency in database technologies (e.g., SQL Server, PostgreSQL, Oracle) and modern data platforms.
-      alternative_group: alt1
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Proficiency in database technologies (e.g., SQL Server, PostgreSQL, Oracle) and modern data platforms.
-      alternative_group: alt1
-  - name: Oracle
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Proficiency in database technologies (e.g., SQL Server, PostgreSQL, Oracle) and modern data platforms.
-      alternative_group: alt1
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Proven experience with data modeling, enterprise data warehousing, and cloud-based data infrastructure (e.g., Azure, AWS, GCP).
-      alternative_group: alt2
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Proven experience with data modeling, enterprise data warehousing, and cloud-based data infrastructure (e.g., Azure, AWS, GCP).
-      alternative_group: alt2
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Proven experience with data modeling, enterprise data warehousing, and cloud-based data infrastructure (e.g., Azure, AWS, GCP).
-      alternative_group: alt2
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Establish and lead data integration frameworks, including APIs, ETL processes, and interoperability standards across multiple systems
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Proven experience with data modeling, enterprise data warehousing, and cloud-based data infrastructure
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Deep knowledge of data governance, metadata management, and data lineage frameworks.
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Deep knowledge of data governance, metadata management, and data lineage frameworks.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Define and oversee data quality and integrity frameworks, including data validation rules and automated checks across the data lifecycle.
-      alternative_group: null
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: team_stack
-      evidence: the Tooling Team (PowerBi, PowerApps, ServiceNow, etc.)
-      alternative_group: null
-  - name: ServiceNow
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Experience in development in ServiceNow (SNOW).
-      alternative_group: null
-  - name: TOGAF
-    group: other
-    mentions:
-    - context: preferred
-      evidence: TOGAF or equivalent (e.g., FEAC, Certified Data Management Professional, etc.) enterprise architecture certification.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Architect
-  experience:
-  - min_years: 10
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: 10+ years of relevant experience in data architecture, data engineering, or enterprise data systems.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: Bachelor's or master's degree in computer science, Data Engineering, Information Systems, or a related technical field.
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data:
+    - Data Modeling
+    - Data Governance
+    - Metadata Management
+    - Data Lineage
+    - Master Data Management
+    - ETL
+    - Data Quality
+    - Data Virtualization
+    - Real-time Data Integration
+    databases:
+    - Enterprise Data Warehousing
+    - SQL Server
+    - PostgreSQL
+    - Oracle
+    cloud:
+    - Cloud Data Infrastructure
+    - Azure
+    - AWS
+    - GCP
+    ops: []
+    analytics:
+    - Business Intelligence
+    ml_ai: []
+    domains: []
+    other:
+    - APIs
+    - ServiceNow
+    - TOGAF
+    - Certified Data Management Professional
+    - Agile
+  skills_required:
+    languages: []
+    data:
+    - Data Modeling
+    - Data Governance
+    - Metadata Management
+    - Data Lineage
+    - Master Data Management
+    - ETL
+    - Data Quality
+    databases:
+    - Enterprise Data Warehousing
+    cloud: []
+    ops: []
+    analytics:
+    - Business Intelligence
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 10
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11138186'
   url: https://builtin.com/job/senior-data-architect/11138186
   scraped_date: '2026-12-05'
-  raw_file: 11138186_Aptive_Resources_Senior_Data_Architect.yaml
-  role_class: adjacent
-  title_rule: A3-data-architect
+  locations:
+  - USA
   date_posted: '2026-09-11'
   valid_through: '2026-10-11T17:20:15+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A3-data-architect
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 69b930c5eb948616c7a6ad26a709620ad485e7544fcb2a1ce74749750343c7d8
-  extracted_at: '2026-12-05T12:45:48Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  - 'reused alternative labels split by literal evidence clause: alt1'
+  extracted_at: '2026-12-14T10:50:12Z'

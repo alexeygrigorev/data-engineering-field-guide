@@ -1,142 +1,90 @@
 company:
   name: January
-  focus: AI-driven consumer credit collections and lifecycle decisioning
+  stage: null
+  focus: Personalizes interactions and optimizes decisions across every stage of consumer credit
 position:
   title: Senior Analytics Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Own the gold layer and build January's semantic layer
-  - build the gold-layer models the new reporting experience needs
-  - building certified, well-documented data products
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the gold layer, builds and governs the dbt-driven Snowflake semantic layer, and builds gold-layer data models for client reporting — primary responsibility for delivering modeled data products.
   family: data_delivery
-  support_activity: null
-  primary_output: Semantic layer, gold-layer models, and certified self-serve data products
-  consumer: Analysts, PMs, ops teams, client reporting, and AI agents
   tags:
-  - tag: modeling_and_metrics
-    evidence: Define and enforce data contracts and standardized metrics
-  - tag: warehousing_and_lakehouse
-    evidence: Own cost management for dbt, Snowflake compute powering the gold layer
-  - tag: self_service_platform
-    evidence: Enable trustworthy self-service
-  - tag: governance_and_security
-    evidence: establishing clear ownership boundaries so gold-layer changes are intentional and communicated
-  - tag: ai_ml_data
-    evidence: context layers that also serve LLM-based or agentic consumers
-  - tag: client_implementation
-    evidence: Partner on our client reporting revamp
-  duties:
-  - action: build
-    object: Snowflake-native semantic layer
-    evidence: Design and ship the first version of January's Snowflake-native semantic layer
-  - action: own
-    object: gold layer dbt models
-    evidence: Own the gold layer and build January's semantic layer
-  - action: define
-    object: data contracts and metric standards
-    evidence: Define and enforce data contracts and standardized metrics
-  - action: resolve
-    object: metric definition conflicts
-    evidence: Resolve the highest-friction metric definition conflicts across teams
-  - action: build
-    object: client reporting models
-    evidence: build the gold-layer models the new reporting experience needs
-  - action: enable
-    object: self-service data products
-    evidence: building certified, well-documented data products that let analysts, PMs, and ops teams
-  - action: manage
-    object: warehouse and tooling costs
-    evidence: Own cost management for dbt, Snowflake compute powering the gold layer, and analytics tooling like Sigma
-  - action: advocate
-    object: new data capture needs
-    evidence: Advocate to expand the data January captures
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Own the gold layer and build January's semantic layer, designing the dbt-driven, Snowflake-native layer as the single source of truth for every tool that answers a data question
+  - Define and enforce data contracts and standardized metrics, establishing ownership boundaries so gold-layer changes are intentional and communicated
+  - Resolve cross-team disagreement about what a metric means
+  - Partner on the client reporting revamp, clarifying metric definitions, defining client success criteria, and building the gold-layer models the new reporting experience needs
+  - Advocate to expand the data January captures, partnering with Analytics, Borrower Support, and Client Acquisition to close data-capture gaps
+  - Own cost management for dbt, Snowflake compute powering the gold layer, and analytics tooling like Sigma
+  - Enable trustworthy self-service by building certified, well-documented data products for analysts, PMs, ops teams, and eventually agents
+  - Design and ship the first version of January's Snowflake-native semantic layer feeding Sigma, internal tools, and future chatbot/LLM interfaces
+  - Resolve the highest-friction metric definition conflicts across teams and establish a durable process such as a metrics registry
+  - Partner with Data Engineering to eliminate duplicated report logic and mismatched metric definitions across client reports
+  use_cases:
+  - Consumer credit lifecycle decisioning and collections
+  - Client reporting for creditors
+  - Self-service answers via dashboards, Slack chatbot, and LLM-based interfaces
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Advanced SQL skills, with a track record of modeling data for both flexibility and trust
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep expertise with a modern cloud data warehouse (Snowflake preferred)
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: the dbt-driven, Snowflake-native layer that becomes the single source of truth
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Experience designing, building, or governing a semantic layer (dbt Semantic Layer, Cube, LookML, or similar)
-      alternative_group: null
-  - name: Sigma
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Experience with a BI/self-serve tool such as Sigma or Looker
-      alternative_group: alt1
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Experience with a BI/self-serve tool such as Sigma or Looker
-      alternative_group: alt1
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: the layer that makes our data trustworthy
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: establishing clear ownership boundaries so gold-layer changes are intentional and communicated
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: January's Senior Analytics Engineer
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: 5+ years in analytics engineering, data engineering, or a closely related analytics role
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - dbt
+    - dbt Semantic Layer
+    - Semantic Layer
+    - Data Modeling
+    databases:
+    - Snowflake
+    cloud: []
+    ops: []
+    analytics:
+    - Cube
+    - LookML
+    - Sigma
+    - Looker
+    ml_ai:
+    - LLMs
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Semantic Layer
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11052004'
   url: https://builtin.com/job/senior-analytics-engineer/11052004
   scraped_date: '2026-12-05'
-  raw_file: 11052004_January_Senior_Analytics_Engineer.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-09-08'
   valid_through: '2026-10-08T14:31:20+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b1ff5d94e8df2ff2ef26d52d5632291a9ed05f281c9fe7a1ba2dc55c06c1473c
-  extracted_at: '2026-12-05T12:46:34Z'
-  attempts: 2
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:47:11Z'

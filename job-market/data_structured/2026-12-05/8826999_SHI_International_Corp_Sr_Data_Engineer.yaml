@@ -1,150 +1,93 @@
 company:
   name: SHI International Corp.
+  stage: null
   focus: Global provider of IT solutions and services
 position:
   title: Sr. Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - responsible for the analysis, design, and development of solutions focused on data engineering and ETL workflows
-  - responsible for outlining designs to integrate, centralize, and maintain the data
-  - Help to drive our organizational data strategy, including data model designs, database development standards, implementation and management of data warehouses and data analytics systems
+  de_type:
+    type: data_engineering
+    reasoning: The role's primary responsibility is analysis, design and development of ETL workflows, data model designs, and data warehouses, plus establishing a new data engineering practice as a technical leader. This is direct ownership of building production data solutions.
   family: data_delivery
-  support_activity: null
-  primary_output: ETL workflows and centralized warehouse data for internal users, customers, and partners
-  consumer: internal users, customers, partners, and internal stakeholders
   tags:
-  - tag: ingestion_and_integration
-    evidence: Make recommendations for continuous improvement of our existing data and ETL processes
-  - tag: modeling_and_metrics
-    evidence: Expert knowledge of data modeling, database design, and data warehousing
-  - tag: warehousing_and_lakehouse
-    evidence: implementation and management of data warehouses and data analytics systems
-  - tag: quality_and_reliability
-    evidence: Previous Experience building highly available and testable ETL systems that support critical business operations
-  duties:
-  - action: design and build
-    object: ETL workflows and data solutions
-    evidence: responsible for the analysis, design, and development of solutions focused on data engineering and ETL workflows
-  - action: design
-    object: data models and warehouse standards
-    evidence: Help to drive our organizational data strategy, including data model designs, database development standards
-  - action: manage
-    object: data warehouses and analytics systems
-    evidence: implementation and management of data warehouses and data analytics systems
-  - action: integrate
-    object: business data sources
-    evidence: You will research all data sources concerning business operations and be responsible for outlining designs to integrate, centralize, and maintain the data
-  - action: improve
-    object: existing data and ETL processes
-    evidence: Make recommendations for continuous improvement of our existing data and ETL processes
-  - action: optimize
-    object: end-to-end data architecture
-    evidence: Participate in optimizing our end-to-end data architecture, from selection of technology, design, development, security, and testing of applications
-  - action: coach
-    object: team members via code and design reviews
-    evidence: Share expertise by collaborating and coaching team members through code and design reviews
-  - action: create
-    object: technical documentation and architecture diagrams
-    evidence: Lead in the creation and maintenance of technical documentation, architecture diagrams and visualizations
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  responsibilities:
+  - Drive organizational data strategy, including data model designs, database development standards, implementation and management of data warehouses and data analytics systems
+  - Share expertise by collaborating and coaching team members through code and design reviews to ensure code integration into systems is up to team standards
+  - Set a positive example for the team by consistently shipping high quality solutions and maintaining a high standard of technical excellence
+  - Coordinate and collaborate with development teams, stakeholders, and customers for smooth functioning of data systems
+  - Extend and support a data engineering environment with a focus on developer experience that facilitates maximum efficiency, testing, and integration
+  - Make recommendations for continuous improvement of existing data and ETL processes
+  - Participate in optimizing end-to-end data architecture, from selection of technology, design, development, security, and testing of applications
+  - Lead in the creation and maintenance of technical documentation, architecture diagrams and visualizations for development teams and internal stakeholders
+  - Review best practices around data architecture with internal team members
+  - Research all data sources concerning business operations and outline designs to integrate, centralize, and maintain the data
+  - Help establish a new data engineering practice and be a technical leader within the Product organization
+  use_cases:
+  - New digital experiences for internal users, customers and partners
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Expert knowledge of SQL scripting
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Minimum 10 years' experience developing data applications, relational databases, and ETL platforms
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Expert knowledge of data modeling, database design, and data warehousing
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience with Databricks
-      alternative_group: null
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience with PowerBI report development
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience and knowledge of the Python programming language
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Public cloud expertise and/or certifications - Azure, AWS, GCP
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Public cloud expertise and/or certifications - Azure, AWS, GCP
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Public cloud expertise and/or certifications - Azure, AWS, GCP
-      alternative_group: alt1
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience with DevOps methodologies and concepts including CI/CD, IaC and automated testing
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Sr. Data Engineer
-  experience:
-  - min_years: 10
-    max_years: null
-    scope: specific_skill
-    subject: ETL platforms
-    requirement: required
-    evidence: Minimum 10 years' experience developing data applications, relational databases, and ETL platforms
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor's degree or relevant work experience
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - SQL
+    - Python
+    data:
+    - Data Modeling
+    - Data Warehousing
+    - ETL
+    databases:
+    - Databricks
+    cloud:
+    - Azure
+    - AWS
+    - GCP
+    ops:
+    - CI/CD
+    - Infrastructure as Code
+    - Automated Testing
+    - DevOps
+    analytics:
+    - Power BI
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Warehousing
+    - ETL
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 10
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '8826999'
   url: https://builtin.com/job/sr-data-engineer/8826999
   scraped_date: '2026-12-05'
-  raw_file: 8826999_SHI_International_Corp_Sr_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-08-22'
   valid_through: '2026-09-21T00:24:16+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 7db9c6752f4f61da223594ea2aa6c0ad19348381df52ffed5716e969f1a8da75
-  extracted_at: '2026-12-05T12:19:29Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:35:09Z'

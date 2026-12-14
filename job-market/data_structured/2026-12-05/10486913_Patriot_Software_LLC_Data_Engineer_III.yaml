@@ -1,244 +1,119 @@
 company:
   name: Patriot Software, LLC
-  focus: Accounting and payroll software for American small businesses
+  stage: null
+  focus: Accounting and payroll software for American businesses
 position:
   title: Data Engineer III
-  role_type: data_engineering
-  role_evidence:
-  - Design, build, and maintain scalable, reliable, and highly available PostgreSQL databases and supporting data infrastructure.
-  - Build and maintain data pipelines, ETL/ELT processes, and supporting infrastructure that move data reliably between operational systems and downstream consumers.
-  - Own complex data engineering initiatives from architecture through implementation, deployment, and long-term operational support.
-  family: mixed
-  support_activity: null
-  primary_output: Scalable PostgreSQL data platform, pipelines, and data infrastructure for applications and reporting
-  consumer: Software engineers, analytics engineers, business stakeholders
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds, and owns PostgreSQL databases, data models, ETL/ELT pipelines, and the underlying data infrastructure, taking initiatives from architecture through implementation and long-term operations. This is direct production data engineering ownership, with mentoring as a secondary duty.
+  family: data_delivery
   tags:
-  - tag: warehousing_and_lakehouse
-    evidence: Experience with data warehousing technologies and modern analytical data platforms.
-  - tag: ingestion_and_integration
-    evidence: Experience building and maintaining ETL/ELT pipelines and data integration solutions.
-  - tag: modeling_and_metrics
-    evidence: Design efficient relational data models that support transactional applications, integrations, reporting, and future business growth.
-  - tag: quality_and_reliability
-    evidence: Design and maintain high availability, backup, disaster recovery, and business continuity solutions for critical data systems.
-  - tag: streaming
-    evidence: Experience designing and supporting event-driven data architectures using technologies such as Redpanda, Apache Kafka, Debezium
-  - tag: governance_and_security
-    evidence: promoting best practices for governance, compliance, privacy, and secure adoption of modern technologies
-  - tag: ai_ml_data
-    evidence: Experience supporting AI, machine learning, or large language model workloads through scalable data infrastructure.
-  duties:
-  - action: design and maintain
-    object: PostgreSQL databases and data infrastructure
-    evidence: Design, build, and maintain scalable, reliable, and highly available PostgreSQL databases and supporting data infrastructure.
-  - action: own
-    object: data engineering initiatives end to end
-    evidence: Own complex data engineering initiatives from architecture through implementation, deployment, and long-term operational support.
-  - action: design
-    object: relational data models
-    evidence: Design efficient relational data models that support transactional applications, integrations, reporting, and future business growth.
-  - action: optimize
-    object: database performance
-    evidence: Optimize database performance through query tuning, indexing strategies, execution plan analysis, partitioning, and server configuration.
-  - action: build
-    object: ETL/ELT pipelines
-    evidence: Build and maintain data pipelines, ETL/ELT processes, and supporting infrastructure that move data reliably between operational systems and downstream consumers.
-  - action: maintain
-    object: high availability and disaster recovery solutions
-    evidence: Design and maintain high availability, backup, disaster recovery, and business continuity solutions for critical data systems.
-  - action: develop
-    object: AWS cloud-native data solutions
-    evidence: Develop cloud-native data solutions using AWS services such as RDS, Lambda, S3, EventBridge, and related technologies.
-  - action: improve
-    object: monitoring and observability tooling
-    evidence: Improve observability by implementing monitoring, alerting, automation, and operational tooling for Patriot's data platform.
-  - action: mentor
-    object: junior data engineers
-    evidence: Mentor Level I and II Data Engineers through pairing, design reviews, code reviews, and technical coaching.
-  - action: troubleshoot
-    object: production data issues
-    evidence: Troubleshoot complex production issues involving databases, replication, storage, infrastructure, and application performance.
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - operational_data_serving
+  - streaming
+  - governance_and_security
+  - migration
+  - ai_ml_data
+  responsibilities:
+  - Design, build, and maintain scalable, reliable, and highly available PostgreSQL databases and supporting data infrastructure
+  - Own complex data engineering initiatives from architecture through implementation, deployment, and long-term operational support
+  - Design efficient relational data models that support transactional applications, integrations, reporting, and future business growth
+  - Optimize database performance through query tuning, indexing strategies, execution plan analysis, partitioning, and server configuration
+  - Troubleshoot complex production issues involving databases, replication, storage, infrastructure, and application performance
+  - Design and maintain high availability, backup, disaster recovery, and business continuity solutions for critical data systems
+  - Build and maintain data pipelines, ETL/ELT processes, and supporting infrastructure that move data reliably between operational systems and downstream consumers
+  - Collaborate with software engineers to improve application performance through efficient schema design, ORM usage, and database access patterns
+  - Serve as the subject matter expert for PostgreSQL and database technologies across multiple engineering teams
+  - Evaluate and recommend database technologies, storage solutions, and cloud services that improve scalability, reliability, security, and operational efficiency
+  - Develop cloud-native data solutions using AWS services such as RDS, Lambda, S3, EventBridge, and related technologies
+  - Improve observability by implementing monitoring, alerting, automation, and operational tooling for Patriot's data platform
+  - Identify technical debt and proactively improve database architecture before issues become operational challenges
+  - Review database changes, migrations, and application designs to ensure long-term maintainability, scalability, and performance
+  - Guide engineering teams on best practices for database design, query optimization, and efficient data access
+  - Mentor Level I and II Data Engineers through pairing, design reviews, code reviews, and technical coaching
+  - Communicate technical decisions through design documents, architecture reviews, technical discussions, and cross-functional collaboration
+  - Support secure and responsible data management by promoting best practices for governance, compliance, privacy, and secure adoption of modern technologies, including AI
+  use_cases:
+  - Support transactional applications, integrations, and reporting for accounting and payroll software
+  - Prepare the data platform for future technologies, including AI-powered solutions
   skills:
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Advanced expertise with PostgreSQL
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Professional experience with SQL and at least one programming language such as Python, C#, Go, or similar.
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Professional experience with SQL and at least one programming language such as Python, C#, Go, or similar.
-      alternative_group: alt1
-  - name: C#
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Professional experience with SQL and at least one programming language such as Python, C#, Go, or similar.
-      alternative_group: alt1
-  - name: Go
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Professional experience with SQL and at least one programming language such as Python, C#, Go, or similar.
-      alternative_group: alt1
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Experience building and maintaining ETL/ELT pipelines and data integration solutions.
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Experience building and maintaining ETL/ELT pipelines and data integration solutions.
-      alternative_group: null
-  - name: CDC
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: Redpanda, Apache Kafka, Debezium, or similar streaming and change data capture (CDC) platforms
-      alternative_group: alt2
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Strong understanding of relational database design, normalization, data modeling, and schema design.
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with workflow orchestration tools such as Airflow, Dagster, dbt, or similar technologies.
-      alternative_group: alt3
-  - name: Dagster
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with workflow orchestration tools such as Airflow, Dagster, dbt, or similar technologies.
-      alternative_group: alt3
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: preferred
-      evidence: Experience with workflow orchestration tools such as Airflow, Dagster, dbt, or similar technologies.
-      alternative_group: alt3
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Redpanda, Apache Kafka, Debezium, or similar streaming and change data capture (CDC) platforms
-      alternative_group: alt2
-  - name: Redpanda
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Redpanda, Apache Kafka, Debezium, or similar streaming and change data capture (CDC) platforms
-      alternative_group: alt2
-  - name: Debezium
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: Redpanda, Apache Kafka, Debezium, or similar streaming and change data capture (CDC) platforms
-      alternative_group: alt2
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: Amazon RDS
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: AWS Lambda
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: Amazon EventBridge
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: AWS IAM
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: Amazon CloudWatch
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience with AWS cloud services such as RDS, Lambda, S3, EventBridge, IAM, and CloudWatch.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: Familiarity with data governance, metadata management, and data cataloging.
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Improve observability by implementing monitoring, alerting, automation, and operational tooling for Patriot's data platform.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: As a senior member of the team, you'll influence technical direction, mentor other engineers
-  experience:
-  - min_years: 4
-    max_years: 7
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: 4-7 years of professional experience in Data Engineering, Database Engineering, or Software Engineering with significant database responsibilities.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor's degree in Computer Science, Information Systems, Data Engineering, or equivalent professional experience.
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    - C#
+    - Go
+    data:
+    - Data Modeling
+    - ETL
+    - ELT
+    - Airflow
+    - Dagster
+    - dbt
+    - Redpanda
+    - Kafka
+    - Debezium
+    - CDC
+    - Data Governance
+    databases:
+    - PostgreSQL
+    - RDS
+    cloud:
+    - AWS
+    - Lambda
+    - S3
+    - EventBridge
+    - IAM
+    - CloudWatch
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - LLMs
+    domains: []
+    other:
+    - ORM technologies
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - ETL
+    - ELT
+    databases:
+    - PostgreSQL
+    cloud:
+    - AWS
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - ORM technologies
+  seniority: senior
+  years_experience:
+    min: 4
+    max: 7
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10486913'
   url: https://builtin.com/job/data-engineer-iii/10486913
   scraped_date: '2026-12-05'
-  raw_file: 10486913_Patriot_Software_LLC_Data_Engineer_III.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-08-04'
   valid_through: '2026-09-03T14:59:56+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: a38779cd4e6398775dab53d30d5135ab26682103189501f58ad8d19eceaedc48
-  extracted_at: '2026-12-05T12:34:01Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:41:49Z'

@@ -1,83 +1,74 @@
 company:
   name: DataCamp
-  focus: online data and AI skills learning platform for individuals and organizations
+  stage: start-up
+  focus: data and AI skills learning platform for learners and organizations
 position:
   title: Learning Solution Architect - Data Engineering
-  role_type: other
-  role_evidence:
-  - The Learning Solutions Architect is a customer-facing technical trainer who helps organizations build data and AI capabilities with DataCamp. You’ll deliver
-  - engaging live training (virtual and onsite) and create tailored learning materials on the DataCamp platform—think custom courses, projects, certifications and
-  - '- Loves to teach. Comfortable spending multiple hours weekly in front of a virtual or onsite classroom.'
+  de_type:
+    type: other
+    reasoning: 'The role is a customer-facing technical trainer: delivering live training sessions and creating tailored learning materials on DataCamp''s platform. The primary work is teaching and content creation, not building or operating data engineering deliverables.'
   family: null
-  support_activity: null
-  primary_output: Live training sessions and tailored learning content for customer organizations
-  consumer: customer organizations and their learners
   tags:
-  - tag: client_implementation
-    evidence: content that accelerates adoption and measurable skill uplift for some of our most high-value customers.
-  duties:
-  - action: deliver
-    object: live virtual and onsite training
-    evidence: The Learning Solutions Architect is a customer-facing technical trainer who helps organizations build data and AI capabilities with DataCamp. You’ll deliver
-  - action: create
-    object: tailored courses, projects, certifications and assessments
-    evidence: engaging live training (virtual and onsite) and create tailored learning materials on the DataCamp platform—think custom courses, projects, certifications and
-  - action: scope
-    object: blended learning paths with internal teams
-    evidence: You’ll partner with Customer Success, Sales, Product and Content to scope blended learning paths, teach high-impact sessions, and publish reusable, high-quality
-  - action: publish
-    object: reusable learning content
-    evidence: You’ll partner with Customer Success, Sales, Product and Content to scope blended learning paths, teach high-impact sessions, and publish reusable, high-quality
+  - client_implementation
+  responsibilities:
+  - Deliver engaging live training, virtual and onsite
+  - Create tailored learning materials on the DataCamp platform, such as custom courses, projects, certifications and assessments that map to each customer's roles, tools, and outcomes
+  - Partner with Customer Success, Sales, Product and Content to scope blended learning paths
+  - Teach high-impact sessions
+  - Publish reusable, high-quality content that accelerates adoption and measurable skill uplift for high-value customers
+  - Tailor content to different personas (analyst, engineer, business user, exec)
+  - Support multiple time zones with occasional travel for onsite delivery
+  use_cases:
+  - Help organizations build data and AI capabilities with DataCamp training
   skills:
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Broad Data Engineering experience with Snowflake/Databricks expertise.'
-      alternative_group: alt1
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Broad Data Engineering experience with Snowflake/Databricks expertise.'
-      alternative_group: alt1
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 2
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- 2+ years in technical training, data science/analytics education, solutions engineering, or similar instructor roles.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data: []
+    databases:
+    - Snowflake
+    - Databricks
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Data Engineering
+    other:
+    - Technical Training
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Data Engineering
+    other:
+    - Technical Training
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '11543718'
   url: https://builtin.com/job/learning-solution-architect-data-engineering/11543718
   scraped_date: '2026-12-05'
-  raw_file: 11543718_DataCamp_Learning_Solution_Architect_Data_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-10-07'
   valid_through: '2026-11-06T12:46:00+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: cedc8e9ecdfb814b8527e8e671eb529e675dc1f80f5b17d0a362b2f22a0393ec
-  extracted_at: '2026-12-05T12:56:01Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:53:39Z'

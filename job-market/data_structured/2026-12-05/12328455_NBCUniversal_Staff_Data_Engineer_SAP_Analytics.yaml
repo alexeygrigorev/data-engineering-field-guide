@@ -1,190 +1,111 @@
 company:
   name: NBCUniversal
-  focus: 'Media and entertainment: film, television, streaming, theme parks and news brands'
+  stage: null
+  focus: Media and entertainment company
 position:
   title: Staff Data Engineer, SAP Analytics
-  role_type: data_engineering
-  role_evidence:
-  - Lead the design and build of SAC, SAP BPC and other SAP D&A solutions for planning, budgeting, forecasting, and financial consolidation.
-  - Build Data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
-  - Manage and mentor a team of engineers directly reporting to you.
+  de_type:
+    type: data_engineering
+    reasoning: The role leads the design and build of SAC, BPC and BW/4 HANA solutions and builds data models for studio planning and financial consolidation, while also managing the engineers who deliver them. As a manager accountable for a team building data and analytics solutions, it counts as data_engineering.
   family: data_delivery
-  support_activity: null
-  primary_output: SAP planning, budgeting and reporting analytics solutions for studio business
-  consumer: Studio business sectors, financial planning and accounting users
   tags:
-  - tag: modeling_and_metrics
-    evidence: Build Data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
-  - tag: quality_and_reliability
-    evidence: Manage the day-to-day operations of SAP D&A solutions for Studio group, ensuring system reliability and performance.
-  - tag: governance_and_security
-    evidence: Implement security, access control, and governance best practices for D&A applications.
-  - tag: migration
-    evidence: Design and build new SAC Planning solutions in SAC and migrate existing BPC solutions into SAC Planning.
-  duties:
-  - action: lead design and build
-    object: SAC and BPC planning solutions
-    evidence: Lead the design and build of SAC, SAP BPC and other SAP D&A solutions for planning, budgeting, forecasting, and financial consolidation.
-  - action: build
-    object: studio data models
-    evidence: Build Data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
-  - action: migrate
-    object: BPC solutions to SAC Planning
-    evidence: Design and build new SAC Planning solutions in SAC and migrate existing BPC solutions into SAC Planning.
-  - action: operate
-    object: SAP D&A solutions
-    evidence: Manage the day-to-day operations of SAP D&A solutions for Studio group, ensuring system reliability and performance.
-  - action: build
-    object: SAC models, stories and dashboards
-    evidence: Build SAC models, stories and dashboards
-  - action: resolve
-    object: business-reported data issues
-    evidence: Lead the triage and resolution of business-reported data and analytics issues
-  - action: implement
-    object: security and governance practices
-    evidence: Implement security, access control, and governance best practices for D&A applications.
-  - action: integrate
-    object: SAC with SAP data sources
-    evidence: Integrate SAC with SAP BW, SAP HANA, S/4, and other data sources for seamless analytics.
-  - action: advise
-    object: studio solution roadmap
-    evidence: Advise on solution roadmap for studio business projects considering current BW4HANA footprint for BPC & SAC solutions.
-  - action: mentor
-    object: team of engineers
-    evidence: Provide technical leadership, mentoring, and best practices guidance to the SAP D&A team.
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - migration
+  responsibilities:
+  - Manage the day-to-day operations of SAP D&A solutions for the Studio group, ensuring system reliability and performance
+  - Lead the design and build of SAC, SAP BPC and other SAP D&A solutions for planning, budgeting, forecasting, and financial consolidation
+  - Build data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
+  - Deliver effective planning solutions in SAC Planning
+  - Design and build new SAC Planning solutions in SAC and migrate existing BPC solutions into SAC Planning
+  - Oversee and coordinate SAP Products (BPC, BW, SAC) maintenance, upgrades, enhancements, and troubleshooting
+  - Build SAC models, stories and dashboards
+  - Lead the triage and resolution of business-reported data and analytics issues, identifying root causes, implementing sustainable fixes, and improving overall data platform reliability and performance
+  - Implement security, access control, and governance best practices for D&A applications
+  - Provide technical leadership, mentoring, and best practices guidance to the SAP D&A team
+  - Troubleshoot and resolve complex issues, ensuring system stability and performance
+  - Write technical specifications from functional specifications and build solutions according to the technical specifications
+  - Review design recommendations to ensure quality and consistency across the footprint
+  - Perform fit-gap analysis via discovery by engaging with business units and other corporate systems team members
+  - Review and/or participate in solution build and test activities on BPC & SAC implementations, rollouts, or upgrade projects; may conduct project management activities from time to time
+  - Advise on solution roadmap for studio business projects considering the current BW4HANA footprint for BPC & SAC solutions
+  - Conduct comparative research and recommend strategies for future roadmaps for BPC & SAC solutions
+  - Collaborate with peers in Corp Tech to apply best practices to integrate between SAP applications (S4, BW4, BO and BPC)
+  - Become the trusted internal advisor for key business users
+  - Create blueprint documents for functional requirements, technical specifications, and design and implement planning and reporting solutions
+  - Review work performed by engineering team members per established standards and requirements, and revise standards to ensure best practices
+  use_cases:
+  - Planning, budgeting, forecasting, and financial consolidation solutions for the Studio business
+  - Studio planning functions such as Planning, Pacing, and Amortization calculations
   skills:
-  - name: SAC
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Hands-on experience with SAC, DSP, EPM Add-in, Analysis for Office (AO), and BPC reporting tools.
-      alternative_group: null
-    - context: responsibility
-      evidence: Deliver effective planning solutions in SAC Planning.
-      alternative_group: null
-  - name: BPC
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Hands-on experience with SAC, DSP, EPM Add-in, Analysis for Office (AO), and BPC reporting tools.
-      alternative_group: null
-  - name: BW/4HANA
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Build Data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
-      alternative_group: null
-  - name: SAP HANA
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Integrate SAC with SAP BW, SAP HANA, S/4, and other data sources for seamless analytics.
-      alternative_group: null
-  - name: SAP BW
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Integrate SAC with SAP BW, SAP HANA, S/4, and other data sources for seamless analytics.
-      alternative_group: null
-  - name: SAP S/4
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Integrate SAC with SAP BW, SAP HANA, S/4, and other data sources for seamless analytics.
-      alternative_group: null
-  - name: SAP BDC
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: Build Data models for studios using SAP technologies like SAP BDC, SAC, BPC and BW/4 HANA
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Strong expertise in SAC planning design, Analytical Applications, and Data Modeling.
-      alternative_group: null
-  - name: Analysis for Office
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Hands-on experience with SAC, DSP, EPM Add-in, Analysis for Office (AO), and BPC reporting tools.
-      alternative_group: null
-  - name: EPM Add-in
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Hands-on experience with SAC, DSP, EPM Add-in, Analysis for Office (AO), and BPC reporting tools.
-      alternative_group: null
-  - name: DSP
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Hands-on experience with SAC, DSP, EPM Add-in, Analysis for Office (AO), and BPC reporting tools.
-      alternative_group: null
-  - name: SAP SAC Certification
-    group: other
-    mentions:
-    - context: preferred
-      evidence: SAP SAC Certification is a plus.
-      alternative_group: null
-  - name: SAP BPC Certification
-    group: other
-    mentions:
-    - context: preferred
-      evidence: SAP BPC Certification is a plus.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Implement security, access control, and governance best practices for D&A applications.
-      alternative_group: null
-  - name: Project Management
-    group: other
-    mentions:
-    - context: required
-      evidence: Project management familiarity/experience
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: Staff Data Engineer, SAP Analytics
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: specific_skill
-    subject: SAP BPC
-    requirement: required
-    evidence: 7+ years of progressive SAP BPC and/or BPC Netweaver hands on experience leading up to Architect level work in an IT capacity
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor's or advanced degree in Computer Science, Information Systems, or Business from an accredited institution or equivalent
-  management: manages_people
-  customer_facing: internal
+    languages: []
+    data:
+    - Data Modeling
+    databases:
+    - SAP HANA
+    cloud: []
+    ops: []
+    analytics:
+    - SAP Analytics Cloud
+    - SAP BPC
+    - BPC Netweaver
+    - BW/4 HANA
+    - SAP BDC
+    - SAP BW
+    - SAP S/4
+    - SAP BO
+    - DSP
+    - EPM Add-in
+    - Analysis for Office
+    ml_ai: []
+    domains: []
+    other:
+    - SAP SAC Certification
+    - SAP BPC Certification
+    - Project Management
+  skills_required:
+    languages: []
+    data:
+    - Data Modeling
+    databases:
+    - SAP HANA
+    cloud: []
+    ops: []
+    analytics:
+    - SAP Analytics Cloud
+    - SAP BPC
+    - BPC Netweaver
+    - DSP
+    - EPM Add-in
+    - Analysis for Office
+    ml_ai: []
+    domains: []
+    other:
+    - Project Management
+  seniority: staff
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12328455'
   url: https://builtin.com/job/staff-data-engineer-sap-analytics/12328455
   scraped_date: '2026-12-05'
-  raw_file: 12328455_NBCUniversal_Staff_Data_Engineer_SAP_Analytics.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-19'
   valid_through: '2026-12-19T02:03:39+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: e09196b8d1f6176340b3e824174de5fdae0cd52945a110fd00b606e87354d92f
-  extracted_at: '2026-12-05T13:13:47Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:11:12Z'

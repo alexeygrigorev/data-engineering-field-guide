@@ -1,161 +1,121 @@
 company:
   name: uMed
-  focus: clinical research network connecting patients, health data and research groups
+  stage: null
+  focus: Clinical research network connecting patients, electronic health data and research groups
 position:
   title: BI & Analytics Developer
-  role_type: data_engineering
-  role_evidence:
-  - The role will primarily work within Zoho Analytics, building and maintaining data preparation processes, data models, query tables, datasets, pipelines,
-  - '- Build and maintain data preparation processes, pipelines and other transformations within Zoho Analytics to support reporting and analytics.'
-  - '- Design and maintain data models within Zoho Analytics, including defining appropriate relationships between tables and selecting the correct relationship'
-  - '- Develop reusable datasets and reporting solutions where appropriate, reducing duplication and enabling greater self-service across the business.'
-  family: data_delivery
-  support_activity: null
-  primary_output: BI datasets, data models, pipelines, reports and dashboards
-  consumer: business, operations, clinical research, product and management teams
+  de_type:
+    type: other
+    reasoning: The primary deliverable is BI and analytics solutions—dashboards, reports, datasets and ad hoc analysis in Zoho Analytics—not production data pipelines or data platform capabilities. Data preparation work exists but serves reporting, making this an analytics/BI role rather than data engineering.
+  family: null
   tags:
-  - tag: modeling_and_metrics
-    evidence: '- Design and maintain data models within Zoho Analytics, including defining appropriate relationships between tables and selecting the correct relationship'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Use SQL to interrogate underlying datasets and warehouse data, including where analysis cannot be performed directly within Zoho Analytics.'
-  - tag: quality_and_reliability
-    evidence: '- Implement appropriate data quality checks and monitoring within the BI environment.'
-  - tag: self_service_platform
-    evidence: '- Develop reusable datasets and reporting solutions where appropriate, reducing duplication and enabling greater self-service across the business.'
-  duties:
-  - action: build
-    object: datasets, reports and dashboards in Zoho Analytics
-    evidence: '- Design, build, and maintain datasets, reports, and dashboards within Zoho Analytics.'
-  - action: maintain
-    object: data preparation pipelines and transformations
-    evidence: '- Build and maintain data preparation processes, pipelines and other transformations within Zoho Analytics to support reporting and analytics.'
-  - action: create
-    object: SQL query tables for reporting data
-    evidence: '- Create and maintain query tables, using SQL to combine, transform, and prepare data for reporting and analysis.'
-  - action: design
-    object: data models with table relationships and cardinality
-    evidence: fields and cardinality, such as one-to-one and one-to-many relationships.
-  - action: perform
-    object: ad hoc analysis on business and research questions
-    evidence: '- Perform ad hoc analysis to answer business, operational, and research-related questions using available data.'
-  - action: monitor
-    object: refreshes, pipelines and data quality issues
-    evidence: '- Regularly monitor BI datasets, data preparation processes, pipelines, scheduled refreshes, reports and dashboards to ensure data remains current and reliable.'
-  - action: investigate
-    object: report discrepancies and upstream data issues
-    evidence: '- Investigate discrepancies or unexpected results within reports and dashboards and determine whether issues originate within the BI layer or upstream.'
-  - action: validate
-    object: BI changes and post-release reporting outputs
-    evidence: '- Perform appropriate validation following BI changes and releases.'
-  - action: document
-    object: data models, transformation logic and metrics definitions
-    evidence: '- Maintain clear and up-to-date documentation for data models, datasets, data preparation processes, query tables, pipelines, reports and dashboards.'
-  - action: troubleshoot
-    object: failed refreshes and broken reports
-    evidence: '- Troubleshoot BI-related issues including failed refreshes, broken reports, incorrect calculations, and unexpected data.'
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  responsibilities:
+  - Design, build, and maintain datasets, reports, and dashboards within Zoho Analytics
+  - Build and maintain data preparation processes, pipelines and other transformations within Zoho Analytics to support reporting and analytics
+  - Create and maintain query tables, using SQL to combine, transform, and prepare data for reporting and analysis
+  - Design and maintain data models within Zoho Analytics, including defining appropriate relationships between tables and selecting the correct relationship fields and cardinality
+  - Understand the impact of table relationships and data model changes on calculations, aggregation, and downstream reporting
+  - Develop calculated fields, formulas, filters, and other reporting logic to produce accurate, meaningful outputs
+  - Build clear, intuitive dashboards that enable users to understand and explore data effectively
+  - Develop reusable datasets and reporting solutions where appropriate, reducing duplication and enabling greater self-service across the business
+  - Apply good data modeling, transformation and data management practices when developing BI and analytics solutions
+  - Perform ad hoc analysis to answer business, operational, and research-related questions using available data
+  - Use SQL to interrogate underlying datasets and warehouse data, including where analysis cannot be performed directly within Zoho Analytics
+  - Investigate questions involving multiple data sources, criteria, or patient characteristics and provide accurate, clearly understood results
+  - Determine whether recurring analytical requests are better addressed through a reusable dataset, query table, report, or dashboard, and develop these where appropriate
+  - Investigate discrepancies or unexpected results within reports and dashboards and determine whether issues originate within the BI layer or upstream
+  - Work with the Enterprise Data and Application teams when investigations identify an issue with an upstream data source or when a change is required
+  - Regularly monitor BI datasets, data preparation processes, pipelines, scheduled refreshes, reports and dashboards to ensure data remains current and reliable
+  - Proactively identify failed or delayed refreshes, unexpected data volumes, missing data, unusual results, and other potential data quality issues
+  - Investigate identified issues and coordinate with the appropriate teams to resolve them
+  - Implement appropriate data quality checks and monitoring within the BI environment
+  - Ensure reporting outputs continue to reconcile appropriately with their underlying data sources
+  - Assess dependencies and downstream impact before modifying existing data models, datasets, query tables, data preparation processes, pipelines, reports or dashboards
+  - Perform appropriate validation following BI changes and releases
+  - Validate relevant BI datasets, reports, and dashboards following upstream releases or data changes that may affect reporting
+  - Identify and communicate issues arising from releases and work with the appropriate team to ensure they are resolved
+  - Help maintain a well-structured, reliable, and efficient Zoho Analytics environment in line with agreed standards and best practices
+  - Regularly review datasets, data preparation processes, query tables, pipelines, scheduled imports and syncs, reports and dashboards to identify obsolete, duplicated or inefficient assets
+  - Identify temporary datasets or processes that are no longer required and ensure unnecessary refreshes, syncs or processing are stopped
+  - Streamline inefficient solutions where appropriate, while protecting existing dependencies and outputs
+  - Make recommendations for improvements to the BI environment and ways of working
+  - Maintain clear and up-to-date documentation for data models, datasets, data preparation processes, query tables, pipelines, reports and dashboards
+  - Document important transformation logic, table relationships, calculations, dependencies, and data sources
+  - Maintain appropriate documentation of key metrics and reporting definitions
+  - Troubleshoot BI-related issues including failed refreshes, broken reports, incorrect calculations, and unexpected data
+  - When needed, investigate relevant source or warehouse data in AWS to determine the origin of an issue
+  - Raise and manage support cases with Zoho when issues originate within the Zoho platform and follow issues through to resolution
+  - Work with stakeholders across Product, Operations, Clinical, Commercial and other areas of the business to understand reporting and analytical requirements
+  - Translate business questions into appropriate datasets, analyses, reports and dashboards
+  - Clarify requirements, definitions, and expected outcomes before developing solutions
+  - Work closely with the Enterprise Data and Application teams to understand available data, data models, source systems, and upstream changes that may affect reporting
+  - Communicate findings and analytical results clearly to both technical and non-technical stakeholders
+  use_cases:
+  - Operational, product, clinical research, and management reporting for teams across the business
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL skills, with experience querying, joining, transforming, and validating data.'
-      alternative_group: null
-  - name: Zoho Analytics
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
-      alternative_group: null
-    - context: preferred
-      evidence: '- Hands-on experience with Zoho Analytics, including data preparation, data modeling, Query Tables, pipelines, reports and dashboards.'
-      alternative_group: null
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
-      alternative_group: alt1
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
-      alternative_group: alt1
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Experience developing BI and analytics solutions using Zoho Analytics, Power BI, Tableau, Looker, or a comparable BI platform.'
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
-      alternative_group: null
-  - name: Redshift
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
-      alternative_group: alt2
-  - name: Athena
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
-      alternative_group: alt2
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: '- Experience querying data held within AWS, particularly Amazon Redshift, Athena, and S3.'
-      alternative_group: alt2
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong understanding of relational data modeling, including table relationships, keys, joins, cardinality, and the impact of data model design on reporting'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Experience implementing or maintaining data quality checks and monitoring.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Quality
+    databases:
+    - Redshift
+    - Athena
+    cloud:
+    - AWS
+    - S3
+    ops: []
+    analytics:
+    - Zoho Analytics
+    - Power BI
+    - Tableau
+    - Looker
+    ml_ai: []
+    domains:
+    - Healthcare Data
+    - Clinical Research Data
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics:
+    - Zoho Analytics
+    ml_ai: []
+    domains:
+    - Healthcare Data
+    - Clinical Research Data
+    other: []
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12750214'
   url: https://builtin.com/job/bi-analytics-developer/12750214
   scraped_date: '2026-12-05'
-  raw_file: 12750214_uMed_BI_Analytics_Developer.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - GBR
   date_posted: '2026-12-02'
   valid_through: '2027-01-01T20:12:36+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - GBR
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 33340a1a294c7ae257a4d3bd1a67ade044205a9bba0c4a3f7a1d59cb90bfe7ae
-  extracted_at: '2026-12-05T13:21:44Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:19:24Z'

@@ -1,165 +1,103 @@
 company:
   name: Novellia
-  focus: Patient-powered real-world health data platform for biopharma research
+  stage: null
+  focus: patient-powered real-world health data platform for biopharma innovation
 position:
   title: Senior Product Analytics Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Build and maintain dbt models that serve as the foundation for product, growth, and operational reporting.
-  - Build and maintain scalable data pipelines across our data warehouse, scoped to product and user data.
-  - 'Own product analytics instrumentation: audit existing tracking, identify gaps, and work with engineers to close them.'
+  de_type:
+    type: data_engineering
+    reasoning: 'The role builds and owns the data infrastructure for product analytics: dbt models, event tracking, and scalable product/user data pipelines in the warehouse. The posting explicitly says the person builds infrastructure to measure the product rather than just operating it, making this a data engineering role.'
   family: data_delivery
-  support_activity: null
-  primary_output: Product analytics data models, event tracking, and dashboards for product decisions
-  consumer: Product managers, product design, and leadership
   tags:
-  - tag: modeling_and_metrics
-    evidence: Build and maintain dbt models that serve as the foundation for product, growth, and operational reporting.
-  - tag: warehousing_and_lakehouse
-    evidence: Build and maintain scalable data pipelines across our data warehouse, scoped to product and user data.
-  - tag: quality_and_reliability
-    evidence: Proactively surface data quality issues within the product and growth domain and establish standards that make our data trustworthy.
-  - tag: ai_assisted_coding
-    evidence: 'Comfortable using AI tools to move faster: writing SQL, exploring data, documenting your work, whatever gets you there.'
-  duties:
-  - action: own
-    object: product analytics instrumentation
-    evidence: 'Own product analytics instrumentation: audit existing tracking, identify gaps, and work with engineers to close them.'
-  - action: build
-    object: dbt models for reporting
-    evidence: Build and maintain dbt models that serve as the foundation for product, growth, and operational reporting.
-  - action: maintain
-    object: product data pipelines
-    evidence: Build and maintain scalable data pipelines across our data warehouse, scoped to product and user data.
-  - action: design
-    object: dashboards and self-serve tools
-    evidence: Design and maintain dashboards and self-serve tools that help PMs and leadership answer their own questions.
-  - action: analyze
-    object: engagement, retention, and activation
-    evidence: Drive our understanding of engagement, retention, and activation and surface insights that inform product decisions.
-  - action: identify
-    object: product-market fit indicators
-    evidence: Identify leading indicators of product-market fit and help the team track them over time.
-  - action: establish
-    object: data quality standards
-    evidence: Proactively surface data quality issues within the product and growth domain and establish standards that make our data trustworthy.
-  - action: coordinate
-    object: shared infrastructure with analytics engineers
-    evidence: Collaborate closely with the analytics engineers who own clinical and research data, coordinating on shared infrastructure and data standards
-  - action: support
-    object: A/B tests and experiments
-    evidence: Experience designing or supporting A/B tests and interpreting experiment results.
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - ai_assisted_coding
+  responsibilities:
+  - 'Serve as the dedicated data partner for product and product design: join roadmap planning, weigh in on feature scoping, and make sure the right questions are being asked before anything gets built'
+  - 'Own product analytics instrumentation: audit existing tracking, identify gaps, and work with engineers to close them'
+  - Build and maintain dbt models that serve as the foundation for product, growth, and operational reporting
+  - Design and maintain dashboards and self-serve tools that help PMs and leadership answer their own questions
+  - Drive understanding of engagement, retention, and activation and surface insights that inform product decisions
+  - Identify leading indicators of product-market fit and help the team track them over time
+  - Build and maintain scalable data pipelines across the data warehouse, scoped to product and user data
+  - Collaborate closely with the analytics engineers who own clinical and research data, coordinating on shared infrastructure and data standards
+  - Proactively surface data quality issues within the product and growth domain and establish standards that make the data trustworthy
+  - Define what good product analytics looks like, back into the event tracking and data models needed, and build the infrastructure that powers product and growth decisions
+  use_cases:
+  - 'Product and growth decisions: activation, engagement, and retention metrics'
+  - Consumer health product analytics on longitudinal patient records
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong SQL and dbt skills; you can build clean, modular, well-documented models.
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Strong SQL and dbt skills; you can build clean, modular, well-documented models.
-      alternative_group: null
-  - name: Mixpanel
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Hands-on experience with Mixpanel, including working with engineers to define and implement event tracking.
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: 'Experience with our stack or something close to it: BigQuery, dbt, Stitch, and Hex.'
-      alternative_group: alt1
-  - name: Stitch
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: 'Experience with our stack or something close to it: BigQuery, dbt, Stitch, and Hex.'
-      alternative_group: alt1
-  - name: Hex
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: 'Experience with our stack or something close to it: BigQuery, dbt, Stitch, and Hex.'
-      alternative_group: alt1
-  - name: FHIR
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Familiarity with healthcare data formats like FHIR or CCDA.
-      alternative_group: alt2
-  - name: CCDA
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Familiarity with healthcare data formats like FHIR or CCDA.
-      alternative_group: alt2
-  - name: NLP
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Experience with NLP or working with unstructured clinical text.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Proactively surface data quality issues within the product and growth domain and establish standards that make our data trustworthy.
-      alternative_group: null
-  - name: A/B Testing
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Experience designing or supporting A/B tests and interpreting experiment results.
-      alternative_group: null
-  - name: Event Tracking
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Hands-on experience with Mixpanel, including working with engineers to define and implement event tracking.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: This is a senior individual contributor role.
-  experience:
-  - min_years: 4
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: 4+ years of experience in analytics engineering or a closely related data role.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Stitch
+    - Data Modeling
+    - Event Tracking
+    databases:
+    - BigQuery
+    cloud: []
+    ops: []
+    analytics:
+    - Mixpanel
+    - Hex
+    - Funnel Analysis
+    - Cohort Analysis
+    - Retention Modeling
+    - A/B Testing
+    ml_ai:
+    - NLP
+    domains:
+    - FHIR
+    - CCDA
+    - Healthcare
+    other:
+    - Mobile Analytics Instrumentation
+    - North Star metrics
+    - AARRR
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Data Modeling
+    - Event Tracking
+    databases: []
+    cloud: []
+    ops: []
+    analytics:
+    - Mixpanel
+    - Funnel Analysis
+    - Cohort Analysis
+    - Retention Modeling
+    - A/B Testing
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 4
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11133512'
   url: https://builtin.com/job/senior-product-analytics-engineer/11133512
   scraped_date: '2026-12-05'
-  raw_file: 11133512_Novellia_Senior_Product_Analytics_Engineer.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-09-11'
   valid_through: '2026-10-11T15:01:38+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: cf6bb0019b89e5cdc243845f1ff02281eb6f3aa171260a989096736f1bbf9067
-  extracted_at: '2026-12-05T12:46:34Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by literal evidence clause: alt1'
+  extracted_at: '2026-12-14T10:47:54Z'

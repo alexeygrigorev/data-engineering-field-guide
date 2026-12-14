@@ -1,103 +1,79 @@
 company:
   name: Runway
-  focus: Builds generative AI world models and simulation technology
+  stage: null
+  focus: Building AI to simulate the world through world models
 position:
   title: Research Engineer, Data Foundations
-  role_type: data_engineering
-  role_evidence:
-  - Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
-  - Design multimodal, multitask datasets that teach world models new capabilities
-  - You will design datasets, run modeling experiments, and build the infrastructure to generate and curate data at scale
+  de_type:
+    type: data_engineering
+    reasoning: The role owns designing datasets and building/operating large-scale pipelines for synthetic data generation, filtering and quality control that feed the world model training effort, so the person builds production data outputs for ML teams. It is data engineering in service of research rather than research modeling itself, since the core deliverable is the data behind the models.
   family: data_delivery
-  support_activity: null
-  primary_output: Multimodal training datasets and pipelines for world model training
-  consumer: ML research and model training teams
   tags:
-  - tag: ai_ml_data
-    evidence: Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
-  - tag: ingestion_and_integration
-    evidence: deciding what data to collect, generate, or curate
-  - tag: quality_and_reliability
-    evidence: Define evaluations and benchmarks that measure whether our models are actually improving
-  duties:
-  - action: design
-    object: multimodal multitask training datasets
-    evidence: Design multimodal, multitask datasets that teach world models new capabilities
-  - action: build
-    object: synthetic data generation and filtering pipelines
-    evidence: Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
-  - action: run
-    object: data composition training experiments
-    evidence: Run controlled training experiments to understand how data composition drives model performance
-  - action: define
-    object: model evaluations and benchmarks
-    evidence: Define evaluations and benchmarks that measure whether our models are actually improving
-  - action: translate
-    object: product needs into data strategies
-    evidence: Partner with product and creative teams to translate target behaviors and capabilities into concrete data strategies
+  - ai_ml_data
+  - quality_and_reliability
+  - operational_data_serving
+  responsibilities:
+  - Design multimodal, multitask datasets that teach world models new capabilities
+  - Decide what data to collect, generate, or curate and measure its effect on model behavior
+  - Run controlled training experiments to understand how data composition drives model performance across tasks and domains
+  - Build and operate large-scale pipelines for synthetic data generation, filtering, and quality control
+  - Define evaluations and benchmarks that measure whether models are improving at the things that matter
+  - Partner with product and creative teams to translate target behaviors and capabilities into concrete data strategies
+  use_cases:
+  - Training data for general world models, with applications ranging from creative tools to robotics
   skills:
-  - name: PyTorch
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Proficiency with at least one ML framework (e.g. PyTorch, JAX)
-      alternative_group: alt1
-  - name: JAX
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Proficiency with at least one ML framework (e.g. PyTorch, JAX)
-      alternative_group: alt1
-  - name: Ray
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: distributed compute tools (e.g. Ray, Kubernetes)
-      alternative_group: alt2
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: distributed compute tools (e.g. Ray, Kubernetes)
-      alternative_group: alt2
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 4
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: 4+ years of experience in machine learning, bonus points for data-centric approaches
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages: []
+    data:
+    - Large Multimodal Datasets
+    databases: []
+    cloud: []
+    ops:
+    - Ray
+    - Kubernetes
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - PyTorch
+    - JAX
+    - Generative Models
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Large Multimodal Datasets
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - Generative Models
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: 4
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10244133'
   url: https://builtin.com/job/research-engineer-data-foundations/10244133
   scraped_date: '2026-12-05'
-  raw_file: 10244133_Runway_Research_Engineer_Data_Foundations.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - USA
   date_posted: '2026-08-12'
   valid_through: '2026-09-11T00:13:47+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: ac773b20f9201740ac9a7706616607d766f9e3fd484191e2e2256e16688a8c49
-  extracted_at: '2026-12-05T12:29:43Z'
-  attempts: 2
-  normalization_notes:
-  - 'reused alternative labels split by literal evidence clause: alt1'
+  extracted_at: '2026-12-14T10:40:07Z'

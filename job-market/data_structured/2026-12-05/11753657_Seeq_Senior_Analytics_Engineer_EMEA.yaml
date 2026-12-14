@@ -1,111 +1,86 @@
 company:
   name: Seeq
-  focus: advanced analytics software for industrial process data
+  stage: null
+  focus: Advanced analytics software for industrial process data
 position:
   title: Senior Analytics Engineer - EMEA
-  role_type: data_engineering_support
-  role_evidence:
-  - Senior Analytics Engineer - EMEA
-  - Analytics Engineers at Seeq serve as trusted technical advisors to our customers, helping them solve complex process challenges and maximize value from our
-  - '- Serve as the customer’s trusted technical advisor by building relationships with champions and end-users through solution design, implementation guidance, and'
-  - '- Advise customer champions and end-users to implement and operationalize the use cases to deliver a high return on investment for the customer. Occasionally'
+  de_type:
+    type: data_engineering_support
+    reasoning: 'The role is customer-facing technical adoption: advising customers on solution design and implementation of Seeq''s analytics software, with only occasional hands-on delivery. Primary responsibility is enablement and adoption, not building production data outputs.'
   family: null
-  support_activity: solutions_and_adoption
-  primary_output: customer adoption of analytics solutions and use case implementation guidance
-  consumer: customers and their end users
   tags:
-  - tag: client_implementation
-    evidence: '- Serve as the customer’s trusted technical advisor by building relationships with champions and end-users through solution design, implementation guidance, and'
-  - tag: ai_ml_data
-    evidence: '- Work with the product team to design, implement, and test new functionalities that meet customer needs.'
-  duties:
-  - action: advise
-    object: customers on solution design and adoption
-    evidence: '- Serve as the customer’s trusted technical advisor by building relationships with champions and end-users through solution design, implementation guidance, and'
-  - action: uncover
-    object: high-value use case opportunities
-    evidence: '- Leverage customer relationships to perform constant discovery and uncover high-value, high-impact use case opportunities directly linked to the customer’s'
-  - action: execute
-    object: strategic adoption plans with customers
-    evidence: '- Collaborate with the customer and account team to develop and execute strategic plans for adoption of Seeq and completion of key use cases addressing business'
-  - action: support
-    object: hands-on delivery of customer use cases
-    evidence: may require hands-on delivery to accelerate a customer’s high value use case.
-  - action: maintain
-    object: platform implementation and troubleshooting expertise
-    evidence: '- Be a product expert, maintaining knowledge of how to implement and troubleshoot solutions in the platform, including integrations with other systems.'
-  - action: influence
-    object: product roadmap feedback and new functionality
-    evidence: '- Identify gaps in Seeq''s capabilities required to meet customer needs and give feedback to the product organization to influence the product roadmap.'
-  - action: upskill
-    object: partner ecosystem
-    evidence: '- Upskill Seeq’s partner ecosystem to be an extension of the Analytics Engineering team to provide support globally and in localized languages.'
+  - client_implementation
+  - ai_ml_data
+  responsibilities:
+  - Serve as the customer's trusted technical advisor through solution design, implementation guidance, and technical mentorship
+  - Perform constant discovery and uncover high-value use case opportunities linked to the customer's business workflows and objectives
+  - Collaborate with the customer and account team to develop and execute strategic plans for adoption of Seeq and completion of key use cases
+  - Advise customer champions and end-users to implement and operationalize use cases, occasionally with hands-on delivery
+  - Upskill Seeq's partner ecosystem to provide support globally and in localized languages
+  - Maintain knowledge of how to implement and troubleshoot solutions in the platform, including integrations with other systems
+  - Identify gaps in Seeq's capabilities and give feedback to the product organization to influence the product roadmap
+  - Assess and position Seeq's benefits relative to competitive products
+  - Work with the product team to design, implement, and test new functionalities that meet customer needs
+  - Build trust with customers through industry-specific knowledge, market and use case trends
+  - Collaborate with internal teams to influence industry-specific strategy
+  use_cases:
+  - Helping industrial companies optimize operations and drive business value from process data
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Programming experience in Python and/or other programming languages is a plus.
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: mentioned
-      evidence: '- Broad knowledge of the SaaS industrial analytics ecosystem is a plus (e.g., Azure, AWS, Databricks, AVEVA, Aspen Tech, IOTA, Cognite, C3.ai, Palantir, etc.).'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: mentioned
-      evidence: '- Broad knowledge of the SaaS industrial analytics ecosystem is a plus (e.g., Azure, AWS, Databricks, AVEVA, Aspen Tech, IOTA, Cognite, C3.ai, Palantir, etc.).'
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: mentioned
-      evidence: '- Broad knowledge of the SaaS industrial analytics ecosystem is a plus (e.g., Azure, AWS, Databricks, AVEVA, Aspen Tech, IOTA, Cognite, C3.ai, Palantir, etc.).'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Analytics Engineer - EMEA
-  experience:
-  - min_years: 5
-    max_years: 7
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- Minimum of 5-7 years of experience in process engineering, reliability engineering, technical pre-sales engineering (SaaS business, OT space preferred), or'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Bachelor''s degree (or equivalent experience) in a technical field such as chemical, mechanical, electrical, or industrial engineering; degrees in operations'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - Python
+    data: []
+    databases:
+    - Databricks
+    cloud:
+    - Azure
+    - AWS
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Time-series Process Data
+    - Industrial Process Manufacturing
+    other:
+    - MATLAB
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Time-series Process Data
+    - Industrial Process Manufacturing
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: 7
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '11753657'
   url: https://builtin.com/job/senior-analytics-engineer-emea/11753657
   scraped_date: '2026-12-05'
-  raw_file: 11753657_Seeq_Senior_Analytics_Engineer_EMEA.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
-  date_posted: '2026-10-19'
-  valid_through: '2026-11-18T18:31:25+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - ESP
   - FRA
   - DEU
   - IRL
   - GBR
+  date_posted: '2026-10-19'
+  valid_through: '2026-11-18T18:31:25+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: ea49d9169c0bd840ab31c94911613c9bbc59ef71a973c57fff27a6618b1b1009
-  extracted_at: '2026-12-05T12:59:42Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:57:40Z'

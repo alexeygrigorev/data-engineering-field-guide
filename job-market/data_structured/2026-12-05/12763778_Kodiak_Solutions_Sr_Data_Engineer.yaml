@@ -1,195 +1,106 @@
 company:
   name: Kodiak Solutions
-  focus: Technology-driven healthcare finance and revenue cycle solutions
+  stage: null
+  focus: Technology-driven healthcare finance, unclaimed property, risk management, and revenue cycle management solutions
 position:
   title: Sr. Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Sr. Data Engineer
-  - Kodiak Solutions is seeking a hands-on Senior Data Engineer to improve the quality, scalability, and consistency of data engineering across our product
-  - portfolio. This individual contributor will technically complex initiatives, establish practical engineering standards, and equip delivery teams to build and
-  - '- Define and implement reusable dbt project conventions, materialization patterns, macros, packages, and documentation.'
-  family: shared_data_platform
-  support_activity: null
-  primary_output: Reusable data engineering standards, dbt components, and reliable Snowflake data solutions
-  consumer: internal product and delivery teams building data solutions
+  de_type:
+    type: data_engineering_support
+    reasoning: The senior engineer's primary mandate is improving quality and consistency of data engineering across products, establishing standards, and equipping delivery teams to build reliable data solutions independently, rather than owning a single data deliverable. Duties like defining dbt conventions, Snowflake performance practices, and coaching engineers through production problems fit the support/enablement profile with direct technical deliverables.
+  family: null
   tags:
-  - tag: warehousing_and_lakehouse
-    evidence: '- Diagnosis and remediation of Snowflake query, warehouse, concurrency, and workload-performance issues across products.'
-  - tag: modeling_and_metrics
-    evidence: '- Define and implement reusable dbt project conventions, materialization patterns, macros, packages, and documentation.'
-  - tag: quality_and_reliability
-    evidence: '- Establish repeatable approaches to data quality, reconciliation, observability, incident triage, and pipeline recovery.'
-  - tag: self_service_platform
-    evidence: '- Create reference implementations and templates that teams can adopt without relying on centralized approvals.'
-  - tag: governance_and_security
-    evidence: '- Knowledge of sensitive-data controls, role-based access, lineage, and governance in regulated environments.'
-  - tag: migration
-    evidence: '- Experience migrating legacy SQL Server or stored-procedure-heavy environments.'
-  duties:
-  - action: diagnose
-    object: Snowflake performance issues
-    evidence: '- Diagnosis and remediation of Snowflake query, warehouse, concurrency, and workload-performance issues across products.'
-  - action: establish
-    object: warehouse sizing and optimization practices
-    evidence: '- Establish practical approaches to workload isolation, warehouse sizing, query optimization, performance benchmarking, and capacity planning.'
-  - action: build
-    object: cost-visibility practices
-    evidence: '- Build cost-visibility and optimization practices using measurable workload and consumption data.'
-  - action: define
-    object: reusable dbt conventions and macros
-    evidence: '- Define and implement reusable dbt project conventions, materialization patterns, macros, packages, and documentation.'
-  - action: standardize
-    object: model testing and CI/CD quality gates
-    evidence: '- Standardize model testing, incremental transformations, version control, pull-request checks, and CI/CD quality gates.'
-  - action: create
-    object: reference implementations and templates
-    evidence: '- Create reference implementations and templates that teams can adopt without relying on centralized approvals.'
-  - action: establish
-    object: data quality and observability approaches
-    evidence: '- Establish repeatable approaches to data quality, reconciliation, observability, incident triage, and pipeline recovery.'
-  - action: improve
-    object: monitoring and alerting
-    evidence: '- Improve monitoring and actionable alerting across Snowflake, dbt, Azure services, and Datadog in partnership with SRE and application teams.'
-  - action: lead
-    object: root-cause investigations
-    evidence: '- Lead root-cause investigations for recurring data-processing incidents and prioritize durable engineering fixes.'
-  - action: coach
-    object: delivery teams
-    evidence: operate reliable data solutions independently.
+  - warehousing_and_lakehouse
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - self_service_platform
+  - migration
+  - operational_data_serving
+  responsibilities:
+  - Diagnosis and remediation of Snowflake query, warehouse, concurrency, and workload-performance issues across products
+  - Establish practical approaches to workload isolation, warehouse sizing, query optimization, performance benchmarking, and capacity planning
+  - Build cost-visibility and optimization practices using measurable workload and consumption data
+  - Partner with product teams to address performance risks before they become production incidents
+  - Define and implement reusable dbt project conventions, materialization patterns, macros, packages, and documentation
+  - Standardize model testing, incremental transformations, version control, pull-request checks, and CI/CD quality gates
+  - Promote maintainable transformation design, clear ownership, lineage, and appropriately scoped data contracts
+  - Create reference implementations and templates that teams can adopt without relying on centralized approvals
+  - Establish repeatable approaches to data quality, reconciliation, observability, incident triage, and pipeline recovery
+  - Improve monitoring and actionable alerting across Snowflake, dbt, Azure services, and Datadog in partnership with SRE and application teams
+  - Lead root-cause investigations for recurring data-processing incidents and prioritize durable engineering fixes
+  - Introduce automated performance, correctness, and production-readiness checks for critical workloads
+  use_cases:
+  - Improve the quality, scalability, and consistency of data engineering across the product portfolio of healthcare finance, unclaimed property, risk management, and revenue cycle management products
   skills:
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: The role requires deep production experience in Snowflake, dbt, SQL, and Python. The successful candidate can move between platform-level technical strategy and
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Diagnosis and remediation of Snowflake query, warehouse, concurrency, and workload-performance issues across products.'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: The role requires deep production experience in Snowflake, dbt, SQL, and Python. The successful candidate can move between platform-level technical strategy and
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Define and implement reusable dbt project conventions, materialization patterns, macros, packages, and documentation.'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: The role requires deep production experience in Snowflake, dbt, SQL, and Python. The successful candidate can move between platform-level technical strategy and
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: The role requires deep production experience in Snowflake, dbt, SQL, and Python. The successful candidate can move between platform-level technical strategy and
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Standardize model testing, incremental transformations, version control, pull-request checks, and CI/CD quality gates.'
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Strong grounding in ELT, data modeling, testing, pipeline reliability, and data quality engineering.'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong grounding in ELT, data modeling, testing, pipeline reliability, and data quality engineering.'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Strong grounding in ELT, data modeling, testing, pipeline reliability, and data quality engineering.'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Microsoft Azure, Azure Data Factory, Azure Data Lake Storage, and Azure DevOps.'
-      alternative_group: null
-    - context: responsibility
-      evidence: '- Improve monitoring and actionable alerting across Snowflake, dbt, Azure services, and Datadog in partnership with SRE and application teams.'
-      alternative_group: null
-  - name: Datadog
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Datadog, observability tooling, infrastructure as code, and developer-enablement automation.'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Datadog, observability tooling, infrastructure as code, and developer-enablement automation.'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: '- Knowledge of sensitive-data controls, role-based access, lineage, and governance in regulated environments.'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: '- Knowledge of sensitive-data controls, role-based access, lineage, and governance in regulated environments.'
-      alternative_group: null
-  - name: SQL Server
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience migrating legacy SQL Server or stored-procedure-heavy environments.'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Sr. Data Engineer
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of software or data engineering experience.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - ELT
+    - Data Modeling
+    - Data Quality
+    - Azure Data Factory
+    databases:
+    - Snowflake
+    - SQL Server
+    cloud:
+    - Azure
+    - Azure Data Lake Storage
+    ops:
+    - CI/CD
+    - Azure DevOps
+    - Datadog
+    - Infrastructure as Code
+    - Observability
+    - RBAC
+    analytics: []
+    ml_ai: []
+    domains:
+    - Healthcare
+    - SaaS
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - ELT
+    - Data Modeling
+    - Data Quality
+    databases:
+    - Snowflake
+    cloud: []
+    ops:
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12763778'
   url: https://builtin.com/job/sr-data-engineer/12763778
   scraped_date: '2026-12-05'
-  raw_file: 12763778_Kodiak_Solutions_Sr_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-12-03'
   valid_through: '2027-01-02T05:44:45+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 089747df47cbdd99096eea8fc943c6b1ade79607de175aaf273e8433edcab2ce
-  extracted_at: '2026-12-05T13:24:03Z'
-  attempts: 1
-  normalization_notes:
-  - duplicate skill entry 'Data Quality' merged
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:23:31Z'

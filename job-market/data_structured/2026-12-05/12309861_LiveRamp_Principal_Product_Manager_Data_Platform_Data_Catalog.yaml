@@ -1,106 +1,87 @@
 company:
   name: LiveRamp
-  focus: Data collaboration network for marketing and advertising data
+  stage: null
+  focus: Data collaboration network powering marketing AI and customer insight
 position:
   title: Principal Product Manager, Data Platform & Data Catalog
-  role_type: other
-  role_evidence:
-  - We are looking for a Principal Product Manager to lead the strategy and execution of our Data Catalog capabilities. As a key leader within the Data Foundation
+  de_type:
+    type: other
+    reasoning: The role is a Principal Product Manager owning the Data Catalog roadmap, PRDs, migrations oversight and cross-functional launches, not hands-on building of data outputs. It is product roadmap ownership rather than data engineering or implementation.
   family: null
-  support_activity: null
-  primary_output: Product strategy and roadmap for Data Catalog and asset management capabilities
-  consumer: internal teams and external customers of the data catalog
-  tags:
-  - tag: governance_and_security
-    evidence: 'Champion Data Governance: Define and implement metadata standards that support compliance across all regional jurisdictions (EU, US, etc.) and facilitate'
-  - tag: migration
-    evidence: 'Manage Critical Migrations: Oversee complex migrations of legacy asset management systems and support key initiatives like segment-first activation and insights'
-  duties:
-  - action: lead
-    object: Data Catalog product roadmap
-    evidence: 'Drive Product Strategy: Lead the roadmap for Data Catalog and Asset Management, prioritizing initiatives that unify disparate asset experiences into a single,'
-  - action: define
-    object: data observability and discovery tools
-    evidence: 'Enhance Data Observability: Build tools that allow customers to “Observe, Audit, Discover, and Collaborate” on their 1st, 2nd, and 3rd party data. This includes'
-  - action: oversee
-    object: legacy asset management migrations
-    evidence: 'Manage Critical Migrations: Oversee complex migrations of legacy asset management systems and support key initiatives like segment-first activation and insights'
-  - action: define
-    object: metadata governance standards
-    evidence: 'Champion Data Governance: Define and implement metadata standards that support compliance across all regional jurisdictions (EU, US, etc.) and facilitate'
-  - action: write
-    object: technical requirements (PRDs)
-    evidence: 'Deliver Technical Requirements: Write clear, concise technical requirements (PRDs) that address scale, performance, security, and extensibility, empowering'
-  - action: coordinate
-    object: cross-functional launches
-    evidence: 'Lead Cross-Functional Execution: Work closely with Engineering, UX, Technical Services, and Product Design to coordinate launches, manage dependencies, and'
+  tags: []
+  responsibilities:
+  - Lead the roadmap for Data Catalog and Asset Management, prioritizing initiatives that unify disparate asset experiences into a single, cohesive interface
+  - Build tools that allow customers to Observe, Audit, Discover, and Collaborate on their 1st, 2nd, and 3rd party data, delivering insights into data patterns, usage trends, and lineage to reduce stale data
+  - Oversee complex migrations of legacy asset management systems and support key initiatives like segment-first activation and insights to activations workflows, ensuring zero disruption to customer operations
+  - Balance new feature development with critical technical debt management, including overseeing complex migrations from legacy portals (app.liveramp) to the modern Connect platform and finalizing SingleStore migrations
+  - Ensure the catalog infrastructure can handle the scale of LiveRamp's growing data ingestion and processing needs, aiming for high reliability and faster turnaround times
+  - Collaborate with Engineering and Design to support deep integrations with downstream activation, Universal Segment Builder, and clean room capabilities
+  - Define and implement metadata standards that support compliance across all regional jurisdictions (EU, US, etc.) and facilitate automated data governance
+  - Work closely with Engineering, UX, Technical Services, and Product Design to coordinate launches, manage dependencies, and drive adoption of new features
+  - Write clear, concise technical requirements (PRDs) that address scale, performance, security, and extensibility
+  use_cases:
+  - Data Catalog and asset management for LiveRamp's data collaboration ecosystem
+  - Fueling the Connect platform with high-quality metadata
+  - Supporting segment activation and clean room capabilities
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: 'Technical Fluency: Strong understanding of data lineage, metadata standards, and backend data infrastructure (SQL knowledge is a must). You possess deep'
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience with BigQuery or other cloud data warehouses.
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: 'Technical Fluency: Strong understanding of data lineage, metadata standards, and backend data infrastructure (SQL knowledge is a must). You possess deep'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: Familiarity with data model frameworks and compliance requirements (e.g., GDPR, CCPA).
-      alternative_group: null
-  seniority:
-    level: principal
-    evidence: We are looking for a Principal Product Manager to lead the strategy and execution of our Data Catalog capabilities. As a key leader within the Data Foundation
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: 'Experience: 5+ years of Product Management experience, preferably in data platforms, metadata management, or enterprise SaaS.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - SQL
+    data:
+    - Data Lineage
+    - Data Governance
+    - Metadata Standards
+    databases:
+    - BigQuery
+    - SingleStore
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - GDPR
+    - CCPA
+    - Ad-tech
+    other:
+    - UI/UX migration
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Lineage
+    - Metadata Standards
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: principal
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12309861'
   url: https://builtin.com/job/principal-product-manager-data-platform-data-catalog/12309861
   scraped_date: '2026-12-05'
-  raw_file: 12309861_LiveRamp_Principal_Product_Manager_Data_Platform_Data_Catalog.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
-  date_posted: '2026-11-18'
-  valid_through: '2026-12-18T07:50:37+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - Seattle, Washington, USA
   - New York, New York, USA
   - Little Rock, Arkansas, USA
   - San Francisco, California, USA
+  date_posted: '2026-11-18'
+  valid_through: '2026-12-18T07:50:37+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b8fa4f852cea1fce586025c1d5220439a91c73db58108ac3f140fdbb18ec114b
-  extracted_at: '2026-12-05T13:13:06Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:10:17Z'

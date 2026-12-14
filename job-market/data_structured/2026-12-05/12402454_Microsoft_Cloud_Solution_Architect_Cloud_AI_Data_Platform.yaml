@@ -1,147 +1,102 @@
 company:
   name: Microsoft
-  focus: Software and cloud services company
+  stage: null
+  focus: Empower every person and every organization on the planet to achieve more
 position:
   title: Cloud Solution Architect - Cloud & AI Data Platform
-  role_type: data_engineering_support
-  role_evidence:
-  - We are looking for a Cloud Solution Architect – Cloud & AI Data Platform with deep knowledge in data platforms and analytics to support customers in building
-  - In this customer-facing role, you’ll guide organizations through their data modernization and AI journeys—leading architectural design sessions,
-  - and solutions. Assists the partner throughout initial customer implementations. Delivers technical enablement. Identifies and focuses on opportunities that
+  de_type:
+    type: data_engineering_support
+    reasoning: The role is a customer-facing solution architect who guides organizations through architectural design sessions, proof-of-concepts, and production deployments on Azure data platforms, rather than personally building the data outputs. Implementation hands off to customer/partner teams, making this enablement and delivery support with direct technical deliverables.
   family: null
-  support_activity: solutions_and_adoption
-  primary_output: Architectural guidance, proofs of concept and deployments enabling customer data and AI solutions
-  consumer: Customers and partners building data and AI solutions on Azure
   tags:
-  - tag: ai_ml_data
-    evidence: secure, scalable, and AI-ready solutions on Microsoft Azure.
-  - tag: client_implementation
-    evidence: proof-of-concept initiatives, and production deployments for mission-critical workloads. Your focus will be on ensuring performance, resiliency, and security
-  duties:
-  - action: lead
-    object: architectural design sessions
-    evidence: In this customer-facing role, you’ll guide organizations through their data modernization and AI journeys—leading architectural design sessions,
-  - action: run
-    object: proof-of-concept initiatives
-    evidence: proof-of-concept initiatives, and production deployments for mission-critical workloads. Your focus will be on ensuring performance, resiliency, and security
-  - action: deliver
-    object: production deployments
-    evidence: proof-of-concept initiatives, and production deployments for mission-critical workloads. Your focus will be on ensuring performance, resiliency, and security
-  - action: guide
-    object: data modernization and AI journeys
-    evidence: In this customer-facing role, you’ll guide organizations through their data modernization and AI journeys—leading architectural design sessions,
-  - action: unblock
-    object: technical blockers in customer deals
-    evidence: '- Drives growth of solution utilization pipeline with partner by unblocking technical blockers in customer deals. Provides support to partner and sales teams to'
-  - action: provide
-    object: technical pre-sales support
-    evidence: clarify specific opportunities through proof of concept and technical pre-sales support.
-  - action: deliver
-    object: partner technical enablement
-    evidence: and solutions. Assists the partner throughout initial customer implementations. Delivers technical enablement. Identifies and focuses on opportunities that
-  - action: advise
-    object: well-architected solution design
-    evidence: customers/partners towards a well-architected (e.g., secure, resilient, artificial intelligence [AI]-enabled), and cost- and performance-optimized solution with
+  - client_implementation
+  - ai_ml_data
+  responsibilities:
+  - Lead architectural design sessions, proof-of-concept initiatives, and production deployments for mission-critical workloads
+  - Ensure performance, resiliency, and security across solutions that drive measurable business value
+  - Use established repeatable IP and execution frameworks to deliver high-quality outcomes and accelerate solution adoption
+  - Contributes to the identification, escalation, and mitigation of blockers using appropriate tools and processes to accelerate solution deployment, value realization and usage/consumption
+  - Identifies new opportunities for Consumption, Usage & Unified expansion at scale based on business value to customer/partner
+  - Actively listens to and respectfully challenges customers/partners, building trust to then advocate for alternative architectures/solutions/approaches that shape and/or enhance customer requirements
+  - Contributes to the identification and evaluation of industry trends, gathering of customer/partner insights, and mapping of existing architecture and digital transformation solutions to customer/partner business outcomes
+  - Delivers solutions in line with company methodologies, ensuring proven practices and patterns are followed to prepare customers for operational readiness
+  - Guides customers/partners towards a well-architected, cost- and performance-optimized solution to increase retention and expansion opportunities
+  - Contributes to providing feedback to Unified Delivery Team on VBDs to refine and further develop content
+  - Focuses on customer/partner experience through efficient delivery and ensuring a seamless and connected customer experience
+  - Learns and develops an understanding of customer goals, and contributes to the definition of customer/partner conditions of success
+  - Contributes to identifying and/or translating customer/partner problems into industry solutions aligned with Microsoft product and platform strategy, and explaining why and/or how they meet customer/partner outcomes and ROI goals
+  - Builds relationships with technical decision makers and contributes to helping build the bridge between TDMs and business decision makers
+  - Supports interactions as needed with customers/partners' key stakeholders for bridging understanding of security, compliance, operational and risk requirements
+  - Acts as the voice of the customer/partner, sharing ideas, feedback, insights, success stories and strategic/technical input with Engineering teams, Product Offerings teams and/or internal communities
+  - Contributes to the identification of patterns across customers/partners/territories/industries and leveraging them to develop strategic and actionable insights
+  - May present business cases to program managers to influence product roadmaps, decision-making, bug fix prioritization
+  - Guides partners in developing offerings, practices, products, and solutions
+  - Assists the partner throughout initial customer implementations
+  - Delivers technical enablement
+  - Drives growth of solution utilization pipeline with partner by unblocking technical blockers in customer deals
+  - Provides support to partner and sales teams to clarify specific opportunities through proof of concept and technical pre-sales support
+  - Demonstrates technical readiness, both depth-aligned to solution area priorities and breadth-aligned to Customer Success Unit/corporate initiatives
+  - May act as a mentor, leading readiness and upskilling activities in the team/organization
+  - Contributes to virtual teams around technologies and customer/partner challenges
+  - Supports team members on contributing to intellectual property and identifying patterns where no IP exists
+  - Identifies gaps through delivery, communicates those gaps to relevant team members and stakeholders, and connects gaps and patterns across business and technology areas
+  - May contribute to the development and modification of Microsoft's structured frameworks and methodologies
+  use_cases:
+  - Helping customers build secure, scalable, and AI-ready solutions on Microsoft Azure
+  - Data modernization and AI journeys for customers
+  - Mission-critical workloads
+  - Enhanced Solutions at scale to empower cloud success and drive AI innovation
   skills:
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: responsibility
-      evidence: secure, scalable, and AI-ready solutions on Microsoft Azure.
-      alternative_group: null
-  - name: Microsoft Fabric
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: accelerate solution adoption. You’ll work with cutting-edge technologies such as Microsoft Fabric, Azure Databricks, Cosmos DB, and Purview, helping unlock the
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: accelerate solution adoption. You’ll work with cutting-edge technologies such as Microsoft Fabric, Azure Databricks, Cosmos DB, and Purview, helping unlock the
-      alternative_group: null
-  - name: Cosmos DB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: accelerate solution adoption. You’ll work with cutting-edge technologies such as Microsoft Fabric, Azure Databricks, Cosmos DB, and Purview, helping unlock the
-      alternative_group: null
-  - name: Microsoft Purview
-    group: governance_and_security
-    mentions:
-    - context: team_stack
-      evidence: accelerate solution adoption. You’ll work with cutting-edge technologies such as Microsoft Fabric, Azure Databricks, Cosmos DB, and Purview, helping unlock the
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Technical Certification in Cloud (e.g., Azure, Amazon Web Services, Google, security certifications).'
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Technical Certification in Cloud (e.g., Azure, Amazon Web Services, Google, security certifications).'
-      alternative_group: alt1
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 2
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- Bachelor''s Degree in Computer Science, Information Technology, Engineering, Business, Liberal Arts, or related field AND 2+ years experience in'
-  - min_years: 8
-    max_years: null
-    scope: other
-    subject: null
-    requirement: preferred
-    evidence: Bachelor's Degree in Computer Science, Information Technology, Engineering, Business, Liberal Arts, or related field AND 8+ years experience in
-  - min_years: 4
-    max_years: null
-    scope: other
-    subject: null
-    requirement: preferred
-    evidence: 4+ years experience working in a customer-facing role (e.g., internal and/or external).
-  - min_years: 4
-    max_years: null
-    scope: other
-    subject: null
-    requirement: preferred
-    evidence: 4+ years experience working on technical projects.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Bachelor''s Degree in Computer Science, Information Technology, Engineering, Business, Liberal Arts, or related field AND 2+ years experience in'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data:
+    - Purview
+    databases:
+    - Microsoft Fabric
+    - Azure Databricks
+    - Cosmos DB
+    cloud:
+    - Azure
+    - AWS
+    - Google
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud:
+    - Azure
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: 2
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '12402454'
   url: https://builtin.com/job/cloud-solution-architect-cloud-ai-data-platform/12402454
   scraped_date: '2026-12-05'
-  raw_file: 12402454_Microsoft_Cloud_Solution_Architect_Cloud_AI_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A6-data-platform-role
+  locations:
+  - USA
   date_posted: '2026-11-21'
   valid_through: '2026-12-21T16:32:28+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 29e1e6086044f85c88f4dfda403f1584dad87d35f7d8fdb056d502b4eee880af
-  extracted_at: '2026-12-05T13:18:05Z'
-  attempts: 2
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:13:26Z'

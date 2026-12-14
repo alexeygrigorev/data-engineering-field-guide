@@ -1,94 +1,66 @@
 company:
   name: PwC
-  focus: Professional services firm advising healthcare payer clients on modernization
+  stage: null
+  focus: Advisory practice supporting payer healthcare modernization
 position:
   title: Payer Healthcare Data Engineer, Senior Manager
-  role_type: data_engineering
-  role_evidence:
-  - '- Leading payer data engineering initiatives that align analytics solutions with healthcare client needs and modernization goals'
-  - '- Designing data pipelines, data models, and interoperability frameworks that support claims, membership, and provider data use cases'
-  - As a Payer Healthcare Data Engineer, Senior Manager you will lead data and analytics engineering efforts that support payer modernization, design data
-  family: data_delivery
-  support_activity: null
-  primary_output: Payer healthcare data pipelines, models, and analytics solutions for clients
-  consumer: Healthcare payer clients and client stakeholders
+  de_type:
+    type: data_engineering
+    reasoning: The role leads payer data engineering initiatives, designing data pipelines, data models, and interoperability frameworks for claims, membership, and provider data. Although client-facing advisory in nature, the duties center on building and directing delivery of data solutions for clients, which counts as shared ownership of data engineering delivery.
+  family: integration_migration
   tags:
-  - tag: modeling_and_metrics
-    evidence: '- Designing data pipelines, data models, and interoperability frameworks that support claims, membership, and provider data use cases'
-  - tag: governance_and_security
-    evidence: '- Validating data quality, lineage, and security controls across healthcare data environments, including HIPAA and regulatory requirements'
-  - tag: client_implementation
-    evidence: '- Utilizing healthcare payer, claims, or membership data in client-facing delivery'
-  duties:
-  - action: lead
-    object: payer data engineering initiatives
-    evidence: '- Leading payer data engineering initiatives that align analytics solutions with healthcare client needs and modernization goals'
-  - action: design
-    object: data pipelines, models, and interoperability frameworks
-    evidence: '- Designing data pipelines, data models, and interoperability frameworks that support claims, membership, and provider data use cases'
-  - action: direct
-    object: technical delivery across large programs
-    evidence: '- Directing technical delivery across large programs, balancing scope, timelines, and team execution through ambiguous work'
-  - action: advise
-    object: clients on payer platform strategy and data architecture
-    evidence: '- Advising clients on payer platform strategy, data architecture, and operational improvements that support member and provider outcomes'
-  - action: validate
-    object: data quality, lineage, and security controls
-    evidence: '- Validating data quality, lineage, and security controls across healthcare data environments, including HIPAA and regulatory requirements'
-  - action: apply
-    object: statistical and machine learning methods to payer data
-    evidence: '- Applying statistical analysis, machine learning, and data science methods to translate complex payer data into actionable insights'
-  - action: present
-    object: findings and recommendations to client stakeholders
-    evidence: '- Presenting findings and recommendations to client stakeholders using clear narratives, visualizations, and decision-focused analysis'
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  - client_implementation
+  responsibilities:
+  - Leading payer data engineering initiatives that align analytics solutions with healthcare client needs and modernization goals
+  - Designing data pipelines, data models, and interoperability frameworks that support claims, membership, and provider data use cases
+  - Applying statistical analysis, machine learning, and data science methods to translate complex payer data into actionable insights
+  - Directing technical delivery across large programs, balancing scope, timelines, and team execution through ambiguous work
+  - Advising clients on payer platform strategy, data architecture, and operational improvements that support member and provider outcomes
+  - Validating data quality, lineage, and security controls across healthcare data environments, including HIPAA and regulatory requirements
+  - Coaching team members through technical problem solving, code review, and data science workflow refinement
+  - Presenting findings and recommendations to client stakeholders using clear narratives, visualizations, and decision-focused analysis
+  use_cases:
+  - Payer healthcare modernization supporting claims, membership, and provider data use cases and member and provider outcomes
   skills:
-  - name: Machine Learning
-    group: ai_and_ml
-    mentions:
-    - context: responsibility
-      evidence: '- Applying statistical analysis, machine learning, and data science methods to translate complex payer data into actionable insights'
-      alternative_group: null
-  - name: Statistical Analysis
-    group: analytics_and_bi
-    mentions:
-    - context: responsibility
-      evidence: '- Applying statistical analysis, machine learning, and data science methods to translate complex payer data into actionable insights'
-      alternative_group: null
-  - name: HIPAA
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Validating data quality, lineage, and security controls across healthcare data environments, including HIPAA and regulatory requirements'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: Payer Healthcare Data Engineer, Senior Manager
-  experience:
-  - min_years: 7
-    max_years: null
-    scope: unspecified
-    subject: null
-    requirement: required
-    evidence: '- At least 7 years of experience'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: '- At least a Bachelor''s degree'
-  management: manages_people
-  customer_facing: customer_facing
+    languages: []
+    data:
+    - Data Modeling
+    - Data Quality
+    - Data Lineage
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains:
+    - Healthcare Payer Data
+    - HIPAA
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 7
+    max: null
+  is_customer_facing: true
+  is_management: true
 meta:
   job_id: '12254952'
   url: https://builtin.com/job/payer-healthcare-data-engineer-senior-manager/12254952
   scraped_date: '2026-12-05'
-  raw_file: 12254952_PwC_Payer_Healthcare_Data_Engineer_Senior_Manager.yaml
-  role_class: core
-  title_rule: C1-data-engineer
-  date_posted: '2026-11-16'
-  valid_through: '2026-12-16T11:39:20+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - Toledo, Ohio, USA
   - Miami, Florida, USA
@@ -135,12 +107,17 @@ meta:
   - San Francisco, California, USA
   - Washington, District of Columbia, USA
   - Campeche, Campeche, MEX
+  date_posted: '2026-11-16'
+  valid_through: '2026-12-16T11:39:20+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 0c61a2fed55e3f42a76ac9413f14cfe7381abde3c6a9fc30f146033663459702
-  extracted_at: '2026-12-05T13:13:50Z'
-  attempts: 2
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:08:42Z'

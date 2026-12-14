@@ -1,217 +1,118 @@
 company:
   name: CDC Foundation
-  focus: Nonprofit supporting public health system improvements
+  stage: null
+  focus: Nonprofit supporting the public health system and CDC
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - The Data Engineer will play a key role in advancing the CDC Foundation's mission by designing, building, and maintaining data infrastructure for a public health
-  - Design, develop, and maintain data systems and pipelines that support the efficient and reliable ingestion, processing, transformation, and storage of data.
-  - Develop, implement, and maintain ETL (Extract, Transform, Load) processes to ensure the accuracy, completeness, and consistency of organizational data.
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds, and maintains data systems, pipelines, and ETL processes for tribal public health operations, owning the data infrastructure deliverable. This is core data engineering, not support or operations.
   family: data_delivery
-  support_activity: null
-  primary_output: Data pipelines and storage infrastructure for tribal public health operations
-  consumer: Public health agency staff, analysts, data scientists, business partners
   tags:
-  - tag: ingestion_and_integration
-    evidence: Design, develop, and maintain data systems and pipelines that support the efficient and reliable ingestion, processing, transformation, and storage of data.
-  - tag: modeling_and_metrics
-    evidence: Expertise in data modeling, ETL development, data integration, and data lifecycle management.
-  - tag: warehousing_and_lakehouse
-    evidence: Design and manage data storage solutions, including relational databases, NoSQL databases, and enterprise data warehouses.
-  - tag: quality_and_reliability
-    evidence: Monitor data pipelines and platforms for performance issues, errors, and anomalies, implementing corrective actions as needed.
-  - tag: governance_and_security
-    evidence: Implement and maintain appropriate security controls and data governance practices to protect sensitive and confidential information.
-  duties:
-  - action: build
-    object: data pipelines
-    evidence: Design, develop, and maintain data systems and pipelines that support the efficient and reliable ingestion, processing, transformation, and storage of data.
-  - action: cleanse
-    object: multi-source data
-    evidence: Collect data from multiple sources; cleanse, transform, and validate data to ensure accuracy, consistency, and integrity before loading into data storage
-  - action: optimize
-    object: pipelines and workflows
-    evidence: Optimize data pipelines, infrastructure, and workflows to improve performance, efficiency, reliability, and scalability.
-  - action: monitor
-    object: pipelines and platforms
-    evidence: Monitor data pipelines and platforms for performance issues, errors, and anomalies, implementing corrective actions as needed.
-  - action: implement
-    object: security and governance controls
-    evidence: Implement and maintain appropriate security controls and data governance practices to protect sensitive and confidential information.
-  - action: develop
-    object: ETL processes
-    evidence: Develop, implement, and maintain ETL (Extract, Transform, Load) processes to ensure the accuracy, completeness, and consistency of organizational data.
-  - action: manage
-    object: database and warehouse storage solutions
-    evidence: Design and manage data storage solutions, including relational databases, NoSQL databases, and enterprise data warehouses.
-  - action: mentor
-    object: division staff
-    evidence: Provide technical guidance, mentorship, and support to staff and project team members.
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Design, develop, and maintain data systems and pipelines that support efficient and reliable ingestion, processing, transformation, and storage of data
+  - Collect data from multiple sources; cleanse, transform, and validate data to ensure accuracy, consistency, and integrity before loading into data storage platforms and data warehouses
+  - Optimize data pipelines, infrastructure, and workflows to improve performance, efficiency, reliability, and scalability
+  - Monitor data pipelines and platforms for performance issues, errors, and anomalies, implementing corrective actions as needed
+  - Implement and maintain appropriate security controls and data governance practices to protect sensitive and confidential information
+  - Collaborate with data scientists, analysts, and business partners to understand data requirements and ensure data infrastructure supports organizational goals
+  - Partner with cross-functional teams to gather requirements and design scalable, sustainable data solutions
+  - Develop, implement, and maintain ETL processes to ensure the accuracy, completeness, and consistency of organizational data
+  - Design and manage data storage solutions, including relational databases, NoSQL databases, and enterprise data warehouses
+  - Stay current on industry trends, best practices, and emerging technologies in data engineering
+  - Provide technical guidance, mentorship, and support to staff and project team members
+  - Communicate with stakeholders at all organizational levels to gather requirements, provide project updates, and present technical solutions and findings
+  - Travel domestically up to 10% as needed to support project and partner engagement activities
+  use_cases:
+  - Interoperable data generation, storage, processing, and analysis across systems supporting tribal public health operations
+  - Workforce Acceleration Initiative helping public health agencies accelerate information system improvements
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in programming languages commonly used in data engineering, including Python, R, Java, Scala, and SQL.
-      alternative_group: alt1
-  - name: R
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in programming languages commonly used in data engineering, including Python, R, Java, Scala, and SQL.
-      alternative_group: alt1
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in programming languages commonly used in data engineering, including Python, R, Java, Scala, and SQL.
-      alternative_group: alt1
-  - name: Scala
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in programming languages commonly used in data engineering, including Python, R, Java, Scala, and SQL.
-      alternative_group: alt1
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in programming languages commonly used in data engineering, including Python, R, Java, Scala, and SQL.
-      alternative_group: alt1
-  - name: Hadoop
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with big data technologies and frameworks, such as Hadoop, Spark, Kafka, and Flink.
-      alternative_group: alt2
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with big data technologies and frameworks, such as Hadoop, Spark, Kafka, and Flink.
-      alternative_group: alt2
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with big data technologies and frameworks, such as Hadoop, Spark, Kafka, and Flink.
-      alternative_group: alt2
-  - name: Flink
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with big data technologies and frameworks, such as Hadoop, Spark, Kafka, and Flink.
-      alternative_group: alt2
-  - name: MySQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Strong knowledge of database systems, including relational databases (e.g., MySQL, PostgreSQL) and NoSQL databases (e.g., MongoDB, Cassandra).
-      alternative_group: alt3
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Strong knowledge of database systems, including relational databases (e.g., MySQL, PostgreSQL) and NoSQL databases (e.g., MongoDB, Cassandra).
-      alternative_group: alt3
-  - name: MongoDB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Strong knowledge of database systems, including relational databases (e.g., MySQL, PostgreSQL) and NoSQL databases (e.g., MongoDB, Cassandra).
-      alternative_group: alt3
-  - name: Cassandra
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Strong knowledge of database systems, including relational databases (e.g., MySQL, PostgreSQL) and NoSQL databases (e.g., MongoDB, Cassandra).
-      alternative_group: alt3
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: Experience using data visualization tools, including Power BI.
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Expertise in data modeling, ETL development, data integration, and data lifecycle management.
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Expertise in data modeling, ETL development, data integration, and data lifecycle management.
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Knowledge of software engineering best practices, including source control, automated testing, continuous integration and deployment (CI/CD), code review, and
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Develop, implement, and maintain ETL (Extract, Transform, Load) processes to ensure the accuracy, completeness, and consistency of organizational data.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Implement and maintain appropriate security controls and data governance practices to protect sensitive and confidential information.
-      alternative_group: null
-  - name: Epic Electronic Health Record (EHR)
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Experience working with large-scale or national datasets; experience with Epic Electronic Health Record (EHR) systems preferred.
-      alternative_group: null
-  - name: Agile
-    group: other
-    mentions:
-    - context: required
-      evidence: Familiarity with Agile development methodologies, software design patterns, and modern development best practices.
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: Minimum of five (5) years of relevant professional experience in data engineering, data architecture, or a related field.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: Bachelor's degree in Computer Science, Information Technology, Data Science, or a related field required.
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - R
+    - Java
+    - Scala
+    - SQL
+    data:
+    - Hadoop
+    - Spark
+    - Kafka
+    - Flink
+    - ETL
+    - Data Modeling
+    - Data Governance
+    - Data Warehousing
+    databases:
+    - MySQL
+    - PostgreSQL
+    - MongoDB
+    - Cassandra
+    cloud:
+    - Cloud Computing
+    ops:
+    - CI/CD
+    - Automated Testing
+    analytics:
+    - Power BI
+    ml_ai: []
+    domains:
+    - Epic Electronic Health Record (EHR)
+    - Tribal Data Sovereignty Principles
+    other:
+    - Agile
+  skills_required:
+    languages:
+    - Python
+    - R
+    - Java
+    - Scala
+    - SQL
+    data:
+    - ETL
+    - Data Modeling
+    - Data Governance
+    - Data Warehousing
+    databases: []
+    cloud:
+    - Cloud Computing
+    ops:
+    - CI/CD
+    - Automated Testing
+    analytics:
+    - Power BI
+    ml_ai: []
+    domains: []
+    other:
+    - Agile
+  seniority: unknown
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12242618'
   url: https://builtin.com/job/data-engineer/12242618
   scraped_date: '2026-12-05'
-  raw_file: 12242618_CDC_Foundation_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-11-13'
   valid_through: '2026-12-13T19:32:08+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 8ed48d10e8a8ece7d1a15c2646f0910c91f8d4a5ba49cbc57192e98bcc887c5a
-  extracted_at: '2026-12-05T13:10:49Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:08:41Z'

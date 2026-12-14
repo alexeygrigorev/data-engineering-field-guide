@@ -1,194 +1,88 @@
 company:
   name: Huzzle Ltd
-  focus: recruitment agency placing engineers directly with client companies
+  stage: null
+  focus: Connects talent with opportunities at companies across the UK, US, Canada, Europe, and Australia
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - '- Design, build, and maintain scalable ETL and ELT data pipelines.'
-  - '- Develop and optimize data architectures, databases, and data warehouses.'
-  - '- Monitor, troubleshoot, and improve data pipelines and workflows.'
-  family: data_delivery
-  support_activity: null
-  primary_output: scalable ETL/ELT data pipelines and warehouse infrastructure
-  consumer: data analysts, data scientists, business stakeholders
+  de_type:
+    type: data_engineering
+    reasoning: The role's primary duties are designing, building, and maintaining ETL/ELT pipelines, data warehouses, and data infrastructure, which is direct data engineering ownership.
+  family: unspecified
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Design, build, and maintain scalable ETL and ELT data pipelines.'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Develop and optimize data architectures, databases, and data warehouses.'
-  - tag: quality_and_reliability
-    evidence: '- Maintain data quality, accuracy, consistency, reliability, and security.'
-  - tag: governance_and_security
-    evidence: '- Establish data governance standards and best practices for data management.'
-  - tag: ai_ml_data
-    evidence: analytics, and machine learning initiatives.
-  duties:
-  - action: build
-    object: ETL and ELT pipelines
-    evidence: '- Design, build, and maintain scalable ETL and ELT data pipelines.'
-  - action: develop
-    object: data architectures and warehouses
-    evidence: '- Develop and optimize data architectures, databases, and data warehouses.'
-  - action: integrate
-    object: sources, APIs and third-party platforms
-    evidence: '- Integrate data from various sources, APIs, and third-party platforms.'
-  - action: maintain
-    object: data quality and security
-    evidence: '- Maintain data quality, accuracy, consistency, reliability, and security.'
-  - action: monitor
-    object: pipelines and workflows
-    evidence: '- Monitor, troubleshoot, and improve data pipelines and workflows.'
-  - action: establish
-    object: data governance standards
-    evidence: '- Establish data governance standards and best practices for data management.'
-  - action: improve
-    object: storage and query performance
-    evidence: '- Improve data storage, processing speeds, and query performance.'
-  - action: support
-    object: BI and analytics projects
-    evidence: '- Support business intelligence, reporting, and analytics projects.'
-  - action: maintain
-    object: documentation of data models
-    evidence: '- Maintain documentation of data models, workflows, and technical processes.'
+  - ingestion_and_integration
+  - warehousing_and_lakehouse
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Design, build, and maintain scalable ETL and ELT data pipelines
+  - Develop and optimize data architectures, databases, and data warehouses
+  - Integrate data from various sources, APIs, and third-party platforms
+  - Maintain data quality, accuracy, consistency, reliability, and security
+  - Monitor, troubleshoot, and improve data pipelines and workflows
+  - Work closely with analytics, engineering, and business teams to identify and meet data requirements
+  - Establish data governance standards and best practices for data management
+  - Improve data storage, processing speeds, and query performance
+  - Support business intelligence, reporting, and analytics projects
+  - Maintain documentation of data models, workflows, and technical processes
+  use_cases:
+  - Power business intelligence, analytics, and machine learning initiatives
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL skills and a solid understanding of database management.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in Python, Java, Scala, or other relevant programming languages.'
-      alternative_group: alt1
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in Python, Java, Scala, or other relevant programming languages.'
-      alternative_group: alt1
-  - name: Scala
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in Python, Java, Scala, or other relevant programming languages.'
-      alternative_group: alt1
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Practical experience with ETL/ELT tools and building data pipelines.'
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Practical experience with ETL/ELT tools and building data pipelines.'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Familiarity with cloud platforms such as AWS, Azure, or Google Cloud Platform.'
-      alternative_group: alt2
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Familiarity with cloud platforms such as AWS, Azure, or Google Cloud Platform.'
-      alternative_group: alt2
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Familiarity with cloud platforms such as AWS, Azure, or Google Cloud Platform.'
-      alternative_group: alt2
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data warehouse solutions such as Snowflake, Redshift, BigQuery, or Databricks.'
-      alternative_group: alt3
-  - name: Redshift
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data warehouse solutions such as Snowflake, Redshift, BigQuery, or Databricks.'
-      alternative_group: alt3
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data warehouse solutions such as Snowflake, Redshift, BigQuery, or Databricks.'
-      alternative_group: alt3
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience with modern data warehouse solutions such as Snowflake, Redshift, BigQuery, or Databricks.'
-      alternative_group: alt3
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Knowledge of workflow orchestration tools such as Airflow or Prefect.'
-      alternative_group: alt4
-  - name: Prefect
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Knowledge of workflow orchestration tools such as Airflow or Prefect.'
-      alternative_group: alt4
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Understanding of data modelling, governance, and data quality best practices.'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Understanding of data modelling, governance, and data quality best practices.'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Understanding of data modelling, governance, and data quality best practices.'
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 2
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 2+ years of experience in data engineering, data warehousing, or a similar field.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - SQL
+    - Python
+    - Java
+    - Scala
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    - Data Governance
+    - Data Quality
+    - Airflow
+    - Prefect
+    databases:
+    - Snowflake
+    - Redshift
+    - BigQuery
+    - Databricks
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Distributed Systems
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    - Data Governance
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: 2
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12126482'
   url: https://builtin.com/job/data-engineer/12126482
   scraped_date: '2026-12-05'
-  raw_file: 12126482_Huzzle_Ltd_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
-  date_posted: '2026-11-07'
-  valid_through: '2026-12-07T03:12:33+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - MAR
   - EGY
@@ -196,14 +90,17 @@ meta:
   - PHL
   - ZAF
   - GBR
+  date_posted: '2026-11-07'
+  valid_through: '2026-12-07T03:12:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 67291330836224395c2b28ecdc7e5fa640a2eca12a4e013374b1074f56749c57
-  extracted_at: '2026-12-05T12:48:26Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:05:57Z'

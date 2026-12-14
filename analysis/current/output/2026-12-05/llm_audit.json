@@ -7,8 +7,8 @@
     },
     "scored": 13,
     "role_agreement": 13,
-    "role_and_family_agreement": 13,
-    "engineering_family_agreement": 9,
+    "role_and_family_agreement": 12,
+    "engineering_family_agreement": 8,
     "engineering_family_scored": 9,
     "by_expected_role": {
       "data_engineering": {
@@ -35,7 +35,15 @@
         "other": 3
       }
     },
-    "disagreements": []
+    "disagreements": [
+      {
+        "job_id": "12138830",
+        "expected_role": "data_engineering",
+        "observed_role": "data_engineering",
+        "expected_family": "data_delivery",
+        "observed_family": "integration_migration"
+      }
+    ]
   },
   "holdout": {
     "reviewed": 24,
@@ -44,9 +52,9 @@
       "boundary": 6
     },
     "scored": 17,
-    "role_agreement": 16,
-    "role_and_family_agreement": 14,
-    "engineering_family_agreement": 10,
+    "role_agreement": 15,
+    "role_and_family_agreement": 12,
+    "engineering_family_agreement": 9,
     "engineering_family_scored": 12,
     "by_expected_role": {
       "data_engineering": {
@@ -58,7 +66,7 @@
         "scored": 1
       },
       "other": {
-        "agreed": 3,
+        "agreed": 2,
         "scored": 3
       },
       "unclear": {
@@ -74,7 +82,8 @@
         "data_engineering_support": 1
       },
       "other": {
-        "other": 3
+        "data_engineering": 1,
+        "other": 2
       },
       "unclear": {
         "data_engineering": 1
@@ -86,14 +95,21 @@
         "expected_role": "unclear",
         "observed_role": "data_engineering",
         "expected_family": null,
-        "observed_family": "data_integration_and_migration"
+        "observed_family": "data_delivery"
       },
       {
-        "job_id": "6422618",
+        "job_id": "10904041",
+        "expected_role": "other",
+        "observed_role": "data_engineering",
+        "expected_family": null,
+        "observed_family": "shared_data_platform"
+      },
+      {
+        "job_id": "11568469",
         "expected_role": "data_engineering",
         "observed_role": "data_engineering",
         "expected_family": "data_delivery",
-        "observed_family": "mixed"
+        "observed_family": "shared_data_platform"
       },
       {
         "job_id": "12442339",
@@ -101,6 +117,13 @@
         "observed_role": "data_engineering",
         "expected_family": "data_delivery",
         "observed_family": "shared_data_platform"
+      },
+      {
+        "job_id": "12126482",
+        "expected_role": "data_engineering",
+        "observed_role": "data_engineering",
+        "expected_family": "data_delivery",
+        "observed_family": "unspecified"
       }
     ]
   }

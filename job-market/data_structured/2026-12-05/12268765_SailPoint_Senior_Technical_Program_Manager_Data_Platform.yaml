@@ -1,110 +1,101 @@
 company:
   name: SailPoint
-  focus: Identity security and governance software
+  stage: null
+  focus: identity security and governance software built on cloud-native microservices
 position:
   title: Senior Technical Program Manager, Data Platform
-  role_type: other
-  role_evidence:
-  - SailPoint is seeking a Senior Technical Program Manager to drive some of our most complex, business-critical initiatives within our Data Platform organization.
-  - '- Manage and track program execution across multiple development teams to ensure successful, high-quality, on-time delivery'
-  - '- Develop program plans & schedules covering all phases of the program lifecycle'
-  - '- Implement a solid operating model for portfolio governance cadences (program reviews, dependency syncs) for the area(s) you support.'
+  de_type:
+    type: other
+    reasoning: The role is a Technical Program Manager driving program execution, planning, tracking and stakeholder alignment across the Data Platform organization; there is no personal deliverable of production data or data engineering capability. It is program coordination and delivery leadership, with only 'experience supporting Data Platform teams' as preferred context.
   family: null
-  support_activity: null
-  primary_output: Program plans, execution tracking and cross-team delivery coordination
-  consumer: Engineering and Product leadership
-  tags:
-  - tag: ai_assisted_coding
-    evidence: '- Hands-on experience using AI-assisted and agent-orchestrated workflows to accelerate planning, tracking, and communication across complex, multi-team programs'
-  duties:
-  - action: manage
-    object: program execution across teams
-    evidence: '- Manage and track program execution across multiple development teams to ensure successful, high-quality, on-time delivery'
-  - action: develop
-    object: program plans and schedules
-    evidence: '- Develop program plans & schedules covering all phases of the program lifecycle'
-  - action: maintain
-    object: program tracking in Jira and Confluence
-    evidence: '- Able to design and maintain program tracking in Jira & confluence that drive accountability and executive-ready visibility'
-  - action: resolve
-    object: cross-team blockers
-    evidence: '- Serve as the primary escalation point for cross-team blockers (surface issues early, drive resolution, and communicate trade-offs clearly)'
-  - action: own
-    object: continuous planning and roadmaps
-    evidence: '- Own continuous planning for your program area(s) — not just point-in-time project plans.'
-  - action: introduce
-    object: AI-assisted workflows
-    evidence: '- Introduce lightweight AI-assisted workflows where they add value (status synthesis, risk surfacing, or dependency summaries) with clear human oversight.'
+  tags: []
+  responsibilities:
+  - Build strong trusting relationships with leaders across Engineering and Product Management
+  - Keep cross-organizational/cross-functional teams focused on what is most important for the business and the program's success
+  - Manage and track program execution across multiple development teams to ensure successful, high-quality, on-time delivery
+  - Identify and understand bottlenecks in the system and open them up including making and communicating tradeoffs
+  - Anticipate, recognize, and work through risks, resistance or setbacks which impact program execution
+  - Use technical judgement to drive strategic alignment and product delivery
+  - Develop program plans and schedules covering all phases of the program lifecycle
+  - Communicate clearly and regularly to executive stakeholders and audiences in a variety of ways (visually and verbally)
+  - Provide thought leadership and a continuous improvement mindset to methodically work through problems and challenges
+  - Build frameworks to track and execute program direction
+  - Design and maintain program tracking in Jira and Confluence that drive accountability and executive-ready visibility
+  - Use hands-on experience with AI-assisted and agent-orchestrated workflows to accelerate planning, tracking, and communication across complex multi-team programs
+  - Conduct 1:1s with key stakeholders across Engineering, Product, and Operations to map relationships, decision-makers, and current pain points
+  - Audit current Jira boards, filters, and dashboards to understand in-flight initiatives, dependencies, and areas needing immediate program support
+  - Partner with Product leadership to inventory upcoming key initiatives and confirm launch readiness criteria (scope, owners, dependencies, and open risks)
+  - Identify 1–2 quick wins and deliver them
+  - Build your stakeholder communication rhythm (who needs what, how often, and in what format)
+  - Ensure clear ownership, prioritization, and sequencing for the highest-impact initiatives with Engineering and Product leads
+  - Implement an operating model for portfolio governance cadences (program reviews, dependency syncs)
+  - Serve as the primary escalation point for cross-team blockers
+  - Build or refine Jira-based execution frameworks (JQL filters, dashboards, cross-team views) that teams use for accountability
+  - Introduce lightweight AI-assisted workflows where they add value (status synthesis, risk surfacing, or dependency summaries) with clear human oversight
+  - Own continuous planning for your program area(s)
+  - Partner with Product and Engineering counterparts to maintain 3–6 month release plans and a 12-month high-level roadmap
+  - Drive cross-organizational alignment so Engineering and Product stay focused on what matters most for the business
+  - Proactively identify systemic bottlenecks (capacity, dependencies, process gaps) and work with leaders to open them
+  - Evolve tooling and practices toward a more agentic SDLC where appropriate, integrating AI-assisted planning, tracking, or retrospectives
+  use_cases: []
   skills:
-  - name: Jira
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Able to design and maintain program tracking in Jira & confluence that drive accountability and executive-ready visibility'
-      alternative_group: null
-  - name: Confluence
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Able to design and maintain program tracking in Jira & confluence that drive accountability and executive-ready visibility'
-      alternative_group: null
-  - name: AI-assisted workflows
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience using AI-assisted and agent-orchestrated workflows to accelerate planning, tracking, and communication across complex, multi-team programs'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: team_stack
-      evidence: microservices architecture hosted in AWS.
-      alternative_group: null
-  - name: Agile
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Technical experience and knowledge of developing SaaS products - grounded in modern web technologies and agile processes'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Technical Program Manager, Data Platform
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of experience driving large programs and delivering excellent results in software product development (SaaS, Web App, AI, etc.)'
-  education:
-    degree: bachelor
-    requirement: preferred
-    experience_accepted_instead: null
-    evidence: '- Bachelor’s Degree in Computer Science or related field'
-  management: individual_contributor
-  customer_facing: internal
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI-assisted workflows
+    - Agentic SDLC
+    domains:
+    - SaaS
+    - Identity Management
+    - Security
+    - Governance
+    other:
+    - Jira
+    - Confluence
+    - Agile
+    - Productboard
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI-assisted workflows
+    domains:
+    - SaaS
+    other:
+    - Jira
+    - Confluence
+    - Agile
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12268765'
   url: https://builtin.com/job/senior-technical-program-manager-data-platform/12268765
   scraped_date: '2026-12-05'
-  raw_file: 12268765_SailPoint_Senior_Technical_Program_Manager_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - USA
   date_posted: '2026-11-16'
   valid_through: '2026-12-16T17:54:38+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 0209c3e4784a8cbf7f8d23be1bb5ce7177f2f176f73668e47fdb1bb8de78b09e
-  extracted_at: '2026-12-05T13:11:21Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:09:08Z'

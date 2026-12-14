@@ -1,140 +1,73 @@
 company:
   name: Canonical
-  focus: Open-source multi-cloud and on-premise data platform automation for enterprises
+  stage: null
+  focus: Multi-cloud and on-premise data solutions automation; publishes Ubuntu
 position:
   title: Software Engineer - Data Infrastructure
-  role_type: data_engineering
-  role_evidence:
-  - This role is focused on the creation and automation of features of data platforms, not analysing the data in them.
-  - Write high-quality, idiomatic Python code to create new features
-  - The data platform team is responsible for the automation of data platform operations.
+  de_type:
+    type: data_engineering
+    reasoning: The role creates and automates features of data platforms (fault-tolerant replication, TLS, installation automation), which is building a reusable data engineering capability; the posting explicitly says it is not about analysing the data.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Automated fault-tolerant data platform operations software
-  consumer: internal Canonical teams and enterprise users of data platforms
   tags:
-  - tag: operational_data_serving
-    evidence: ensuring fault-tolerant replication, TLS, installation, and much more
-  - tag: quality_and_reliability
-    evidence: We are facing the interesting problem of fault-tolerant mission-critical distributed systems
-  duties:
-  - action: build
-    object: data platform automation features
-    evidence: Write high-quality, idiomatic Python code to create new features
-  - action: automate
-    object: data platform operations
-    evidence: The data platform team is responsible for the automation of data platform operations.
-  - action: debug
-    object: issues with upstream communities
-    evidence: Debug issues and interact with upstream communities publicly
-  - action: collaborate
-    object: with distributed team
-    evidence: Collaborate proactively with a distributed team
+  - operational_data_serving
+  - self_service_platform
+  responsibilities:
+  - Automate data platform operations, including fault-tolerant replication, TLS and installation
+  - Provide domain-specific expertise on data systems to other teams within Canonical
+  - Write high-quality, idiomatic Python code to create new features
+  - Debug issues and interact with upstream communities publicly
+  - Collaborate proactively with a distributed team
+  - Discuss ideas and collaborate on finding good solutions
+  use_cases:
+  - Automation suite providing multi-cloud and on-premise data solutions for the enterprise
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proven hands-on experience in software development using Python
-      alternative_group: null
-    - context: responsibility
-      evidence: Write high-quality, idiomatic Python code to create new features
-      alternative_group: null
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: MySQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: MongoDB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: OpenSearch
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Redis
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Trino
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Superset
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Ranger
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: Experience operating and managing data platform technologies like PostgreSQL, MySQL, MongoDB, OpenSearch, Kafka, Yugabyte, Trino, Superset, Atlas, Ranger, and Redis
-      alternative_group: alt1
-  - name: Linux
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with Linux systems administration, package management, and operations
-      alternative_group: null
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with operating Kubernetes clusters and a belief that it can be used for serious persistent data services
-      alternative_group: null
-  - name: OpenStack
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Experience with the public cloud or a private cloud solution like OpenStack
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Have a Bachelor’s or equivalent in Computer Science, STEM, or a similar degree
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    data:
+    - Kafka
+    - Atlas
+    - Ranger
+    databases:
+    - PostgreSQL
+    - MySQL
+    - MongoDB
+    - OpenSearch
+    - Yugabyte
+    - Trino
+    - Redis
+    cloud:
+    - OpenStack
+    ops:
+    - Linux
+    - Kubernetes
+    analytics:
+    - Superset
+    ml_ai: []
+    domains: []
+    other:
+    - Distributed Systems
+  skills_required:
+    languages:
+    - Python
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Distributed Systems
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '1262483'
   url: https://builtin.com/job/software-engineer-data-infrastructure/1262483
   scraped_date: '2026-12-05'
-  raw_file: 1262483_Canonical_Software_Engineer_Data_Infrastructure.yaml
-  role_class: core
-  title_rule: C2-engineer-data
-  date_posted: '2026-08-22'
-  valid_through: '2026-09-21T00:20:46+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - GRC
   - NOR
@@ -163,11 +96,17 @@ meta:
   - NLD
   - IRL
   - CZE
+  date_posted: '2026-08-22'
+  valid_through: '2026-09-21T00:20:46+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: e873575cf8d9ed8f572712b9809307d388540658fdc52126040e9af2dd365046
-  extracted_at: '2026-12-05T12:12:43Z'
-  attempts: 3
+  extracted_at: '2026-12-14T10:33:40Z'

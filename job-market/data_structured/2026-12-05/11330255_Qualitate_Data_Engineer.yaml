@@ -1,183 +1,98 @@
 company:
   name: Qualitate
-  focus: AI-native expert network and primary research platform for investors
+  stage: Early-stage
+  focus: AI-native continuous intelligence platform automating primary research workflows for investors
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - Build and maintain data pipelines. Design ETL/ELT processes that ingest unstructured data, quantitative metrics, 3rd party datasets into our core systems.
-  - Design data models and data systems. Build and evolve data models across relational and non-relational systems.
-  - Own data quality end-to-end. Build automated QA checks, monitoring, and alerting to catch anomalies before they become client-facing problems.
+  de_type:
+    type: data_engineering
+    reasoning: The posting states the candidate will build and maintain data pipelines, design data models, build AI-powered enrichment pipelines, and own data quality, with architecture decisions theirs. This is primary ownership of building production data output.
   family: data_delivery
-  support_activity: null
-  primary_output: Pipelines, data models and AI enrichment flows powering the intelligence platform
-  consumer: Applied AI, Research, Engineering teams and external clients making investment decisions
   tags:
-  - tag: ingestion_and_integration
-    evidence: Design ETL/ELT processes that ingest unstructured data, quantitative metrics, 3rd party datasets into our core systems.
-  - tag: modeling_and_metrics
-    evidence: Design data models and data systems. Build and evolve data models across relational and non-relational systems.
-  - tag: quality_and_reliability
-    evidence: Build automated QA checks, monitoring, and alerting to catch anomalies before they become client-facing problems.
-  - tag: ai_ml_data
-    evidence: Use LLMs and other AI systems to extract structured information from unstructured data, classify and enrich records
-  - tag: ai_assisted_coding
-    evidence: A big token budget. Use AI as much as the work needs.
-  duties:
-  - action: build
-    object: ETL/ELT ingestion pipelines
-    evidence: Design ETL/ELT processes that ingest unstructured data, quantitative metrics, 3rd party datasets into our core systems.
-  - action: design
-    object: data models across relational and non-relational systems
-    evidence: Build and evolve data models across relational and non-relational systems.
-  - action: build
-    object: LLM-powered enrichment pipelines
-    evidence: Use LLMs and other AI systems to extract structured information from unstructured data, classify and enrich records
-  - action: own
-    object: end-to-end data quality and monitoring
-    evidence: Build automated QA checks, monitoring, and alerting to catch anomalies before they become client-facing problems.
-  - action: integrate
-    object: third-party company/entity datasets
-    evidence: Research and evaluate company identifiers, entity-matching strategies, corporate hierarchies, subsidiaries, acquisitions
-  - action: maintain
-    object: TypeScript pipelines on scheduled jobs and Postgres queues
-    evidence: You will help maintain our TypeScript pipelines running on scheduled jobs and Postgres-native queues
-  - action: define
-    object: schemas and data contracts with teams
-    evidence: Work directly with Research, Applied AI, and Engineering to define schemas, data contracts, and reporting needs
-  - action: document
-    object: data lineage, schemas and runbooks
-    evidence: Maintain clear data lineage, schema documentation, and runbooks
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - ai_ml_data
+  - quality_and_reliability
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - ai_assisted_coding
+  responsibilities:
+  - Build and maintain data pipelines; design ETL/ELT processes that ingest unstructured data, quantitative metrics, and 3rd party datasets into core systems
+  - Design and evolve data models across relational and non-relational systems, working with structured application data in relational databases and unstructured data in S3 indexed in semantic search engines
+  - Build AI-powered data enrichment pipelines using LLMs and other AI systems to extract structured information, classify and enrich records, and integrate AI-generated outputs into production data workflows and evaluation systems
+  - 'Own data quality end-to-end: build automated QA checks, monitoring, and alerting to catch anomalies before they become client-facing problems'
+  - Partner cross-functionally with Research, Applied AI, and Engineering to define schemas, data contracts, and reporting needs
+  - Maintain data lineage, schema documentation, and runbooks
+  - 'Research and integrate third-party datasets: evaluate company identifiers, entity-matching strategies, corporate hierarchies, subsidiaries, acquisitions, and build reliable processes to map and reconcile entities across sources'
+  - Build reliable ingestion processes around authentication, pagination, rate limits, incremental extraction, retries, schema changes, and error handling
+  - Help maintain TypeScript pipelines running on scheduled jobs and Postgres-native queues, S3 for object storage, and AWS Bedrock for retrieval
+  use_cases:
+  - Feed the AI moderator and turn expert conversations into structured, searchable insights for investors and corporate strategy teams
+  - Always-on intelligence platform where customers bring their own proprietary data alongside Qualitate's
+  - Quantified, time-series outputs tracking over 10,000 public and private companies, queryable in natural language
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: You're strong in SQL. You can write complex, performant queries against relational datasets
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: You have experience with either TypeScript or Python and can write production-quality code
-      alternative_group: alt1
-  - name: TypeScript
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: You have experience with either TypeScript or Python and can write production-quality code
-      alternative_group: alt1
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: our TypeScript pipelines running on scheduled jobs and Postgres-native queues
-      alternative_group: null
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: team_stack
-      evidence: S3 for object storage, and AWS Bedrock for retrieval
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: team_stack
-      evidence: S3 for object storage, and AWS Bedrock for retrieval
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: You can work with APIs, databases, files, and other external data sources and build reliable ingestion processes
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Design ETL/ELT processes that ingest unstructured data
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: Design ETL/ELT processes that ingest unstructured data
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience with a modern warehouse and transformation stack (e.g. Snowflake/BigQuery, dbt, Airflow) is a plus.
-      alternative_group: alt2
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience with a modern warehouse and transformation stack (e.g. Snowflake/BigQuery, dbt, Airflow) is a plus.
-      alternative_group: alt2
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: preferred
-      evidence: Experience with a modern warehouse and transformation stack (e.g. Snowflake/BigQuery, dbt, Airflow) is a plus.
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with a modern warehouse and transformation stack (e.g. Snowflake/BigQuery, dbt, Airflow) is a plus.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Own data quality end-to-end. Build automated QA checks, monitoring, and alerting
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Maintain clear data lineage, schema documentation, and runbooks
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: Design data models and data systems.
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - SQL
+    - TypeScript
+    - Python
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    - dbt
+    - Airflow
+    databases:
+    - PostgreSQL
+    - Snowflake
+    - BigQuery
+    cloud:
+    - S3
+    ops: []
+    analytics: []
+    ml_ai:
+    - LLMs
+    - Amazon Bedrock
+    domains: []
+    other:
+    - APIs
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - APIs
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11330255'
   url: https://builtin.com/job/data-engineer/11330255
   scraped_date: '2026-12-05'
-  raw_file: 11330255_Qualitate_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-09-23'
   valid_through: '2026-10-23T14:42:50+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 07afd6c13a2fb700dad5534bdb788f8eab6df6506558d8278b209fa8ab0eaf9f
-  extracted_at: '2026-12-05T12:50:43Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  - 'reused alternative labels split by literal evidence clause: alt1'
+  extracted_at: '2026-12-14T10:50:43Z'

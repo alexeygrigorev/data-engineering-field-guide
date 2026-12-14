@@ -1,104 +1,81 @@
 company:
   name: Eucalyptus
-  focus: Consumer healthcare platform delivering telehealth care across multiple countries
+  stage: null
+  focus: Consumer healthcare platform supporting millions of patients
 position:
   title: Senior Manager, Data Platform
-  role_type: data_engineering
-  role_evidence:
-  - We’re looking for a Senior Manager, Data Platform to lead our UK data engineering organisation and drive the development of a scalable, standardised data
-  - international businesses onto our shared data infrastructure, including complex transitions from Databricks and Redshift to Google Cloud Platform (GCP).
-  - '- Oversee and execute the migration of international data ecosystems onto a shared GCP infrastructure (specifically driving the transition from Databricks and'
-  - '- Drive the core data platform execution and scaling required to seamlessly support the launch of new markets and brands.'
+  de_type:
+    type: data_engineering
+    reasoning: The role leads the UK data engineering organisation accountable for building and delivering a shared data platform, with duties to architect and execute the data infrastructure and migrations. As a manager accountable for a team that builds the data platform, it counts as data_engineering.
   family: shared_data_platform
-  support_activity: null
-  primary_output: A scalable shared data platform and migrated international data ecosystems
-  consumer: Product, Commercial, Clinical, Operations and analytics teams
   tags:
-  - tag: migration
-    evidence: international businesses onto our shared data infrastructure, including complex transitions from Databricks and Redshift to Google Cloud Platform (GCP).
-  - tag: ai_ml_data
-    evidence: '- Provide authoritative technical leadership and sound architectural judgement across data pipelines, ML infrastructure, and overall cloud platform decisions.'
-  duties:
-  - action: lead
-    object: multidisciplinary UK data platform team
-    evidence: '- Lead, mentor, and develop a multidisciplinary UK data platform team across Data Engineering, Analytics Engineering, and Data Science/MLE.'
-  - action: define
-    object: data platform roadmap and operating model
-    evidence: '- Define the roadmap, technical priorities, and operating model for the data platform, ensuring engineering investments are effectively aligned to key business'
-  - action: execute
-    object: migration to shared GCP infrastructure
-    evidence: '- Oversee and execute the migration of international data ecosystems onto a shared GCP infrastructure (specifically driving the transition from Databricks and'
-  - action: architect
-    object: internationally aligned data infrastructure
-    evidence: '- Collaborate globally with Data and Technology leadership to architect a consistent, highly scalable, and internationally aligned data infrastructure.'
-  - action: provide
-    object: technical leadership on pipelines and cloud platform
-    evidence: '- Provide authoritative technical leadership and sound architectural judgement across data pipelines, ML infrastructure, and overall cloud platform decisions.'
-  - action: support
-    object: launch of new markets and brands
-    evidence: '- Drive the core data platform execution and scaling required to seamlessly support the launch of new markets and brands.'
+  - migration
+  - warehousing_and_lakehouse
+  - ai_ml_data
+  - governance_and_security
+  responsibilities:
+  - Lead, mentor, and develop a multidisciplinary UK data platform team across Data Engineering, Analytics Engineering, and Data Science/MLE
+  - Define the roadmap, technical priorities, and operating model for the data platform, ensuring engineering investments are aligned to key business initiatives
+  - Oversee and execute the migration of international data ecosystems onto a shared GCP infrastructure, driving the transition from Databricks and Redshift
+  - Collaborate globally with Data and Technology leadership to architect a consistent, highly scalable, and internationally aligned data infrastructure
+  - Partner with UK Product, Commercial, Analytics, and Operations leaders to shape and deliver a resilient international data roadmap
+  - Drive the core data platform execution and scaling required to seamlessly support the launch of new markets and brands
+  - Provide authoritative technical leadership and architectural judgement across data pipelines, ML infrastructure, and overall cloud platform decisions
+  - Cultivate a high-performing, accountable engineering environment with strong technical standards, clear ownership, and sustainable software delivery practices
+  use_cases:
+  - Support the launch of three to five new markets and brands
+  - Migrate two international businesses onto shared data infrastructure
+  - Data foundation supporting commercial, product, and clinical priorities across international markets
   skills:
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: responsibility
-      evidence: international businesses onto our shared data infrastructure, including complex transitions from Databricks and Redshift to Google Cloud Platform (GCP).
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: '- Oversee and execute the migration of international data ecosystems onto a shared GCP infrastructure (specifically driving the transition from Databricks and'
-      alternative_group: null
-  - name: Redshift
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: responsibility
-      evidence: '- Oversee and execute the migration of international data ecosystems onto a shared GCP infrastructure (specifically driving the transition from Databricks and'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: We’re looking for a Senior Manager, Data Platform to lead our UK data engineering organisation and drive the development of a scalable, standardised data
-  experience:
-  - min_years: 8
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 8+ years of technical experience encompassing data engineering, platform engineering, machine learning operations, or core data science.'
-  - min_years: 3
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- 3+ years of management experience, successfully leading and developing multidisciplinary technical teams.'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: internal
+    languages: []
+    data:
+    - Data Modeling
+    databases:
+    - Databricks
+    - Redshift
+    cloud:
+    - GCP
+    - Cloud
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud:
+    - Cloud
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 8
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12299646'
   url: https://builtin.com/job/senior-manager-data-platform/12299646
   scraped_date: '2026-12-05'
-  raw_file: 12299646_Eucalyptus_Senior_Manager_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - London, England, GBR
   date_posted: '2026-11-17'
   valid_through: '2026-12-17T22:57:12+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: fcb79b317643606e23e3abe1cdd228563d9e9efd00f2c4ba871f2ddcfd9a0ed1
-  extracted_at: '2026-12-05T13:12:37Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:09:55Z'

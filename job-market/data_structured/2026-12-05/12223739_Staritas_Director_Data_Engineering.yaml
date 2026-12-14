@@ -1,221 +1,105 @@
 company:
   name: Staritas
-  focus: Mission-driven organization serving healthcare
+  stage: null
+  focus: Mission-driven organization delivering better outcomes across healthcare
 position:
   title: Director, Data Engineering
-  role_type: data_engineering
-  role_evidence:
-  - We are seeking an experienced Director of Data Engineering to lead our enterprise data engineering strategy, platform modernization, and operational excellence
-  - '- Lead and develop high-performing teams of managers, architects, and data engineers.'
-  - '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
-  family: mixed
-  support_activity: null
-  primary_output: Enterprise data platforms, governance standards, and trusted data foundations
-  consumer: Analytics, AI, BI teams and business leaders
+  de_type:
+    type: data_engineering
+    reasoning: The Director is accountable for designing, implementing, and operating enterprise data platforms, warehouses, lakes, and analytical data products, and leads the teams that build them. This is ownership of a production data capability, shared through managing managers and engineers.
+  family: shared_data_platform
   tags:
-  - tag: warehousing_and_lakehouse
-    evidence: '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
-  - tag: governance_and_security
-    evidence: '- Establish standards for data architecture, integration, governance, quality, security, observability, and DataOps.'
-  - tag: ingestion_and_integration
-    evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
-  - tag: ai_ml_data
-    evidence: '- Enable AI, machine learning, advanced analytics, and self-service reporting through trusted data foundations.'
-  - tag: quality_and_reliability
-    evidence: '- DataOps, observability, and operational excellence'
-  - tag: migration
-    evidence: '- Drive modernization initiatives that improve scalability, reduce technical debt, and enhance operational efficiency.'
-  duties:
-  - action: define
-    object: enterprise data engineering strategy and roadmap
-    evidence: '- Define and execute the enterprise data engineering strategy, roadmap, and operating model.'
-  - action: lead
-    object: teams of managers, architects, and data engineers
-    evidence: '- Lead and develop high-performing teams of managers, architects, and data engineers.'
-  - action: oversee
-    object: enterprise data platforms and analytical data products
-    evidence: '- Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products.'
-  - action: establish
-    object: standards for architecture, governance, quality, and DataOps
-    evidence: '- Establish standards for data architecture, integration, governance, quality, security, observability, and DataOps.'
-  - action: drive
-    object: platform modernization initiatives
-    evidence: '- Drive modernization initiatives that improve scalability, reduce technical debt, and enhance operational efficiency.'
-  - action: enable
-    object: AI, analytics, and self-service reporting foundations
-    evidence: '- Enable AI, machine learning, advanced analytics, and self-service reporting through trusted data foundations.'
-  - action: manage
-    object: technology investments, vendors, and budgets
-    evidence: '- Manage technology investments, vendor relationships, budgets, and resource planning.'
+  - warehousing_and_lakehouse
+  - ingestion_and_integration
+  - governance_and_security
+  - quality_and_reliability
+  - self_service_platform
+  - ai_ml_data
+  - migration
+  responsibilities:
+  - Define and execute the enterprise data engineering strategy, roadmap, and operating model
+  - Lead and develop high-performing teams of managers, architects, and data engineers
+  - Oversee the design, implementation, and optimization of enterprise data platforms, including data warehouses, lakes, lakehouses, and analytical data products
+  - Establish standards for data architecture, integration, governance, quality, security, observability, and DataOps
+  - Drive modernization initiatives that improve scalability, reduce technical debt, and enhance operational efficiency
+  - Enable AI, machine learning, advanced analytics, and self-service reporting through trusted data foundations
+  - Partner with executive leaders and cross-functional stakeholders to align data initiatives with business objectives
+  - Manage technology investments, vendor relationships, budgets, and resource planning
+  use_cases:
+  - Enabling analytics, AI, and business intelligence capabilities across the organization
+  - Supporting organizational growth and innovation with secure, trusted, business-ready data
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Advanced SQL skills and experience with relational and analytical databases.'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Strong expertise with cloud data platforms, ETL/ELT frameworks, data warehousing, data integration, and production operations.'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
-      alternative_group: alt1
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience with AWS, Azure, Google Cloud, or hybrid cloud environments.'
-      alternative_group: alt1
-  - name: Informatica
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Experience with Informatica or similar enterprise integration platforms.'
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: Azure Data Factory
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: AWS Glue
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: alt2
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Informatica IDMC, Databricks, Snowflake, Spark, Airflow, dbt, Azure Data Factory, AWS Glue, Power BI, and related technologies.'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: mentioned
-      evidence: '- Agile methodologies, CI/CD pipelines, and source control platforms such as GitHub and GitLab'
-      alternative_group: null
-  - name: Git
-    group: other
-    mentions:
-    - context: mentioned
-      evidence: '- Agile methodologies, CI/CD pipelines, and source control platforms such as GitHub and GitLab'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: mentioned
-      evidence: '- Data governance, metadata management, and lineage'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: mentioned
-      evidence: '- Data governance, metadata management, and lineage'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: mentioned
-      evidence: '- Data governance, metadata management, and lineage'
-      alternative_group: null
-  seniority:
-    level: director
-    evidence: About the Role
-  experience:
-  - min_years: 12
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- 12+ years of progressive experience in data engineering, architecture, analytics engineering, or enterprise data platform leadership.'
-  - min_years: 7
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- 7+ years leading technical teams in complex enterprise environments.'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Bachelor''s degree in Computer Science, Information Systems, Engineering, Mathematics, or related field, or equivalent experience.'
-  management: manages_people
-  customer_facing: unknown
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Informatica
+    - Data Warehousing
+    - Data Governance
+    - Spark
+    - Airflow
+    - dbt
+    - Azure Data Factory
+    - Glue
+    - Data Lineage
+    databases:
+    - Databricks
+    - Snowflake
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops:
+    - CI/CD
+    - Git
+    - DataOps
+    analytics:
+    - Power BI
+    ml_ai: []
+    domains: []
+    other:
+    - Agile
+    - Jira
+    - Confluence
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - ETL
+    - ELT
+    - Data Warehousing
+    - Data Governance
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: director
+  years_experience:
+    min: 12
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12223739'
   url: https://builtin.com/job/director-data-engineering/12223739
   scraped_date: '2026-12-05'
-  raw_file: 12223739_Staritas_Director_Data_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-11-27'
   valid_through: '2026-12-27T21:40:32+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 162c58a3459fe6575e76fc4bea56f9777a9913d7503ad97c80cff896675fe26d
-  extracted_at: '2026-12-05T13:09:35Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:16:11Z'

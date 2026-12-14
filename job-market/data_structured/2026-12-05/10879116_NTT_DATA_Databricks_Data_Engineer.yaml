@@ -1,222 +1,117 @@
 company:
   name: NTT DATA
-  focus: Global IT services and consulting firm providing AI, cloud and data solutions
+  stage: null
+  focus: Business and technology services, AI and digital infrastructure provider
 position:
   title: Databricks Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - We are seeking a highly skilled Databricks Data Engineer
-  - you will design and implement robust ETL/ELT workflows, integrate real-time and batch data sources
-  - enable secure, well-governed data products and pipelines
-  family: data_delivery
-  support_activity: null
-  primary_output: Scalable, secure batch and streaming data pipelines on Databricks for clients
-  consumer: Client stakeholders, analysts, ML engineers and analytics leadership
+  de_type:
+    type: data_engineering
+    reasoning: The engineer designs and implements ETL/ELT workflows, pipelines and Lakehouse architectures on Databricks for clients, owning delivery of the data solutions themselves. This is hands-on data engineering in a consulting context, not support or operations.
+  family: unspecified
   tags:
-  - tag: ingestion_and_integration
-    evidence: integrate real-time and batch data sources
-  - tag: warehousing_and_lakehouse
-    evidence: Databricks & Lakehouse Architectures
-  - tag: modeling_and_metrics
-    evidence: Data Modelling & Optimisation (Delta Lake, Medallion architecture)
-  - tag: streaming
-    evidence: Data Pipeline Development (Batch and Streaming)
-  - tag: quality_and_reliability
-    evidence: Quality, Governance & Security
-  - tag: governance_and_security
-    evidence: Understanding of data governance, security, and compliance frameworks.
-  - tag: ai_ml_data
-    evidence: enabling advanced analytics and AI use cases on the Databricks platform
-  - tag: client_implementation
-    evidence: collaborate effectively in client-facing environments
-  duties:
-  - action: build
-    object: batch and streaming data pipelines
-    evidence: Data Pipeline Development (Batch and Streaming)
-  - action: design
-    object: ETL/ELT workflows
-    evidence: you will design and implement robust ETL/ELT workflows
-  - action: integrate
-    object: real-time and batch data sources
-    evidence: integrate real-time and batch data sources
-  - action: optimize
-    object: Lakehouse architectures
-    evidence: optimizing Lakehouse architectures
-  - action: model
-    object: data using Delta Lake and medallion architecture
-    evidence: Data Modelling & Optimisation (Delta Lake, Medallion architecture)
-  - action: enable
-    object: secure and governed data products
-    evidence: enable secure, well-governed data products and pipelines
-  - action: mentor
-    object: teams of engineers
-    evidence: Experience leading or mentoring teams of engineers to deliver high-quality scalable data solutions.
-  - action: engage
-    object: client stakeholders
-    evidence: Client Engagement & Delivery
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - governance_and_security
+  - ai_ml_data
+  - client_implementation
+  responsibilities:
+  - Client engagement and delivery
+  - Data pipeline development (batch and streaming)
+  - Databricks and Lakehouse architectures
+  - Data modelling and optimisation (Delta Lake, Medallion architecture)
+  - Collaboration and best practices
+  - Quality, governance and security
+  - Design and implement robust ETL/ELT workflows
+  - Integrate real-time and batch data sources
+  - Enable secure, well-governed data products and pipelines
+  - Deliver high-performing, scalable and secure data pipelines aligned to client requirements
+  - Innovate and improve data engineering practices
+  - Contribute to the growth of the practice through reusable assets, accelerators, and technical leadership
+  - Lead or mentor teams of engineers to deliver high-quality scalable data solutions
+  use_cases:
+  - Enable data-driven decision making, advanced analytics and AI capabilities for clients
   skills:
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep expertise with the Databricks platform
-      alternative_group: null
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Deep expertise with the Databricks platform (Spark/PySpark/Scala, Delta Lake, Unity Catalog, MLflow).
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong SQL and Python (or equivalent language) skills for data manipulation and automation.
-      alternative_group: alt1
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong SQL and Python (or equivalent language) skills for data manipulation and automation.
-      alternative_group: alt1
-  - name: Scala
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Deep expertise with the Databricks platform (Spark/PySpark/Scala, Delta Lake, Unity Catalog, MLflow).
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Deep expertise with the Databricks platform (Spark/PySpark/Scala, Delta Lake, Unity Catalog, MLflow).
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Proficiency in ETL/ELT tools such as DBT, Matillion, Talend, or equivalent.
-      alternative_group: alt1
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Proficiency in ETL/ELT tools such as DBT, Matillion, Talend, or equivalent.
-      alternative_group: null
-  - name: ELT
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: you will design and implement robust ETL/ELT workflows
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Hands-on experience with cloud platforms (AWS, Azure, GCP).
-      alternative_group: alt1
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Hands-on experience with cloud platforms (AWS, Azure, GCP).
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Hands-on experience with cloud platforms (AWS, Azure, GCP).
-      alternative_group: alt1
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Familiarity with Databricks Workflows and other orchestration tools.
-      alternative_group: null
-  - name: Data Vault
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Knowledge of data modelling methodologies (star schemas, Data Vault, Kimball, Inmon).
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Knowledge of data modelling methodologies (star schemas, Data Vault, Kimball, Inmon).
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience with version control tools (GitHub, Bitbucket) and CI/CD pipelines.
-      alternative_group: null
-  - name: Git
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience with version control tools (GitHub, Bitbucket) and CI/CD pipelines.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Understanding of data governance, security, and compliance frameworks.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Quality, Governance & Security
-      alternative_group: null
-  - name: MLflow
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Deep expertise with the Databricks platform (Spark/PySpark/Scala, Delta Lake, Unity Catalog, MLflow).
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 5
-    max_years: 8
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: Minimum 5–8 years in data engineering, data warehousing, or data architecture roles
-  - min_years: 3
-    max_years: null
-    scope: specific_skill
-    subject: Databricks
-    requirement: required
-    evidence: with at least 3+ years working with Databricks
-  education:
-    degree: any_degree
-    requirement: required
-    experience_accepted_instead: false
-    evidence: 'Education: University degree required.'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - Scala
+    - SQL
+    - Python
+    data:
+    - Spark
+    - PySpark
+    - Delta Lake
+    - Unity Catalog
+    - ETL
+    - ELT
+    - dbt
+    - Matillion
+    - Talend
+    - Data Modeling
+    - Data Vault
+    databases:
+    - Databricks
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops:
+    - CI/CD
+    - Git
+    analytics: []
+    ml_ai:
+    - MLflow
+    - Machine Learning
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - Scala
+    - SQL
+    - Python
+    data:
+    - Spark
+    - PySpark
+    - Delta Lake
+    - Unity Catalog
+    - ETL
+    - ELT
+    - Data Modeling
+    - Data Vault
+    databases:
+    - Databricks
+    cloud: []
+    ops:
+    - CI/CD
+    - Git
+    analytics: []
+    ml_ai:
+    - MLflow
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: 5
+    max: 8
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '10879116'
   url: https://builtin.com/job/databricks-data-engineer/10879116
   scraped_date: '2026-12-05'
-  raw_file: 10879116_NTT_DATA_Databricks_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - London, England, GBR
   date_posted: '2026-08-27'
   valid_through: '2026-09-26T09:36:50+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: b12f5c96c366cb49fa2d9109abee57a5fd1d4941c309bce039ecfa8f4450b419
-  extracted_at: '2026-12-05T12:42:11Z'
-  attempts: 5
+  extracted_at: '2026-12-14T10:45:24Z'

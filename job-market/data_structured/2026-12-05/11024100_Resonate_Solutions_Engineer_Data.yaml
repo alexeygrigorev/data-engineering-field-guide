@@ -1,110 +1,104 @@
 company:
   name: Resonate
-  focus: AI-powered consumer data and identity products for marketers
+  stage: growth-stage
+  focus: AI-powered consumer data, intelligence, and technology for marketers
 position:
   title: Solutions Engineer, Data
-  role_type: data_engineering_support
-  role_evidence:
-  - Scoping and designing solutions against client requirements, pulling in internal teams to build what's actually needed to win the deal
-  - Running pilots, proof of concepts, and technical data testing, then leading the data assessment and implementation engagements that follow
-  - Building and delivering the technical presentations and demonstrations that carry the deal
+  de_type:
+    type: data_engineering_support
+    reasoning: 'The role is technical pre-sales: leading discovery, scoping and designing solutions, running pilots and data assessments, and owning RFP responses, while implementation is handed to internal teams. No duty shows primary ownership of building production data output.'
   family: null
-  support_activity: solutions_and_adoption
-  primary_output: Technical solutions, demos, pilots, and RFP responses that win client deals
-  consumer: Sales teams, prospective enterprise clients, internal product and research teams
   tags:
-  - tag: client_implementation
-    evidence: leading the data assessment and implementation engagements that follow
-  - tag: governance_and_security
-    evidence: PII handling and identity resolution
-  - tag: ai_ml_data
-    evidence: MCP (Model Context Protocol)
-  duties:
-  - action: lead
-    object: technical discovery with prospects
-    evidence: Leading technical discovery with prospects - their business problem, their data environment
-  - action: scope
-    object: client solutions and RFP responses
-    evidence: owning the technical response to RFPs and RFIs
-  - action: deliver
-    object: technical presentations and demos
-    evidence: Building and delivering the technical presentations and demonstrations that carry the deal
-  - action: run
-    object: pilots and proof of concepts
-    evidence: Running pilots, proof of concepts, and technical data testing
-  - action: advise
-    object: senior client stakeholders
-    evidence: Acting as a trusted advisor to senior marketing, insights, and commercial stakeholders
-  - action: relay
-    object: client feedback to product teams
-    evidence: Bringing client needs and platform enhancement requests back to our Research and Product teams
+  - client_implementation
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Lead technical discovery with prospects covering their business problem, data environment, and success measures
+  - Scope and design solutions against client requirements, pulling in internal teams to build what's needed to win deals
+  - Own the technical response to RFPs and RFIs
+  - Act as a trusted advisor to senior marketing, insights, and commercial stakeholders, translating technical requirements and trade-offs into business decisions
+  - Build and deliver technical presentations and demonstrations covering the platform, data, architecture, methodology, and case studies
+  - Run pilots, proof of concepts, and technical data testing
+  - Lead the data assessment and implementation engagements that follow pilots
+  - Carry Resonate's point of view on privacy, identity, and attribution into client conversations, industry events, the trade press, and the internal knowledge library
+  - Bring client needs and platform enhancement requests back to Research and Product teams
+  use_cases:
+  - Helping enterprise brand, agency, and media clients understand consumer motivations, values, and behaviors for personalized marketing
+  - Supporting sales decisions on AI-powered data and identity products
   skills:
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience with Snowflake, AWS, and Box
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Hands-on experience with Snowflake, AWS, and Box
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Strong fluency with data concepts - data lakes, APIs
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Expert knowledge of the privacy regulations around handling first-party data
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong fluency with data concepts - data lakes, APIs, MCP (Model Context Protocol), PII handling and identity resolution
-      alternative_group: null
-  seniority:
-    level: unknown
-    evidence: null
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: specific_skill
-    subject: technical pre-sales, sales engineering, or solutions architecture
-    requirement: required
-    evidence: Around 5+ years in technical pre-sales, sales engineering, or solutions architecture
-  education:
-    degree: bachelor
-    requirement: preferred
-    experience_accepted_instead: true
-    evidence: A degree in computer science, engineering, statistics, business, or a related field. Equivalent practical experience counts just as much.
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data:
+    - Data Lakes
+    - Data Append Deliveries
+    - File Matching
+    - Modeling Best Practices
+    databases:
+    - Snowflake
+    cloud:
+    - AWS
+    ops: []
+    analytics: []
+    ml_ai:
+    - MCP (Model Context Protocol)
+    - Data Science Techniques
+    domains:
+    - PII handling
+    - Identity Resolution
+    - Privacy Regulations
+    - Adtech
+    - Martech
+    - DSPs
+    - DMPs
+    other:
+    - Box
+    - The Trade Desk
+    - Adobe
+    - Google
+    - Meta
+    - APIs
+  skills_required:
+    languages: []
+    data:
+    - Data Lakes
+    - Data Append Deliveries
+    - File Matching
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - MCP (Model Context Protocol)
+    domains:
+    - PII handling
+    - Identity Resolution
+    - Privacy Regulations
+    - Adtech
+    - Martech
+    other:
+    - APIs
+  seniority: unknown
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '11024100'
   url: https://builtin.com/job/sales-engineer-data/11024100
   scraped_date: '2026-12-05'
-  raw_file: 11024100_Resonate_Solutions_Engineer_Data.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - USA
   date_posted: '2026-09-04'
   valid_through: '2026-10-04T18:07:46+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 2d15cf1b894752cd48c855f7d95ea0e476892e9bd10249b9813400be6d570f9c
-  extracted_at: '2026-12-05T12:43:41Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:46:59Z'

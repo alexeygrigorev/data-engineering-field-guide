@@ -1,157 +1,81 @@
 company:
   name: PwC
-  focus: Professional services firm advising clients on data and AI governance
+  stage: null
+  focus: Advisory services helping clients make data trustworthy for decision-making
 position:
   title: AI Data Governance Engineer- Manager
-  role_type: data_engineering_support
-  role_evidence:
-  - As an AI Data Governance Engineer- Manager, you will help clients make data more trustworthy and useful for decision-making within our Advisory practice. In
-  - '- Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality,'
-  - '- Building business ontologies, knowledge graphs, and semantic layers that connect governed metadata to business relationships and support AI explainability'
-  - '- Managing workstream schedules and resources while communicating findings, trade-offs, and delivery risks to clients and project leaders'
+  de_type:
+    type: data_engineering_support
+    reasoning: The role delivers governance frameworks, master data management approaches, and semantic/ontology work for clients within Advisory, with accountability for client workstreams rather than owning a production data platform or dataset build. This is governance and quality enablement with direct technical deliverables, fitting data_engineering_support.
   family: null
-  support_activity: governance_and_quality_enablement
-  primary_output: Governance frameworks, semantic models and data quality improvements for client data
-  consumer: Clients' analytics and AI teams
   tags:
-  - tag: governance_and_security
-    evidence: '- Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality,'
-  - tag: modeling_and_metrics
-    evidence: '- Building business ontologies, knowledge graphs, and semantic layers that connect governed metadata to business relationships and support AI explainability'
-  - tag: ai_ml_data
-    evidence: '- Evaluating data readiness for AI applications, identifying gaps in definitions and context, and recommending improvements to information flows'
-  - tag: client_implementation
-    evidence: '- Leading client workstreams that translate business priorities into data governance requirements and delivery plans for AI and analytics initiatives'
-  duties:
-  - action: design
-    object: governance frameworks and data operating models
-    evidence: '- Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality,'
-  - action: build
-    object: ontologies, knowledge graphs and semantic layers
-    evidence: '- Building business ontologies, knowledge graphs, and semantic layers that connect governed metadata to business relationships and support AI explainability'
-  - action: develop
-    object: master data management approaches
-    evidence: '- Developing master data management approaches that reconcile critical business data across sources and establish consistent definitions for analysis and AI'
-  - action: direct
-    object: data integration for large dataset preparation
-    evidence: '- Directing data integration and manipulation to prepare large datasets for complex analysis, statistical modeling, visualization, and client decision-making'
-  - action: evaluate
-    object: data readiness for AI applications
-    evidence: '- Evaluating data readiness for AI applications, identifying gaps in definitions and context, and recommending improvements to information flows'
-  - action: lead
-    object: client workstreams and delivery plans
-    evidence: '- Leading client workstreams that translate business priorities into data governance requirements and delivery plans for AI and analytics initiatives'
-  - action: review
-    object: analytical outputs and governance deliverables
-    evidence: '- Reviewing analytical outputs and governance deliverables with team members, providing specific feedback on methods, documentation, and interpretation of'
+  - governance_and_security
+  - modeling_and_metrics
+  - quality_and_reliability
+  - ai_ml_data
+  - client_implementation
+  responsibilities:
+  - Leading client workstreams that translate business priorities into data governance requirements and delivery plans for AI and analytics initiatives
+  - Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality, security, and compliance
+  - Developing master data management approaches that reconcile critical business data across sources and establish consistent definitions for analysis and AI applications
+  - Building business ontologies, knowledge graphs, and semantic layers that connect governed metadata to business relationships and support AI explainability
+  - Directing data integration and manipulation to prepare large datasets for complex analysis, statistical modeling, visualization, and client decision-making
+  - Evaluating data readiness for AI applications, identifying gaps in definitions and context, and recommending improvements to information flows
+  - Reviewing analytical outputs and governance deliverables with team members, providing specific feedback on methods, documentation, and interpretation of data-driven insights
+  - Managing workstream schedules and resources while communicating findings, trade-offs, and delivery risks to clients and project leaders
+  - Coaching team members and cultivating client relationships while reinforcing professional standards
+  use_cases:
+  - Making client data trustworthy and useful for decision-making
+  - Governed metadata, semantic layers, and knowledge graphs supporting analytics and AI
+  - Data readiness for AI applications and AI explainability
   skills:
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: Microsoft SQL Server
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Holding a credential meeting this criterion: At least one of the following: a Certification in databases (Databricks, MS SQL), visualization tools (Power BI),'
-      alternative_group: alt1
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: cloud platforms (AWS, Azure, GCP), or predictive modeling/ML (Python, SAS)
-      alternative_group: alt2
-  - name: SAS
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: cloud platforms (AWS, Azure, GCP), or predictive modeling/ML (Python, SAS)
-      alternative_group: alt2
-  - name: RDF
-    group: other
-    mentions:
-    - context: preferred
-      evidence: '- Designing and implementing knowledge graphs using technologies such as RDF, OWL, SPARQL, or similar'
-      alternative_group: alt3
-  - name: OWL
-    group: other
-    mentions:
-    - context: preferred
-      evidence: '- Designing and implementing knowledge graphs using technologies such as RDF, OWL, SPARQL, or similar'
-      alternative_group: alt3
-  - name: SPARQL
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: '- Designing and implementing knowledge graphs using technologies such as RDF, OWL, SPARQL, or similar'
-      alternative_group: alt3
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality,'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: '- Designing governance frameworks and data operating models that define stewardship, accountability, metadata practices, and controls for data quality,'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: As a Manager, you will lead client workstreams with accountability for planning, budgets, timelines, and deliverables. You will apply independent judgment when
-  experience:
-  - min_years: 4
-    max_years: null
-    scope: unspecified
-    subject: null
-    requirement: required
-    evidence: '- At least 4 years of experience'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: false
-    evidence: '- At least a Bachelor''s degree'
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - Python
+    - SAS
+    data:
+    - RDF
+    - OWL
+    - SPARQL
+    - Data Governance
+    - Master Data Management
+    - Knowledge Graphs
+    - Semantic Layer
+    - Data Modeling
+    - Data Quality
+    databases:
+    - Databricks
+    - SQL Server
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops: []
+    analytics:
+    - Power BI
+    ml_ai:
+    - Machine Learning
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 4
+    max: null
+  is_customer_facing: true
+  is_management: true
 meta:
   job_id: '12283121'
   url: https://builtin.com/job/ai-data-governance-engineer-manager/12283121
   scraped_date: '2026-12-05'
-  raw_file: 12283121_PwC_AI_Data_Governance_Engineer_Manager.yaml
-  role_class: core
-  title_rule: C1-data-engineer
-  date_posted: '2026-11-17'
-  valid_through: '2026-12-17T02:12:36+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - Toledo, Ohio, USA
   - Miami, Florida, USA
@@ -219,14 +143,17 @@ meta:
   - San Francisco, California, USA
   - Washington, District of Columbia, USA
   - Campeche, Campeche, MEX
+  date_posted: '2026-11-17'
+  valid_through: '2026-12-17T02:12:36+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 3523482233eb1a40a002932f8b7c7e0f68e2968436b4457603c3d8b39c6c80a7
-  extracted_at: '2026-12-05T13:11:46Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: cred1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:09:22Z'

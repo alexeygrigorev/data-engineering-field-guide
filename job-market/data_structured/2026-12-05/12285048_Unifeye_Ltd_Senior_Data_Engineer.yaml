@@ -1,191 +1,107 @@
 company:
   name: Unifeye Ltd.
-  focus: Databricks-first data and AI consultancy for enterprise clients
+  stage: null
+  focus: Databricks first consultancy helping organisations unlock the full value of their data and AI
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - We're looking for experienced Senior Data Engineers to join our growing delivery team and help design, build and deliver modern data platforms on the Databricks
-  - '- Design and build scalable batch and streaming data pipelines using Spark and Databricks.'
-  - '- Develop modern Lakehouse architectures using Delta Lake and Medallion (Bronze, Silver and Gold) design principles.'
-  - '- Collaborate with architects and customers to translate business requirements into production-ready data solutions.'
+  de_type:
+    type: data_engineering
+    reasoning: The duties centre on designing and building production data pipelines, Lakehouse architectures and ingestion frameworks on Databricks, so the primary deliverable is building production data solutions.
   family: data_delivery
-  support_activity: null
-  primary_output: Production-grade data platforms and pipelines on Databricks for clients
-  consumer: Client stakeholders and downstream analytics, BI, ML and AI workloads
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Build robust ingestion frameworks from APIs, files and streaming data sources.'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Develop modern Lakehouse architectures using Delta Lake and Medallion (Bronze, Silver and Gold) design principles.'
-  - tag: streaming
-    evidence: '- Design and build scalable batch and streaming data pipelines using Spark and Databricks.'
-  - tag: quality_and_reliability
-    evidence: '- Ensure data quality, testing, monitoring and observability across data pipelines.'
-  - tag: governance_and_security
-    evidence: '- Implement governance, access control and lineage using Unity Catalog.'
-  - tag: ai_ml_data
-    evidence: '- Support integration with downstream analytics, BI, machine learning and AI workloads.'
-  - tag: client_implementation
-    evidence: '- Collaborate with architects and customers to translate business requirements into production-ready data solutions.'
-  duties:
-  - action: build
-    object: batch and streaming data pipelines
-    evidence: '- Design and build scalable batch and streaming data pipelines using Spark and Databricks.'
-  - action: develop
-    object: Lakehouse architectures
-    evidence: '- Develop modern Lakehouse architectures using Delta Lake and Medallion (Bronze, Silver and Gold) design principles.'
-  - action: build
-    object: ingestion frameworks
-    evidence: '- Build robust ingestion frameworks from APIs, files and streaming data sources.'
-  - action: ensure
-    object: data quality and observability
-    evidence: '- Ensure data quality, testing, monitoring and observability across data pipelines.'
-  - action: implement
-    object: governance, access control and lineage
-    evidence: '- Implement governance, access control and lineage using Unity Catalog.'
-  - action: optimise
-    object: workload performance and cost
-    evidence: '- Optimise workloads for performance, scalability and cost efficiency.'
-  - action: collaborate
-    object: with clients to translate requirements into solutions
-    evidence: '- Collaborate with architects and customers to translate business requirements into production-ready data solutions.'
-  - action: support
-    object: downstream analytics, BI, ML and AI integration
-    evidence: '- Support integration with downstream analytics, BI, machine learning and AI workloads.'
-  - action: contribute
-    object: CI/CD and infrastructure-as-code practices
-    evidence: '- Contribute to CI/CD pipelines, deployment automation and infrastructure-as-code practices.'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  - client_implementation
+  responsibilities:
+  - Design and build scalable batch and streaming data pipelines using Spark and Databricks
+  - Develop modern Lakehouse architectures using Delta Lake and Medallion (Bronze, Silver and Gold) design principles
+  - Build robust ingestion frameworks from APIs, files and streaming data sources
+  - Ensure data quality, testing, monitoring and observability across data pipelines
+  - Implement governance, access control and lineage using Unity Catalog
+  - Optimise workloads for performance, scalability and cost efficiency
+  - Collaborate with architects and customers to translate business requirements into production-ready data solutions
+  - Support integration with downstream analytics, BI, machine learning and AI workloads
+  - Contribute to CI/CD pipelines, deployment automation and infrastructure-as-code practices
+  - Contribute to engineering best practices and share knowledge across the team
+  use_cases:
+  - Production-grade data platforms supporting analytics, machine learning and AI workloads across financial services, retail and the public sector
   skills:
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Strong commercial experience building production-grade data pipelines using Apache Spark (PySpark preferred).'
-      alternative_group: null
-  - name: PySpark
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Strong commercial experience building production-grade data pipelines using Apache Spark (PySpark preferred).'
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Experience delivering modern data platforms using Databricks or an equivalent Spark-based platform.'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL skills and experience with data modelling.'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Strong SQL skills and experience with data modelling.'
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: '- Good understanding of Lakehouse architecture and Delta Lake.'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience working with AWS, Azure or GCP.'
-      alternative_group: alt1
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience working with AWS, Azure or GCP.'
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Experience working with AWS, Azure or GCP.'
-      alternative_group: alt1
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Experience implementing CI/CD, version control and deployment automation.'
-      alternative_group: null
-  - name: Unity Catalog
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Unity Catalog or similar data governance frameworks.'
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Terraform or Databricks Asset Bundles.'
-      alternative_group: alt2
-  - name: Databricks Asset Bundles
-    group: other
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Terraform or Databricks Asset Bundles.'
-      alternative_group: alt2
-  - name: MLflow
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Exposure to MLflow, MLOps or AI and Generative AI workloads.'
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Experience with streaming technologies such as Kafka or Structured Streaming.'
-      alternative_group: alt3
-  - name: Structured Streaming
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Experience with streaming technologies such as Kafka or Structured Streaming.'
-      alternative_group: alt3
-  seniority:
-    level: senior
-    evidence: We're looking for experienced Senior Data Engineers to join our growing delivery team and help design, build and deliver modern data platforms on the Databricks
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - SQL
+    data:
+    - Spark
+    - PySpark
+    - Data Modeling
+    - Delta Lake
+    - Unity Catalog
+    - Kafka
+    - Structured Streaming
+    - Streaming
+    databases:
+    - Databricks
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops:
+    - CI/CD
+    - Git
+    - Infrastructure as Code
+    - Terraform
+    - Databricks Asset Bundles
+    analytics: []
+    ml_ai:
+    - MLflow
+    - MLOps
+    - Generative AI
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Spark
+    - Data Modeling
+    - Delta Lake
+    databases:
+    - Databricks
+    cloud: []
+    ops:
+    - CI/CD
+    - Git
+    - Infrastructure as Code
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '12285048'
   url: https://builtin.com/job/senior-data-engineer/12285048
   scraped_date: '2026-12-05'
-  raw_file: 12285048_Unifeye_Ltd_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - GBR
   date_posted: '2026-11-17'
   valid_through: '2026-12-17T06:41:51+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - GBR
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 602d00f1eec5f8bc1bd4bb6f75d0fcfd161210bce7ae1796a05665664c7b0482
-  extracted_at: '2026-12-05T13:12:08Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:20:30Z'

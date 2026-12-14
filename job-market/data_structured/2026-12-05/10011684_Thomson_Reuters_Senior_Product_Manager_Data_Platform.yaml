@@ -1,86 +1,78 @@
 company:
   name: Thomson Reuters
-  focus: AI-powered deal intelligence and benchmarking data for legal and financial services professionals
+  stage: null
+  focus: AI-powered deal intelligence platform for legal and financial services professionals
 position:
   title: Senior Product Manager, Data Platform
-  role_type: other
-  role_evidence:
-  - Own the market entry. Define and own the product vision and roadmap for Noetica Term Rating
-  - Unlock commercial growth. Work with sales and go-to-market teams to build the commercial strategy
-  - 5+ years of product management experience in B2B data, analytics, or fintech
+  de_type:
+    type: other
+    reasoning: 'The role is product management: owning product vision, roadmap, commercial strategy and prioritization for the Noetica platform, partnering with data and engineering teams rather than building data deliverables directly. Roadmap ownership and platform prioritization place it outside data engineering and support.'
   family: null
-  support_activity: null
-  primary_output: Product vision, roadmap, and commercial strategy for the Noetica platform
-  consumer: Engineering, go-to-market teams, and financial services customers
   tags: []
-  duties:
-  - action: define
-    object: product vision and roadmap
-    evidence: Define and own the product vision and roadmap for Noetica Term Rating
-  - action: gather
-    object: customer requirements
-    evidence: Build deep knowledge of how financial institutions use deal-term data
-  - action: prioritize
-    object: platform data capabilities
-    evidence: Decide how ingestion, structuring, entity resolution, data quality, and integrations (such as APIs) should evolve
-  - action: develop
-    object: pricing and packaging strategy
-    evidence: including pricing and packaging
-  - action: partner
-    object: engineering on data foundations
-    evidence: Partner with data and engineering teams on company master data integration, content sourcing
+  responsibilities:
+  - Own the product vision and roadmap for Noetica Term Rating, turning signals from fund managers, credit managers, and private equity firms into a focused, deliverable plan
+  - Build deep knowledge of how financial institutions use deal-term data for credit risk assessment, loan structuring, and investment decisions
+  - Design experiences that make Noetica indispensable to financial services workflows
+  - Drive investment in dedicated Financial Services capabilities, including term analytics, company data integrations, and the distinct data and UX requirements of each Financial Services persona
+  - Decide how ingestion, structuring, entity resolution, data quality, and integrations (such as APIs) should evolve to serve Financial Services customers reliably and at scale
+  - Work with sales and go-to-market teams to build the commercial strategy for scaling Noetica into Financial Services, including pricing and packaging
+  - Partner with data and engineering teams on company master data integration, content sourcing, and the technical foundations needed for this market
+  use_cases:
+  - Deal-term intelligence for credit risk assessment and transaction structuring for fund managers, credit managers, and corporate treasuries
   skills:
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: master data or entity resolution, data quality, or API product design
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: data quality, or API product design
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Product Manager, Data Platform
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: 5+ years of product management experience in B2B data, analytics, or fintech
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor's degree in Business, Finance, Computer Science, or equivalent experience
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages: []
+    data:
+    - Entity Resolution
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Master Data
+    - Credit Risk
+    - Deal Structuring
+    - Capital Markets
+    - Private Equity
+    other:
+    - API product design
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10011684'
   url: https://builtin.com/job/senior-product-manager-noetica-financial-services/10011684
   scraped_date: '2026-12-05'
-  raw_file: 10011684_Thomson_Reuters_Senior_Product_Manager_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
-  date_posted: '2026-12-03'
-  valid_through: '2027-01-02T02:40:53+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: valid_on_as_of
   locations:
   - Frisco, Texas, USA
   - Eagan, Minnesota, USA
   - New York, New York, USA
   - Ann Arbor, Michigan, USA
+  date_posted: '2026-12-03'
+  valid_through: '2027-01-02T02:40:53+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: valid_on_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 6afc3181a4234b97019c7e009d9f0c95964e3285e0fa3504d4f5cf1d27aa2a71
-  extracted_at: '2026-12-05T12:26:28Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:39:05Z'

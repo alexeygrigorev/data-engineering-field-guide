@@ -1,146 +1,90 @@
 company:
   name: Skylight (skylightframe.com)
-  focus: Consumer smart calendar devices for families
+  stage: null
+  focus: Skylight Calendar smart calendar for families
 position:
   title: Senior Analytics Engineer (Finance & Operations)
-  role_type: data_engineering
-  role_evidence:
-  - Own the Finance and Operations data layer and build trusted, reusable data models that support reporting, analysis, and decision-making.
-  - bring new data into our warehouse from systems like NetSuite, Ramp, and Pigment
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the Finance/Operations data layer, brings new sources like NetSuite, Ramp and Pigment into Snowflake, and builds reusable data models, validations and metric governance. That is hands-on delivery of production data models and pipelines, even though it is analytics-engineering oriented rather than BI-only.
   family: data_delivery
-  support_activity: null
-  primary_output: Finance/Operations warehouse data layer, models, metrics and dashboards
-  consumer: Finance and Operations teams and leadership
   tags:
-  - tag: ingestion_and_integration
-    evidence: bring new data into our warehouse from systems like NetSuite, Ramp, and Pigment
-  - tag: modeling_and_metrics
-    evidence: build trusted, reusable data models that support reporting, analysis, and decision-making
-  - tag: warehousing_and_lakehouse
-    evidence: Design and document how data should flow between source systems such as NetSuite, Ramp, and Pigment into Snowflake and Omni
-  - tag: quality_and_reliability
-    evidence: Create validation checks, reconciliation workflows, and exception reporting
-  duties:
-  - action: own
-    object: Finance and Operations data layer
-    evidence: Own the Finance and Operations data layer and build trusted, reusable data models that support reporting, analysis, and decision-making.
-  - action: ingest
-    object: data from finance source systems
-    evidence: bring new data into our warehouse from systems like NetSuite, Ramp, and Pigment
-  - action: design
-    object: data flows into warehouse and BI
-    evidence: Design and document how data should flow between source systems such as NetSuite, Ramp, and Pigment into Snowflake and Omni.
-  - action: create
-    object: validation and reconciliation checks
-    evidence: Create validation checks, reconciliation workflows, and exception reporting to improve trust in critical Finance/Ops data
-  - action: govern
-    object: Finance/Operations metric definitions
-    evidence: Define and govern key Finance/Operations metrics with business owners, including business logic, data grain, source of truth
-  - action: build
-    object: executive and self-serve dashboards
-    evidence: Create and maintain dashboards, from executive-level summaries to granular self-serve analytics
-  - action: automate
-    object: manual reporting and reconciliation workflows
-    evidence: Identify and execute opportunities to automate manual data flows, reporting processes, and reconciliation workflows.
+  - modeling_and_metrics
+  - quality_and_reliability
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - ingestion_and_integration
+  responsibilities:
+  - Partner with Finance, Operations, and the rest of the Data team to understand business processes and source-system workflows, define pipeline requirements, and identify data gaps and downstream reporting impacts
+  - Own the Finance and Operations data layer and build trusted, reusable data models that support reporting, analysis, and decision-making
+  - Design and document how data should flow between source systems such as NetSuite, Ramp, and Pigment into Snowflake and Omni
+  - Create validation checks, reconciliation workflows, and exception reporting to improve trust in critical Finance/Ops data across source systems, Snowflake, and Omni
+  - Define and govern key Finance/Operations metrics with business owners, including business logic, data grain, source of truth, ownership, refresh cadence, and known limitations
+  - Create and maintain dashboards, from executive-level summaries to granular self-serve analytics, to communicate performance metrics and support root-cause analysis
+  - Identify and execute opportunities to automate manual data flows, reporting processes, and reconciliation workflows
+  - Collaborate with Finance & Ops teams to build and improve metrics such as LTV/CAC and Cost Per Unit for Last Mile
+  use_cases:
+  - Finance and Operations reporting, analysis and decision-making for company leadership
+  - Metrics such as LTV/CAC and Cost Per Unit for Last Mile
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong SQL skills and experience building reusable, well-structured data models in a cloud data warehouse environment
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Strong SQL skills and experience building reusable, well-structured data models in a cloud data warehouse environment, ideally Snowflake
-      alternative_group: alt1
-    - context: responsibility
-      evidence: Design and document how data should flow between source systems such as NetSuite, Ramp, and Pigment into Snowflake and Omni.
-      alternative_group: null
-  - name: Omni
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: experience with BI or semantic-layer tools such as Omni, Looker, Tableau, Power BI, or Sigma
-      alternative_group: alt1
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: experience with BI or semantic-layer tools such as Omni, Looker, Tableau, Power BI, or Sigma
-      alternative_group: alt1
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: experience with BI or semantic-layer tools such as Omni, Looker, Tableau, Power BI, or Sigma
-      alternative_group: alt1
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: experience with BI or semantic-layer tools such as Omni, Looker, Tableau, Power BI, or Sigma
-      alternative_group: alt1
-  - name: Sigma
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: experience with BI or semantic-layer tools such as Omni, Looker, Tableau, Power BI, or Sigma
-      alternative_group: alt1
-  - name: NetSuite
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: bring new data into our warehouse from systems like NetSuite, Ramp, and Pigment
-      alternative_group: null
-    - context: preferred
-      evidence: Experience with source-of-truth systems such as ERP (NetSuite), WMS, TMS (OSCA), or CPM (Pigment).
-      alternative_group: null
-  - name: EDI
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: Experience with wholesalers and EDI.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: rigorous Senior Analytics Engineer
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: 5+ years in an analytics role with exposure to financial or operational data sets.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Quality
+    databases:
+    - Snowflake
+    cloud: []
+    ops: []
+    analytics:
+    - Omni
+    - Looker
+    - Tableau
+    - Power BI
+    - Sigma
+    ml_ai: []
+    domains:
+    - EDI
+    - ERP
+    other:
+    - NetSuite
+    - Pigment
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11146090'
   url: https://builtin.com/job/senior-analytics-engineer-finance-operations/11146090
   scraped_date: '2026-12-05'
-  raw_file: 11146090_Skylight_skylightframe_com_Senior_Analytics_Engineer_Finance_Operations.yaml
-  role_class: adjacent
-  title_rule: A2-analytics-bi-engineer
+  locations:
+  - USA
   date_posted: '2026-09-11'
   valid_through: '2026-10-11T23:19:40+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A2-analytics-bi-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 3d2354b053243367d9028c27f810ba74315f725a437cd3d02864fb4e4c372665
-  extracted_at: '2026-12-05T12:45:58Z'
-  attempts: 2
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:47:48Z'

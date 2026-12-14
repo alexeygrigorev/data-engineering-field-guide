@@ -1,109 +1,84 @@
 company:
   name: Dick's Sporting Goods
+  stage: null
   focus: Omnichannel sporting goods retailer
 position:
   title: Data Engineering Manager - Customer Data (REMOTE)
-  role_type: data_engineering
-  role_evidence:
-  - Experience leading data engineering teams as a manager
-  - Wide and deep experience providing direction and guidance in data engineering
-  - for ensuring delivery, team talent management, and roadmapping.
+  de_type:
+    type: data_engineering
+    reasoning: The role leads development and maintenance of data solutions for customer data, with accountability for delivery, roadmapping, and managing data engineering teams building with BigQuery, Snowflake and Databricks; a manager accountable for a team that builds data outputs counts as data engineering.
   family: data_delivery
-  support_activity: null
-  primary_output: Customer data and analytics solutions for an assigned product group
-  consumer: product teams and personalization campaigns
   tags:
-  - tag: modeling_and_metrics
-    evidence: Experience with modeling complex data
-  - tag: ai_ml_data
-    evidence: Experience in customer data and analytics, omni channel identity resolution, data science models geared towards activating personalization campaigns
-  duties:
-  - action: lead
-    object: data engineering team
-    evidence: Experience leading data engineering teams as a manager
-  - action: deliver
-    object: customer data solutions
-    evidence: Leads the development and maintenance of best in class solutions for assigned product group. Includes systems analysis and development. Primarily responsible
-  - action: manage
-    object: team performance and development
-    evidence: Manage and report on the performance of a substantial, diverse team; set appropriate performance objectives for direct reports or project / account team members
-  - action: guide
-    object: data engineering direction
-    evidence: Wide and deep experience providing direction and guidance in data engineering
-  - action: roadmap
-    object: product group delivery
-    evidence: for ensuring delivery, team talent management, and roadmapping.
-  - action: manage
-    object: contractor teams
-    evidence: Experience leading teams of contractors in an onshore/offshore engagement
+  - modeling_and_metrics
+  - governance_and_security
+  responsibilities:
+  - Lead the development and maintenance of best in class solutions for assigned product group, including systems analysis and development
+  - Ensure delivery, manage team talent, and own roadmapping
+  - Develop data-driven analyses to surface new opportunities to differentiate and improve products and user experiences across digital products, services, and channels
+  - Manage and deliver end-to-end digital programs and initiatives leveraging agile and design-thinking principles
+  - Develop digital training and development programs; run leadership development programs
+  - Conceptualize elements of digital strategy and digital-enabled business change projects
+  - Manage a portfolio of projects while reporting to senior colleagues
+  - Develop new methods, tools and programs for quality assurance
+  - Contribute to the development of budget plans and/or deliver budget plans with guidance
+  - Lead in detecting and analyzing cybersecurity incidents and remediate security gaps in line with the security incident management procedure
+  - Communicate the actions needed to implement the function's strategy and business plan within the team
+  - Use the organization's formal development framework to identify the team's individual development needs and build professional capabilities
+  - Provide informal training or coaching to others in own area of expertise
+  - Manage and report on the performance of a substantial, diverse team; set performance objectives for direct reports and hold them accountable
+  - Manage a program of work leveraging assigned product management team processes and protocols
+  - Provide direction and guidance in data engineering and manage, mentor, and grow the careers of data engineers
+  - Plan and manage resources to deliver predetermined objectives, including leading teams of contractors in an onshore/offshore engagement
+  use_cases:
+  - Customer data and analytics including omnichannel identity resolution and data science models geared towards activating personalization campaigns
   skills:
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience with data engineering tools such as Google Big Query, Snowflake and Databricks
-      alternative_group: alt1
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience with data engineering tools such as Google Big Query, Snowflake and Databricks
-      alternative_group: alt1
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Experience with data engineering tools such as Google Big Query, Snowflake and Databricks
-      alternative_group: alt1
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Experience with modeling complex data
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: Data Engineering Manager - Customer Data (REMOTE)
-  experience:
-  - min_years: 6
-    max_years: 10
-    scope: other
-    subject: null
-    requirement: required
-    evidence: Substantial general work experience together with comprehensive job-related experience in own area of expertise to fully competent level. (Over 6 years to 10
-  - min_years: null
-    max_years: 3
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: Experience of supervising and directing people and other resources to achieve specific end results within limited timeframes (13 months to 3 years).
-  education:
-    degree: master
-    requirement: preferred
-    experience_accepted_instead: null
-    evidence: The right candidate may have a Master's Degree or Equivalent Level Preferred
-  management: manages_people
-  customer_facing: unknown
+    languages: []
+    data:
+    - Data Modeling
+    databases:
+    - BigQuery
+    - Snowflake
+    - Databricks
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Identity Resolution
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 6
+    max: 10
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '11314819'
   url: https://builtin.com/job/data-engineering-manager-customer-data-remote/11314819
   scraped_date: '2026-12-05'
-  raw_file: 11314819_Dick_s_Sporting_Goods_Data_Engineering_Manager_Customer_Data_REMOTE.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - USA
   date_posted: '2026-09-22'
   valid_through: '2026-10-22T18:36:06+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 8a6c94f263e513d582886cb13fe9b771ffa18fbf3d942789709a0bca8ff5a245
-  extracted_at: '2026-12-05T12:58:12Z'
-  attempts: 4
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:50:08Z'

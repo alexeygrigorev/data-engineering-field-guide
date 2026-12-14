@@ -1,142 +1,124 @@
 company:
   name: Significance Inc.
-  focus: Woman-owned consulting firm serving federal civilian and defense customers
+  stage: null
+  focus: Woman-owned consulting firm supporting federal civilian and Department of Defense customers
 position:
   title: Oracle Database Administrator
-  role_type: other
-  role_evidence:
-  - '- Perform database administration for Oracle Portal and the core databases supporting DOE applications.'
-  - '- Use Oracle Enterprise Manager (OEM) to monitor, alert on, and automate proactive issue handling for databases and middleware.'
-  - '- Recommend and implement backup, recovery, and redundancy strategies, and support disaster recovery operations.'
+  de_type:
+    type: other
+    reasoning: 'The role is Oracle database and middleware administration: installing, patching, tuning, backup/recovery, and monitoring existing databases for DOE applications. There is no responsibility for building or delivering production data pipelines, migrations, or a data engineering capability, so it falls outside both data engineering types.'
   family: null
-  support_activity: null
-  primary_output: Operational Oracle database and middleware administration for DOE applications
-  consumer: DOE application system owners and CBS/OCIO teams
   tags:
-  - tag: quality_and_reliability
-    evidence: '- Continuously monitor databases for storage space, availability, and performance bottlenecks.'
-  - tag: governance_and_security
-    evidence: '- Recommend and implement database and middleware security policies, including SSL/TLS certificate management.'
-  duties:
-  - action: administer
-    object: Oracle databases and middleware for DOE applications
-    evidence: '- Perform database administration for Oracle Portal and the core databases supporting DOE applications.'
-  - action: monitor
-    object: database availability and performance
-    evidence: '- Continuously monitor databases for storage space, availability, and performance bottlenecks.'
-  - action: implement
-    object: backup, recovery and disaster recovery strategies
-    evidence: '- Recommend and implement backup, recovery, and redundancy strategies, and support disaster recovery operations.'
-  - action: support
-    object: data warehouse environments and ETL performance
-    evidence: '- Support data warehouse environments, including database design, ETL performance, and storage and capacity planning.'
-  - action: remediate
-    object: production defects and cybersecurity findings
-    evidence: '- Provide break/fix support, including identifying and resolving production defects and implementing stabilization changes. Remediate cybersecurity findings.'
-  - action: maintain
-    object: system documentation and SOPs
-    evidence: '- Maintain system documentation, including baseline configurations, installations, upgrades, security, and event logs.'
-  - action: evaluate
-    object: Oracle AI Database 26ai features
-    evidence: '- Support evaluation and adoption of Oracle AI Database 26ai features as DOE modernizes.'
+  - operational_data_serving
+  - governance_and_security
+  - quality_and_reliability
+  responsibilities:
+  - Perform database administration for Oracle Portal and the core databases supporting DOE applications across Development, Sandbox, Test, Performance, Training, and Production environments
+  - Install, configure, patch, upgrade, troubleshoot, and maintain Oracle Fusion Middleware products, including WebLogic Server, Oracle WebCenter (Portal/UCM), OID, and OAM
+  - Design, implement, and advise on Oracle Single Sign-On (SSO), Oracle Internet Directory (OID), Oracle Access Manager (OAM), and Universal Content Management (UCM)
+  - Administer and tune WebLogic domains, managed servers, clusters, and data sources
+  - Use Oracle Enterprise Manager (OEM) to monitor, alert on, and automate proactive issue handling for databases and middleware
+  - Support data warehouse environments, including database design, ETL performance, and storage and capacity planning
+  - Support administration of on-premises and cloud-hosted databases in Oracle Cloud Infrastructure (OCI) and Microsoft Azure
+  - Recommend and implement database and middleware security policies, including SSL/TLS certificate management
+  - Recommend and implement backup, recovery, and redundancy strategies, and support disaster recovery operations
+  - Continuously monitor databases for storage space, availability, and performance bottlenecks
+  - Perform performance analysis, capacity planning, system sizing, and ongoing maintenance independently
+  - Perform periodic database health checks and prepare quality assurance and performance reviews covering business requirements, testing, upgrades, architecture, and storage changes with CBS and OCIO teams
+  - Provide break/fix support, including identifying and resolving production defects and implementing stabilization changes, and remediate cybersecurity findings
+  - Review Oracle's quarterly Critical Patch Updates (CPUs), give feedback to system owners, and coordinate testing and implementation across all environments
+  - Maintain system documentation, including baseline configurations, installations, upgrades, security, and event logs
+  - Provide input for the annual Assessment & Authorization (A&A) and ATO with system owners and CBS security staff
+  - Establish and maintain SOPs that ensure database security, integrity, and accuracy
+  - Support internal and external data calls
+  - Support evaluation and adoption of Oracle AI Database 26ai features as DOE modernizes
+  use_cases:
+  - Database administration support services for DOE applications under a federal program with the Department of Energy
   skills:
-  - name: Oracle Database
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Strong understanding of Oracle Database and its utilities and tools, including Oracle Enterprise Manager.'
-      alternative_group: null
-  - name: Oracle Fusion Middleware
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Hands-on experience administering Oracle WebLogic Server and Oracle Fusion Middleware.'
-      alternative_group: null
-  - name: WebLogic
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Administer and tune WebLogic domains, managed servers, clusters, and data sources.'
-      alternative_group: null
-  - name: Oracle Enterprise Manager
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Use Oracle Enterprise Manager (OEM) to monitor, alert on, and automate proactive issue handling for databases and middleware.'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Support data warehouse environments, including database design, ETL performance, and storage and capacity planning.'
-      alternative_group: null
-  - name: Oracle Cloud Infrastructure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Oracle Cloud Infrastructure (OCI), including Autonomous Database, Base Database Service, and Exadata Cloud.'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Microsoft Azure, including Oracle Database@Azure and Azure VM-hosted Oracle workloads.'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Recommend and implement database and middleware security policies, including SSL/TLS certificate management.'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: mentioned
-      evidence: '- Strong understanding of Oracle Database and its utilities and tools, including Oracle Enterprise Manager.'
-      alternative_group: null
-  seniority:
-    level: mid
-    evidence: 'Essential Functions and Job Responsibilities: As the Database Administrator Intermediate uou will perform systems database administration support services for'
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- Bachelor’s degree in Computer Science, Software Engineering, or a related discipline from an accredited institution and 5 years of relevant experience;'
-  - min_years: 6
-    max_years: 8
-    scope: other
-    subject: null
-    requirement: required
-    evidence: without a degree, 6–8 years of relevant experience is required.
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: without a degree, 6–8 years of relevant experience is required.
-  management: individual_contributor
-  customer_facing: unknown
+    languages: []
+    data:
+    - ETL
+    databases:
+    - Oracle Database
+    - Oracle Enterprise Manager
+    - Exadata Cloud
+    - Autonomous Database
+    - Oracle AI Database 26ai
+    cloud:
+    - Oracle Cloud Infrastructure
+    - Azure
+    - Oracle Database@Azure
+    ops:
+    - SSL/TLS
+    - Backup and Recovery
+    - Performance Tuning
+    - Capacity Planning
+    - Windows Server
+    - IIS
+    - Database Change Management
+    - Load Balancers
+    - Disaster Recovery
+    analytics: []
+    ml_ai:
+    - AI Vector Search
+    domains:
+    - Oracle Federal Financials
+    - Federal ATO/A&A process
+    other:
+    - WebLogic Server
+    - Oracle Fusion Middleware
+    - OID
+    - OAM
+    - SSO
+    - Oracle Portal
+    - Oracle Hyperion
+  skills_required:
+    languages: []
+    data: []
+    databases:
+    - Oracle Database
+    - Oracle Enterprise Manager
+    cloud: []
+    ops:
+    - Backup and Recovery
+    - Performance Tuning
+    - Windows Server
+    - IIS
+    - Database Change Management
+    - Load Balancers
+    - Disaster Recovery
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - WebLogic Server
+    - Oracle Fusion Middleware
+    - OID
+    - OAM
+    - SSO
+  seniority: unknown
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11789538'
   url: https://builtin.com/job/oracle-database-administrator/11789538
   scraped_date: '2026-12-05'
-  raw_file: 11789538_Significance_Inc_Oracle_Database_Administrator.yaml
-  role_class: adjacent
-  title_rule: A4-database-engineer
+  locations:
+  - USA
   date_posted: '2026-10-21'
   valid_through: '2026-11-20T14:31:29+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A4-database-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 27bfff18841471456a0992e691c44e184b421695f30241daf31cb1e8604c61b9
-  extracted_at: '2026-12-05T13:00:11Z'
-  attempts: 2
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:03:43Z'

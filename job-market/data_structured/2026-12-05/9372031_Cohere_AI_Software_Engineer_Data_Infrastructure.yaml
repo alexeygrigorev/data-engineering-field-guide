@@ -1,102 +1,68 @@
 company:
   name: Cohere AI
-  focus: Enterprise AI company building foundation models and AI products
+  stage: null
+  focus: Security-first enterprise AI company building foundation AI models and products
 position:
   title: Software Engineer, Data Infrastructure
-  role_type: data_engineering
-  role_evidence:
-  - Design, build, and operate the distributed storage system that feeds model training and evaluation.
-  - responsible for the storage and data movement layer underlying every model training run
+  de_type:
+    type: data_engineering
+    reasoning: The engineer designs, builds, and operates the distributed storage and data movement system that feeds model training runs, owning a production data capability. This is building reusable infrastructure, not just operating or supporting it.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Distributed petabyte-scale storage system serving training data and checkpoints
-  consumer: Researchers and training infrastructure teams
   tags:
-  - tag: ai_ml_data
-    evidence: Design, build, and operate the distributed storage system that feeds model training and evaluation.
-  - tag: operational_data_serving
-    evidence: It needs to serve petabytes of training data and model checkpoints fast enough to keep thousands of GPUs busy
-  - tag: quality_and_reliability
-    evidence: Work through the networking, I/O, and consistency problems of moving large datasets and checkpoints across regions
-  duties:
-  - action: build
-    object: distributed storage system
-    evidence: Design, build, and operate the distributed storage system that feeds model training and evaluation.
-  - action: operate
-    object: Kubernetes clusters at petabyte scale
-    evidence: Run this system multiple on Kubernetes clusters at petabyte scale.
-  - action: define
-    object: throughput, latency, durability requirements
-    evidence: Work with researchers and training-infra teams on how jobs actually read and write data, and turn that into throughput, latency, and durability requirements
-  - action: solve
-    object: cross-region data and checkpoint movement
-    evidence: Work through the networking, I/O, and consistency problems of moving large datasets and checkpoints across regions and backends
+  - ai_ml_data
+  - operational_data_serving
+  responsibilities:
+  - Design, build, and operate the distributed storage system that feeds model training and evaluation
+  - Run this system on multiple Kubernetes clusters at petabyte scale
+  - Work with researchers and training-infra teams on how jobs actually read and write data, and turn that into throughput, latency, and durability requirements
+  - Work through the networking, I/O, and consistency problems of moving large datasets and checkpoints across regions and backends, with GPU idle time and time-to-insight as measures of success
+  use_cases:
+  - Storage and data movement layer underlying every model training run
+  - Serving petabytes of training data and model checkpoints to keep thousands of GPUs busy
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: We work in Python and Go; experience in either is enough
-      alternative_group: alt1
-  - name: Go
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: We work in Python and Go; experience in either is enough
-      alternative_group: alt1
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience running stateful systems on Kubernetes, including Persistent Volumes, CSI drivers, and StatefulSets.
-      alternative_group: null
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Hands-on experience with cloud object storage such as S3 as well as POSIX-style filesystems.
-      alternative_group: null
-  - name: Weka
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with parallel or HPC filesystems such as Weka, VAST, or Lustre.
-      alternative_group: alt2
-  - name: VAST
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with parallel or HPC filesystems such as Weka, VAST, or Lustre.
-      alternative_group: alt2
-  - name: Lustre
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with parallel or HPC filesystems such as Weka, VAST, or Lustre.
-      alternative_group: alt2
-  seniority:
-    level: unknown
-    evidence: null
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - Go
+    data: []
+    databases:
+    - POSIX filesystems
+    - Weka
+    - VAST
+    - Lustre
+    cloud:
+    - S3
+    ops:
+    - Kubernetes
+    analytics: []
+    ml_ai:
+    - Large-scale Model Training
+    domains: []
+    other:
+    - Storage Fundamentals
+  skills_required:
+    languages: []
+    data: []
+    databases:
+    - POSIX filesystems
+    cloud:
+    - S3
+    ops:
+    - Kubernetes
+    analytics: []
+    ml_ai: []
+    domains: []
+    other:
+    - Storage Fundamentals
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '9372031'
   url: https://builtin.com/job/software-engineer-data-infrastructure/9372031
   scraped_date: '2026-12-05'
-  raw_file: 9372031_Cohere_AI_Software_Engineer_Data_Infrastructure.yaml
-  role_class: core
-  title_rule: C2-engineer-data
-  date_posted: '2026-07-31'
-  valid_through: '2026-08-30T00:19:33+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - CAN
   - USA
@@ -105,11 +71,17 @@ meta:
   - Montréal, Québec, CAN
   - New York, New York, USA
   - San Francisco, California, USA
+  date_posted: '2026-07-31'
+  valid_through: '2026-08-30T00:19:33+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 79b62fa65437cf15f8cd5f2abcfcf6f0bb8d79587759d0aa54ab8806e6286bab
-  extracted_at: '2026-12-05T12:21:52Z'
-  attempts: 2
+  extracted_at: '2026-12-14T10:36:16Z'

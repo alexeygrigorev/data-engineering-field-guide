@@ -1,178 +1,109 @@
 company:
   name: Arcadia
-  focus: Healthcare data platform for population health analytics
+  stage: null
+  focus: Population health analytics platform transforming clinical and claims data for healthcare organizations
 position:
   title: Lead Analytics Engineer - Data Modeling & Quality
-  role_type: data_engineering
-  role_evidence:
-  - You'll own the SQL and DBT layer that transforms raw clinical and claims data into trusted, production-grade datasets
-  - Author, review, and maintain DBT models using Spark/Hudi from ingest through bronze and silver
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the SQL/dbt layer that transforms raw clinical and claims data into trusted production datasets, authors and maintains dbt models, and leads connector promotion quality reviews—building the data output directly. Though quality-focused, they author models and own production datasets, making it data engineering with a modeling/quality emphasis.
   family: data_delivery
-  support_activity: null
-  primary_output: Transformed, quality-validated silver and gold healthcare datasets built in SQL/dbt
-  consumer: Internal teams and clients using population health analytics
   tags:
-  - tag: modeling_and_metrics
-    evidence: Author, review, and maintain DBT models using Spark/Hudi from ingest through bronze and silver
-  - tag: quality_and_reliability
-    evidence: Design and maintain volume monitors and DQ monitors (null rate, distribution, future-date checks)
-  - tag: warehousing_and_lakehouse
-    evidence: 'Warehousing: Amazon Redshift, Apache Hudi, AWS Athena'
-  - tag: ai_assisted_coding
-    evidence: Comfortable operating in an AI-first environment using Claude to build/verify various day-to-day workflows
-  - tag: client_implementation
-    evidence: Help clients understand their data model, assumptions, and limitations through intentional validation
-  duties:
-  - action: build
-    object: dbt transformation models
-    evidence: Author, review, and maintain DBT models using Spark/Hudi from ingest through bronze and silver
-  - action: write
-    object: dbt tests
-    evidence: Troubleshoot and fix issues, then write DBT tests to catch issues proactively
-  - action: optimize
-    object: SQL query performance
-    evidence: Optimize SQL performance for slow-running jobs
-  - action: triage
-    object: data quality alerts
-    evidence: Triage and classify data quality alerts, distinguishing source-level issues from transform-layer failures
-  - action: design
-    object: DQ monitors
-    evidence: Design and maintain volume monitors and DQ monitors (null rate, distribution, future-date checks)
-  - action: apply
-    object: clinical and claims validation rules
-    evidence: Author and apply clinical DQ rules (entity volume, field coverage, LOINC coverage, referential integrity) and claims validation rules across silver and gold layers
-  - action: conduct
-    object: connector promotion quality reviews
-    evidence: Conduct quality reviews for connector promotions — evaluating silver entity coverage, validation rule pass rates, and bronze-to-silver transformation correctness
-  - action: own
-    object: customer DQ ticket queue
-    evidence: Own the ticket queue for DQ, attribution, hierarchy, and customer-specific data quality issues, writing clear customer-facing findings
-  - action: enforce
-    object: data modeling standards
-    evidence: Contribute to and enforce data modeling standards across teams
+  - modeling_and_metrics
+  - quality_and_reliability
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - client_implementation
+  - ai_assisted_coding
+  responsibilities:
+  - Author, review, and maintain DBT models using Spark/Hudi from ingest through bronze and silver
+  - Help clients understand their data model, assumptions, and limitations through intentional validation
+  - Troubleshoot and fix issues, then write DBT tests to catch issues proactively
+  - Optimize SQL performance for slow-running jobs
+  - Partner with Data Engineering on table design, partition strategy, and incremental patterns
+  - Triage and classify data quality alerts, distinguishing source-level issues from transform-layer failures
+  - Design and maintain volume monitors and DQ monitors (null rate, distribution, future-date checks)
+  - Author and apply clinical DQ rules and claims validation rules across silver and gold layers
+  - Conduct quality reviews for connector promotions, evaluating silver entity coverage, validation rule pass rates, and bronze-to-silver transformation correctness
+  - Own the ticket queue for DQ, attribution, hierarchy, and customer-specific data quality issues, writing clear customer-facing findings
+  - Lead data quality reviews during connector installation and promotion (UAT to PRD), including claims validation playbooks and null analysis
+  - Partner with Data Engineering on root-cause triage for errors, ingress anomalies, and silver table issues surfaced through data quality monitoring
+  - Coordinate with the Measure Implementation Team when data quality issues affect quality measure scores
+  - Contribute to and enforce data modeling standards across teams
+  use_cases:
+  - Population health analytics for health plans, ACOs, and provider groups
+  - Quality measure scores (HEDIS, risk adjustment, value-based care metrics)
+  - Patient care decisions powered by trusted clinical and claims data
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: 'Advanced SQL: window functions, complex CTEs, aggregation patterns, performance tuning on columnar databases'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: 'DBT: hands-on experience authoring models, tests, macros, and yml documentation; familiarity with incremental strategies'
-      alternative_group: null
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: Experience with Spark SQL and Hudi table format
-      alternative_group: null
-  - name: Apache Hudi
-    group: storage_and_table_formats
-    mentions:
-    - context: preferred
-      evidence: Experience with Spark SQL and Hudi table format
-      alternative_group: null
-  - name: Redshift
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: 'Warehousing: Amazon Redshift, Apache Hudi, AWS Athena'
-      alternative_group: null
-  - name: AWS Athena
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: team_stack
-      evidence: 'Warehousing: Amazon Redshift, Apache Hudi, AWS Athena'
-      alternative_group: null
-  - name: Argo Workflows
-    group: orchestration
-    mentions:
-    - context: preferred
-      evidence: Experience with Argo Workflows or similar orchestration platforms
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: team_stack
-      evidence: 'Orchestration: Argo Workflows, Airflow'
-      alternative_group: null
-  - name: Git
-    group: testing_and_operations
-    mentions:
-    - context: team_stack
-      evidence: 'Source control: Git / GitHub, PR-based review workflows'
-      alternative_group: null
-  - name: Grafana
-    group: testing_and_operations
-    mentions:
-    - context: team_stack
-      evidence: 'Observability: Grafana, Jira'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: 'Data quality mindset: ability to differentiate source data issues from transform issues, design systematic validation checks'
-      alternative_group: null
-  - name: Claude
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Comfortable operating in an AI-first environment using Claude to build/verify various day-to-day workflows
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: Python scripting for data investigation and automation
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: team_stack
-      evidence: 'Data modeling: DBT-Spark, SQL, Claude'
-      alternative_group: null
-  - name: S3
-    group: storage_and_table_formats
-    mentions:
-    - context: team_stack
-      evidence: 'Warehousing: Amazon Redshift, Apache Hudi, AWS Athena'
-      alternative_group: null
-  seniority:
-    level: lead
-    evidence: Lead Analytics Engineer - Data Modeling & Quality
-  experience: []
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: Bachelor's or Master's degree in Computer Science, Statistics, Business, Economics, or a related field
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - Spark
+    - Apache Hudi
+    - Airflow
+    - Data Quality
+    - Data Modeling
+    databases:
+    - Redshift
+    - Athena
+    cloud: []
+    ops:
+    - Argo Workflows
+    - Git
+    - Grafana
+    analytics: []
+    ml_ai:
+    - Claude
+    domains:
+    - Healthcare Data
+    - ICD-10
+    - CPT
+    - LOINC
+    - HEDIS measures
+    - Claims Data
+    other:
+    - Jira
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Data Quality
+    - Data Modeling
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Healthcare Data
+    - Claims Data
+    other: []
+  seniority: lead
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '10273015'
   url: https://builtin.com/job/lead-analytics-engineer-data-modeling-quality/10273015
   scraped_date: '2026-12-05'
-  raw_file: 10273015_Arcadia_Lead_Analytics_Engineer_Data_Modeling_Quality.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - USA
   date_posted: '2026-08-12'
   valid_through: '2026-09-11T18:53:36+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 60b5c01826702dc2d4c4013ef455058b993db8efd5b506bb794e676244901e09
-  extracted_at: '2026-12-05T12:29:45Z'
-  attempts: 1
-  normalization_notes:
-  - skill name 'Amazon S3' mapped to 'S3'
+  extracted_at: '2026-12-14T10:40:19Z'

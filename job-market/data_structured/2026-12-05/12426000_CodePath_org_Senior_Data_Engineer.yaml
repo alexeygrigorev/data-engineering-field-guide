@@ -1,198 +1,133 @@
 company:
   name: CodePath.org
-  focus: Nonprofit providing computer science education and career training to college students
+  stage: null
+  focus: Largest educator of college computer science students in the country
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - pipelines, and models that power every critical function at CodePath, from student success analytics to business intelligence to AI-driven personalization.
-  - '- Pipelines & ETL/ELT: Build and optimize robust data workflows using SQL, dbt, Fivetran and other tools to deliver clean, reliable, and timely data'
-  - '- Share ownership of CodePath’s ETL pipeline and (BigQuery) data warehouse with the other data engineer; develop new data models (using dbt) to support evolving'
+  de_type:
+    type: data_engineering
+    reasoning: The role owns designing and building the data platform, pipelines, ingestion, and data models that power analytics and BI across the organization. It is hands-on delivery of data infrastructure, not support or governance-only work.
   family: data_delivery
-  support_activity: null
-  primary_output: Data platform, pipelines, and models powering analytics, reporting, and AI use
-  consumer: Data scientists, business leaders, non-technical stakeholders, leadership
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Data Ingestion: Bring in many new sources of data (such as our attendance bot, CredLens, Revelio, and the National Student Clearinghouse), migrate ingestion'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Data Platform & Architecture: Design and maintain a scalable, modern data infrastructure (data warehouses, pipelines, data lakes, analytic products)'
-  - tag: modeling_and_metrics
-    evidence: '- Modeling & Analytics Enablement: Create effective data models to power self-serve analytics, performance reporting, and strategic insights across teams'
-  - tag: quality_and_reliability
-    evidence: '- Governance, Privacy & Quality: Establish data quality and governance standards, and treat FERPA and student data privacy as a core design consideration,'
-  - tag: governance_and_security
-    evidence: Because these systems hold student records, privacy and FERPA compliance are a central design consideration in all of this work.
-  - tag: ai_ml_data
-    evidence: '- AI-Ready Data Access: Enable secure and reliable use of our data by AI tools operated by non-technical stakeholders'
-  duties:
-  - action: design
-    object: scalable data platform and architecture
-    evidence: '- Data Platform & Architecture: Design and maintain a scalable, modern data infrastructure (data warehouses, pipelines, data lakes, analytic products)'
-  - action: build
-    object: ETL/ELT workflows
-    evidence: '- Pipelines & ETL/ELT: Build and optimize robust data workflows using SQL, dbt, Fivetran and other tools to deliver clean, reliable, and timely data'
-  - action: ingest
-    object: new data sources
-    evidence: '- Data Ingestion: Bring in many new sources of data (such as our attendance bot, CredLens, Revelio, and the National Student Clearinghouse), migrate ingestion'
-  - action: create
-    object: data models for self-serve analytics
-    evidence: '- Modeling & Analytics Enablement: Create effective data models to power self-serve analytics, performance reporting, and strategic insights across teams'
-  - action: develop
-    object: dashboards and reporting tools
-    evidence: '- Business Intelligence: Develop and maintain dashboards and reporting tools (Hex or equivalent) that drive decision-making and clarity on key KPIs'
-  - action: enable
-    object: AI tools' access to data
-    evidence: '- AI-Ready Data Access: Enable secure and reliable use of our data by AI tools operated by non-technical stakeholders'
-  - action: establish
-    object: data quality and governance standards
-    evidence: '- Governance, Privacy & Quality: Establish data quality and governance standards, and treat FERPA and student data privacy as a core design consideration,'
-  - action: document
-    object: systems, models, and pipelines
-    evidence: '- Documentation & Maintainability: Document systems, models, and pipelines to support transparency, onboarding, and long-term scalability'
-  - action: mentor
-    object: junior data engineers
-    evidence: and manage junior data engineers as the team grows
-  - action: share
-    object: GCP infrastructure and BigQuery warehouse ownership
-    evidence: '- Share responsibility for CodePath’s Google Cloud Platform infrastructure (CloudRun, BigQuery, App Engine) to support data and dashboarding needs, including'
+  - warehousing_and_lakehouse
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  - self_service_platform
+  responsibilities:
+  - Help lead the design and development of a modern, scalable data platform that fuels analytics, data science, and machine learning
+  - Work cross-functionally with engineers, data scientists, and business leaders on high-impact projects
+  - Help build the foundation for data systems that directly enable student success, program outcomes, and organizational growth
+  - Design and maintain a scalable, modern data infrastructure including data warehouses, pipelines, data lakes, and analytic products
+  - Build and optimize robust data workflows using SQL, dbt, Fivetran and other tools to deliver clean, reliable, and timely data
+  - Bring in many new sources of data such as the attendance bot, CredLens, Revelio, and the National Student Clearinghouse
+  - Migrate ingestion to Datastream and build monitoring now that Fivetran handles only a fraction of ingestion
+  - Create effective data models to power self-serve analytics, performance reporting, and strategic insights across teams
+  - Develop and maintain dashboards and reporting tools (Hex or equivalent) that drive decision-making and clarity on key KPIs
+  - Enable secure and reliable use of data by AI tools operated by non-technical stakeholders
+  - Enable cheap, safe, and reliable ad-hoc access to CodePath's offline LinkedIn dataset
+  - Establish data quality and governance standards and treat FERPA and student data privacy as a core design consideration
+  - Document systems, models, and pipelines to support transparency, onboarding, and long-term scalability
+  - Work closely with engineers, data scientists, and business stakeholders to scope, prioritize, and deliver data solutions
+  - Partner with leadership to define and evolve CodePath's data strategy, ensuring infrastructure investments align with long-term organizational goals
+  - Establish engineering best practices for data workflows, empower non-technical stakeholders to work confidently with data, and mentor and manage junior data engineers as the team grows
+  - Review and improve existing data models and schemas to support analytical and reporting needs
+  - Share ownership of CodePath's ETL pipeline and BigQuery data warehouse with the other data engineer; develop new data models using dbt
+  - Share responsibility for CodePath's Google Cloud Platform infrastructure (CloudRun, BigQuery, App Engine) to support data and dashboarding needs, including security and permissions, scalability, and uptime
+  - Define a roadmap for data infrastructure that aligns with organizational growth and impact measurement goals
+  - Propose and implement innovative solutions to improve data ingestion, processing, and storage
+  - Develop and implement metrics to demonstrate that data engineering solutions align with business objectives and strategic goals
+  use_cases:
+  - Student success analytics, program outcomes, and business intelligence
+  - AI-driven personalization
+  - Self-serve analytics, performance reporting, and strategic insights across teams
+  - Supporting tens of thousands of students, alumni, learners, and partners
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Strong SQL skills and experience building efficient pipelines, including performance tuning'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: (dimensional modeling, data normalization)
-      alternative_group: null
-  - name: Fivetran
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-  - name: Datastream
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: to Datastream, and build the monitoring we need now that Fivetran handles only a fraction of our ingestion
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-    - context: preferred
-      evidence: '- Hands-on experience managing cloud data warehouses (BigQuery, Snowflake, Databricks, or Redshift)'
-      alternative_group: alt1
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Hands-on experience managing cloud data warehouses (BigQuery, Snowflake, Databricks, or Redshift)'
-      alternative_group: alt1
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Hands-on experience managing cloud data warehouses (BigQuery, Snowflake, Databricks, or Redshift)'
-      alternative_group: alt1
-  - name: Redshift
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Hands-on experience managing cloud data warehouses (BigQuery, Snowflake, Databricks, or Redshift)'
-      alternative_group: alt1
-  - name: Hex
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-  - name: Streamlit
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- Proficiency with CodePath’s primary data stack, including BigQuery, Postgres, Fivetran, dbt, Hex, and Streamlit'
-      alternative_group: null
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: responsibility
-      evidence: '- Share responsibility for CodePath’s Google Cloud Platform infrastructure (CloudRun, BigQuery, App Engine) to support data and dashboarding needs, including'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with data quality frameworks and governance best practices'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with data quality frameworks and governance best practices'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Share ownership of CodePath’s ETL pipeline and (BigQuery) data warehouse with the other data engineer; develop new data models (using dbt) to support evolving'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: CodePath has standardized salaries based on the position’s level, no matter where you live. For this role, we’re hiring for a senior level position at an annual
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience in data engineering or similar roles'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: internal
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Fivetran
+    - ETL
+    - ELT
+    - Data Modeling
+    - Dimensional Modeling
+    - Data Normalization
+    - Datastream
+    - Data Quality
+    - Data Governance
+    - Custom Data Connectors
+    databases:
+    - BigQuery
+    - PostgreSQL
+    - Snowflake
+    - Databricks
+    - Redshift
+    cloud:
+    - GCP
+    - CloudRun
+    - App Engine
+    ops: []
+    analytics:
+    - Hex
+    - Streamlit
+    ml_ai:
+    - AI agents
+    - AI classification workflows and evals
+    domains:
+    - FERPA
+    - Data Privacy and Security
+    - National Student Clearinghouse
+    - Revelio
+    - CredLens
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - dbt
+    - Fivetran
+    - ETL
+    - ELT
+    - Data Modeling
+    - Dimensional Modeling
+    - Data Normalization
+    databases:
+    - BigQuery
+    - PostgreSQL
+    cloud: []
+    ops: []
+    analytics:
+    - Hex
+    - Streamlit
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '12426000'
   url: https://builtin.com/job/senior-data-engineer/12426000
   scraped_date: '2026-12-05'
-  raw_file: 12426000_CodePath_org_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-11-24'
   valid_through: '2026-12-24T00:11:26+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: c2bbaa96096c9c0394ca09ac99ec2a3e3970d3d69c347963f85bc5986867854d
-  extracted_at: '2026-12-05T13:16:28Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:14:05Z'

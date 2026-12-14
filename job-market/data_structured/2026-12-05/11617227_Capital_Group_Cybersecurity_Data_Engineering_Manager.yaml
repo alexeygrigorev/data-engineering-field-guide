@@ -1,168 +1,109 @@
 company:
   name: Capital Group
-  focus: Investment management firm serving clients worldwide
+  stage: null
+  focus: Improve people's lives through successful investing
 position:
   title: Cybersecurity Data Engineering Manager
-  role_type: data_engineering
-  role_evidence:
-  - The Cybersecurity Engineering / Data Science Manager is a leader responsible for defining and executing the cybersecurity analytics, security data engineering,
-  - This role places significant emphasis on SIEM engineering and operating enterprise-scale security data pipelines, data models, dashboards, managing dta
-  - The manager leads a team of cybersecurity data scientists, data engineers and security engineers responsible for transforming security telemetry, operational
+  de_type:
+    type: data_engineering
+    reasoning: The manager is accountable for defining and executing the security data engineering strategy and leads data engineers building enterprise-scale security data pipelines, data models and platforms, making them responsible for delivering production data capability.
   family: data_delivery
-  support_activity: null
-  primary_output: Enterprise security data pipelines, models and analytics reducing firm risk
-  consumer: security operations teams, executives, risk and audit stakeholders
   tags:
-  - tag: ingestion_and_integration
-    evidence: This role places significant emphasis on SIEM engineering and operating enterprise-scale security data pipelines, data models, dashboards, managing dta
-  - tag: streaming
-    evidence: '- You have deep expertise building large-scale data pipelines, streaming architectures, and data integration platforms.'
-  - tag: modeling_and_metrics
-    evidence: '- You have extensive experience designing security-focused data models and analytical data structures.'
-  - tag: governance_and_security
-    evidence: '- You have strong understanding of data governance, metadata management, lineage, quality management, and regulatory requirements.'
-  - tag: ai_ml_data
-    evidence: '- You have experience supporting AI-enabled security initiatives and cyber risk measurement programs.'
-  - tag: quality_and_reliability
-    evidence: '- You have experience managing enterprise-scale security telemetry and observability platforms.'
-  duties:
-  - action: define and execute
-    object: security data engineering strategy
-    evidence: The Cybersecurity Engineering / Data Science Manager is a leader responsible for defining and executing the cybersecurity analytics, security data engineering,
-  - action: operate
-    object: enterprise-scale security data pipelines
-    evidence: This role places significant emphasis on SIEM engineering and operating enterprise-scale security data pipelines, data models, dashboards, managing dta
-  - action: lead
-    object: team of data scientists, data engineers and security engineers
-    evidence: The manager leads a team of cybersecurity data scientists, data engineers and security engineers responsible for transforming security telemetry, operational
-  - action: build
-    object: analytics and reporting to reduce firm risk
-    evidence: ingestion and integration frameworks, and building advanced analytics and reporting to reduce risk to the firm.
-  - action: design
-    object: security-focused data models
-    evidence: '- You have extensive experience designing security-focused data models and analytical data structures.'
-  - action: manage
-    object: security telemetry and observability platforms
-    evidence: '- You have experience managing enterprise-scale security telemetry and observability platforms.'
-  - action: oversee
-    object: data governance, lineage and quality management
-    evidence: '- You have strong understanding of data governance, metadata management, lineage, quality management, and regulatory requirements.'
-  - action: support
-    object: executive reporting and regulatory audits
-    evidence: '- You have experience supporting executive reporting, regulatory examinations, and audit requirements.'
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Define and execute the cybersecurity analytics, security data engineering, and security intelligence strategy for the organization
+  - Lead a team of cybersecurity data scientists, data engineers and security engineers
+  - Transform security telemetry, operational data, threat intelligence, vulnerability data, cloud security signals, identity data, and business context into actionable intelligence
+  - Operate enterprise-scale security data pipelines, data models and dashboards
+  - Manage data ingestion and integration frameworks
+  - Build advanced analytics and reporting to reduce risk to the firm
+  - Design security-focused data models and analytical data structures
+  - Manage enterprise-scale security telemetry and observability platforms
+  - Oversee data governance, metadata management, lineage, quality management, and regulatory requirements
+  - Build and manage security data platforms such as SIEM, security data lakes, observability platforms, and threat intelligence systems
+  - Support AI-enabled security initiatives and cyber risk measurement programs
+  - Support executive reporting, regulatory examinations, and audit requirements
+  - Lead large, complex programs with significant organizational impact
+  use_cases:
+  - Cybersecurity analytics, threat detection and cyber risk measurement to reduce risk to the firm
   skills:
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- You have proficiency in Python and SQL.'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- You have proficiency in Python and SQL.'
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- You have experience with cloud native technologies AWS, Snowflake, Databricks, or similar.'
-      alternative_group: alt1
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- You have experience with cloud native technologies AWS, Snowflake, Databricks, or similar.'
-      alternative_group: alt1
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- You have experience with cloud native technologies AWS, Snowflake, Databricks, or similar.'
-      alternative_group: alt1
-  - name: Cribl
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- You have experience with observability technologies like Cribl, Fluentd, OTEL or similar.'
-      alternative_group: alt2
-  - name: Fluentd
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- You have experience with observability technologies like Cribl, Fluentd, OTEL or similar.'
-      alternative_group: alt2
-  - name: OTEL
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- You have experience with observability technologies like Cribl, Fluentd, OTEL or similar.'
-      alternative_group: alt2
-  - name: SIEM
-    group: other
-    mentions:
-    - context: responsibility
-      evidence: '- You have experience with building and managing security data platforms such as SIEM, security data lakes, observability platforms, and threat intelligence'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- You have strong understanding of data governance, metadata management, lineage, quality management, and regulatory requirements.'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- You have strong understanding of data governance, metadata management, lineage, quality management, and regulatory requirements.'
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: Cybersecurity Data Engineering Manager
-  experience:
-  - min_years: 12
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: '- You have 12+ years of experience in cybersecurity analytics, data science, data engineering, security operations, or related disciplines.'
-  - min_years: 5
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: '- You have 5+ years leading technical teams.'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: '- You have a Bachelor’s degree in Cybersecurity, Computer Science, or a related field.'
-  management: manages_people
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - Cribl
+    - Fluentd
+    - Data Governance
+    - Data Lineage
+    - Data Quality
+    databases:
+    - Snowflake
+    - Databricks
+    cloud:
+    - AWS
+    ops:
+    - OTEL
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains:
+    - Cybersecurity
+    - Threat Intelligence
+    - Vulnerability Management
+    - Cloud Security
+    other:
+    - SIEM
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - Data Governance
+    - Data Lineage
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains:
+    - Cybersecurity
+    - Threat Intelligence
+    - Vulnerability Management
+    - Cloud Security
+    other:
+    - SIEM
+  seniority: manager
+  years_experience:
+    min: 12
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '11617227'
   url: https://builtin.com/job/cybersecurity-data-engineering-manager/11617227
   scraped_date: '2026-12-05'
-  raw_file: 11617227_Capital_Group_Cybersecurity_Data_Engineering_Manager.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - New York, New York, USA
+  - Charlotte, North Carolina, USA
   date_posted: '2026-10-12'
   valid_through: '2026-11-11T15:13:59+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - New York, New York, USA
-  - Charlotte, North Carolina, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: a8e309b4247b74e72e6c8c3df1d290b64a2d86046d8f34fc7d687fa2e9fe03a9
-  extracted_at: '2026-12-05T12:57:07Z'
-  attempts: 1
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:54:56Z'

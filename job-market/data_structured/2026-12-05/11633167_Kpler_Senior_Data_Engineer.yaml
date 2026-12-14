@@ -1,176 +1,102 @@
 company:
   name: Kpler
-  focus: Commodities, energy and maritime trade intelligence platforms
+  stage: null
+  focus: Global trade information and insights for commodities, energy, and maritime sectors
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - As a Senior Data Engineer on our Maritime Models team, you will take technical ownership of the core data pipelines and distributed storage architectures
-  - powering Kpler's vessel tracking and predictive analytics. You will design, scale, and optimize high-throughput batch and streaming pipelines that ingest raw
-  - the freshness, accuracy, and reliability of the data models our global customers depend on.
-  - Architect, build, and operate high-throughput batch and streaming data pipelines using Java, Python, Apache Kafka, Apache Flink, and Airflow.
+  de_type:
+    type: data_engineering
+    reasoning: The role owns building and operating production batch and streaming pipelines and distributed storage powering vessel tracking and predictive analytics, which is core data engineering work delivering data for business and ML use.
   family: data_delivery
-  support_activity: null
-  primary_output: High-throughput batch and streaming pipelines and NoSQL storage powering vessel tracking data
-  consumer: global customers, data scientists, product teams
   tags:
-  - tag: streaming
-    evidence: Architect, build, and operate high-throughput batch and streaming data pipelines using Java, Python, Apache Kafka, Apache Flink, and Airflow.
-  - tag: ingestion_and_integration
-    evidence: powering Kpler's vessel tracking and predictive analytics. You will design, scale, and optimize high-throughput batch and streaming pipelines that ingest raw
-  - tag: quality_and_reliability
-    evidence: Define and enforce system reliability metrics, monitoring pipeline latency, data completeness, and uptime to meet strict operational SLAs.
-  - tag: ai_ml_data
-    evidence: powering Kpler's vessel tracking and predictive analytics. You will design, scale, and optimize high-throughput batch and streaming pipelines that ingest raw
-  - tag: operational_data_serving
-    evidence: Design, tune, and maintain scalable distributed NoSQL databases, prioritizing Apache HBase performance for high-volume time-series maritime telemetry.
-  duties:
-  - action: build
-    object: batch and streaming data pipelines
-    evidence: Architect, build, and operate high-throughput batch and streaming data pipelines using Java, Python, Apache Kafka, Apache Flink, and Airflow.
-  - action: maintain
-    object: distributed NoSQL databases
-    evidence: Design, tune, and maintain scalable distributed NoSQL databases, prioritizing Apache HBase performance for high-volume time-series maritime telemetry.
-  - action: operate
-    object: containerized cloud infrastructure on AWS
-    evidence: Drive end-to-end operational excellence across containerized cloud environments on AWS using Kubernetes, Docker, Terraform, and GitOps workflows.
-  - action: enforce
-    object: system reliability metrics and SLAs
-    evidence: Define and enforce system reliability metrics, monitoring pipeline latency, data completeness, and uptime to meet strict operational SLAs.
-  - action: translate
-    object: modeling requirements into infrastructure
-    evidence: Partner with Data Scientists, Product Managers, and SRE teams to translate complex maritime modeling requirements into robust, production-grade infrastructure.
-  - action: mentor
-    object: peer engineers and code review standards
-    evidence: Mentor peer engineers, drive code review standards, and leverage modern AI development tools (Copilot, Cursor, Claude) to elevate team productivity.
+  - streaming
+  - ingestion_and_integration
+  - warehousing_and_lakehouse
+  - operational_data_serving
+  - quality_and_reliability
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Architect, build, and operate high-throughput batch and streaming data pipelines using Java, Python, Apache Kafka, Apache Flink, and Airflow
+  - Design, tune, and maintain scalable distributed NoSQL databases, prioritizing Apache HBase performance for high-volume time-series maritime telemetry
+  - Drive end-to-end operational excellence across containerized cloud environments on AWS using Kubernetes, Docker, Terraform, and GitOps workflows
+  - Define and enforce system reliability metrics, monitoring pipeline latency, data completeness, and uptime to meet strict operational SLAs
+  - Partner with Data Scientists, Product Managers, and SRE teams to translate complex maritime modeling requirements into robust, production-grade infrastructure
+  - Mentor peer engineers, drive code review standards, and leverage modern AI development tools (Copilot, Cursor, Claude) to elevate team productivity
+  use_cases:
+  - Vessel tracking and predictive analytics for global customers
+  - High-volume time-series maritime telemetry
   skills:
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong proficiency in software engineering using Java and Python.
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong proficiency in software engineering using Java and Python.
-      alternative_group: null
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Demonstrated experience with stream processing and orchestration tools such as Apache Kafka, Apache Flink, and Apache Airflow.
-      alternative_group: null
-  - name: Flink
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Demonstrated experience with stream processing and orchestration tools such as Apache Kafka, Apache Flink, and Apache Airflow.
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: Demonstrated experience with stream processing and orchestration tools such as Apache Kafka, Apache Flink, and Apache Airflow.
-      alternative_group: null
-  - name: Apache HBase
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep, hands-on expertise in distributed NoSQL data stores, specifically Apache HBase, for high-volume time-series storage and query optimization.
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Solid background operating containerized services on AWS cloud environments using Docker, Kubernetes, and Terraform.
-      alternative_group: null
-  - name: Docker
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Solid background operating containerized services on AWS cloud environments using Docker, Kubernetes, and Terraform.
-      alternative_group: null
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Solid background operating containerized services on AWS cloud environments using Docker, Kubernetes, and Terraform.
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Solid background operating containerized services on AWS cloud environments using Docker, Kubernetes, and Terraform.
-      alternative_group: null
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Experience with relational databases such as PostgreSQL.
-      alternative_group: null
-  - name: GeoServer
-    group: other
-    mentions:
-    - context: preferred
-      evidence: Experience working with geospatial data technologies (e.g., GeoServer) or spatial indexing algorithms.
-      alternative_group: null
-  - name: Copilot
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Exposure to AI-assisted software development tools like Copilot, Cursor, or Claude Code.
-      alternative_group: null
-  - name: Cursor
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Exposure to AI-assisted software development tools like Copilot, Cursor, or Claude Code.
-      alternative_group: null
-  - name: Claude Code
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Exposure to AI-assisted software development tools like Copilot, Cursor, or Claude Code.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: 5+ years of professional experience as a Data Engineer designing, scaling, and maintaining production-grade data pipelines.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Java
+    - Python
+    data:
+    - Kafka
+    - Flink
+    - Airflow
+    databases:
+    - Apache HBase
+    - PostgreSQL
+    cloud:
+    - AWS
+    ops:
+    - Docker
+    - Kubernetes
+    - Terraform
+    - GitOps
+    analytics: []
+    ml_ai:
+    - Copilot
+    - Cursor
+    - Claude
+    domains:
+    - AIS telemetry
+    - Supply Chain Logistics
+    other:
+    - GeoServer
+  skills_required:
+    languages:
+    - Java
+    - Python
+    data:
+    - Kafka
+    - Flink
+    - Airflow
+    databases:
+    - Apache HBase
+    cloud:
+    - AWS
+    ops:
+    - Docker
+    - Kubernetes
+    - Terraform
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11633167'
   url: https://builtin.com/job/senior-data-engineer/11633167
   scraped_date: '2026-12-05'
-  raw_file: 11633167_Kpler_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - DEU
   date_posted: '2026-10-13'
   valid_through: '2026-11-12T14:32:57+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - DEU
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 8b4a55ff2654211a52a4d56e1dd817690e7684b1bc1489034a8f1dc966c10032
-  extracted_at: '2026-12-05T12:57:28Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:55:27Z'

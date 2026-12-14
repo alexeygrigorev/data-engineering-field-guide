@@ -1,198 +1,110 @@
 company:
   name: Praia Health
-  focus: Consumer digital health engagement platform for healthcare systems
+  stage: null
+  focus: consumer health platform transforming how individuals engage with their health
 position:
   title: Staff Software Engineer - Data Infrastructure
-  role_type: data_engineering
-  role_evidence:
-  - Utilize Databricks and Apache Spark for complex data engineering workloads (pipelines, workflows, notebooks) to support product and integration use cases.
-  - Build and operate enterprise integration services for EMRs (Epic/MyChart and others) using HL7 FHIR APIs
-  - establish deep, end-to-end architectural ownership of our platform, spanning high-performance Java services, Databricks ETL pipelines, and enterprise grade healthcare integrations
+  de_type:
+    type: data_engineering
+    reasoning: The role owns Databricks and Apache Spark data engineering workloads (pipelines, workflows, notebooks) supporting product and integration use cases, alongside platform services. Building and scaling these pipelines and integrations gives it primary data engineering responsibility at staff scope.
   family: mixed
-  support_activity: null
-  primary_output: Consumer health platform services, Databricks ETL pipelines, and EMR integrations
-  consumer: internal product teams and external health system partners
   tags:
-  - tag: ingestion_and_integration
-    evidence: Build and operate enterprise integration services for EMRs (Epic/MyChart and others) using HL7 FHIR APIs
-  - tag: ai_ml_data
-    evidence: Utilize Databricks and Apache Spark for complex data engineering workloads (pipelines, workflows, notebooks) to support product and integration use cases.
-  - tag: quality_and_reliability
-    evidence: monitoring/logging, and data-driven incident response
-  - tag: governance_and_security
-    evidence: Develop and own secure APIs with strong authentication/authorization, auditing, and least privilege principles.
-  - tag: operational_data_serving
-    evidence: Build and scale foundational platform services powering Praia’s consumer experience products.
-  duties:
-  - action: build
-    object: platform services
-    evidence: Build and scale foundational platform services powering Praia’s consumer experience products.
-  - action: operate
-    object: EMR integration services
-    evidence: Build and operate enterprise integration services for EMRs (Epic/MyChart and others) using HL7 FHIR APIs and related modern integration patterns.
-  - action: develop
-    object: Databricks data pipelines
-    evidence: Utilize Databricks and Apache Spark for complex data engineering workloads (pipelines, workflows, notebooks)
-  - action: own
-    object: secure APIs
-    evidence: Develop and own secure APIs with strong authentication/authorization, auditing, and least privilege principles.
-  - action: maintain
-    object: developer documentation
-    evidence: Produce and maintain high quality developer documentation (integration guides, runbooks).
-  - action: own
-    object: CI/CD and infrastructure-as-code
-    evidence: owning CI/CD pipelines, automated testing (unit/integration), infrastructure-as-code, monitoring/logging
-  - action: mentor
-    object: engineering teams
-    evidence: Lead code and design reviews, establishing technical direction and mentoring other engineers.
-  - action: translate
-    object: business requirements into technical solutions
-    evidence: Partner directly with Product, Design, and Customer-facing teams to translate complex business requirements into highly reliable technical solutions.
+  - ingestion_and_integration
+  - migration
+  - operational_data_serving
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Build and scale foundational platform services powering Praia's consumer experience products
+  - Lead code and design reviews, establishing technical direction and mentoring other engineers
+  - Build and operate enterprise integration services for EMRs (Epic/MyChart and others) using HL7 FHIR APIs and related modern integration patterns
+  - Utilize Databricks and Apache Spark for complex data engineering workloads (pipelines, workflows, notebooks) to support product and integration use cases
+  - Develop and own secure APIs with strong authentication/authorization, auditing, and least privilege principles
+  - Produce and maintain high quality developer documentation (integration guides, runbooks)
+  - Own CI/CD pipelines, automated testing (unit/integration), infrastructure-as-code, monitoring/logging, and data-driven incident response
+  - Partner directly with Product, Design, and Customer-facing teams to translate complex business requirements into highly reliable technical solutions
+  use_cases:
+  - Consumer experience products for healthcare digital engagement
+  - Enterprise integrations with EMR systems like Epic/MyChart
+  - Data engineering workloads supporting product and integration use cases
   skills:
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong programming skills in Java, Python, and Spark.
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Strong programming skills in Java, Python, and Spark.
-      alternative_group: null
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Strong programming skills in Java, Python, and Spark.
-      alternative_group: null
-    - context: responsibility
-      evidence: Utilize Databricks and Apache Spark for complex data engineering workloads (pipelines, workflows, notebooks)
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Hands-on experience with Databricks (jobs, Delta Lake)
-      alternative_group: null
-  - name: Delta Lake
-    group: storage_and_table_formats
-    mentions:
-    - context: required
-      evidence: Hands-on experience with Databricks (jobs, Delta Lake)
-      alternative_group: null
-  - name: HL7 FHIR
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: practical experience with FHIR APIs is required.
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: using HL7 FHIR APIs and related modern integration patterns
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: spanning high-performance Java services, Databricks ETL pipelines
-      alternative_group: null
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience designing and delivering cloud-native services (AWS/Azure/GCP)
-      alternative_group: alt1
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience designing and delivering cloud-native services (AWS/Azure/GCP)
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: Experience designing and delivering cloud-native services (AWS/Azure/GCP)
-      alternative_group: alt1
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: including Kubernetes and Terraform-based deployments
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: including Kubernetes and Terraform-based deployments
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Comfortable owning release and operational processes via CI/CD.
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Experience with modern observability tools (logging, metrics, tracing, APM)
-      alternative_group: null
-  - name: OAuth2/OIDC
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Deep knowledge of OAuth2/OIDC and API security patterns
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: automated testing (unit/integration)
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: Staff Software Engineer - Data Infrastructure
-  experience:
-  - min_years: 8
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: 8+ years of experience building and operating production software, with demonstrated staff- or senior-level scope
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: Bachelor’s degree in CS/Engineering, or equivalent practical experience.
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Java
+    - Python
+    data:
+    - Spark
+    - Delta Lake
+    - HL7 FHIR APIs
+    databases:
+    - Databricks
+    cloud:
+    - AWS
+    - Azure
+    - GCP
+    ops:
+    - Kubernetes
+    - Terraform
+    - CI/CD
+    - OAuth2/OIDC
+    - API security
+    - Observability
+    - Automated Testing
+    - Infrastructure as Code
+    analytics: []
+    ml_ai: []
+    domains:
+    - EMR/EHR systems
+    - Healthcare Interoperability Standards
+    other: []
+  skills_required:
+    languages:
+    - Java
+    - Python
+    data:
+    - Spark
+    - Delta Lake
+    - HL7 FHIR APIs
+    databases:
+    - Databricks
+    cloud: []
+    ops:
+    - Kubernetes
+    - Terraform
+    - CI/CD
+    - OAuth2/OIDC
+    - API security
+    - Observability
+    analytics: []
+    ml_ai: []
+    domains:
+    - EMR/EHR systems
+    - Healthcare Interoperability Standards
+    other: []
+  seniority: staff
+  years_experience:
+    min: 8
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '9386891'
   url: https://builtin.com/job/staff-software-engineer-data-infrastructure/9386891
   scraped_date: '2026-12-05'
-  raw_file: 9386891_Praia_Health_Staff_Software_Engineer_Data_Infrastructure.yaml
-  role_class: core
-  title_rule: C2-engineer-data
+  locations:
+  - CAN
+  - USA
   date_posted: '2026-06-10'
   valid_through: '2026-07-10T00:14:11+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - CAN
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C2-engineer-data
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 815cbdff39737b816362219747f4a40c6e7189ed42870676d729df986994c5f0
-  extracted_at: '2026-12-05T12:21:46Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
+  extracted_at: '2026-12-14T10:36:52Z'

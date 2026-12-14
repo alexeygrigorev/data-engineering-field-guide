@@ -1,194 +1,105 @@
 company:
   name: JPMorganChase
-  focus: Global financial services and investment banking firm
+  stage: null
+  focus: Global leader in financial services
 position:
   title: Senior Lead Software Engineer - Market Data - AWS / Snowflake
-  role_type: data_engineering
-  role_evidence:
-  - Designing and maintaining critical data delivery systems - encompassing both realtime data, historical data and AI/ML use-cases
-  - play a pivotal role in designing, delivering and maintaining critical data distribution systems within the firm
-  - to deliver third party data to multiple lines of business
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, delivers and maintains critical data delivery systems distributing third-party market data to multiple lines of business, with 3rd-level support as a secondary duty. Primary responsibility is building and maintaining the data distribution systems themselves.
   family: data_delivery
-  support_activity: null
-  primary_output: Market data distribution systems delivering third-party data to business lines
-  consumer: internal lines of business and operational teams
   tags:
-  - tag: ingestion_and_integration
-    evidence: Designing and maintaining critical data delivery systems - encompassing both realtime data, historical data and AI/ML use-cases
-  - tag: streaming
-    evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-  - tag: warehousing_and_lakehouse
-    evidence: Data Lake technologies (e.g. Snowflake, Databricks, AWS Glue/Athena, Lake Formation)
-  - tag: ai_ml_data
-    evidence: Designing and maintaining critical data delivery systems - encompassing both realtime data, historical data and AI/ML use-cases
-  - tag: ai_assisted_coding
-    evidence: Uses enterprise-authorized AI capabilities within the work environment to accelerate analysis of complex infrastructure signals
-  - tag: quality_and_reliability
-    evidence: Provide 3rd level support to operational roles
-  duties:
-  - action: design and maintain
-    object: data delivery systems
-    evidence: Designing and maintaining critical data delivery systems - encompassing both realtime data, historical data and AI/ML use-cases
-  - action: collaborate with
-    object: product owners and stakeholders
-    evidence: Collaboration with product owners and stakeholders to ensure data solutions align with business and regulatory requirements
-  - action: provide
-    object: 3rd level operational support
-    evidence: Provide 3rd level support to operational roles
-  - action: use
-    object: AI capabilities for analysis and documentation
-    evidence: Uses enterprise-authorized AI capabilities within the work environment to accelerate analysis of complex infrastructure signals and documentation of mitigation options
-  - action: lead
-    object: AI-assisted practices adoption
-    evidence: Leads reuse-first adoption of AI-assisted practices across delivery and automation routines
-  - action: advise on
-    object: issue mitigation
-    evidence: anticipating issues, considering upstream and downstream implications, and advising on mitigation actions
+  - streaming
+  - operational_data_serving
+  - warehousing_and_lakehouse
+  - ai_assisted_coding
+  - quality_and_reliability
+  responsibilities:
+  - Applies deep technical expertise and problem-solving methodologies focused on analyzing complex data and systems, anticipating issues, considering upstream and downstream implications, and advising on mitigation actions
+  - Uses enterprise-authorized AI capabilities within the work environment to accelerate analysis of complex infrastructure signals and documentation of mitigation options, validating outputs and handling operational data according to sensitivity and security requirements
+  - Designing and maintaining critical data delivery systems encompassing realtime data, historical data and AI/ML use-cases
+  - Collaboration with product owners and stakeholders to ensure data solutions align with business and regulatory requirements
+  - Capable of finding a balance between best of breed and cost effective solutions
+  - Ability to analyze and articulate problems and provide input into solutions
+  - Provide 3rd level support to operational roles
+  - Leads reuse-first adoption of AI-assisted practices across delivery and automation routines to reduce recurring issues, ensuring changes are validated, traceable and auditable, and aligned to resiliency and security expectations
+  use_cases:
+  - Deliver third party market data to multiple lines of business within the firm
+  - Realtime data, historical data and AI/ML use-cases
   skills:
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: advanced applied experience in Cloud technologies including Kubernetes, Terraform and AWS
-      alternative_group: null
-  - name: Kubernetes
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: advanced applied experience in Cloud technologies including Kubernetes, Terraform and AWS
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: advanced applied experience in Cloud technologies including Kubernetes, Terraform and AWS
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Data Lake technologies (e.g. Snowflake, Databricks, AWS Glue/Athena, Lake Formation)
-      alternative_group: null
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Data Lake technologies (e.g. Snowflake, Databricks, AWS Glue/Athena, Lake Formation)
-      alternative_group: null
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Programming languages (e.g. Java, Python, C++)
-      alternative_group: alt1
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Programming languages (e.g. Java, Python, C++)
-      alternative_group: alt1
-  - name: C++
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Programming languages (e.g. Java, Python, C++)
-      alternative_group: alt1
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Database technologies and SQL scripting
-      alternative_group: null
-  - name: Solace
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: Bloomberg BPIPE
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: TREP
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: Vela
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: RedLine
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: AMPS
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: Market Data / messaging products (e.g. TREP, Vela, RedLine, Bloomberg BPIPE, Solace, AMPS, etc.)
-      alternative_group: null
-  - name: Dynatrace
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Monitoring tools (ITRS Geneos, Dynatrace, Datadog)
-      alternative_group: null
-  - name: Datadog
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Monitoring tools (ITRS Geneos, Dynatrace, Datadog)
-      alternative_group: null
-  - name: ITRS Geneos
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Monitoring tools (ITRS Geneos, Dynatrace, Datadog)
-      alternative_group: null
-  - name: Network architecture
-    group: other
-    mentions:
-    - context: required
-      evidence: Network architecture and protocols
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Lead Software Engineer - Market Data - AWS / Snowflake
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Java
+    - Python
+    - C++
+    - SQL
+    data:
+    - Glue
+    - Lake Formation
+    databases:
+    - Snowflake
+    - Databricks
+    - Athena
+    cloud:
+    - AWS
+    ops:
+    - Kubernetes
+    - Terraform
+    - ITRS Geneos
+    - Dynatrace
+    - Datadog
+    analytics: []
+    ml_ai:
+    - AI-assisted practices
+    domains:
+    - Market Data vendors
+    other:
+    - Network Architecture
+    - TREP
+    - Vela
+    - RedLine
+    - Bloomberg BPIPE
+    - Solace
+    - AMPS
+  skills_required:
+    languages:
+    - SQL
+    data: []
+    databases: []
+    cloud:
+    - AWS
+    ops:
+    - Kubernetes
+    - Terraform
+    analytics: []
+    ml_ai:
+    - AI-assisted practices
+    domains:
+    - Market Data vendors
+    other:
+    - Network Architecture
+  seniority: lead
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10309269'
   url: https://builtin.com/job/senior-lead-infrastructure-engineer-market-data-aws-snowflake/10309269
   scraped_date: '2026-12-05'
-  raw_file: 10309269_JPMorganChase_Senior_Lead_Software_Engineer_Market_Data_AWS_Snowflake.yaml
-  role_class: adjacent
-  title_rule: A0-stack-specific
+  locations:
+  - London, England, GBR
   date_posted: '2026-08-17'
   valid_through: '2026-09-16T00:14:10+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A0-stack-specific
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 2f4c739202f046d220912cba92191832f03f80013224a7f2e04f2b76bb58e3cd
-  extracted_at: '2026-12-05T12:30:15Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:40:35Z'

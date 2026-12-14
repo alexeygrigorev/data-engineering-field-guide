@@ -1,132 +1,87 @@
 company:
   name: Penn Interactive
-  focus: Online gaming, sports betting and entertainment media platforms
+  stage: null
+  focus: Online gaming, sports betting and entertainment content platforms
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - As a Senior Data Engineer, you’ll work hand-in-hand with the Data Services team to build, validate and deliver transformed data to meet stakeholder
-  - '- Use your SQL expertise to develop dbt models.'
-  - '- Manage Airflow tasks and scheduling.'
-  - '- You have a proven track record in building and optimizing data transformation pipelines'
+  de_type:
+    type: data_engineering
+    reasoning: 'The role builds and delivers transformed data: developing dbt models, building data pipelines, and managing Airflow tasks to meet stakeholder requirements. This is direct ownership of production data transformations, not just support or governance.'
   family: data_delivery
-  support_activity: null
-  primary_output: Transformed and validated data pipelines and models for stakeholders
-  consumer: business stakeholders and data teams
   tags:
-  - tag: modeling_and_metrics
-    evidence: '- Use your SQL expertise to develop dbt models.'
-  - tag: warehousing_and_lakehouse
-    evidence: '- You bring hands-on expertise with our technology stack: BigQuery, dbt, Airflow, Python, and relational databases.'
-  - tag: quality_and_reliability
-    evidence: '- Oversee team analysis to ensure data and insights shared are accurate and informative.'
-  - tag: self_service_platform
-    evidence: '- Help with implementation & adoption of a data exploration tool across the organization'
-  duties:
-  - action: build
-    object: dbt transformation models
-    evidence: '- Use your SQL expertise to develop dbt models.'
-  - action: manage
-    object: Airflow tasks and scheduling
-    evidence: '- Manage Airflow tasks and scheduling.'
-  - action: build
-    object: data pipelines
-    evidence: '- Liaise with data engineers to build data pipelines and solve related issues.'
-  - action: identify
-    object: data-driven projects with stakeholders
-    evidence: '- Liaise with business stakeholders to identify data driven projects and opportunities.'
-  - action: support
-    object: team members on data issues
-    evidence: '- Assist team members in solving data issues related to both analysis and modeling.'
-  - action: deliver
-    object: transformed data
-    evidence: As a Senior Data Engineer, you’ll work hand-in-hand with the Data Services team to build, validate and deliver transformed data to meet stakeholder
-  - action: drive
-    object: adoption of a data exploration tool
-    evidence: '- Help with implementation & adoption of a data exploration tool across the organization'
-  - action: mentor
-    object: team members and hiring
-    evidence: '- Provide support on data engineer hiring, onboarding and continued professional development. Mentor others.'
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - quality_and_reliability
+  - self_service_platform
+  responsibilities:
+  - Liaise with business stakeholders to identify data driven projects and opportunities
+  - Liaise with data engineers to build data pipelines and solve related issues
+  - Use SQL expertise to develop dbt models
+  - Manage Airflow tasks and scheduling
+  - Assist team members in solving data issues related to both analysis and modeling
+  - Complete analyses and present clear recommendations to business stakeholders
+  - Oversee team analysis to ensure data and insights shared are accurate and informative
+  - Help with implementation and adoption of a data exploration tool across the organization
+  - Provide support on data engineer hiring, onboarding and continued professional development and mentor others
+  use_cases:
+  - Stakeholder data needs for online gaming, sports betting and casino products
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: requirements. The ideal candidate has strong SQL skills, a passion for data, a technical background and an interest in professional sports, betting & casino
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- You bring hands-on expertise with our technology stack: BigQuery, dbt, Airflow, Python, and relational databases.'
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: '- Use your SQL expertise to develop dbt models.'
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: responsibility
-      evidence: '- Manage Airflow tasks and scheduling.'
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- You bring hands-on expertise with our technology stack: BigQuery, dbt, Airflow, Python, and relational databases.'
-      alternative_group: null
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Experience with a data exploration tool such as Looker or Mode.'
-      alternative_group: alt1
-  - name: Mode
-    group: analytics_and_bi
-    mentions:
-    - context: preferred
-      evidence: '- Experience with a data exploration tool such as Looker or Mode.'
-      alternative_group: alt2
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer
-  experience:
-  - min_years: 4
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- You possess a minimum of 4+ years of experience in analytics engineering/data engineering,'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: '- University degree in Computer Science, Statistics, Business, or related field.'
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - Airflow
+    databases:
+    - BigQuery
+    - Relational Databases
+    cloud: []
+    ops: []
+    analytics:
+    - Looker
+    - Mode
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    - Python
+    data:
+    - dbt
+    - Airflow
+    databases:
+    - BigQuery
+    - Relational Databases
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 4
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11767335'
   url: https://builtin.com/job/senior-data-engineer/11767335
   scraped_date: '2026-12-05'
-  raw_file: 11767335_Penn_Interactive_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - USA
   date_posted: '2026-10-20'
   valid_through: '2026-11-19T14:21:58+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 8838a6a989330b0bd84c43c99aa8c5e76e3a1c783313144f5576065c0d96ac6b
-  extracted_at: '2026-12-05T12:59:48Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:58:07Z'

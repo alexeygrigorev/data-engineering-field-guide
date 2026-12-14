@@ -1,138 +1,88 @@
 company:
   name: JPMorganChase
-  focus: Global financial services firm providing banking and strategic advice
+  stage: null
+  focus: global leader in financial services
 position:
   title: Principal Software Engineer - AI/ML Data Platforms - Executive Director
-  role_type: data_engineering
-  role_evidence:
-  - '- Creates durable, reusable software frameworks that are leveraged across teams and functions'
-  - '- Creates novel code solutions and drives the development of new production code capabilities across teams and functions'
-  - As a Principal Software Engineer at JPMorganChase within the Chief Data & Analytics Office (CDAO) AI/ML Data Platforms Team, you provide deep engineering
+  de_type:
+    type: data_engineering
+    reasoning: The role creates novel production code, builds durable reusable software frameworks leveraged across teams, and leads strategic development of technology products within the AI/ML Data Platforms team. This is primary accountability for building a reusable engineering capability rather than only operating or supporting one.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Reusable software frameworks and AI-enabled engineering workflow capabilities
-  consumer: Internal engineering teams across functions
   tags:
-  - tag: ai_assisted_coding
-    evidence: '- Architects and governs agentic AI-enabled engineering workflows (using enterprise-authorized tools within the work environment) to improve delivery speed,'
-  - tag: self_service_platform
-    evidence: '- Creates durable, reusable software frameworks that are leveraged across teams and functions'
-  - tag: quality_and_reliability
-    evidence: '- Build and operate 24x7, tier‑1 online services'
-  duties:
-  - action: lead
-    object: product portfolio strategy
-    evidence: '- Advises and leads on the strategy and development of multiple products, applications, and technologies across a portfolio'
-  - action: build
-    object: production code capabilities
-    evidence: '- Creates novel code solutions and drives the development of new production code capabilities across teams and functions'
-  - action: architect
-    object: AI-enabled engineering workflows
-    evidence: '- Architects and governs agentic AI-enabled engineering workflows (using enterprise-authorized tools within the work environment) to improve delivery speed,'
-  - action: create
-    object: reusable software frameworks
-    evidence: '- Creates durable, reusable software frameworks that are leveraged across teams and functions'
-  - action: operate
-    object: tier-1 online services
-    evidence: '- Build and operate 24x7, tier‑1 online services'
-  - action: advise
-    object: senior leadership on technology
-    evidence: '- Translates highly complex technical issues, trends, and approaches to leadership to drive the firm’s innovation and enable leaders to make strategic,'
-  - action: define
-    object: guardrails for AI workflow validation and security
-    evidence: and root-cause acceleration), while defining guardrails for validation, security, resiliency, and reuse across teams.
+  - ai_assisted_coding
+  - self_service_platform
+  - quality_and_reliability
+  responsibilities:
+  - Advises and leads on the strategy and development of multiple products, applications, and technologies across a portfolio
+  - Creates novel code solutions and drives the development of new production code capabilities across teams and functions
+  - Architects and governs agentic AI-enabled engineering workflows to improve delivery speed, code quality, and operational outcomes at scale, while defining guardrails for validation, security, resiliency, and reuse across teams
+  - Applies knowledge of tools within the Software Development Life Cycle toolchain, including enterprise-authorized AI-assisted development and automation capabilities, to improve the value realized by automation at scale
+  - Translates highly complex technical issues, trends, and approaches to leadership to drive the firm's innovation and enable leaders to make strategic, well-informed decisions about technology advancements
+  - Drives adoption and implementation of technical methods in specialized fields in line with the latest product development methodologies
+  - Creates durable, reusable software frameworks that are leveraged across teams and functions
+  - Influences across business, product, and technology teams and successfully manages senior stakeholder relationships
+  - Serves as the function's go-to subject matter expert
+  - Build and operate 24x7, tier-1 online services
+  - Champions the firm's culture of diversity, opportunity, inclusion, and respect
+  use_cases:
+  - Technology products in the Chief Data & Analytics Office AI/ML Data Platforms Team
   skills:
-  - name: Rust
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in one or more of the following languages: Rust, Java, Go, C++'
-      alternative_group: alt1
-  - name: Java
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in one or more of the following languages: Rust, Java, Go, C++'
-      alternative_group: alt1
-  - name: Go
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in one or more of the following languages: Rust, Java, Go, C++'
-      alternative_group: alt1
-  - name: C++
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficiency in one or more of the following languages: Rust, Java, Go, C++'
-      alternative_group: alt1
-  - name: Apache DataFusion
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with open‑source projects in the OLAP/data stack: Apache DataFusion, DuckDB, Apache Arrow Flight SQL.'
-      alternative_group: alt2
-  - name: DuckDB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with open‑source projects in the OLAP/data stack: Apache DataFusion, DuckDB, Apache Arrow Flight SQL.'
-      alternative_group: alt2
-  - name: Apache Arrow Flight SQL
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with open‑source projects in the OLAP/data stack: Apache DataFusion, DuckDB, Apache Arrow Flight SQL.'
-      alternative_group: alt2
-  - name: AI-assisted development
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: '- Demonstrated experience designing and leading adoption of agentic AI-enabled development practices (using enterprise-authorized tools within the work'
-      alternative_group: null
-  - name: cloud native
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Extensive practical cloud native experience'
-      alternative_group: null
-  - name: system design
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Practical experience delivering system design, application development, testing, and operational stability'
-      alternative_group: null
-  seniority:
-    level: principal
-    evidence: Principal Software Engineer - AI/ML Data Platforms - Executive Director
-  experience: []
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: unknown
+    languages:
+    - Rust
+    - Java
+    - Go
+    - C++
+    data:
+    - Apache DataFusion
+    - Apache Arrow Flight SQL
+    databases:
+    - DuckDB
+    cloud:
+    - Cloud Native
+    ops: []
+    analytics: []
+    ml_ai:
+    - agentic AI-enabled development practices
+    domains:
+    - OLAP
+    other:
+    - System Design
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud:
+    - Cloud Native
+    ops: []
+    analytics: []
+    ml_ai:
+    - agentic AI-enabled development practices
+    domains: []
+    other:
+    - System Design
+  seniority: principal
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '11747676'
   url: https://builtin.com/job/principal-software-engineer-ai-ml-data-platforms-executive-director/11747676
   scraped_date: '2026-12-05'
-  raw_file: 11747676_JPMorganChase_Principal_Software_Engineer_AI_ML_Data_Platforms_Executive_Director.yaml
-  role_class: adjacent
-  title_rule: A6-data-platform-role
+  locations:
+  - London, England, GBR
   date_posted: '2026-12-02'
   valid_through: '2027-01-01T06:52:43+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - London, England, GBR
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A6-data-platform-role
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 89f3ee3a56a90a61a40061a015927102c242edf2fca2db812a930f2bec2bcf39
-  extracted_at: '2026-12-05T12:59:33Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:57:33Z'

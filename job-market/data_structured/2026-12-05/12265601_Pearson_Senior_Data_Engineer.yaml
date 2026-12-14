@@ -1,244 +1,141 @@
 company:
   name: Pearson
-  focus: null
+  stage: null
+  focus: Cloud & Service Management self-service analytics, scalable data architecture, and automations
 position:
   title: Senior Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - We are seeking an Analytics Engineer to design, build, and operate our analytics and automations as well as build of AI-powered automations and copilots using
-  - BigQuery, and building business automations and applications using Python, Power Automate and Power Apps.
-  - This is a hands-on role with ownership of both solution delivery and platform best practices.
+  de_type:
+    type: data_engineering
+    reasoning: The role designs, builds and operates analytics models, a Microsoft Fabric platform, transformations, and AI/ML pipelines, with hands-on ownership of solution delivery and platform best practices, so the primary work is data engineering.
   family: data_delivery
-  support_activity: null
-  primary_output: Power BI reporting, semantic models, and governed analytics platform with AI automations
-  consumer: business stakeholders, analysts, and citizen developers
   tags:
-  - tag: modeling_and_metrics
-    evidence: '- Build and optimize semantic models using strong dimensional modeling (star schema)'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Lakehouse and/or Warehouse'
-  - tag: governance_and_security
-    evidence: '- Establish governance standards to prevent platform sprawl'
-  - tag: ai_ml_data
-    evidence: '- Build RAG (retrieval-augmented generation) patterns over Fabric/OneLake (document ingestion, chunking, embeddings, retrieval evaluation) to power analytics'
-  - tag: quality_and_reliability
-    evidence: '- Monitor performance, cost, and reliability of Fabric workloads'
-  duties:
-  - action: build
-    object: reports and dashboards
-    evidence: '- Design, develop, and maintain reports and dashboards'
-  - action: build
-    object: semantic models
-    evidence: '- Build and optimize semantic models using strong dimensional modeling (star schema)'
-  - action: maintain
-    object: Microsoft Fabric lakehouse and warehouse
-    evidence: '- Establish and maintain Microsoft Fabric architecture, including:'
-  - action: monitor
-    object: Fabric workload performance and cost
-    evidence: '- Monitor performance, cost, and reliability of Fabric workloads'
-  - action: build
-    object: business automation flows
-    evidence: '- Build and maintain automation flows for business processes, approvals, and integrations'
-  - action: establish
-    object: platform governance standards
-    evidence: '- Establish governance standards to prevent platform sprawl'
-  - action: build
-    object: RAG analytics copilots
-    evidence: '- Build RAG (retrieval-augmented generation) patterns over Fabric/OneLake (document ingestion, chunking, embeddings, retrieval evaluation) to power analytics'
-  - action: operate
-    object: ML pipelines
-    evidence: '- Develop and operate ML pipelines (feature engineering, training, evaluation, batch/real-time inference) using Python and approved ML frameworks.'
+  - modeling_and_metrics
+  - warehousing_and_lakehouse
+  - self_service_platform
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Design, develop, and maintain reports and dashboards
+  - Build and optimize semantic models using strong dimensional modeling (star schema)
+  - Write and tune DAX measures with a focus on performance and usability
+  - Implement Power BI and Looker deployment pipelines and promote content across environments
+  - Establish and maintain Microsoft Fabric architecture, including Lakehouse and/or Warehouse, Dataflows Gen2, and OneLake data organization
+  - Manage Fabric capacities, workspaces, and permissions
+  - Monitor performance, cost, and reliability of Fabric workloads
+  - Develop and maintain Python-based data transformations and notebooks within Fabric
+  - Use Python for data preparation, enrichment, validation, and advanced analytics
+  - Define and enforce data modeling and medallion architecture standards
+  - Build and maintain automation flows for business processes, approvals, and integrations
+  - Work with Dataverse, connectors, and security roles
+  - Implement error handling, logging, and operational support patterns
+  - Define Dev/Test/Prod environment strategy for reporting and automation platform
+  - Implement Application Lifecycle Management best practices (solutions, pipelines, source control where applicable)
+  - Establish governance standards to prevent platform sprawl
+  - Partner with security and IT teams on access control and compliance
+  - Provide guidance and enablement to analysts and citizen developers
+  - Translate business requirements into scalable technical solutions
+  - Contribute to platform roadmap and continuous improvement efforts
+  - Design and deliver agentic AI solutions that automate multi-step business workflows (tool use, planning, and human-in-the-loop approvals) using enterprise data and governed actions
+  - Develop and operate ML pipelines (feature engineering, training, evaluation, batch/real-time inference) using Python and approved ML frameworks
+  - 'Establish LLMOps/ModelOps practices: prompt/version control, offline evaluation, regression testing, monitoring (quality, drift, cost, latency), and safe rollback'
+  - 'Implement AI security and governance: data access controls, prompt/data leakage prevention, PII handling, model risk reviews, and audit logging for agent actions'
+  - Partner with stakeholders to identify high-value use cases and deliver measurable outcomes (time saved, defect reduction, SLA improvements)
+  use_cases:
+  - Analytics copilots and self-service Q&A over enterprise data
+  - Automating multi-step business workflows with agentic AI
+  - Business process, approval, and integration automations
   skills:
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- 3+ years of hands-on Power BI development experience'
-      alternative_group: null
-  - name: DAX
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficient in DAX, SQL, and data modeling'
-      alternative_group: null
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Proficient in DAX, SQL, and data modeling'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Hands-on Python experience delivering ML or GenAI solutions in production (notebooks-to-service, APIs, scheduled jobs, or integrated automations).'
-      alternative_group: null
-  - name: Microsoft Fabric
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Strong experience with Microsoft Fabric (Lakehouse, Warehouse, Dataflows)'
-      alternative_group: null
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with GCP BigQuery and Looker'
-      alternative_group: null
-  - name: Looker
-    group: analytics_and_bi
-    mentions:
-    - context: responsibility
-      evidence: '- Implement Power BI and Looker deployment pipelines and promote content across environments'
-      alternative_group: null
-    - context: preferred
-      evidence: '- Familiarity with GCP BigQuery and Looker'
-      alternative_group: null
-  - name: Power Automate
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Power Automate (cloud flows, approvals, integrations)'
-      alternative_group: null
-  - name: Power Apps
-    group: other
-    mentions:
-    - context: required
-      evidence: '- Power Apps (Canvas apps)'
-      alternative_group: null
-  - name: Dataverse
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Dataverse'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Proficient in DAX, SQL, and data modeling'
-      alternative_group: null
-  - name: Dimensional Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: '- Build and optimize semantic models using strong dimensional modeling (star schema)'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with Azure services (Azure SQL, Data Factory, Synapse)'
-      alternative_group: null
-  - name: Azure SQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with Azure services (Azure SQL, Data Factory, Synapse)'
-      alternative_group: null
-  - name: Data Factory
-    group: ingestion_and_integration
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with Azure services (Azure SQL, Data Factory, Synapse)'
-      alternative_group: null
-  - name: Synapse
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: '- Familiarity with Azure services (Azure SQL, Data Factory, Synapse)'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Experience with CI/CD concepts for Power BI and Looker'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: '- Experience implementing monitoring and testing for data/ML/GenAI systems (data quality checks, model/prompt evaluation, logging/telemetry).'
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: '- Strong understanding of data governance and analytics best practices'
-      alternative_group: null
-  - name: Azure OpenAI
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with Azure OpenAI / Azure AI Foundry (or equivalent) and enterprise deployment patterns.'
-      alternative_group: null
-  - name: Semantic Kernel
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with orchestration frameworks (e.g., Semantic Kernel, LangChain, Autogen) and tool/function calling.'
-      alternative_group: alt1
-  - name: LangChain
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with orchestration frameworks (e.g., Semantic Kernel, LangChain, Autogen) and tool/function calling.'
-      alternative_group: alt1
-  - name: Autogen
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: '- Experience with orchestration frameworks (e.g., Semantic Kernel, LangChain, Autogen) and tool/function calling.'
-      alternative_group: alt1
-  - name: OneLake
-    group: storage_and_table_formats
-    mentions:
-    - context: responsibility
-      evidence: '- OneLake data organization'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Engineer
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- 5+ years of experience in analytics, BI, or data engineering roles'
-  - min_years: 3
-    max_years: null
-    scope: specific_skill
-    subject: Power BI
-    requirement: required
-    evidence: '- 3+ years of hands-on Power BI development experience'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    - SQL
+    data:
+    - Dimensional Modeling
+    - Dataflows Gen2
+    - Data Quality
+    - Data Governance
+    - Data Factory
+    databases:
+    - Microsoft Fabric
+    - OneLake
+    - Dataverse
+    - BigQuery
+    - Azure SQL
+    - Synapse
+    cloud:
+    - GCP
+    - Azure
+    ops:
+    - CI/CD
+    analytics:
+    - Power BI
+    - DAX
+    - Looker
+    ml_ai:
+    - RAG
+    - Machine Learning
+    - Azure OpenAI
+    - Azure AI Foundry
+    - Semantic Kernel
+    - LangChain
+    - Autogen
+    - Embeddings
+    - Vector Search
+    domains: []
+    other:
+    - Power Automate
+    - Power Apps
+  skills_required:
+    languages:
+    - Python
+    - SQL
+    data:
+    - Dimensional Modeling
+    - Dataflows Gen2
+    - Data Quality
+    - Data Governance
+    databases:
+    - Microsoft Fabric
+    - OneLake
+    - Dataverse
+    cloud: []
+    ops: []
+    analytics:
+    - Power BI
+    - DAX
+    ml_ai:
+    - RAG
+    - Machine Learning
+    - Embeddings
+    - Vector Search
+    domains: []
+    other:
+    - Power Automate
+    - Power Apps
+  seniority: staff
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12265601'
   url: https://builtin.com/job/staff-data-engineer-data-coe/12265601
   scraped_date: '2026-12-05'
-  raw_file: 12265601_Pearson_Senior_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - GBR
   date_posted: '2026-11-16'
   valid_through: '2026-12-16T17:16:02+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - GBR
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 321aced47310eb33dacf78465c0bf1083274bbd808f2a81f8a05df90be6e02ac
-  extracted_at: '2026-12-05T13:11:23Z'
-  attempts: 1
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:30:51Z'

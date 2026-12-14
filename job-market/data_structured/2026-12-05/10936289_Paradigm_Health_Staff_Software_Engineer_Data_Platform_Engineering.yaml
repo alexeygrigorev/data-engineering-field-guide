@@ -1,157 +1,107 @@
 company:
   name: Paradigm Health
-  focus: Platform enabling equitable access to clinical trials for patients
+  stage: null
+  focus: Rebuilding the clinical research ecosystem to enable equitable access to clinical trials
 position:
   title: Staff Software Engineer, Data Platform Engineering
-  role_type: data_engineering
-  role_evidence:
-  - Shape the engineering vision while owning the data models and toolchain for our data platform.
-  - Build and maintain robust batch and streaming pipelines, leveraging cloud technologies and distributed systems.
-  - You will set the technical strategy and incremental plan to redesign the current legacy and messy data pipelines into a coherent modular and reusable data platform.
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the data models and toolchain for the data platform, builds and maintains batch and streaming pipelines, and redesigns legacy pipelines into a reusable data platform, making the person accountable for building production data capability.
   family: shared_data_platform
-  support_activity: null
-  primary_output: A modular, reusable data platform with batch and streaming pipelines
-  consumer: application, analytics and AI teams
   tags:
-  - tag: ingestion_and_integration
-    evidence: ingesting data from multiple sources, including Electronic Health Records, lab providers, Health Information Exchanges
-  - tag: streaming
-    evidence: Build and maintain robust batch and streaming pipelines, leveraging cloud technologies and distributed systems.
-  - tag: modeling_and_metrics
-    evidence: Deep expertise in SQL, data analysis, and data modeling
-  - tag: quality_and_reliability
-    evidence: Enhance the maturity of our monitoring systems to improve visibility and failure detection within our infrastructure.
-  - tag: governance_and_security
-    evidence: Ensure privacy and security in the governance of our data in collaboration with cross-functional teams.
-  - tag: self_service_platform
-    evidence: Develop tools and processes to deploy configurational data and self-service tools.
-  - tag: ai_ml_data
-    evidence: scale its architecture to support downstream application, analytics and AI use cases
-  - tag: ai_assisted_coding
-    evidence: knows when to apply AI assisted development tools
-  duties:
-  - action: build
-    object: batch and streaming pipelines
-    evidence: Build and maintain robust batch and streaming pipelines, leveraging cloud technologies and distributed systems.
-  - action: own
-    object: data models and toolchain
-    evidence: Shape the engineering vision while owning the data models and toolchain for our data platform.
-  - action: develop
-    object: deployment and self-service tools
-    evidence: Develop tools and processes to deploy configurational data and self-service tools.
-  - action: enhance
-    object: monitoring and failure detection
-    evidence: Enhance the maturity of our monitoring systems to improve visibility and failure detection within our infrastructure.
-  - action: ensure
-    object: data privacy and security governance
-    evidence: Ensure privacy and security in the governance of our data in collaboration with cross-functional teams.
-  - action: redesign
-    object: legacy data pipelines into a reusable platform
-    evidence: set the technical strategy and incremental plan to redesign the current legacy and messy data pipelines into a coherent modular and reusable data platform
-  - action: drive
-    object: cross-team engineering initiatives
-    evidence: Drive large cross team initiatives within engineering from start to production
-  - action: mentor
-    object: engineers cross-functionally
-    evidence: manage technical debt and mentor engineers cross functionally
+  - ingestion_and_integration
+  - modeling_and_metrics
+  - streaming
+  - quality_and_reliability
+  - governance_and_security
+  - self_service_platform
+  - ai_ml_data
+  - ai_assisted_coding
+  responsibilities:
+  - Drive large cross team initiatives within engineering from start to production
+  - Own cross team effects of work, break down work and drive with the appropriate stakeholders
+  - Communicate effectively across the organization
+  - Drive architectural alignment at the company level
+  - Define and champion the team's best practices to the organization
+  - Influence product roadmap and shape what we should be building to be impactful for customers
+  - Work following the lean execution model through iterations and feedback loops to deliver business value
+  - Shape the engineering vision while owning the data models and toolchain for the data platform
+  - Build and maintain robust batch and streaming pipelines, leveraging cloud technologies and distributed systems
+  - Develop tools and processes to deploy configurational data and self-service tools
+  - Enhance the maturity of monitoring systems to improve visibility and failure detection within infrastructure
+  - Become a subject matter expert on diverse datasets and associated tooling
+  - Ensure privacy and security in the governance of data in collaboration with cross-functional teams
+  - Advocate for a scalable, maintainable data platform that supports evolving business needs
+  - Understand business priorities and deadlines and execute on the most impactful initiatives while communicating goals and expectations to engineering teams
+  - Set the technical strategy and incremental plan to redesign legacy data pipelines into a coherent modular and reusable data platform
+  - Maintain a high technical bar, make business and technology tradeoffs, manage technical debt and mentor engineers cross functionally
+  use_cases:
+  - Clinical care information platform ingesting data from Electronic Health Records, lab providers, and Health Information Exchanges
+  - Support downstream application, analytics and AI use cases
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Deep expertise in SQL, data analysis, and data modeling
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Proficiency in coding (Python or other languages)
-      alternative_group: alt1
-  - name: Spark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with data processing technologies like Spark or Flink - batch and microbatch analytics
-      alternative_group: alt1
-  - name: Flink
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: Experience with data processing technologies like Spark or Flink - batch and microbatch analytics
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: major cloud providers e.g. AWS and infrastructure as code solutions
-      alternative_group: null
-  - name: Terraform
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: infrastructure as code solutions e.g. Terraform
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: Deep expertise in SQL, data analysis, and data modeling
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: Ensure privacy and security in the governance of our data in collaboration with cross-functional teams.
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: partnering closely with product, AI and infra teams to improve the breadth, quality, and completeness of our data
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Enhance the maturity of our monitoring systems to improve visibility and failure detection within our infrastructure.
-      alternative_group: null
-  seniority:
-    level: staff
-    evidence: Staff Software Engineer, Data Platform Engineering
-  experience:
-  - min_years: 10
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: 10+ Years of experience
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - SQL
+    - Python
+    data:
+    - Data Modeling
+    - Spark
+    - Flink
+    - Data Mesh
+    databases: []
+    cloud:
+    - AWS
+    - Cloud Computing
+    ops:
+    - Terraform
+    - Infrastructure as Code
+    analytics:
+    - Data Analysis
+    ml_ai:
+    - Ai_assisted_development_tools
+    domains: []
+    other:
+    - Distributed Systems
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Mesh
+    databases: []
+    cloud:
+    - Cloud Computing
+    ops: []
+    analytics:
+    - Data Analysis
+    ml_ai:
+    - Ai_assisted_development_tools
+    domains: []
+    other:
+    - Distributed Systems
+  seniority: staff
+  years_experience:
+    min: 10
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '10936289'
   url: https://builtin.com/job/staff-software-engineer-data-platform-engineering/10936289
   scraped_date: '2026-12-05'
-  raw_file: 10936289_Paradigm_Health_Staff_Software_Engineer_Data_Platform_Engineering.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - Columbus, Ohio, USA
+  - New York, New York, USA
   date_posted: '2026-08-31'
   valid_through: '2026-09-30T18:08:05+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - Columbus, Ohio, USA
-  - New York, New York, USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 66cbbba0bbff5bf6338b119c9a5adca57e7001c229e9c20b5507ea03f9ea5306
-  extracted_at: '2026-12-05T12:41:29Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:45:40Z'

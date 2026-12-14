@@ -1,147 +1,101 @@
 company:
   name: HighLevel
+  stage: null
   focus: AI-powered business operating system for agencies, entrepreneurs and SMBs
 position:
   title: Sr. Engineering Manager - Data Platform
-  role_type: data_engineering
-  role_evidence:
-  - You will lead a team of highly capable engineers responsible for building reliable, scalable, secure, and developer-friendly data infrastructure
-  - This leader will own the strategy, execution, and evolution of the foundational data systems that power insights and our ecosystem
+  de_type:
+    type: data_engineering
+    reasoning: The role owns the strategy, execution, and evolution of foundational data systems and leads engineers building ingestion, processing, storage, orchestration and platform infrastructure. As a manager accountable for a team that builds the data platform, it counts as data engineering ownership.
   family: shared_data_platform
-  support_activity: null
-  primary_output: Shared data platform and infrastructure enabling company-wide data-intensive products
-  consumer: internal engineering and data teams building data products
   tags:
-  - tag: self_service_platform
-    evidence: Define robust platform abstractions, APIs, and SLAs to streamline developer workflows and increase adoption
-  - tag: quality_and_reliability
-    evidence: Ensure infrastructure resilience through comprehensive monitoring, incident management, disaster recovery, and cost optimization
-  - tag: governance_and_security
-    evidence: Establish and enforce organization-wide standards for pipeline reliability, data security, and quality
-  - tag: ai_ml_data
-    evidence: Engage with Data, Product, and Finance partners to enable machine learning, experimentation, and business reporting
-  duties:
-  - action: lead
-    object: data platform engineering team
-    evidence: Lead, recruit, and mentor an exceptional engineering team
-  - action: own
-    object: data infrastructure strategy
-    evidence: Direct data infrastructure strategy to drive business and product success
-  - action: guide
-    object: architecture and platform roadmaps
-    evidence: Guide system architecture, data flow design, quality standards, and platform roadmaps
-  - action: define
-    object: platform abstractions and APIs
-    evidence: Define robust platform abstractions, APIs, and SLAs to streamline developer workflows and increase adoption
-  - action: ensure
-    object: infrastructure resilience and observability
-    evidence: Ensure infrastructure resilience through comprehensive monitoring, incident management, disaster recovery, and cost optimization
-  - action: enforce
-    object: pipeline reliability and data security standards
-    evidence: Establish and enforce organization-wide standards for pipeline reliability, data security, and quality
-  - action: enable
-    object: ML, experimentation and reporting needs
-    evidence: Engage with Data, Product, and Finance partners to enable machine learning, experimentation, and business reporting
-  - action: manage
-    object: headcount and vendor budgets
-    evidence: Oversee resource allocation, including headcount and vendor budget planning
+  - warehousing_and_lakehouse
+  - self_service_platform
+  - ingestion_and_integration
+  - governance_and_security
+  - quality_and_reliability
+  - ai_ml_data
+  responsibilities:
+  - Lead, recruit, and mentor an exceptional engineering team.
+  - Direct data infrastructure strategy to drive business and product success.
+  - Oversee resource allocation, including headcount and vendor budget planning.
+  - Establish operational rhythms, goals, and execution frameworks aligned with core business outcomes.
+  - Cultivate an inclusive environment focused on ownership, technical rigor, and continuous professional development.
+  - Champion team morale, engagement, learning opportunities, and delivery velocity.
+  - Guide system architecture, data flow design, quality standards, and platform roadmaps.
+  - Partner with Product and Data leadership to plan, sequence, and execute multi-quarter initiatives.
+  - Define robust platform abstractions, APIs, and SLAs to streamline developer workflows and increase adoption.
+  - Ensure infrastructure resilience through comprehensive monitoring, incident management, disaster recovery, and cost optimization.
+  - Work cross-functionally with Security, Audit, and Analytics Engineering to deploy key capabilities and compliance controls.
+  - Engage with Data, Product, and Finance partners to enable machine learning, experimentation, and business reporting.
+  - Establish and enforce organization-wide standards for pipeline reliability, data security, and quality.
+  - Advocate for automation, engineering best practices, and thoughtful trade-offs between execution speed and long-term scalability.
+  - Cultivate senior technical leaders and build leadership succession through delegated autonomy.
+  - Improve trust in data through stronger governance and controls.
+  - Increase data consumption and data-powered products across the organization.
+  - Establish scalable development standards and improve engineering velocity.
+  - Grow and mentor a high-performing data platform engineering team.
+  - Deliver a roadmap that supports both current business needs and future scale.
+  use_cases:
+  - Data infrastructure enabling teams across the company to build and operate data-intensive products and applications
+  - Enabling machine learning, experimentation, and business reporting
   skills:
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep expertise with Snowflake/Google BigQuery/Databricks or equivalent modern data warehousing systems
-      alternative_group: alt1
-  - name: BigQuery
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep expertise with Snowflake/Google BigQuery/Databricks or equivalent modern data warehousing systems
-      alternative_group: alt1
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: Deep expertise with Snowflake/Google BigQuery/Databricks or equivalent modern data warehousing systems
-      alternative_group: alt1
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: ecosystem of tools including Airflow, DBT etc
-      alternative_group: null
-  - name: dbt
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: ecosystem of tools including Airflow, DBT etc
-      alternative_group: null
-  - name: Git
-    group: other
-    mentions:
-    - context: required
-      evidence: Familiarity with Git and CI/CD workflows
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Familiarity with Git and CI/CD workflows
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: required
-      evidence: Experience defining data security, platform SLAs and governance frameworks
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Guide system architecture, data flow design, quality standards, and platform roadmaps
-      alternative_group: null
-  seniority:
-    level: manager
-    evidence: We are looking for a Senior Engineering Manager to lead our Data Platform & Infrastructure team
-  experience:
-  - min_years: 10
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: 10+ years of experience in software engineering, SRE or infrastructure, data platform engineering, or related fields
-  - min_years: 4
-    max_years: null
-    scope: leadership
-    subject: null
-    requirement: required
-    evidence: 4+ years managing high-performing technical teams, growing and developing people
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: manages_people
-  customer_facing: unknown
+    languages: []
+    data:
+    - Airflow
+    - dbt
+    - Data Governance
+    - Data Quality
+    databases:
+    - Snowflake
+    - BigQuery
+    - Databricks
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data:
+    - Data Governance
+    - Data Quality
+    databases: []
+    cloud: []
+    ops:
+    - Git
+    - CI/CD
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: manager
+  years_experience:
+    min: 10
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '11300999'
   url: https://builtin.com/job/sr-engineering-manager-data-platform/11300999
   scraped_date: '2026-12-05'
-  raw_file: 11300999_HighLevel_Sr_Engineering_Manager_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
+  locations:
+  - USA
   date_posted: '2026-09-24'
   valid_through: '2026-10-24T04:59:00+00:00'
   coverage:
     as_of: '2026-12-05'
     status: expired_before_as_of
-  locations:
-  - USA
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 418690edfe51b6dc3349eb2426dc589088dca083dc1076388588e62ee0bbf80a
-  extracted_at: '2026-12-05T12:49:59Z'
-  attempts: 1
+  extracted_at: '2026-12-14T10:49:57Z'

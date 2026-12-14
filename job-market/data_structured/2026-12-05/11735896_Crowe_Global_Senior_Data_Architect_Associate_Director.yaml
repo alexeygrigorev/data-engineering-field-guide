@@ -1,147 +1,108 @@
 company:
   name: Crowe Global
-  focus: Accounting, tax, audit and advisory professional services firm
+  stage: null
+  focus: Audit, tax, advisory, and consulting services
 position:
   title: Senior Data Architect - Associate Director
-  role_type: data_engineering
-  role_evidence:
-  - This role is responsible for the delivery of business Intelligence & data warehouse solutions to the firm, including the information architecture and management
-  - '- Ownership of and accountability for successful results of the Data Warehouse & Business Intelligence teams within Data Transformation.'
-  - '- Provide oversight for the BI Data Warehouse. Design an enterprise-wide integrated Data Warehouse for'
+  de_type:
+    type: data_engineering
+    reasoning: The role is accountable for delivering business intelligence and data warehouse solutions to the firm, including designing enterprise-wide integrated data warehouse models and governing BIDW datamarts, plus managing the BI and Data Warehouse teams responsible for that delivery.
   family: data_delivery
-  support_activity: null
-  primary_output: Enterprise data warehouse and BI solutions with information architecture
-  consumer: firm business stakeholders and Data Transformation leadership
   tags:
-  - tag: warehousing_and_lakehouse
-    evidence: '- Provide oversight for the BI Data Warehouse. Design an enterprise-wide integrated Data Warehouse for'
-  - tag: modeling_and_metrics
-    evidence: '- Construct, refine and maintain information models, as needed, to meet business requirements and drive data designs for operational and analytical solutions.'
-  - tag: governance_and_security
-    evidence: enhance governance processes for the BI Data Warehouse (naming conventions, conformed dimensions and facts, meta-models, security configuration) to ensure a
-  - tag: ai_ml_data
-    evidence: consulting groups as well as our enabling services functions. That’s why we continually invest in innovation, such as AI-enabled insights and technology-powered
-  duties:
-  - action: lead
-    object: Data Warehouse and BI teams
-    evidence: '- Ownership of and accountability for successful results of the Data Warehouse & Business Intelligence teams within Data Transformation.'
-  - action: establish
-    object: enterprise information architecture vision
-    evidence: 'Information Architecture Vision: Establish the Enterprise Information Architecture vision within the context of business strategy and in alignment with overall'
-  - action: design
-    object: enterprise-wide integrated data warehouse
-    evidence: '- Provide oversight for the BI Data Warehouse. Design an enterprise-wide integrated Data Warehouse for'
-  - action: model
-    object: BIDW datamarts with logical and physical models
-    evidence: '- Business Intelligence by modeling new and enhancing existing BIDW datamarts. Establish logical and physical models, maintain metadata, and guide integration'
-  - action: guide
-    object: integration engineers on ETL processes
-    evidence: '- Business Intelligence by modeling new and enhancing existing BIDW datamarts. Establish logical and physical models, maintain metadata, and guide integration'
-  - action: establish
-    object: data warehouse governance processes
-    evidence: engineers for the physical datamart schema and logical integration (ETL) processes. Assist, as required, with testing and issue resolution. Establish and
-  - action: mentor
-    object: developers, data engineers and managers
-    evidence: '- Mentor and coach developers, data engineers, managers, and other roles within team, intentionally managing career growth via mentorship and proactive planning'
-  - action: maintain
-    object: BI and data warehousing best practices
-    evidence: '- Establish, document, and maintain best practices for Business Intelligence and Data Warehousing.'
-  - action: assess
-    object: legacy systems for retirement or consolidation
-    evidence: '- Assess and recommend opportunities to retire/consolidate redundant legacy system assets'
-  - action: deliver
-    object: data integration project artifacts
-    evidence: '- On large implementation projects, deliver project artifacts including: Data Integration Inventory, 360 Data Integration Diagram, Core structures diagram, Data'
+  - warehousing_and_lakehouse
+  - modeling_and_metrics
+  - governance_and_security
+  - quality_and_reliability
+  responsibilities:
+  - Establish and deliver the enterprise information architecture vision for enterprise-level solutions
+  - Own accountability for successful results of the Data Warehouse & Business Intelligence teams within Data Transformation
+  - Provide thought leadership in enterprise data architecture, staying abreast of new technologies, patterns and methods applicable to Crowe data
+  - Develop team strategy, create and socialize roadmaps, establish and ensure adherence to timelines, and assign resources for the BIDW team
+  - Seek opportunities to bring value to the Crowe business and/or its customers through innovative enterprise data and BI strategies
+  - Develop quantifiable goals for the team aligned with Data Transformation's strategic goals and Crowe's strategic business initiatives
+  - Mentor and coach developers, data engineers, managers, and other roles within the team via mentorship and proactive career planning
+  - Collaborate with technical guilds to expose and align the firm on best practices
+  - Manage resources and own the entire team's success, delegating as appropriate
+  - Track and maintain clear visibility into the value and delivery timing of BIDW team initiatives for Head of Data and business stakeholders
+  - Collaborate with Head of Data and other firm leaders to understand strategic business needs and plan team and technology capacity
+  - Communicate and engage to ensure the business sees maximum value from its data warehouse and business intelligence investments
+  - Develop and maintain an understanding of business needs, technical architecture, systems landscape, and the business technology strategy
+  - Collaborate with BIDW team and Data Transformation leaders to establish goals, plan capacity, and support other Data Transformation initiatives
+  - Own ultimate accountability for team delivery quality and schedule
+  - Ensure the team uses best practices for development and quality assurance aligned with firmwide standards, seeking opportunities to automate and improve
+  - Establish metrics to monitor effectiveness, quality metrics, and sensitive data monitoring, and alert to negative trends
+  - Assess and recommend opportunities to retire or consolidate redundant legacy system assets
+  - Work with the team and business users to ensure successful adoption, usage, and benefit realization from solutions
+  - Define and track KPIs and success metrics for adoption and value creation
+  - Translate strategic requirements into a usable enterprise information architecture, possibly including an enterprise data model, common business vocabulary, ontology, and taxonomies
+  - Create an information architecture consistent with the business, application, and technical architectures
+  - Facilitate mapping and traceability of information assets from source datastores to targets to ensure transparency, quality, consistency, and controlled redundancy
+  - Assess suitability of vendor solutions to meet enterprise information requirements
+  - Construct, refine and maintain information models to meet business requirements and drive data designs for operational and analytical solutions
+  - Facilitate definition of integrative and canonical views of data across multiple content types to support migration planning or impact analysis
+  - Ensure new development is consistent and well-integrated with the enterprise information architecture, using metadata management and/or a repository
+  - Review corporate data sources for new business information and better data sources, and assist in post-implementation improvement efforts
+  - Participate in key project design reviews to ensure application designs adhere to enterprise information architecture guidelines
+  - Provide oversight for the BI Data Warehouse, designing an enterprise-wide integrated Data Warehouse by modeling new and enhancing existing BIDW datamarts
+  - Establish logical and physical models, maintain metadata, and guide integration engineers for the physical datamart schema and logical integration (ETL) processes
+  - Establish and enhance governance processes for the BI Data Warehouse including naming conventions, conformed dimensions and facts, meta-models, and security configuration
+  - Deliver project artifacts on large implementation projects including Data Integration Inventory, Data Integration Requirements document and Test Plans, Report Inventory, Reporting Gap Analysis and Strategy, and Historical Data Strategy
+  - Manage and coach BI team members in delivery of high-quality business intelligence solutions
+  - Estimate effort and duration for new requests and change orders, track the work queue, and assign and adjust priorities and due dates
+  - Provide a forum for BI team collaboration on BI and Data Warehouse design and technical challenges
+  - Establish, document, and maintain best practices for Business Intelligence and Data Warehousing
+  use_cases:
+  - Enterprise business intelligence and data warehouse solutions for the firm
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- 6+ years of experience with SQL'
-      alternative_group: null
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: '- 4+ years of experience with Microsoft Power BI, including DAX, Power Query, and M language.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- 2+ years of experience with Python (or other programming languages)'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: responsibility
-      evidence: '- Business Intelligence by modeling new and enhancing existing BIDW datamarts. Establish logical and physical models, maintain metadata, and guide integration'
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: responsibility
-      evidence: '- Business Intelligence by modeling new and enhancing existing BIDW datamarts. Establish logical and physical models, maintain metadata, and guide integration'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: preferred
-      evidence: '- Strong understanding of Data Warehousing and Business Intelligence concepts, Data Quality, and the related technology landscape, processes, and design'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Senior Data Architect - Associate Director
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: specific_skill
-    subject: SQL
-    requirement: required
-    evidence: '- 6+ years of experience with SQL'
-  - min_years: 4
-    max_years: null
-    scope: data_or_analytics
-    subject: null
-    requirement: required
-    evidence: '- 4+ years of experience in Business Intelligence, data analysis, and reporting'
-  - min_years: 4
-    max_years: null
-    scope: specific_skill
-    subject: Power BI
-    requirement: required
-    evidence: '- 4+ years of experience with Microsoft Power BI, including DAX, Power Query, and M language.'
-  - min_years: 2
-    max_years: null
-    scope: specific_skill
-    subject: Python
-    requirement: required
-    evidence: '- 2+ years of experience with Python (or other programming languages)'
-  - min_years: 4
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: '- 4+ years of experience managing projects from inception to execution.'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: null
-    evidence: '- Bachelor’s degree in Computer Science, Data Analytics, Data/Information Science, Information Systems, Mathematics (or other related fields)'
-  management: manages_people
-  customer_facing: internal
+    languages:
+    - SQL
+    - M Language
+    - Python
+    data:
+    - Data Warehousing
+    - Data Quality
+    - ETL
+    - Data Modeling
+    - Metadata Management
+    databases:
+    - Microsoft Fabric
+    cloud: []
+    ops: []
+    analytics:
+    - Power BI
+    - DAX
+    - Power Query
+    - Business Intelligence
+    ml_ai: []
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    - M Language
+    data:
+    - Data Warehousing
+    databases: []
+    cloud: []
+    ops: []
+    analytics:
+    - Power BI
+    - DAX
+    - Power Query
+    - Business Intelligence
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: unknown
+  years_experience:
+    min: null
+    max: null
+  is_customer_facing: false
+  is_management: true
 meta:
   job_id: '11735896'
   url: https://builtin.com/job/senior-data-architect-associate-director/11735896
   scraped_date: '2026-12-05'
-  raw_file: 11735896_Crowe_Global_Senior_Data_Architect_Associate_Director.yaml
-  role_class: adjacent
-  title_rule: A3-data-architect
-  date_posted: '2026-10-17'
-  valid_through: '2026-11-16T02:50:32+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - Plano, Texas, USA
   - Miami, Florida, USA
@@ -182,14 +143,17 @@ meta:
   - Fort Lauderdale, Florida, USA
   - Washington, District of Columbia, USA
   - Oakbrook Terrace, Illinois, USA
+  date_posted: '2026-10-17'
+  valid_through: '2026-11-16T02:50:32+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A3-data-architect
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: c06348fd2b689a1c7c1f55fb5f78593691d4f2b01fab1af0778b58fea12bd78d
-  extracted_at: '2026-12-05T12:58:56Z'
-  attempts: 1
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:58:05Z'

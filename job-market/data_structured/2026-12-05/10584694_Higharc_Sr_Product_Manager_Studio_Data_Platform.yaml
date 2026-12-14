@@ -1,144 +1,95 @@
 company:
   name: Higharc
-  focus: Software that turns homebuilders' plan catalogs into structured data
+  stage: null
+  focus: Software for designing and building new homes
 position:
   title: Sr. Product Manager - Studio Data Platform
-  role_type: other
-  role_evidence:
-  - Own product definition for the searchable plan library, analytics dashboard, and agent-enabled search
-  - Define acceptance criteria for delivery milestones—coverage targets, data-field completeness, QA error thresholds
-  - 5+ years of product management experience, including significant time in customer-facing or deployed settings
+  de_type:
+    type: other
+    reasoning: The role is a Senior Product Manager owning product definition, discovery, ROI framing, and acceptance criteria for a data platform; the technical work is hands-on querying and prototyping in support of product decisions, not primary responsibility for building the data output.
   family: null
-  support_activity: null
-  primary_output: Product definition and data structuring standards for a searchable plan library
-  consumer: homebuilder clients and internal Forward Deployed Engineering teams
   tags:
-  - tag: modeling_and_metrics
-    evidence: A track record defining structured data models, taxonomies, or classification schemes
-  - tag: quality_and_reliability
-    evidence: Strong judgment about data quality—what level of accuracy a decision requires
-  - tag: client_implementation
-    evidence: Embed with HQ, regional, and division teams to run discovery
-  - tag: ai_ml_data
-    evidence: Experience with agent-based or natural-language search over structured data, RAG systems
-  - tag: ai_assisted_coding
-    evidence: Experience prototyping to validate ideas quickly using tools like Cursor, Replit, or V0.dev
-  duties:
-  - action: own
-    object: searchable plan library product definition
-    evidence: Own product definition for the searchable plan library, analytics dashboard, and agent-enabled search
-  - action: run
-    object: discovery with client divisions
-    evidence: Embed with HQ, regional, and division teams to run discovery—locate plan assets, establish source of truth
-  - action: tune
-    object: Autotranslate AI for floorplan translation
-    evidence: Tune Higharc's Autotranslate AI to identify, categorize, and translate floorplans into data.
-  - action: query
-    object: structured plan library and internal APIs
-    evidence: query the structured plan library directly, build against our internal APIs
-  - action: define
-    object: delivery acceptance criteria
-    evidence: Define acceptance criteria for delivery milestones—coverage targets, data-field completeness, QA error thresholds
-  - action: quantify
-    object: ROI of data consolidation
-    evidence: 'Frame and defend quantifiable ROI: redundancy across a catalog, dimensional spread on repeated conditions, consolidation candidates'
-  - action: capture
-    object: playbooks and data patterns
-    evidence: Capture the playbooks, artifacts, and data patterns that let the forward deployed model carry over to the next engagement.
+  - quality_and_reliability
+  - governance_and_security
+  - ai_ml_data
+  responsibilities:
+  - Embed with HQ, regional, and division teams to run discovery—locate plan assets, establish source of truth, and document how each division represents its plans and where variation originates
+  - Own product definition for the searchable plan library, analytics dashboard, and agent-enabled search
+  - Tune Higharc's Autotranslate AI to identify, categorize, and translate floorplans into data
+  - Query the structured plan library directly, build against internal APIs, and ship working capability back to users
+  - Define acceptance criteria for delivery milestones—coverage targets, data-field completeness, QA error thresholds—and hold the line on them
+  - 'Frame and defend quantifiable ROI: redundancy across a catalog, dimensional spread on repeated conditions, consolidation candidates, and purchasing leverage'
+  - Partner with Forward Deployed Engineering, the Technical Lead, QA, Intake Specialists, and Client Strategy, and present progress and tradeoffs to executive stakeholders
+  - Capture the playbooks, artifacts, and data patterns that let the forward deployed model carry over to the next engagement
+  use_cases:
+  - Converting a homebuilder's unstructured plan catalog into structured, queryable plan data
+  - Searchable plan libraries with agent-enabled natural-language search and geometric similarity scoring
+  - Consolidation decisions across a homebuilder's plan library
   skills:
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: you write SQL, work in notebooks, script against APIs
-      alternative_group: null
-  - name: REST APIs
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: you write SQL, work in notebooks, script against APIs
-      alternative_group: null
-  - name: Cursor
-    group: ai_and_ml
-    mentions:
-    - context: required
-      evidence: Experience prototyping to validate ideas quickly using tools like Cursor, Replit, or V0.dev.
-      alternative_group: alt1
-  - name: Replit
-    group: other
-    mentions:
-    - context: required
-      evidence: Experience prototyping to validate ideas quickly using tools like Cursor, Replit, or V0.dev.
-      alternative_group: alt1
-  - name: V0.dev
-    group: other
-    mentions:
-    - context: required
-      evidence: Experience prototyping to validate ideas quickly using tools like Cursor, Replit, or V0.dev.
-      alternative_group: alt1
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: A track record defining structured data models, taxonomies, or classification schemes
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: Strong judgment about data quality—what level of accuracy a decision requires
-      alternative_group: null
-  - name: RAG data pipelines
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: Experience with agent-based or natural-language search over structured data, RAG systems, or LLM-powered analytics.
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: mentioned
-      evidence: work in notebooks, script against APIs
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: Sr. Product Manager - Studio Data Platform
-  experience:
-  - min_years: 5
-    max_years: null
-    scope: other
-    subject: null
-    requirement: required
-    evidence: 5+ years of product management experience, including significant time in customer-facing or deployed settings
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - SQL
+    data:
+    - Data Quality
+    - Clustering Methods
+    - Data Migrations
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Cursor
+    - Replit
+    - V0.dev
+    - LLMs
+    - RAG systems
+    - Computer Vision
+    domains:
+    - CAD/BIM
+    - Residential Construction
+    other:
+    - APIs
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Quality
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Cursor
+    - Replit
+    - V0.dev
+    domains: []
+    other:
+    - APIs
+  seniority: senior
+  years_experience:
+    min: 5
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '10584694'
   url: https://builtin.com/job/forward-deployed-product-manager/10584694
   scraped_date: '2026-12-05'
-  raw_file: 10584694_Higharc_Sr_Product_Manager_Studio_Data_Platform.yaml
-  role_class: adjacent
-  title_rule: A1-data-eng-management
-  date_posted: '2026-08-07'
-  valid_through: '2026-09-06T18:47:38+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - Austin, Texas, USA
   - New York, New York, USA
   - Durham, North Carolina, USA
   - San Francisco, California, USA
+  date_posted: '2026-08-07'
+  valid_through: '2026-09-06T18:47:38+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: true
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A1-data-eng-management
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 9592a0c274fd77500fa2d0897340cc08bca05a9d889d84ac0f246ea37d540412
-  extracted_at: '2026-12-05T12:36:38Z'
-  attempts: 5
+  extracted_at: '2026-12-14T10:42:53Z'

@@ -1,171 +1,112 @@
 company:
   name: Citigroup
-  focus: global bank providing financial products and services
+  stage: null
+  focus: leading global bank providing financial products and services
 position:
   title: Data Engineer
-  role_type: data_engineering
-  role_evidence:
-  - The Sr Data Engineer, AVP is an intermediate level position responsible for participation in the establishment and implementation of new or revised application
-  - establish and implement new or revised applications systems and programs to meet specific business needs or user areas
-  - '- Data Warehouse/ETL design and development methodologies knowledge and experience required'
-  - '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
+  de_type:
+    type: data_engineering
+    reasoning: The role is responsible for establishing and implementing new or revised application systems, with critical skills in Data Warehouse/ETL design and development and hands-on ETL work in AWS Glue, Airflow, Snowflake and AbInitio, so the person builds production data delivery.
   family: data_delivery
-  support_activity: null
-  primary_output: ETL pipelines and data warehouse application systems for business needs
-  consumer: business users and user areas
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Data Warehouse/ETL design and development methodologies knowledge and experience required'
-  - tag: warehousing_and_lakehouse
-    evidence: '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
-  - tag: governance_and_security
-    evidence: '- Recommend and develop security measures in post implementation analysis of business usage to ensure successful system design and functionality'
-  duties:
-  - action: establish and implement
-    object: new or revised application systems and programs
-    evidence: establish and implement new or revised applications systems and programs to meet specific business needs or user areas
-  - action: monitor and control
-    object: development process phases including testing and implementation
-    evidence: '- Monitor and control all phases of development process and analysis, design, construction, testing, and implementation as well as provide user and operational'
-  - action: develop
-    object: security measures after implementation
-    evidence: '- Recommend and develop security measures in post implementation analysis of business usage to ensure successful system design and functionality'
-  - action: consult
-    object: users, clients and technology groups on issues and solutions
-    evidence: '- Consult with users/clients and other technology groups on issues, recommend advanced programming solutions, and install and assist customer exposure systems'
-  - action: advise
-    object: senior stakeholders and team members as SME
-    evidence: '- Acts as SME to senior stakeholders and /or other team members.'
-  - action: coach
-    object: new or lower level analysts
-    evidence: '- Serve as advisor or coach to new or lower level analysts'
+  - ingestion_and_integration
+  - warehousing_and_lakehouse
+  - migration
+  - governance_and_security
+  - operational_data_serving
+  responsibilities:
+  - Establish and implement new or revised applications systems and programs to meet specific business needs or user areas
+  - Conduct tasks related to feasibility studies, time and cost estimates, IT planning, risk technology, applications development, and model development
+  - Monitor and control all phases of development process and analysis, design, construction, testing, and implementation
+  - Provide user and operational support on applications to business users
+  - Analyze complex problems/issues, provide evaluation of business process, system process, and industry standards, and make evaluative judgement
+  - Recommend and develop security measures in post implementation analysis of business usage to ensure successful system design and functionality
+  - Consult with users/clients and other technology groups on issues and recommend advanced programming solutions
+  - Install and assist customer exposure systems
+  - Ensure essential procedures are followed and help define operating standards and processes
+  - Serve as advisor or coach to new or lower level analysts
+  - Acts as SME to senior stakeholders and/or other team members
+  - Appropriately assess risk when business decisions are made and drive compliance with applicable laws, rules and regulations
+  use_cases:
+  - Mortgage Originations and Servicing domain systems
   skills:
-  - name: AWS Glue
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
-      alternative_group: null
-  - name: AWS Athena
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
-      alternative_group: null
-  - name: Airflow
-    group: orchestration
-    mentions:
-    - context: required
-      evidence: '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
-      alternative_group: null
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Hands on experience with AWS Glue, AWS Athena, AIRFLOW, SNOWFLAKE'
-      alternative_group: null
-  - name: MongoDB
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Database expertise on Database systems - MongoDB, Oracle, PostgreSQL'
-      alternative_group: null
-  - name: Oracle
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Database expertise on Database systems - MongoDB, Oracle, PostgreSQL'
-      alternative_group: null
-  - name: PostgreSQL
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: '- Database expertise on Database systems - MongoDB, Oracle, PostgreSQL'
-      alternative_group: null
-  - name: Bash
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Expertise in Unix shell scripting, Python, PySpark'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: '- Expertise in Unix shell scripting, Python, PySpark'
-      alternative_group: null
-  - name: PySpark
-    group: processing_and_streaming
-    mentions:
-    - context: required
-      evidence: '- Expertise in Unix shell scripting, Python, PySpark'
-      alternative_group: null
-  - name: AbInitio
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- ETL expertise on AbInitio tool (EME, GDE, Co-op) bringing together all components like Unix, Oracle, Storage'
-      alternative_group: null
-  - name: ETL
-    group: ingestion_and_integration
-    mentions:
-    - context: required
-      evidence: '- Data Warehouse/ETL design and development methodologies knowledge and experience required'
-      alternative_group: null
-  - name: Data Warehouse/ETL design
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: '- Data Warehouse/ETL design and development methodologies knowledge and experience required'
-      alternative_group: null
-  - name: BigData technologies
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Knowledge and development experience in BigData technologies is a plus.'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: The Sr Data Engineer, AVP is an intermediate level position responsible for participation in the establishment and implementation of new or revised application
-  experience:
-  - min_years: 5
-    max_years: 8
-    scope: unspecified
-    subject: null
-    requirement: required
-    evidence: '- 5-8 years of relevant experience'
-  education:
-    degree: bachelor
-    requirement: required
-    experience_accepted_instead: true
-    evidence: '- Bachelor’s degree/University degree or equivalent experience'
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Unix Shell Scripting
+    - Python
+    data:
+    - Data Warehousing
+    - ETL
+    - Glue
+    - Airflow
+    - PySpark
+    - AbInitio
+    - BigData technologies
+    databases:
+    - Athena
+    - Snowflake
+    - MongoDB
+    - Oracle
+    - PostgreSQL
+    cloud:
+    - AWS
+    ops: []
+    analytics: []
+    ml_ai:
+    - AI trends & technologies
+    domains:
+    - Mortgage Originations and Servicing
+    other: []
+  skills_required:
+    languages:
+    - Unix Shell Scripting
+    - Python
+    data:
+    - Data Warehousing
+    - ETL
+    - Glue
+    - Airflow
+    - PySpark
+    - AbInitio
+    databases:
+    - Athena
+    - Snowflake
+    - MongoDB
+    - Oracle
+    - PostgreSQL
+    cloud:
+    - AWS
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains:
+    - Mortgage Originations and Servicing
+    other: []
+  seniority: senior
+  years_experience:
+    min: 5
+    max: 8
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12049322'
   url: https://builtin.com/job/data-engineer/12049322
   scraped_date: '2026-12-05'
-  raw_file: 12049322_Citigroup_Data_Engineer.yaml
-  role_class: core
-  title_rule: C1-data-engineer
-  date_posted: '2026-11-03'
-  valid_through: '2026-12-03T23:17:11+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - Tampa, Florida, USA
   - Irving, Texas, USA
   - New York, New York, USA
   - Jersey City, New Jersey, USA
+  date_posted: '2026-11-03'
+  valid_through: '2026-12-03T23:17:11+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: a683f09d5661bdda4449e57231df8ea5162957ce19466b5cf4b182a6120ba063
-  extracted_at: '2026-12-05T13:05:20Z'
-  attempts: 2
-  normalization_notes:
-  - discarded fields outside the schema
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T11:04:24Z'

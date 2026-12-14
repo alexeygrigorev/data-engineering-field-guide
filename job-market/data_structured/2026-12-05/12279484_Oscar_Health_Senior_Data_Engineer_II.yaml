@@ -1,125 +1,88 @@
 company:
   name: Oscar Health
-  focus: consumer healthcare insurance and technology platforms
+  stage: publicly traded
+  focus: Consumer health insurance company giving people power over their healthcare
 position:
   title: Senior Data Engineer II
-  role_type: data_engineering
-  role_evidence:
-  - In this role, you will build the trusted member-context and event-data foundation that powers personalization, predictive models, and LLM-enabled experiences.
-  - '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - '- Architect data for both traditional ML inference and LLM consumption'
-  - '- Independently responsible for large or complex technology capabilities (set of components or services) within their team''s domain or spanning multiple domains'
+  de_type:
+    type: data_engineering
+    reasoning: The role builds batch and streaming member-context and event-data pipelines powering personalization, ML and LLM systems, so the person is accountable for delivering production data. This is hands-on building, not support or operations.
   family: data_delivery
-  support_activity: null
-  primary_output: member-context and event data pipelines and assets for personalization and ML/LLM systems
-  consumer: ML teams, personalization and AI products, member-facing experiences
   tags:
-  - tag: ingestion_and_integration
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - tag: streaming
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - tag: quality_and_reliability
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - tag: ai_ml_data
-    evidence: '- Architect data for both traditional ML inference and LLM consumption'
-  - tag: governance_and_security
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  duties:
-  - action: build
-    object: batch and streaming member-context pipelines
-    evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-  - action: architect
-    object: data for ML inference and LLM consumption
-    evidence: '- Architect data for both traditional ML inference and LLM consumption'
-  - action: lead
-    object: complex technical projects
-    evidence: '- Lead the planning, execution and release of complex technical projects'
-  - action: mentor
-    object: engineers on the team
-    evidence: '- Lead and mentor engineers on the team to improve technology and apply best practices'
-  - action: own
-    object: medium to large features or infrastructure projects
-    evidence: '- Own medium to large features or infrastructure projects from technical design through completion'
-  - action: define
-    object: service-level objectives
-    evidence: '- Guides the development of Service-Level Objectives (SLOs) for systems they are responsible for'
-  - action: reduce
-    object: failure domains and system fragility
-    evidence: '- Actively identifies and reduces failure domains'
+  - streaming
+  - ai_ml_data
+  - quality_and_reliability
+  - governance_and_security
+  responsibilities:
+  - Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts
+  - Architect data for both traditional ML inference and LLM consumption
+  - Become the expert on your team's business and technical domains
+  - Lead the planning, execution and release of complex technical projects
+  - Work with partners, product managers, and designers to solve challenging problems
+  - Lead and mentor engineers on the team to improve technology and apply best practices
+  - Be independently responsible for large or complex technology capabilities within their team's domain or spanning multiple domains
+  - Facilitate, encourage, and enhance cross-team execution and collaboration; know when cross-team projects are at risk and actively mitigate risk to deliver on time
+  - Contribute prolifically to the objectives of their functional group as well as potentially organization-wide projects
+  - Drive prioritization of technical roadmap and influence prioritization of product roadmap and process enhancements within their team
+  - Actively identify and reduce failure domains
+  - Build software to minimize effort and business impact during maintenance and failures
+  - Guide the development of Service-Level Objectives for systems they are responsible for
+  - Own medium to large features or infrastructure projects from technical design through completion
+  - Comply with all applicable laws and regulations
+  use_cases:
+  - Personalization platform combining member context with real-time behavioral signals to forecast member outcomes and determine next best actions across web, app, the Oswell AI agent, teammate tools, and outbound engagement
+  - Data foundation powering personalization, predictive models, and LLM-enabled experiences
   skills:
-  - name: Kafka
-    group: processing_and_streaming
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: GCP
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: AWS
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: '- Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent'
-      alternative_group: alt1
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: preferred
-      evidence: '- Expert-level fluency in Python'
-      alternative_group: null
-  - name: Data Lineage
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-      alternative_group: null
-  - name: Data Quality
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: '- Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts'
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: We're hiring a Senior Data Engineer II to join our Data team.
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: software_engineering
-    subject: null
-    requirement: required
-    evidence: '- 6+ years of professional software engineering experience, working with a variety of technologies, and have increasingly impactful accomplishments'
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: internal
+    languages:
+    - Python
+    data:
+    - Kafka
+    - Dataflow
+    - Kinesis
+    - Data Quality
+    - Data Lineage
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai:
+    - Machine Learning
+    - LLMs
+    domains: []
+    other: []
+  skills_required:
+    languages: []
+    data: []
+    databases: []
+    cloud: []
+    ops: []
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: false
+  is_management: false
 meta:
   job_id: '12279484'
   url: https://builtin.com/job/senior-data-engineer-ii/12279484
   scraped_date: '2026-12-05'
-  raw_file: 12279484_Oscar_Health_Senior_Data_Engineer_II.yaml
-  role_class: core
-  title_rule: C1-data-engineer
+  locations:
+  - New York, New York, USA
   date_posted: '2026-11-16'
   valid_through: '2026-12-16T22:23:13+00:00'
   coverage:
     as_of: '2026-12-05'
     status: valid_on_as_of
-  locations:
-  - New York, New York, USA
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: core
+  title_rule: C1-data-engineer
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: c7d6bc6b81531e3c42be5d46c46f61b5a60adfe61eff94edfd0934a658945265
-  extracted_at: '2026-12-05T13:14:28Z'
-  attempts: 2
-  evidence_prompt_sha256: c78b3bbb275ff4da53e002739f678b276f4716e949f79d5a9891d00b2d6d5452
+  extracted_at: '2026-12-14T10:20:10Z'

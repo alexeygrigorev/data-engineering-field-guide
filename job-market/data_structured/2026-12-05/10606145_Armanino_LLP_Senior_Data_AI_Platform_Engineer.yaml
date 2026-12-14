@@ -1,183 +1,88 @@
 company:
   name: Armanino LLP
-  focus: Accounting and consulting services firm
+  stage: null
+  focus: Accounting and consulting firm
 position:
   title: Senior Data & AI Platform Engineer
-  role_type: data_engineering_support
-  role_evidence:
-  - You will architect, operate, and continuously improve cloud data and analytics platforms
-  - 'Lead onboarding and enablement for engineering and client teams: patterns, guardrails, and reusable solutions rather than one-off answers.'
-  - Review the work of other engineers for security and governance before it reaches clients.
+  de_type:
+    type: data_engineering_support
+    reasoning: 'The role operates, governs and enables cloud data and analytics platforms rather than building data products: owning architecture, CI/CD, reliability, incident response, governance reviews, and onboarding/enablement for other engineering and client teams. Its deliverable is a dependable platform and standards others build against, not a data output it owns.'
   family: null
-  support_activity: mixed
-  primary_output: Reliable, governed cloud data and BI platform operations with standards and runbooks
-  consumer: internal engineering teams and client teams
   tags:
-  - tag: quality_and_reliability
-    evidence: Own platform reliability. Design monitoring and alerting, set SLOs where they matter
-  - tag: governance_and_security
-    evidence: PII handling, row- and column-level security, and environment separation
-  - tag: client_implementation
-    evidence: Lead onboarding and enablement for engineering and client teams
-  - tag: ai_ml_data
-    evidence: Hands-on AI/ML/GenAI enablement experience (model lifecycle, AI Search, Azure OpenAI integration, or MLOps)
-  duties:
-  - action: own
-    object: cloud data platform operations
-    evidence: 'Own the design and day-to-day operation of cloud data platforms: workspace and project architecture, access models, capacity planning, configuration standards, and troubleshooting.'
-  - action: build
-    object: CI/CD workflows for data assets
-    evidence: Design, build, and own CI/CD workflows for data and analytics assets (pipelines, jobs, semantic models, reports)
-  - action: lead
-    object: team onboarding and enablement
-    evidence: 'Lead onboarding and enablement for engineering and client teams: patterns, guardrails, and reusable solutions'
-  - action: resolve
-    object: platform performance issues
-    evidence: diagnose and resolve query, job, refresh, and capacity issues
-  - action: maintain
-    object: runbook library
-    evidence: Build and maintain the runbook library (standard operating procedures, known issues, escalation paths)
-  - action: lead
-    object: incident response
-    evidence: 'Lead incident response: drive triage, own the resolution, run the post-incident review'
-  - action: enforce
-    object: access and governance standards
-    evidence: Define and enforce least-privilege access and secure secret handling (e.g., Key Vault, secret scopes) across environments.
-  - action: review
-    object: other engineers' work
-    evidence: Review the work of other engineers for security and governance before it reaches clients.
+  - warehousing_and_lakehouse
+  - governance_and_security
+  - quality_and_reliability
+  - self_service_platform
+  - ai_ml_data
+  responsibilities:
+  - 'Own the design and day-to-day operation of cloud data platforms: workspace and project architecture, access models, capacity planning, configuration standards, and troubleshooting'
+  - 'Define and enforce platform standards: naming and tagging conventions, access patterns, cost management, and environment separation'
+  - 'Drive platform maturity: identify structural gaps, propose the fix, and implement it'
+  - Design, build, and own CI/CD workflows for data and analytics assets (pipelines, jobs, semantic models, reports), including branching strategy, promotion, approvals, and rollback
+  - Establish reusable templates, checklists, and release documentation that the rest of the team deploys against
+  - Set the deployment bar and hold the team to it through review and automation
+  - Serve as the technical authority across a core platform (Fabric, Snowflake, or Databricks) plus a BI tool (Power BI or Tableau), and provide working depth across the others
+  - Lead onboarding and enablement for engineering and client teams with patterns, guardrails, and reusable solutions
+  - 'Own performance: diagnose and resolve query, job, refresh, and capacity issues, and design the platform so they stop recurring'
+  - 'Own platform reliability: design monitoring and alerting, set SLOs where they matter, and reduce operational toil'
+  - Build and maintain the runbook library including standard operating procedures, known issues, and escalation paths
+  - 'Lead incident response: drive triage, own the resolution, run the post-incident review, and land the preventative fix'
+  - Define and enforce least-privilege access and secure secret handling across environments
+  - 'Own data governance in practice: PII handling, row- and column-level security, and environment separation, aligned to firm and client policy'
+  - Review the work of other engineers for security and governance before it reaches clients
+  use_cases:
+  - Cloud data and analytics platforms and BI delivery infrastructure serving engineering and client teams
   skills:
-  - name: Microsoft Fabric
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: 'Deep, production-grade command of a cloud data platform: Snowflake (preferred), Microsoft Fabric, or Databricks'
-      alternative_group: alt1
-    - context: mentioned
-      evidence: (e.g., Microsoft Fabric, Snowflake, Databricks)
-      alternative_group: alt4
-  - name: Snowflake
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: preferred
-      evidence: Snowflake (preferred), Microsoft Fabric, or Databricks
-      alternative_group: alt5
-  - name: Databricks
-    group: databases_warehouses_lakehouses
-    mentions:
-    - context: required
-      evidence: 'Deep, production-grade command of a cloud data platform: Snowflake (preferred), Microsoft Fabric, or Databricks'
-      alternative_group: alt1
-  - name: Power BI
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: 'Strong command of a BI platform: Power BI or Tableau, including data modeling, security, and refresh architecture.'
-      alternative_group: alt2
-  - name: Tableau
-    group: analytics_and_bi
-    mentions:
-    - context: required
-      evidence: 'Strong command of a BI platform: Power BI or Tableau, including data modeling, security, and refresh architecture.'
-      alternative_group: alt2
-  - name: Git
-    group: cloud_and_infrastructure
-    mentions:
-    - context: required
-      evidence: 'CI/CD ownership: Git, branching and PR discipline, and building pipelines, not just running them.'
-      alternative_group: null
-  - name: CI/CD
-    group: testing_and_operations
-    mentions:
-    - context: required
-      evidence: 'CI/CD ownership: Git, branching and PR discipline, and building pipelines, not just running them.'
-      alternative_group: null
-  - name: Python
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Solid scripting in Python or PowerShell.
-      alternative_group: alt3
-  - name: PowerShell
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: Solid scripting in Python or PowerShell.
-      alternative_group: alt3
-  - name: SQL
-    group: languages_and_querying
-    mentions:
-    - context: required
-      evidence: 'Strong SQL and performance skills: indexing and partitioning strategy, query plans, and capacity tuning.'
-      alternative_group: null
-  - name: Azure
-    group: cloud_and_infrastructure
-    mentions:
-    - context: preferred
-      evidence: Relevant certifications (Azure, Snowflake, Databricks, etc.) are a plus.
-      alternative_group: null
-    - context: mentioned
-      evidence: Azure OpenAI integration
-      alternative_group: null
-  - name: Data Modeling
-    group: modeling_and_transformation
-    mentions:
-    - context: required
-      evidence: including data modeling, security, and refresh architecture.
-      alternative_group: null
-  - name: Data Governance
-    group: governance_and_security
-    mentions:
-    - context: responsibility
-      evidence: 'Own data governance in practice: PII handling, row- and column-level security, and environment separation'
-      alternative_group: null
-  - name: Observability
-    group: testing_and_operations
-    mentions:
-    - context: responsibility
-      evidence: Design monitoring and alerting, set SLOs where they matter, and reduce operational toil.
-      alternative_group: null
-  - name: Azure OpenAI
-    group: ai_and_ml
-    mentions:
-    - context: preferred
-      evidence: AI Search, Azure OpenAI integration, or MLOps) is a strong plus.
-      alternative_group: null
-  seniority:
-    level: senior
-    evidence: This is a senior engineering role.
-  experience:
-  - min_years: 6
-    max_years: null
-    scope: data_engineering
-    subject: null
-    requirement: required
-    evidence: Minimum 6 years in data engineering, platform engineering, analytics engineering, or cloud operations
-  - min_years: 2
-    max_years: null
-    scope: specific_skill
-    subject: accounting
-    requirement: required
-    evidence: Minimum 2 years of representative accounting experience, whether implementing accounting systems or working in direct accounting roles.
-  education:
-    degree: none_stated
-    requirement: null
-    experience_accepted_instead: null
-    evidence: null
-  management: individual_contributor
-  customer_facing: customer_facing
+    languages:
+    - Python
+    - PowerShell
+    - SQL
+    data:
+    - Data Modeling
+    - Data Governance
+    databases:
+    - Microsoft Fabric
+    - Snowflake
+    - Databricks
+    cloud:
+    - Azure
+    ops:
+    - CI/CD
+    - Git
+    analytics:
+    - Power BI
+    - Tableau
+    ml_ai:
+    - Azure OpenAI
+    - MLOps
+    - AI Search
+    domains: []
+    other: []
+  skills_required:
+    languages:
+    - SQL
+    data:
+    - Data Modeling
+    - Data Governance
+    databases: []
+    cloud: []
+    ops:
+    - CI/CD
+    - Git
+    analytics: []
+    ml_ai: []
+    domains: []
+    other: []
+  seniority: senior
+  years_experience:
+    min: 6
+    max: null
+  is_customer_facing: true
+  is_management: false
 meta:
   job_id: '10606145'
   url: https://builtin.com/job/senior-data-ai-platform-engineer/10606145
   scraped_date: '2026-12-05'
-  raw_file: 10606145_Armanino_LLP_Senior_Data_AI_Platform_Engineer.yaml
-  role_class: adjacent
-  title_rule: A5-ml-data-platform
-  date_posted: '2026-08-10'
-  valid_through: '2026-09-09T19:20:44+00:00'
-  coverage:
-    as_of: '2026-12-05'
-    status: expired_before_as_of
   locations:
   - Boise, Idaho, USA
   - Austin, Texas, USA
@@ -202,13 +107,17 @@ meta:
   - Philadelphia, Pennsylvania, USA
   - Woodland Hills, California, USA
   - San Francisco, California, USA
+  date_posted: '2026-08-10'
+  valid_through: '2026-09-09T19:20:44+00:00'
+  coverage:
+    as_of: '2026-12-05'
+    status: expired_before_as_of
   remote: false
   work_type: FULL_TIME
-  model: glm-5.3-flash
-  prompt_sha: cdd81bf76f6e6f8c4d3c0f4fe1681a5e53ebba6c8a6b8a136af67f94f6ec5c2f
-  schema_version: 1
+  role_class: adjacent
+  title_rule: A5-ml-data-platform
+  model: glm-5.3-flash via api.z.ai/api/anthropic
+  prompt_sha: f52251fd1174c6238a93cd9ba30b96f5ca6bb1620b5b47aaaa319b5e9ccadfa4
+  schema_version: 2
   text_sha256: 0c689c579a6e548d9b578ab75e144e2ae422473adeee3c66be0abbb384e8d904
-  extracted_at: '2026-12-05T12:49:31Z'
-  attempts: 3
-  normalization_notes:
-  - 'reused alternative labels split by context or source clause: alt1'
+  extracted_at: '2026-12-14T10:42:52Z'
