@@ -10,6 +10,10 @@ I collected job ads in New York, London, Berlin and Amsterdam on December 5, 202
 - [Forward deployed engineering](role/05-forward-deployed-engineering.md)
 - [Industry research](role/03-landscape.md)
 
+## Interview Preparation
+
+[Data engineering interviews](interviews/README.md) collects Q3 and Q4 2026 questions, candidate reports, and take-home assignments.
+
 ## Data
 
 - [Job postings and tables](job-market/README.md) (2,406 posting IDs)
