@@ -13,7 +13,7 @@ jobs:
           python-version: "3.13"
       - run: pip install pytest -r job-market/requirements.txt
       - run: python -m py_compile job-market/scripts/*.py
-      - run: cd job-market/scripts && python -m pytest -q test_titles.py
+      - run: cd job-market/scripts && python -m pytest -q test_titles.py test_docs_no_robots_check.py
       - name: Collector entry point runs the pinned shared implementation
         run: |
           cd job-market/scripts
