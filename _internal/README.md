@@ -68,6 +68,10 @@ python _internal/audit_v2.py 2026-12-05
 
 `raw_yaml.py build` writes one YAML per title-screened record into `job-market/data_raw/<date>/`. `extract_llm.py run` fills `job-market/data_structured/<date>/` with schema version 2 records (the AI Engineering Field Guide layout), one model call per posting, and can be stopped and resumed. `audit_v2.py` writes the support audit. The model call needs a credential that is not in this repository; see [extraction.md](extraction.md).
 
+## What goes to git
+
+Scrape output that is not for git goes only to gitignored folders (Alexey, 2026-12-19: «untracked files shouldn't be pushed … use only gitignored folders»): the raw YAML in `job-market/data_raw/<date>/`, the extraction cache and `run-ledger.jsonl` in `job-market/data_structured/<date>/`, and `.local/`. Stage named paths, never `git add -A` or `git add .`. When a step writes a new folder, add it to `.gitignore` and to `NOT_FOR_GIT` in `job-market/scripts/test_output_is_ignored.py` first; CI fails on an unignored output folder and on any tracked file that matches an ignore rule.
+
 ## Historical trends
 
 The historical study reads archived Built In pages from Common Crawl and the Wayback Machine, plus Hacker News "Who is hiring?" threads:
@@ -90,7 +94,7 @@ The existing workflow `.github/workflows/ci.yml` runs these from the repository 
 ```bash
 pip install pytest -r job-market/requirements.txt
 python -m py_compile job-market/scripts/*.py
-(cd job-market/scripts && python -m pytest -q test_titles.py)
+(cd job-market/scripts && python -m pytest -q test_titles.py test_docs_no_robots_check.py test_output_is_ignored.py)
 (cd job-market/scripts && python -c "import collect, field_guide_core.snapshot as s; assert collect.CONFIG.classify.__module__ == 'titles'; assert collect.snapshot is s; print(s.__file__)" && python collect.py listing --help)
 ```
 
