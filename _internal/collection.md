@@ -5,6 +5,7 @@ How the current-snapshot collector works. Run commands are in [README.md](README
 ## Access path
 
 - Provider: Built In (`builtin.com`), the same source as the AI and Agentic field-guide crawls. No substitution.
+- No `robots.txt` or Terms of Use check comes before the collection or stops it (Alexey, 2026-12-17: «we don't check robots»). `job-market/scripts/test_docs_no_robots_check.py` refuses the opposite wording in these docs.
 - Direct HTTPS requests with `User-Agent: DataEngineeringFieldGuide/1.0`, 3 seconds between requests, no proxy, no login.
 - A 401, 403 or 429 response stops the run and is recorded in coverage.
 - The listing walk and the JSON-LD extraction from each posting page follow `agentic-engineering-field-guide/data/live/scripts/scrape_builtin_requests.py`.

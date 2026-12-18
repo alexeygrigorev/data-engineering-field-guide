@@ -30,6 +30,8 @@ python job-market/scripts/build.py 2026-12-05
 
 `listing` walks the search pages, `detail` fetches each kept posting, `build.py` writes the tables in `job-market/data/<date>/`. See [collection.md](collection.md) for the access path and limits.
 
+No `robots.txt` or Terms of Use check comes before the collection or stops it (Alexey, 2026-12-17: «we don't check robots»).
+
 ## Current snapshot: requirement tables
 
 `python _internal/forward_deployed.py` rebuilds the FDE selection from the saved search cards, structured roles and archives. Title matches include the spelled-out label, Forward Deploy and FDE. Description matches are marked separately. The four `self_described` IDs were checked against the original text to establish that they describe the advertised job itself.
